@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "capital-TR",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Turkey",
+    "tr": {
+      "text": "Türkiye ülkesinin başkenti neresidir?",
+      "choices": [
+        "Ankara",
+        "Berlin",
+        "Paris",
+        "Roma"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Turkey?",
+      "choices": [
+        "Ankara",
+        "Berlin",
+        "Paris",
+        "Rome"
+      ]
+    }
+  },
+  {
+    "id": "capital-DE",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Germany",
+    "tr": {
+      "text": "Almanya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Paris",
+        "Berlin",
+        "Roma",
+        "Madrid"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Germany?",
+      "choices": [
+        "Paris",
+        "Berlin",
+        "Rome",
+        "Madrid"
+      ]
+    }
+  },
+  {
+    "id": "capital-FR",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/France",
+    "tr": {
+      "text": "Fransa ülkesinin başkenti neresidir?",
+      "choices": [
+        "Roma",
+        "Madrid",
+        "Paris",
+        "Londra"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of France?",
+      "choices": [
+        "Rome",
+        "Madrid",
+        "Paris",
+        "London"
+      ]
+    }
+  },
+  {
+    "id": "capital-IT",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Italy",
+    "tr": {
+      "text": "İtalya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Madrid",
+        "Londra",
+        "Washington D.C.",
+        "Roma"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Italy?",
+      "choices": [
+        "Madrid",
+        "London",
+        "Washington, D.C.",
+        "Rome"
+      ]
+    }
+  },
+  {
+    "id": "capital-ES",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Spain",
+    "tr": {
+      "text": "İspanya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Madrid",
+        "Londra",
+        "Washington D.C.",
+        "Tokyo"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Spain?",
+      "choices": [
+        "Madrid",
+        "London",
+        "Washington, D.C.",
+        "Tokyo"
+      ]
+    }
+  },
+  {
+    "id": "capital-GB",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "tr": {
+      "text": "Birleşik Krallık ülkesinin başkenti neresidir?",
+      "choices": [
+        "Washington D.C.",
+        "Londra",
+        "Tokyo",
+        "Pekin"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of United Kingdom?",
+      "choices": [
+        "Washington, D.C.",
+        "London",
+        "Tokyo",
+        "Beijing"
+      ]
+    }
+  },
+  {
+    "id": "capital-US",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/United_States",
+    "tr": {
+      "text": "Amerika Birleşik Devletleri ülkesinin başkenti neresidir?",
+      "choices": [
+        "Tokyo",
+        "Pekin",
+        "Washington D.C.",
+        "Moskova"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of United States?",
+      "choices": [
+        "Tokyo",
+        "Beijing",
+        "Washington, D.C.",
+        "Moscow"
+      ]
+    }
+  },
+  {
+    "id": "capital-JP",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Japan",
+    "tr": {
+      "text": "Japonya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Pekin",
+        "Moskova",
+        "Brasília",
+        "Tokyo"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Japan?",
+      "choices": [
+        "Beijing",
+        "Moscow",
+        "Brasília",
+        "Tokyo"
+      ]
+    }
+  },
+  {
+    "id": "capital-CN",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/China",
+    "tr": {
+      "text": "Çin ülkesinin başkenti neresidir?",
+      "choices": [
+        "Pekin",
+        "Moskova",
+        "Brasília",
+        "Ottawa"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of China?",
+      "choices": [
+        "Beijing",
+        "Moscow",
+        "Brasília",
+        "Ottawa"
+      ]
+    }
+  },
+  {
+    "id": "capital-RU",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Russia",
+    "tr": {
+      "text": "Rusya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Brasília",
+        "Moskova",
+        "Ottawa",
+        "Canberra"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Russia?",
+      "choices": [
+        "Brasília",
+        "Moscow",
+        "Ottawa",
+        "Canberra"
+      ]
+    }
+  },
+  {
+    "id": "capital-BR",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Brazil",
+    "tr": {
+      "text": "Brezilya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Ottawa",
+        "Canberra",
+        "Brasília",
+        "Kahire"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Brazil?",
+      "choices": [
+        "Ottawa",
+        "Canberra",
+        "Brasília",
+        "Cairo"
+      ]
+    }
+  },
+  {
+    "id": "capital-CA",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Canada",
+    "tr": {
+      "text": "Kanada ülkesinin başkenti neresidir?",
+      "choices": [
+        "Canberra",
+        "Kahire",
+        "Yeni Delhi",
+        "Ottawa"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Canada?",
+      "choices": [
+        "Canberra",
+        "Cairo",
+        "New Delhi",
+        "Ottawa"
+      ]
+    }
+  },
+  {
+    "id": "capital-AU",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Australia",
+    "tr": {
+      "text": "Avustralya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Canberra",
+        "Kahire",
+        "Yeni Delhi",
+        "Meksika City"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Australia?",
+      "choices": [
+        "Canberra",
+        "Cairo",
+        "New Delhi",
+        "Mexico City"
+      ]
+    }
+  },
+  {
+    "id": "capital-EG",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Egypt",
+    "tr": {
+      "text": "Mısır ülkesinin başkenti neresidir?",
+      "choices": [
+        "Yeni Delhi",
+        "Kahire",
+        "Meksika City",
+        "Seul"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Egypt?",
+      "choices": [
+        "New Delhi",
+        "Cairo",
+        "Mexico City",
+        "Seoul"
+      ]
+    }
+  },
+  {
+    "id": "capital-IN",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/India",
+    "tr": {
+      "text": "Hindistan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Meksika City",
+        "Seul",
+        "Yeni Delhi",
+        "Amsterdam"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of India?",
+      "choices": [
+        "Mexico City",
+        "Seoul",
+        "New Delhi",
+        "Amsterdam"
+      ]
+    }
+  },
+  {
+    "id": "capital-MX",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Mexico",
+    "tr": {
+      "text": "Meksika ülkesinin başkenti neresidir?",
+      "choices": [
+        "Seul",
+        "Amsterdam",
+        "Stockholm",
+        "Meksika City"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Mexico?",
+      "choices": [
+        "Seoul",
+        "Amsterdam",
+        "Stockholm",
+        "Mexico City"
+      ]
+    }
+  },
+  {
+    "id": "capital-KR",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+    "tr": {
+      "text": "Güney Kore ülkesinin başkenti neresidir?",
+      "choices": [
+        "Seul",
+        "Amsterdam",
+        "Stockholm",
+        "Oslo"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of South Korea?",
+      "choices": [
+        "Seoul",
+        "Amsterdam",
+        "Stockholm",
+        "Oslo"
+      ]
+    }
+  },
+  {
+    "id": "capital-NL",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Netherlands",
+    "tr": {
+      "text": "Hollanda ülkesinin başkenti neresidir?",
+      "choices": [
+        "Stockholm",
+        "Amsterdam",
+        "Oslo",
+        "Atina"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Netherlands?",
+      "choices": [
+        "Stockholm",
+        "Amsterdam",
+        "Oslo",
+        "Athens"
+      ]
+    }
+  },
+  {
+    "id": "capital-SE",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Sweden",
+    "tr": {
+      "text": "İsveç ülkesinin başkenti neresidir?",
+      "choices": [
+        "Oslo",
+        "Atina",
+        "Stockholm",
+        "Lizbon"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Sweden?",
+      "choices": [
+        "Oslo",
+        "Athens",
+        "Stockholm",
+        "Lisbon"
+      ]
+    }
+  },
+  {
+    "id": "capital-NO",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Norway",
+    "tr": {
+      "text": "Norveç ülkesinin başkenti neresidir?",
+      "choices": [
+        "Atina",
+        "Lizbon",
+        "Varşova",
+        "Oslo"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Norway?",
+      "choices": [
+        "Athens",
+        "Lisbon",
+        "Warsaw",
+        "Oslo"
+      ]
+    }
+  },
+  {
+    "id": "capital-GR",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Greece",
+    "tr": {
+      "text": "Yunanistan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Atina",
+        "Lizbon",
+        "Varşova",
+        "Buenos Aires"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Greece?",
+      "choices": [
+        "Athens",
+        "Lisbon",
+        "Warsaw",
+        "Buenos Aires"
+      ]
+    }
+  },
+  {
+    "id": "capital-PT",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Portugal",
+    "tr": {
+      "text": "Portekiz ülkesinin başkenti neresidir?",
+      "choices": [
+        "Varşova",
+        "Lizbon",
+        "Buenos Aires",
+        "Kiev"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Portugal?",
+      "choices": [
+        "Warsaw",
+        "Lisbon",
+        "Buenos Aires",
+        "Kyiv"
+      ]
+    }
+  },
+  {
+    "id": "capital-PL",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Poland",
+    "tr": {
+      "text": "Polonya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Buenos Aires",
+        "Kiev",
+        "Varşova",
+        "Bern"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Poland?",
+      "choices": [
+        "Buenos Aires",
+        "Kyiv",
+        "Warsaw",
+        "Bern"
+      ]
+    }
+  },
+  {
+    "id": "capital-AR",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Argentina",
+    "tr": {
+      "text": "Arjantin ülkesinin başkenti neresidir?",
+      "choices": [
+        "Kiev",
+        "Bern",
+        "Viyana",
+        "Buenos Aires"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Argentina?",
+      "choices": [
+        "Kyiv",
+        "Bern",
+        "Vienna",
+        "Buenos Aires"
+      ]
+    }
+  },
+  {
+    "id": "capital-UA",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Ukraine",
+    "tr": {
+      "text": "Ukrayna ülkesinin başkenti neresidir?",
+      "choices": [
+        "Kiev",
+        "Bern",
+        "Viyana",
+        "Brüksel"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Ukraine?",
+      "choices": [
+        "Kyiv",
+        "Bern",
+        "Vienna",
+        "Brussels"
+      ]
+    }
+  },
+  {
+    "id": "capital-CH",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Switzerland",
+    "tr": {
+      "text": "İsviçre ülkesinin başkenti neresidir?",
+      "choices": [
+        "Viyana",
+        "Bern",
+        "Brüksel",
+        "Dublin"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Switzerland?",
+      "choices": [
+        "Vienna",
+        "Bern",
+        "Brussels",
+        "Dublin"
+      ]
+    }
+  },
+  {
+    "id": "capital-AT",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Austria",
+    "tr": {
+      "text": "Avusturya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Brüksel",
+        "Dublin",
+        "Viyana",
+        "Kopenhag"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Austria?",
+      "choices": [
+        "Brussels",
+        "Dublin",
+        "Vienna",
+        "Copenhagen"
+      ]
+    }
+  },
+  {
+    "id": "capital-BE",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Belgium",
+    "tr": {
+      "text": "Belçika ülkesinin başkenti neresidir?",
+      "choices": [
+        "Dublin",
+        "Kopenhag",
+        "Helsinki",
+        "Brüksel"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Belgium?",
+      "choices": [
+        "Dublin",
+        "Copenhagen",
+        "Helsinki",
+        "Brussels"
+      ]
+    }
+  },
+  {
+    "id": "capital-IE",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Ireland",
+    "tr": {
+      "text": "İrlanda ülkesinin başkenti neresidir?",
+      "choices": [
+        "Dublin",
+        "Kopenhag",
+        "Helsinki",
+        "Reykjavik"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Ireland?",
+      "choices": [
+        "Dublin",
+        "Copenhagen",
+        "Helsinki",
+        "Reykjavik"
+      ]
+    }
+  },
+  {
+    "id": "capital-DK",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Denmark",
+    "tr": {
+      "text": "Danimarka ülkesinin başkenti neresidir?",
+      "choices": [
+        "Helsinki",
+        "Kopenhag",
+        "Reykjavik",
+        "Wellington"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Denmark?",
+      "choices": [
+        "Helsinki",
+        "Copenhagen",
+        "Reykjavik",
+        "Wellington"
+      ]
+    }
+  },
+  {
+    "id": "capital-FI",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Finland",
+    "tr": {
+      "text": "Finlandiya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Reykjavik",
+        "Wellington",
+        "Helsinki",
+        "Cakarta"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Finland?",
+      "choices": [
+        "Reykjavik",
+        "Wellington",
+        "Helsinki",
+        "Jakarta"
+      ]
+    }
+  },
+  {
+    "id": "capital-IS",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Iceland",
+    "tr": {
+      "text": "İzlanda ülkesinin başkenti neresidir?",
+      "choices": [
+        "Wellington",
+        "Cakarta",
+        "Bangkok",
+        "Reykjavik"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Iceland?",
+      "choices": [
+        "Wellington",
+        "Jakarta",
+        "Bangkok",
+        "Reykjavik"
+      ]
+    }
+  },
+  {
+    "id": "capital-NZ",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/New_Zealand",
+    "tr": {
+      "text": "Yeni Zelanda ülkesinin başkenti neresidir?",
+      "choices": [
+        "Wellington",
+        "Cakarta",
+        "Bangkok",
+        "Hanoi"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of New Zealand?",
+      "choices": [
+        "Wellington",
+        "Jakarta",
+        "Bangkok",
+        "Hanoi"
+      ]
+    }
+  },
+  {
+    "id": "capital-ID",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Indonesia",
+    "tr": {
+      "text": "Endonezya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Bangkok",
+        "Cakarta",
+        "Hanoi",
+        "Manila"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Indonesia?",
+      "choices": [
+        "Bangkok",
+        "Jakarta",
+        "Hanoi",
+        "Manila"
+      ]
+    }
+  },
+  {
+    "id": "capital-TH",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Thailand",
+    "tr": {
+      "text": "Tayland ülkesinin başkenti neresidir?",
+      "choices": [
+        "Hanoi",
+        "Manila",
+        "Bangkok",
+        "Kuala Lumpur"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Thailand?",
+      "choices": [
+        "Hanoi",
+        "Manila",
+        "Bangkok",
+        "Kuala Lumpur"
+      ]
+    }
+  },
+  {
+    "id": "capital-VN",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Vietnam",
+    "tr": {
+      "text": "Vietnam ülkesinin başkenti neresidir?",
+      "choices": [
+        "Manila",
+        "Kuala Lumpur",
+        "Singapur",
+        "Hanoi"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Vietnam?",
+      "choices": [
+        "Manila",
+        "Kuala Lumpur",
+        "Singapore",
+        "Hanoi"
+      ]
+    }
+  },
+  {
+    "id": "capital-PH",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Philippines",
+    "tr": {
+      "text": "Filipinler ülkesinin başkenti neresidir?",
+      "choices": [
+        "Manila",
+        "Kuala Lumpur",
+        "Singapur",
+        "İslamabad"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Philippines?",
+      "choices": [
+        "Manila",
+        "Kuala Lumpur",
+        "Singapore",
+        "Islamabad"
+      ]
+    }
+  },
+  {
+    "id": "capital-MY",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+    "tr": {
+      "text": "Malezya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Singapur",
+        "Kuala Lumpur",
+        "İslamabad",
+        "Riyad"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Malaysia?",
+      "choices": [
+        "Singapore",
+        "Kuala Lumpur",
+        "Islamabad",
+        "Riyadh"
+      ]
+    }
+  },
+  {
+    "id": "capital-SG",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Singapore",
+    "tr": {
+      "text": "Singapur ülkesinin başkenti neresidir?",
+      "choices": [
+        "İslamabad",
+        "Riyad",
+        "Singapur",
+        "Abu Dabi"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Singapore?",
+      "choices": [
+        "Islamabad",
+        "Riyadh",
+        "Singapore",
+        "Abu Dhabi"
+      ]
+    }
+  },
+  {
+    "id": "capital-PK",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Pakistan",
+    "tr": {
+      "text": "Pakistan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Riyad",
+        "Abu Dabi",
+        "Kudüs",
+        "İslamabad"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Pakistan?",
+      "choices": [
+        "Riyadh",
+        "Abu Dhabi",
+        "Jerusalem",
+        "Islamabad"
+      ]
+    }
+  },
+  {
+    "id": "capital-SA",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+    "tr": {
+      "text": "Suudi Arabistan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Riyad",
+        "Abu Dabi",
+        "Kudüs",
+        "Tahran"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Saudi Arabia?",
+      "choices": [
+        "Riyadh",
+        "Abu Dhabi",
+        "Jerusalem",
+        "Tehran"
+      ]
+    }
+  },
+  {
+    "id": "capital-AE",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+    "tr": {
+      "text": "Birleşik Arap Emirlikleri ülkesinin başkenti neresidir?",
+      "choices": [
+        "Kudüs",
+        "Abu Dabi",
+        "Tahran",
+        "Abuja"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of United Arab Emirates?",
+      "choices": [
+        "Jerusalem",
+        "Abu Dhabi",
+        "Tehran",
+        "Abuja"
+      ]
+    }
+  },
+  {
+    "id": "capital-IL",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Israel",
+    "tr": {
+      "text": "İsrail ülkesinin başkenti neresidir?",
+      "choices": [
+        "Tahran",
+        "Abuja",
+        "Kudüs",
+        "Pretoria"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Israel?",
+      "choices": [
+        "Tehran",
+        "Abuja",
+        "Jerusalem",
+        "Pretoria"
+      ]
+    }
+  },
+  {
+    "id": "capital-IR",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Iran",
+    "tr": {
+      "text": "İran ülkesinin başkenti neresidir?",
+      "choices": [
+        "Abuja",
+        "Pretoria",
+        "Nairobi",
+        "Tahran"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Iran?",
+      "choices": [
+        "Abuja",
+        "Pretoria",
+        "Nairobi",
+        "Tehran"
+      ]
+    }
+  },
+  {
+    "id": "capital-NG",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+    "tr": {
+      "text": "Nijerya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Abuja",
+        "Pretoria",
+        "Nairobi",
+        "Rabat"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Nigeria?",
+      "choices": [
+        "Abuja",
+        "Pretoria",
+        "Nairobi",
+        "Rabat"
+      ]
+    }
+  },
+  {
+    "id": "capital-ZA",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/South_Africa",
+    "tr": {
+      "text": "Güney Afrika ülkesinin başkenti neresidir?",
+      "choices": [
+        "Nairobi",
+        "Pretoria",
+        "Rabat",
+        "Bogota"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of South Africa?",
+      "choices": [
+        "Nairobi",
+        "Pretoria",
+        "Rabat",
+        "Bogotá"
+      ]
+    }
+  },
+  {
+    "id": "capital-KE",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Kenya",
+    "tr": {
+      "text": "Kenya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Rabat",
+        "Bogota",
+        "Nairobi",
+        "Santiago"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Kenya?",
+      "choices": [
+        "Rabat",
+        "Bogotá",
+        "Nairobi",
+        "Santiago"
+      ]
+    }
+  },
+  {
+    "id": "capital-MA",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Morocco",
+    "tr": {
+      "text": "Fas ülkesinin başkenti neresidir?",
+      "choices": [
+        "Bogota",
+        "Santiago",
+        "Lima",
+        "Rabat"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Morocco?",
+      "choices": [
+        "Bogotá",
+        "Santiago",
+        "Lima",
+        "Rabat"
+      ]
+    }
+  },
+  {
+    "id": "capital-CO",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Colombia",
+    "tr": {
+      "text": "Kolombiya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Bogota",
+        "Santiago",
+        "Lima",
+        "Havana"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Colombia?",
+      "choices": [
+        "Bogotá",
+        "Santiago",
+        "Lima",
+        "Havana"
+      ]
+    }
+  },
+  {
+    "id": "capital-CL",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Chile",
+    "tr": {
+      "text": "Şili ülkesinin başkenti neresidir?",
+      "choices": [
+        "Lima",
+        "Santiago",
+        "Havana",
+        "Prag"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Chile?",
+      "choices": [
+        "Lima",
+        "Santiago",
+        "Havana",
+        "Prague"
+      ]
+    }
+  },
+  {
+    "id": "capital-PE",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Peru",
+    "tr": {
+      "text": "Peru ülkesinin başkenti neresidir?",
+      "choices": [
+        "Havana",
+        "Prag",
+        "Lima",
+        "Budapeşte"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Peru?",
+      "choices": [
+        "Havana",
+        "Prague",
+        "Lima",
+        "Budapest"
+      ]
+    }
+  },
+  {
+    "id": "capital-CU",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Cuba",
+    "tr": {
+      "text": "Küba ülkesinin başkenti neresidir?",
+      "choices": [
+        "Prag",
+        "Budapeşte",
+        "Bükreş",
+        "Havana"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Cuba?",
+      "choices": [
+        "Prague",
+        "Budapest",
+        "Bucharest",
+        "Havana"
+      ]
+    }
+  },
+  {
+    "id": "capital-CZ",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Czech_Republic",
+    "tr": {
+      "text": "Çekya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Prag",
+        "Budapeşte",
+        "Bükreş",
+        "Sofya"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Czechia?",
+      "choices": [
+        "Prague",
+        "Budapest",
+        "Bucharest",
+        "Sofia"
+      ]
+    }
+  },
+  {
+    "id": "capital-HU",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Hungary",
+    "tr": {
+      "text": "Macaristan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Bükreş",
+        "Budapeşte",
+        "Sofya",
+        "Zagreb"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Hungary?",
+      "choices": [
+        "Bucharest",
+        "Budapest",
+        "Sofia",
+        "Zagreb"
+      ]
+    }
+  },
+  {
+    "id": "capital-RO",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Romania",
+    "tr": {
+      "text": "Romanya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Sofya",
+        "Zagreb",
+        "Bükreş",
+        "Belgrad"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Romania?",
+      "choices": [
+        "Sofia",
+        "Zagreb",
+        "Bucharest",
+        "Belgrade"
+      ]
+    }
+  },
+  {
+    "id": "capital-BG",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Bulgaria",
+    "tr": {
+      "text": "Bulgaristan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Zagreb",
+        "Belgrad",
+        "Bakü",
+        "Sofya"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Bulgaria?",
+      "choices": [
+        "Zagreb",
+        "Belgrade",
+        "Baku",
+        "Sofia"
+      ]
+    }
+  },
+  {
+    "id": "capital-HR",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Croatia",
+    "tr": {
+      "text": "Hırvatistan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Zagreb",
+        "Belgrad",
+        "Bakü",
+        "Tiflis"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Croatia?",
+      "choices": [
+        "Zagreb",
+        "Belgrade",
+        "Baku",
+        "Tbilisi"
+      ]
+    }
+  },
+  {
+    "id": "capital-RS",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Serbia",
+    "tr": {
+      "text": "Sırbistan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Bakü",
+        "Belgrad",
+        "Tiflis",
+        "Astana"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Serbia?",
+      "choices": [
+        "Baku",
+        "Belgrade",
+        "Tbilisi",
+        "Astana"
+      ]
+    }
+  },
+  {
+    "id": "capital-AZ",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Azerbaijan",
+    "tr": {
+      "text": "Azerbaycan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Tiflis",
+        "Astana",
+        "Bakü",
+        "Doha"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Azerbaijan?",
+      "choices": [
+        "Tbilisi",
+        "Astana",
+        "Baku",
+        "Doha"
+      ]
+    }
+  },
+  {
+    "id": "capital-GE",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Georgia_(country)",
+    "tr": {
+      "text": "Gürcistan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Astana",
+        "Doha",
+        "Kuveyt",
+        "Tiflis"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Georgia?",
+      "choices": [
+        "Astana",
+        "Doha",
+        "Kuwait City",
+        "Tbilisi"
+      ]
+    }
+  },
+  {
+    "id": "capital-KZ",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Kazakhstan",
+    "tr": {
+      "text": "Kazakistan ülkesinin başkenti neresidir?",
+      "choices": [
+        "Astana",
+        "Doha",
+        "Kuveyt",
+        "Tunus"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Kazakhstan?",
+      "choices": [
+        "Astana",
+        "Doha",
+        "Kuwait City",
+        "Tunis"
+      ]
+    }
+  },
+  {
+    "id": "capital-QA",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Qatar",
+    "tr": {
+      "text": "Katar ülkesinin başkenti neresidir?",
+      "choices": [
+        "Kuveyt",
+        "Doha",
+        "Tunus",
+        "Cezayir"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Qatar?",
+      "choices": [
+        "Kuwait City",
+        "Doha",
+        "Tunis",
+        "Algiers"
+      ]
+    }
+  },
+  {
+    "id": "capital-KW",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Kuwait",
+    "tr": {
+      "text": "Kuveyt ülkesinin başkenti neresidir?",
+      "choices": [
+        "Tunus",
+        "Cezayir",
+        "Kuveyt",
+        "Addis Ababa"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Kuwait?",
+      "choices": [
+        "Tunis",
+        "Algiers",
+        "Kuwait City",
+        "Addis Ababa"
+      ]
+    }
+  },
+  {
+    "id": "capital-TN",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Tunisia",
+    "tr": {
+      "text": "Tunus ülkesinin başkenti neresidir?",
+      "choices": [
+        "Cezayir",
+        "Addis Ababa",
+        "Akra",
+        "Tunus"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Tunisia?",
+      "choices": [
+        "Algiers",
+        "Addis Ababa",
+        "Accra",
+        "Tunis"
+      ]
+    }
+  },
+  {
+    "id": "capital-DZ",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Algeria",
+    "tr": {
+      "text": "Cezayir ülkesinin başkenti neresidir?",
+      "choices": [
+        "Cezayir",
+        "Addis Ababa",
+        "Akra",
+        "Quito"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Algeria?",
+      "choices": [
+        "Algiers",
+        "Addis Ababa",
+        "Accra",
+        "Quito"
+      ]
+    }
+  },
+  {
+    "id": "capital-ET",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ethiopia",
+    "tr": {
+      "text": "Etiyopya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Akra",
+        "Addis Ababa",
+        "Quito",
+        "Montevideo"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Ethiopia?",
+      "choices": [
+        "Accra",
+        "Addis Ababa",
+        "Quito",
+        "Montevideo"
+      ]
+    }
+  },
+  {
+    "id": "capital-GH",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ghana",
+    "tr": {
+      "text": "Gana ülkesinin başkenti neresidir?",
+      "choices": [
+        "Quito",
+        "Montevideo",
+        "Akra",
+        "Sucre"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Ghana?",
+      "choices": [
+        "Quito",
+        "Montevideo",
+        "Accra",
+        "Sucre"
+      ]
+    }
+  },
+  {
+    "id": "capital-EC",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Ecuador",
+    "tr": {
+      "text": "Ekvador ülkesinin başkenti neresidir?",
+      "choices": [
+        "Montevideo",
+        "Sucre",
+        "Ankara",
+        "Quito"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Ecuador?",
+      "choices": [
+        "Montevideo",
+        "Sucre",
+        "Ankara",
+        "Quito"
+      ]
+    }
+  },
+  {
+    "id": "capital-UY",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Uruguay",
+    "tr": {
+      "text": "Uruguay ülkesinin başkenti neresidir?",
+      "choices": [
+        "Montevideo",
+        "Sucre",
+        "Ankara",
+        "Berlin"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Uruguay?",
+      "choices": [
+        "Montevideo",
+        "Sucre",
+        "Ankara",
+        "Berlin"
+      ]
+    }
+  },
+  {
+    "id": "capital-BO",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Bolivia",
+    "tr": {
+      "text": "Bolivya ülkesinin başkenti neresidir?",
+      "choices": [
+        "Ankara",
+        "Sucre",
+        "Berlin",
+        "Paris"
+      ]
+    },
+    "en": {
+      "text": "What is the capital of Bolivia?",
+      "choices": [
+        "Ankara",
+        "Sucre",
+        "Berlin",
+        "Paris"
+      ]
+    }
+  }
+]

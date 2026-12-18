@@ -1,0 +1,19 @@
+# fly.toml app configuration file generated for quizle-api-tidy-sunrise-8380 on 2026-12-18T22:26:12+03:00
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
+app = 'quizle-api-tidy-sunrise-8380'
+primary_region = 'fra'
+
+[build]
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = 'stop'
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  memory = '256mb'
+  cpus = 1
