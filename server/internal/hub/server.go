@@ -108,14 +108,30 @@ func (s *Server) CreateRoomHandler(w http.ResponseWriter, r *http.Request) {
 	lang := langOrDefault(r)
 	category := r.URL.Query().Get("category")
 
-	qs, err := s.pickQuestions(lang, category)
+	custom, hasCustom, err := decodeCustomQuestions(w, r)
 	if err != nil {
 		http.Error(w, err.Error(), http.StatusBadRequest)
 		return
 	}
 
+	var qs []game.Question
+	if hasCustom {
+		qs = custom
+	} else {
+		qs, err = s.pickQuestions(lang, category)
+		if err != nil {
+			http.Error(w, err.Error(), http.StatusBadRequest)
+			return
+		}
+	}
+
 	code, actor := s.hub.CreateRoom(qs, s.defaultRevealDelay)
-	actor.SetSource(QuestionSource{Lang: lang, Category: category})
+	src := QuestionSource{Lang: lang, Category: category}
+	if hasCustom {
+		src.Category = ""
+		src.Custom = custom
+	}
+	actor.SetSource(src)
 	hostToken := generateToken(16)
 	actor.SetHostToken(hostToken)
 
@@ -248,12 +264,13 @@ func (s *Server) pickQuestions(lang, category string) ([]game.Question, error) {
 // friend "this code doesn't exist" before asking them to type a name.
 func (s *Server) RoomStatusHandler(w http.ResponseWriter, r *http.Request) {
 	code := strings.ToUpper(strings.TrimSpace(r.PathValue("code")))
-	if _, ok := s.hub.GetRoom(code); !ok {
+	actor, ok := s.hub.GetRoom(code)
+	if !ok {
 		http.Error(w, "room not found", http.StatusNotFound)
 		return
 	}
 	w.Header().Set("Content-Type", "application/json")
-	json.NewEncoder(w).Encode(map[string]string{"code": code})
+	json.NewEncoder(w).Encode(map[string]any{"code": code, "questions": actor.QuestionCount()})
 }
 
 // StartRoomHandler handles POST /rooms/{code}/start, moving the named room
@@ -290,10 +307,18 @@ func (s *Server) RematchRoomHandler(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	src := actor.Source()
-	qs, err := s.pickQuestions(src.Lang, src.Category)
-	if err != nil {
-		http.Error(w, err.Error(), http.StatusBadRequest)
-		return
+	var (
+		qs  []game.Question
+		err error
+	)
+	if len(src.Custom) > 0 {
+		qs = shuffleQuestions(src.Custom)
+	} else {
+		qs, err = s.pickQuestions(src.Lang, src.Category)
+		if err != nil {
+			http.Error(w, err.Error(), http.StatusBadRequest)
+			return
+		}
 	}
 	actor.Reset(qs)
 	w.WriteHeader(http.StatusOK)

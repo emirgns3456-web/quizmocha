@@ -17,7 +17,6 @@ import { config } from "@/lib/config";
 import { Player } from "@/lib/gameTypes";
 import { Avatar } from "@/components/Avatar";
 import { BrandMark } from "@/components/BrandMark";
-import { AnswerShape } from "@/components/AnswerShape";
 import { CountdownRing } from "@/components/CountdownRing";
 import { AnimatedScore } from "@/components/AnimatedScore";
 import { FlagImage } from "@/components/FlagImage";
@@ -61,14 +60,12 @@ const LETTERS = ["A", "B", "C", "D"];
 type RoundStats = {
   questionId: string | null;
   streak: number;
-  bestStreak: number;
   correct: number;
 };
 
 const EMPTY_STATS: RoundStats = {
   questionId: null,
   streak: 0,
-  bestStreak: 0,
   correct: 0,
 };
 
@@ -144,6 +141,7 @@ function RoomScreen() {
   const [soundMuted, setSoundMutedState] = useState(false);
   const [canShare, setCanShare] = useState(false);
   const [roundStats, setRoundStats] = useState<RoundStats>(EMPTY_STATS);
+  const [roomQuestionCount, setRoomQuestionCount] = useState<number | null>(null);
   // The shared reveal lands in two beats. First the question stays on screen
   // with the correct option (and the player's own pick) coloured in, then the
   // scoreboard slides in. Without this pause the ranking replaced the
@@ -181,6 +179,25 @@ function RoomScreen() {
     // sees a waiting card instead of the start button.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsHost(Boolean(readHostToken(code)));
+  }, [code]);
+
+  useEffect(() => {
+    // The room status endpoint reports how many questions this room holds
+    // (pool rounds and custom quizzes alike) so the lobby facts are truthful.
+    let cancelled = false;
+    fetch(`${config.apiBase}/rooms/${code}`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { questions?: number } | null) => {
+        if (!cancelled && data && typeof data.questions === "number" && data.questions > 0) {
+          setRoomQuestionCount(data.questions);
+        }
+      })
+      .catch(() => {
+        // Older backends omit the count; fall back to the default below.
+      });
+    return () => {
+      cancelled = true;
+    };
   }, [code]);
 
   useEffect(() => {
@@ -240,7 +257,6 @@ function RoomScreen() {
       return {
         questionId,
         streak: nextStreak,
-        bestStreak: Math.max(prev.bestStreak, nextStreak),
         correct: prev.correct + (correct ? 1 : 0),
       };
     });
@@ -379,8 +395,7 @@ function RoomScreen() {
   const champion = sortedScores[0];
   const rest = sortedScores.slice(1);
   const q = state.question;
-  const totalQuestions = q?.total ?? 10;
-  const bestStreak = Math.max(roundStats.bestStreak, streak);
+  const totalQuestions = q?.total ?? roomQuestionCount ?? 10;
   const answered = state.myAnswerChoice !== null;
   const answeredCount = state.answeredIds.length;
   const totalPlayers = state.roster.length || 1;
@@ -579,7 +594,7 @@ function RoomScreen() {
               <ul className="lobby-facts" aria-label={t("lobbyFactsLabel")}>
                 <li className="lobby-fact">
                   <QuestionIcon size={14} />
-                  {t("factQuestions")}
+                  {fill(t("factQuestions"), { n: roomQuestionCount ?? 10 })}
                 </li>
                 <li className="lobby-fact">
                   <ClockIcon size={14} />
@@ -704,9 +719,6 @@ function RoomScreen() {
                     >
                       <span className="option-letter">{LETTERS[i]}</span>
                       <span className="min-w-0 flex-1">{choice}</span>
-                      <span className="option-tail" aria-hidden="true">
-                        <AnswerShape index={i} size={18} />
-                      </span>
                     </button>
                   );
                 })}
@@ -784,16 +796,6 @@ function RoomScreen() {
                   <div className="reveal-banner-top">
                     <span className="reveal-label">{t("correctAnswer")}</span>
                     <span className="reveal-verdicts">
-                      {state.myAnswerCorrect && streak >= 2 && (
-                        <span
-                          className={`streak-chip is-reveal ${streak >= 3 ? "is-hot" : ""}`}
-                          title={streakLabel}
-                          aria-label={streakLabel}
-                        >
-                          <FlameIcon size={14} />
-                          <b className="tnum">{streak}</b>
-                        </span>
-                      )}
                       <span role="status" className={`reveal-self ${verdictTone}`}>
                         {verdictContent}
                       </span>
@@ -818,20 +820,6 @@ function RoomScreen() {
                   selfName={name}
                   you={t("you")}
                 />
-                {(streak >= 2 || bestStreak >= 3) && (
-                  <div className="score-streak-line">
-                    {streak >= 2 && (
-                      <span className={`streak-chip ${streak >= 3 ? "is-hot" : ""}`}>
-                        <FlameIcon size={14} />
-                        <b className="tnum">{streak}</b>
-                        {streak >= 3 && (
-                          <span className="streak-mult tnum">×{streakMultiplier(streak)}</span>
-                        )}
-                      </span>
-                    )}
-                    <span>{t("streakBest")}: <b className="tnum">{bestStreak}</b></span>
-                  </div>
-                )}
 
                 <p className="answer-hint">{t("nextQuestionSoon")}</p>
               </div>
@@ -855,8 +843,7 @@ function RoomScreen() {
                         <div key={i} className={cls}>
                           <span className="option-letter">{LETTERS[i]}</span>
                           <span className="min-w-0 flex-1">{choice}</span>
-                          <span className="option-tail" aria-hidden="true">
-                            <AnswerShape index={i} size={18} />
+                          <span className="option-verdict" aria-hidden="true">
                             {isCorrect && <CheckIcon size={18} strokeWidth={3} />}
                             {isMine && !isCorrect && <CrossIcon size={16} strokeWidth={3} />}
                           </span>
@@ -971,13 +958,6 @@ function RoomScreen() {
                       {roundStats.correct}
                       <span>/{totalQuestions}</span>
                     </dd>
-                  </div>
-                  <div className="finish-stat tone-coral">
-                    <dt>
-                      <FlameIcon size={14} />
-                      {t("streakBest")}
-                    </dt>
-                    <dd className="tnum">{bestStreak}</dd>
                   </div>
                 </dl>
               </div>

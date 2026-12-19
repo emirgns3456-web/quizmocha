@@ -16,9 +16,12 @@ import {
   ArrowRightIcon,
   BoltIcon,
   CheckIcon,
+  CopyIcon,
   CrossIcon,
   DiceIcon,
+  PencilIcon,
   PlayIcon,
+  QuestionIcon,
   ShareIcon,
   UsersIcon,
 } from "@/components/icons";
@@ -206,6 +209,12 @@ export default function Home() {
     { title: t("how1Title"), text: t("how1Text"), Icon: PlayIcon },
     { title: t("how2Title"), text: t("how2Text"), Icon: ShareIcon },
     { title: t("how3Title"), text: t("how3Text"), Icon: BoltIcon },
+  ];
+
+  const studioSteps = [
+    { title: t("studioHomeStep1Title"), text: t("studioHomeStep1Text"), Icon: PencilIcon },
+    { title: t("studioHomeStep2Title"), text: t("studioHomeStep2Text"), Icon: CopyIcon },
+    { title: t("studioHomeStep3Title"), text: t("studioHomeStep3Text"), Icon: PlayIcon },
   ];
 
   return (
@@ -500,6 +509,82 @@ export default function Home() {
             {t("rulesLink")} <span aria-hidden="true">→</span>
           </Link>
         </p>
+      </section>
+
+      {/* Quiz Studio CTA */}
+      <section
+        className="home-studio relative z-10 mx-auto w-full max-w-6xl px-4 pb-12 sm:px-8 sm:pb-16"
+        aria-labelledby="studio-home-title"
+      >
+        <div className="home-studio-card">
+          <div className="min-w-0">
+            <p className="eyebrow">
+              <span className="live-dot" aria-hidden="true" />
+              {t("studioHomeEyebrow")}
+            </p>
+            <h2 id="studio-home-title" className="section-title mt-2 text-2xl sm:text-[1.7rem]">
+              {t("studioHomeTitle")}
+            </h2>
+            <p className="mt-2 max-w-xl text-sm font-medium leading-relaxed text-ink-2 sm:text-base">
+              {t("studioHomeText")}
+            </p>
+            <ol className="home-studio-steps">
+              {studioSteps.map((step, i) => (
+                <li key={step.title}>
+                  <span className="home-studio-step-num tnum" aria-hidden="true">
+                    {i + 1}
+                  </span>
+                  <span className="min-w-0">
+                    <b>
+                      <step.Icon size={15} />
+                      {step.title}
+                    </b>
+                    <span>{step.text}</span>
+                  </span>
+                </li>
+              ))}
+            </ol>
+            <div className="home-studio-cta">
+              <Link href="/create" className="stock stock-primary">
+                <PencilIcon size={17} />
+                {t("studioHomeCta")}
+                <ArrowRightIcon size={18} />
+              </Link>
+              <span className="home-studio-note">{t("studioHomeNote")}</span>
+            </div>
+          </div>
+
+          <div className="home-studio-art" aria-hidden="true">
+            <div className="home-studio-sheet">
+              <span className="home-studio-sheet-tag">
+                <QuestionIcon size={13} />
+                <b className="tnum">03 / 05</b>
+              </span>
+              <span className="home-studio-sheet-line is-long" />
+              <span className="home-studio-sheet-line" />
+              <span className="home-studio-sheet-opt is-right">
+                <b>A</b>
+                <i />
+                <CheckIcon size={14} strokeWidth={3.2} />
+              </span>
+              <span className="home-studio-sheet-opt">
+                <b>B</b>
+                <i />
+              </span>
+              <span className="home-studio-sheet-opt">
+                <b>C</b>
+                <i />
+              </span>
+              <span className="home-studio-sheet-opt">
+                <b>D</b>
+                <i />
+              </span>
+            </div>
+            <span className="home-studio-pencil">
+              <PencilIcon size={26} />
+            </span>
+          </div>
+        </div>
       </section>
 
       <SiteFooter />

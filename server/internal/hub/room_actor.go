@@ -31,6 +31,11 @@ type RoomActor struct {
 	sourceMu sync.Mutex
 	source   QuestionSource
 
+	// questionCount mirrors the number of questions in the room's current
+	// set so the public room-status endpoint can advertise it without
+	// touching the actor goroutine.
+	questionCount int
+
 	// hostMu guards the secret handed to whoever created the room. Only a
 	// request presenting this token may start or restart the game.
 	hostMu    sync.Mutex
@@ -65,6 +70,7 @@ func (a *RoomActor) IsHost(token string) bool {
 type QuestionSource struct {
 	Lang     string
 	Category string // empty means a mixed round
+	Custom   []game.Question
 }
 
 // SetSource records the room's question source. Called once, right after the
@@ -87,13 +93,14 @@ func (a *RoomActor) Source() QuestionSource {
 // automatically advances to the next question (or finishes the game).
 func NewRoomActor(players []game.Player, questions []game.Question, revealDelay time.Duration) *RoomActor {
 	a := &RoomActor{
-		room:        game.NewRoom(players, questions),
-		revealDelay: revealDelay,
-		cmds:        make(chan func(now time.Time) []game.Event),
-		stop:        make(chan struct{}),
-		done:        make(chan struct{}),
-		subscribers: make(map[chan game.Event]struct{}),
-		tokens:      make(map[string]game.PlayerID),
+		room:          game.NewRoom(players, questions),
+		revealDelay:   revealDelay,
+		cmds:          make(chan func(now time.Time) []game.Event),
+		stop:          make(chan struct{}),
+		done:          make(chan struct{}),
+		subscribers:   make(map[chan game.Event]struct{}),
+		tokens:        make(map[string]game.PlayerID),
+		questionCount: len(questions),
 	}
 	go a.loop()
 	return a
@@ -139,8 +146,19 @@ func (a *RoomActor) AddPlayer(id game.PlayerID, name, avatar string) error {
 // code) with a fresh question set, for a "play again" flow.
 func (a *RoomActor) Reset(questions []game.Question) {
 	a.exec(func(now time.Time) []game.Event {
-		return a.room.Reset(questions)
+		events := a.room.Reset(questions)
+		a.sourceMu.Lock()
+		a.questionCount = len(questions)
+		a.sourceMu.Unlock()
+		return events
 	})
+}
+
+// QuestionCount returns how many questions the room's current set holds.
+func (a *RoomActor) QuestionCount() int {
+	a.sourceMu.Lock()
+	defer a.sourceMu.Unlock()
+	return a.questionCount
 }
 
 // exec runs fn on the actor's goroutine and blocks until it has completed,
