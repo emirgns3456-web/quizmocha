@@ -1,13 +1,16 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { playUrgentTick } from "@/lib/sound";
 
 /** Circular countdown showing whole seconds remaining, filling out as a ring. */
 export function CountdownRing({ deadline }: { deadline: string }) {
   const [fraction, setFraction] = useState(1);
   const [secondsLeft, setSecondsLeft] = useState(0);
+  const lastTickRef = useRef<number | null>(null);
 
   useEffect(() => {
+    lastTickRef.current = null;
     const deadlineMs = new Date(deadline).getTime();
     const startMs = Date.now();
     const totalMs = Math.max(deadlineMs - startMs, 1);
@@ -16,7 +19,13 @@ export function CountdownRing({ deadline }: { deadline: string }) {
     function tick() {
       const remaining = deadlineMs - Date.now();
       setFraction(Math.max(remaining / totalMs, 0));
-      setSecondsLeft(Math.max(Math.ceil(remaining / 1000), 0));
+      const nextSeconds = Math.max(Math.ceil(remaining / 1000), 0);
+      setSecondsLeft(nextSeconds);
+      // Soft tick during the final five seconds, once per number shown.
+      if (nextSeconds > 0 && nextSeconds <= 5 && lastTickRef.current !== nextSeconds) {
+        lastTickRef.current = nextSeconds;
+        playUrgentTick();
+      }
       if (remaining > 0) frame = requestAnimationFrame(tick);
     }
     frame = requestAnimationFrame(tick);
@@ -26,7 +35,7 @@ export function CountdownRing({ deadline }: { deadline: string }) {
   const radius = 22;
   const circumference = 2 * Math.PI * radius;
   const offset = circumference * (1 - fraction);
-  const low = fraction <= 0.25;
+  const low = fraction <= 0.25 || (secondsLeft > 0 && secondsLeft <= 5);
   const stroke = low ? "var(--c-coral)" : "var(--c-ink)";
 
   return (

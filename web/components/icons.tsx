@@ -198,3 +198,31 @@ export function TrashIcon(props: IconProps) {
     </Svg>
   );
 }
+
+export function FlameIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M12 2.8c.5 2.7-1 4.5-2.4 6C8.4 10 8 11.3 8 12.6a4 4 0 0 0 8 0c0-1.2-.5-2.2-1.3-3.1-.5 1.1-1.1 1.9-2 2.6.5-2.9.4-6.6-.7-9.3z" />
+      <path d="M12 14.2c.8.8 1.4 1.6 1.4 2.7a1.4 1.4 0 0 1-2.8 0c0-.6.3-1.1.7-1.6" />
+    </Svg>
+  );
+}
+
+export function ClockIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <circle cx="12" cy="12" r="8.6" />
+      <path d="M12 7.4V12l3.1 1.9" />
+    </Svg>
+  );
+}
+
+export function QuestionIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <circle cx="12" cy="12" r="8.6" />
+      <path d="M9.4 9.4a2.7 2.7 0 1 1 3.9 2.4c-.9.5-1.3 1-1.3 2" />
+      <circle cx="12" cy="16.8" r="1" fill="currentColor" stroke="none" />
+    </Svg>
+  );
+}

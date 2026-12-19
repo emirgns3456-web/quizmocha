@@ -14,9 +14,12 @@ import { Hills } from "@/components/Hills";
 import { SiteFooter } from "@/components/SiteFooter";
 import {
   ArrowRightIcon,
+  BoltIcon,
   CheckIcon,
   CrossIcon,
   DiceIcon,
+  PlayIcon,
+  ShareIcon,
   UsersIcon,
 } from "@/components/icons";
 import { MIXED } from "@/lib/categories";
@@ -200,9 +203,9 @@ export default function Home() {
   }
 
   const howSteps = [
-    { title: t("how1Title"), text: t("how1Text") },
-    { title: t("how2Title"), text: t("how2Text") },
-    { title: t("how3Title"), text: t("how3Text") },
+    { title: t("how1Title"), text: t("how1Text"), Icon: PlayIcon },
+    { title: t("how2Title"), text: t("how2Text"), Icon: ShareIcon },
+    { title: t("how3Title"), text: t("how3Text"), Icon: BoltIcon },
   ];
 
   return (
@@ -452,6 +455,26 @@ export default function Home() {
         className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-10 pt-2 sm:px-8 sm:pb-14"
         aria-labelledby="how-title"
       >
+        <ul className="home-highlights" aria-label={t("eyebrow")}>
+          <li className="home-highlight">
+            <span className="home-highlight-icon" aria-hidden="true">
+              <UsersIcon size={17} />
+            </span>
+            {t("perkPlayers")}
+          </li>
+          <li className="home-highlight">
+            <span className="home-highlight-icon" aria-hidden="true">
+              #
+            </span>
+            {t("perkCode")}
+          </li>
+          <li className="home-highlight">
+            <span className="home-highlight-icon" aria-hidden="true">
+              <CheckIcon size={17} strokeWidth={3} />
+            </span>
+            {t("perkFree")}
+          </li>
+        </ul>
         <h2 id="how-title" className="section-title text-2xl sm:text-[1.7rem]">
           {t("howTitle")}
         </h2>
@@ -463,6 +486,9 @@ export default function Home() {
             <li key={step.title} className="how-card">
               <span className="how-num tnum" aria-hidden="true">
                 {i + 1}
+              </span>
+              <span className="how-icon" aria-hidden="true">
+                <step.Icon size={18} />
               </span>
               <h3>{step.title}</h3>
               <p>{step.text}</p>

@@ -17,20 +17,25 @@ import { config } from "@/lib/config";
 import { Player } from "@/lib/gameTypes";
 import { Avatar } from "@/components/Avatar";
 import { BrandMark } from "@/components/BrandMark";
+import { AnswerShape } from "@/components/AnswerShape";
 import { CountdownRing } from "@/components/CountdownRing";
 import { AnimatedScore } from "@/components/AnimatedScore";
 import { FlagImage } from "@/components/FlagImage";
 import { Confetti } from "@/components/Confetti";
 import { Hills } from "@/components/Hills";
 import {
+  BoltIcon,
   CheckIcon,
+  ClockIcon,
   CopyIcon,
   CrownIcon,
   CrossIcon,
+  FlameIcon,
   HomeIcon,
   LinkIcon,
   MuteIcon,
   PlayIcon,
+  QuestionIcon,
   RefreshIcon,
   ShareIcon,
   StarIcon,
@@ -43,12 +48,44 @@ import { useLocale } from "@/lib/i18n";
 import {
   isSoundMuted,
   playCorrect,
+  playFinish,
+  playStreak,
   playTick,
   playWrong,
   setSoundMuted,
+  vibrate,
 } from "@/lib/sound";
 
 const LETTERS = ["A", "B", "C", "D"];
+
+type RoundStats = {
+  questionId: string | null;
+  streak: number;
+  bestStreak: number;
+  correct: number;
+};
+
+const EMPTY_STATS: RoundStats = {
+  questionId: null,
+  streak: 0,
+  bestStreak: 0,
+  correct: 0,
+};
+
+/** Multiplier the next correct answer earns for the current streak. */
+function streakMultiplier(streak: number): string {
+  if (streak >= 7) return "1.5";
+  if (streak >= 5) return "1.35";
+  if (streak >= 3) return "1.2";
+  return "1";
+}
+
+/** Fill {placeholders} in a translated template string. */
+function fill(template: string, values: Record<string, string | number>): string {
+  return template.replace(/\{(\w+)\}/g, (match, key: string) =>
+    key in values ? String(values[key]) : match
+  );
+}
 
 function playerName(
   id: string,
@@ -103,9 +140,10 @@ function RoomScreen() {
   const [rematching, setRematching] = useState(false);
   const [isHost, setIsHost] = useState(false);
   const [actionError, setActionError] = useState<string | null>(null);
-  const [copied, setCopied] = useState<"code" | "invite" | null>(null);
+  const [copied, setCopied] = useState<"code" | "invite" | "result" | null>(null);
   const [soundMuted, setSoundMutedState] = useState(false);
   const [canShare, setCanShare] = useState(false);
+  const [roundStats, setRoundStats] = useState<RoundStats>(EMPTY_STATS);
   // The shared reveal lands in two beats. First the question stays on screen
   // with the correct option (and the player's own pick) coloured in, then the
   // scoreboard slides in. Without this pause the ranking replaced the
@@ -114,6 +152,22 @@ function RoomScreen() {
   const revealQuestionId = state.phase === "reveal" ? (state.question?.question_id ?? null) : null;
   const scoresVisible = revealQuestionId !== null && scoresFor === revealQuestionId;
   const copyTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const lastScoredQuestion = useRef<string | null>(null);
+  const lastSoundQuestion = useRef<string | null>(null);
+  const finishSoundPlayed = useRef(false);
+
+  // The streak for the current beat: during a reveal that has not been
+  // recorded yet, fold this answer's outcome in immediately so the chip is
+  // right on the very first frame. Once the effect below records it, the
+  // stored value already matches.
+  const streak =
+    state.phase === "reveal" &&
+    state.question &&
+    roundStats.questionId !== state.question.question_id
+      ? state.myAnswerCorrect
+        ? roundStats.streak + 1
+        : 0
+      : roundStats.streak;
 
   const lobbyQuip = useMemo(() => randomLobbyQuip(locale), [locale]);
   const revealQuip = useMemo(() => {
@@ -144,16 +198,61 @@ function RoomScreen() {
     if (!next) playTick();
   }
 
+  // A fresh lobby starts a fresh game: clear per-round sound guards and the
+  // local stats so a rematch gets its sounds and a clean personal summary.
+  useEffect(() => {
+    if (state.phase !== "lobby") return;
+    lastSoundQuestion.current = null;
+    lastScoredQuestion.current = null;
+    finishSoundPlayed.current = false;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setRoundStats(EMPTY_STATS);
+  }, [state.phase]);
+
   // Correct/wrong sounds play when the shared answer is revealed, never
   // when the player locks in their pick (the result isn't known until then).
-  const lastSoundQuestion = useRef<string | null>(null);
   useEffect(() => {
     if (state.phase !== "reveal" || !state.question) return;
     if (lastSoundQuestion.current === state.question.question_id) return;
     lastSoundQuestion.current = state.question.question_id;
-    if (state.myAnswerCorrect === true) playCorrect();
-    if (state.myAnswerCorrect === false) playWrong();
+    if (state.myAnswerCorrect === true) {
+      playCorrect();
+      vibrate(25);
+      if (streak >= 3) playStreak();
+    }
+    if (state.myAnswerCorrect === false) {
+      playWrong();
+      vibrate(65);
+    }
+  }, [state.phase, state.question, state.myAnswerCorrect, streak]);
+
+  // Local per-round stats for the finish summary and streak chip. The server
+  // does not send streaks to clients, so consecutive correct answers are
+  // counted here from the shared reveal.
+  useEffect(() => {
+    if (state.phase !== "reveal" || !state.question) return;
+    const questionId = state.question.question_id;
+    if (lastScoredQuestion.current === questionId) return;
+    lastScoredQuestion.current = questionId;
+    const correct = state.myAnswerCorrect === true;
+    setRoundStats((prev) => {
+      const nextStreak = correct ? prev.streak + 1 : 0;
+      return {
+        questionId,
+        streak: nextStreak,
+        bestStreak: Math.max(prev.bestStreak, nextStreak),
+        correct: prev.correct + (correct ? 1 : 0),
+      };
+    });
   }, [state.phase, state.question, state.myAnswerCorrect]);
+
+  // A short fanfare and a celebratory buzz once per finished game.
+  useEffect(() => {
+    if (state.phase !== "finished" || finishSoundPlayed.current) return;
+    finishSoundPlayed.current = true;
+    playFinish();
+    vibrate([35, 55, 35]);
+  }, [state.phase]);
 
   useEffect(() => {
     if (state.phase !== "reveal" || !revealQuestionId) return;
@@ -195,7 +294,7 @@ function RoomScreen() {
     return () => clearTimeout(copyTimer.current);
   }, []);
 
-  async function handleCopy(text: string, kind: "code" | "invite") {
+  async function handleCopy(text: string, kind: "code" | "invite" | "result") {
     const ok = await copyText(text);
     if (!ok) return;
     setCopied(kind);
@@ -217,6 +316,27 @@ function RoomScreen() {
       }
     }
     await handleCopy(`${text} ${url}`, "invite");
+  }
+
+  async function handleShareResult() {
+    const hasRank = sortedScores.some(([id]) => id === state.selfId);
+    const template = hasRank && sortedScores[0]?.[0] === state.selfId
+      ? t("shareResultWin")
+      : t("shareResultRank");
+    const text = fill(template, {
+      score: myScore,
+      rank: sortedScores.findIndex(([id]) => id === state.selfId) + 1,
+    });
+    const url = window.location.origin;
+    if (canShare) {
+      try {
+        await navigator.share({ title: t("shareResultTitle"), text, url });
+        return;
+      } catch (err) {
+        if ((err as { name?: string } | null)?.name === "AbortError") return;
+      }
+    }
+    await handleCopy(`${text} ${url}`, "result");
   }
 
   async function startGame() {
@@ -251,12 +371,21 @@ function RoomScreen() {
 
   const sortedScores = Object.entries(state.scores).sort(([, a], [, b]) => b - a);
   const myScore = state.selfId ? (state.scores[state.selfId] ?? 0) : 0;
+  const myRankIndex = state.selfId
+    ? sortedScores.findIndex(([id]) => id === state.selfId)
+    : -1;
+  const myRank = myRankIndex >= 0 ? myRankIndex + 1 : 0;
+  const myPointsThisRound = state.selfId ? (state.pointsAwarded[state.selfId] ?? 0) : 0;
   const champion = sortedScores[0];
   const rest = sortedScores.slice(1);
   const q = state.question;
+  const totalQuestions = q?.total ?? 10;
+  const bestStreak = Math.max(roundStats.bestStreak, streak);
   const answered = state.myAnswerChoice !== null;
   const answeredCount = state.answeredIds.length;
   const totalPlayers = state.roster.length || 1;
+  const streakLabel = fill(t("streakChipLabel"), { n: streak });
+  const streakTitle = fill(t("streakTitle"), { n: streak });
 
   const verdictTone =
     state.myAnswerCorrect === true
@@ -447,6 +576,21 @@ function RoomScreen() {
 
               <p className="quip-note mt-5">{lobbyQuip}</p>
 
+              <ul className="lobby-facts" aria-label={t("lobbyFactsLabel")}>
+                <li className="lobby-fact">
+                  <QuestionIcon size={14} />
+                  {t("factQuestions")}
+                </li>
+                <li className="lobby-fact">
+                  <ClockIcon size={14} />
+                  {t("factSeconds")}
+                </li>
+                <li className="lobby-fact">
+                  <BoltIcon size={14} />
+                  {t("factSpeed")}
+                </li>
+              </ul>
+
               {isHost ? (
                 <>
                   <button
@@ -501,7 +645,22 @@ function RoomScreen() {
                   {t("question")} <b className="tnum text-ink">{q.index}</b>{" "}
                   <span className="tnum text-muted">/ {q.total}</span>
                 </span>
-                <CountdownRing deadline={q.deadline} />
+                <div className="flex items-center gap-2">
+                  {streak >= 2 && (
+                    <span
+                      className={`streak-chip ${streak >= 3 ? "is-hot" : ""}`}
+                      title={streakLabel}
+                      aria-label={streakLabel}
+                    >
+                      <FlameIcon size={15} />
+                      <b className="tnum">{streak}</b>
+                      {streak >= 3 && (
+                        <span className="streak-mult tnum">×{streakMultiplier(streak)}</span>
+                      )}
+                    </span>
+                  )}
+                  <CountdownRing deadline={q.deadline} />
+                </div>
               </div>
               <div className="ladder mt-2" aria-hidden="true">
                 {Array.from({ length: q.total }, (_, i) => (
@@ -523,7 +682,7 @@ function RoomScreen() {
               )}
               <p className="q-text">{q.text}</p>
 
-              <div className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-x-4">
+              <div className="q-options-enter mt-5 grid gap-3 sm:grid-cols-2 sm:gap-x-4">
                 {q.choices.map((choice, i) => {
                   const picked = state.myAnswerChoice === i;
                   // No correctness feedback while the round is open: the
@@ -537,6 +696,7 @@ function RoomScreen() {
                       type="button"
                       onClick={() => {
                         playTick();
+                        vibrate(8);
                         submitAnswer(i);
                       }}
                       disabled={answered}
@@ -544,7 +704,42 @@ function RoomScreen() {
                     >
                       <span className="option-letter">{LETTERS[i]}</span>
                       <span className="min-w-0 flex-1">{choice}</span>
+                      <span className="option-tail" aria-hidden="true">
+                        <AnswerShape index={i} size={18} />
+                      </span>
                     </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div
+              className="answer-rail"
+              role="status"
+              aria-live="polite"
+              aria-label={fill(t("answeredRailLabel"), {
+                n: answeredCount,
+                total: totalPlayers,
+              })}
+            >
+              <div className="answer-rail-track">
+                {state.roster.map((p) => {
+                  const done = state.answeredIds.includes(p.id);
+                  return (
+                    <span
+                      key={p.id}
+                      className={`answer-player ${done ? "is-in" : "is-wait"} ${
+                        p.id === state.selfId ? "is-self" : ""
+                      }`}
+                      title={p.name}
+                    >
+                      <Avatar avatar={p.avatar} size={27} />
+                      {done && (
+                        <span className="answer-check" aria-hidden="true">
+                          <CheckIcon size={10} strokeWidth={3.4} />
+                        </span>
+                      )}
+                    </span>
                   );
                 })}
               </div>
@@ -588,8 +783,20 @@ function RoomScreen() {
                 <div className="card reveal-banner">
                   <div className="reveal-banner-top">
                     <span className="reveal-label">{t("correctAnswer")}</span>
-                    <span role="status" className={`reveal-self ${verdictTone}`}>
-                      {verdictContent}
+                    <span className="reveal-verdicts">
+                      {state.myAnswerCorrect && streak >= 2 && (
+                        <span
+                          className={`streak-chip is-reveal ${streak >= 3 ? "is-hot" : ""}`}
+                          title={streakLabel}
+                          aria-label={streakLabel}
+                        >
+                          <FlameIcon size={14} />
+                          <b className="tnum">{streak}</b>
+                        </span>
+                      )}
+                      <span role="status" className={`reveal-self ${verdictTone}`}>
+                        {verdictContent}
+                      </span>
                     </span>
                   </div>
                   <p className="reveal-answer">{q.choices[state.correctChoice ?? -1]}</p>
@@ -611,6 +818,20 @@ function RoomScreen() {
                   selfName={name}
                   you={t("you")}
                 />
+                {(streak >= 2 || bestStreak >= 3) && (
+                  <div className="score-streak-line">
+                    {streak >= 2 && (
+                      <span className={`streak-chip ${streak >= 3 ? "is-hot" : ""}`}>
+                        <FlameIcon size={14} />
+                        <b className="tnum">{streak}</b>
+                        {streak >= 3 && (
+                          <span className="streak-mult tnum">×{streakMultiplier(streak)}</span>
+                        )}
+                      </span>
+                    )}
+                    <span>{t("streakBest")}: <b className="tnum">{bestStreak}</b></span>
+                  </div>
+                )}
 
                 <p className="answer-hint">{t("nextQuestionSoon")}</p>
               </div>
@@ -634,8 +855,11 @@ function RoomScreen() {
                         <div key={i} className={cls}>
                           <span className="option-letter">{LETTERS[i]}</span>
                           <span className="min-w-0 flex-1">{choice}</span>
-                          {isCorrect && <CheckIcon size={18} strokeWidth={3} />}
-                          {isMine && !isCorrect && <CrossIcon size={16} strokeWidth={3} />}
+                          <span className="option-tail" aria-hidden="true">
+                            <AnswerShape index={i} size={18} />
+                            {isCorrect && <CheckIcon size={18} strokeWidth={3} />}
+                            {isMine && !isCorrect && <CrossIcon size={16} strokeWidth={3} />}
+                          </span>
                         </div>
                       );
                     })}
@@ -647,7 +871,29 @@ function RoomScreen() {
                   className={`feedback-pill ${verdictTone}`}
                 >
                   {verdictContent}
+                  {state.myAnswerCorrect && myPointsThisRound > 0 && (
+                    <span
+                      className="verdict-points tnum"
+                      aria-label={t("pointsGained")}
+                    >
+                      +{myPointsThisRound}
+                    </span>
+                  )}
                 </div>
+
+                {state.myAnswerCorrect && streak >= 2 && (
+                  <div key={`streak-${streak}`} className="streak-callout" role="status">
+                    <span className="streak-callout-main">
+                      <FlameIcon size={17} />
+                      {streakTitle}
+                    </span>
+                    {streak >= 3 && (
+                      <span className="streak-next">
+                        {fill(t("streakNextBonus"), { mult: streakMultiplier(streak) })}
+                      </span>
+                    )}
+                  </div>
+                )}
 
                 <p className="answer-hint" aria-live="polite">
                   {t("revealNextHint")}
@@ -694,6 +940,46 @@ function RoomScreen() {
                   fastest={state.hasFastestPlayer && state.fastestPlayerId === champion[0]}
                   locale={locale}
                 />
+              </div>
+            )}
+
+            {myRank > 0 && (
+              <div
+                className="finish-summary rise-in"
+                role="group"
+                aria-label={t("yourResult")}
+                style={{ "--d": "160ms" } as CSSProperties}
+              >
+                <p className="finish-summary-title">{t("yourResult")}</p>
+                <dl className="finish-stats">
+                  <div className="finish-stat tone-accent">
+                    <dt>
+                      <CrownIcon size={14} />
+                      {t("yourRank")}
+                    </dt>
+                    <dd className="tnum">
+                      #{myRank}
+                      <span>/{sortedScores.length}</span>
+                    </dd>
+                  </div>
+                  <div className="finish-stat tone-mint">
+                    <dt>
+                      <CheckIcon size={14} strokeWidth={3.2} />
+                      {t("correctAnswers")}
+                    </dt>
+                    <dd className="tnum">
+                      {roundStats.correct}
+                      <span>/{totalQuestions}</span>
+                    </dd>
+                  </div>
+                  <div className="finish-stat tone-coral">
+                    <dt>
+                      <FlameIcon size={14} />
+                      {t("streakBest")}
+                    </dt>
+                    <dd className="tnum">{bestStreak}</dd>
+                  </div>
+                </dl>
               </div>
             )}
 
@@ -760,6 +1046,18 @@ function RoomScreen() {
               <button
                 type="button"
                 className="stock w-full"
+                onClick={() => void handleShareResult()}
+              >
+                {copied === "result" ? (
+                  <CheckIcon size={17} />
+                ) : (
+                  <ShareIcon size={17} />
+                )}
+                {copied === "result" ? t("copied") : t("shareResult")}
+              </button>
+              <button
+                type="button"
+                className="stock w-full"
                 onClick={() => router.push("/")}
               >
                 <HomeIcon size={17} />
@@ -819,10 +1117,21 @@ function ScoreTable({
   selfName: string;
   you: string;
 }) {
+  const { t } = useLocale();
+  // Previous totals (before this question's award) give the previous ranking,
+  // so each row can show whether this answer moved the player up or down.
+  const previousOrder = [...sortedScores]
+    .sort(
+      (a, b) =>
+        b[1] - (pointsAwarded[b[0]] ?? 0) - (a[1] - (pointsAwarded[a[0]] ?? 0))
+    )
+    .map(([id]) => id);
+
   return (
     <ul className="flex flex-col gap-2.5">
       {sortedScores.map(([id, score], i) => {
         const self = id === selfId;
+        const delta = previousOrder.indexOf(id) - i;
         return (
           <li
             key={id}
@@ -836,6 +1145,19 @@ function ScoreTable({
                 {playerName(id, roster, selfId, selfName)}
               </span>
               {self && <span className="self-tag">{you}</span>}
+              {delta !== 0 && (
+                <span
+                  className={`rank-delta ${delta > 0 ? "is-up" : "is-down"}`}
+                  aria-label={fill(delta > 0 ? t("rankUpLabel") : t("rankDownLabel"), {
+                    n: Math.abs(delta),
+                  })}
+                >
+                  <span aria-hidden="true">
+                    {delta > 0 ? "▲" : "▼"}
+                    {Math.abs(delta)}
+                  </span>
+                </span>
+              )}
             </span>
             <AnimatedScore
               previousTotal={score - (pointsAwarded[id] ?? 0)}

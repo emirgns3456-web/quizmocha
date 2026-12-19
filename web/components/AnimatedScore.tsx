@@ -71,7 +71,7 @@ export function AnimatedScore({
 
   if ((step === "base" || step === "bonus") && pointsThisRound) {
     return (
-      <span className="flex shrink-0 flex-wrap items-center justify-end gap-1.5">
+      <span className="flex min-w-0 shrink flex-wrap items-center justify-end gap-1.5">
         <span className="score-chip tnum">+{BASE_POINTS}</span>
         {step === "bonus" && bonus > 0 && (
           <span className="score-chip is-bonus tnum">

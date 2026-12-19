@@ -71,3 +71,36 @@ export function playWrong() {
 export function playTick() {
   tone(440, 0, 0.05, "square", 0.06);
 }
+
+/** A rising three-note sparkle when a player reaches a streak milestone. */
+export function playStreak() {
+  tone(660, 0, 0.1, "sine", 0.13);
+  tone(880, 0.09, 0.12, "sine", 0.13);
+  tone(1100, 0.19, 0.2, "sine", 0.12);
+}
+
+/** A short papery tick during the last five seconds of a question. */
+export function playUrgentTick() {
+  tone(760, 0, 0.035, "square", 0.05);
+}
+
+/** A cheerful little fanfare for the final podium. */
+export function playFinish() {
+  tone(523.25, 0, 0.13, "sine", 0.14);
+  tone(659.25, 0.11, 0.13, "sine", 0.14);
+  tone(783.99, 0.22, 0.14, "sine", 0.14);
+  tone(1046.5, 0.34, 0.36, "sine", 0.15);
+  tone(1318.5, 0.36, 0.3, "triangle", 0.05);
+}
+
+/** Light haptic feedback on phones (silent when sounds are muted). */
+export function vibrate(pattern: number | number[]) {
+  if (isSoundMuted()) return;
+  try {
+    if (typeof navigator !== "undefined" && typeof navigator.vibrate === "function") {
+      navigator.vibrate(pattern);
+    }
+  } catch {
+    // Haptics are a progressive enhancement; ignore devices without support.
+  }
+}
