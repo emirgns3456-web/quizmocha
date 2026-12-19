@@ -238,6 +238,9 @@ export default function Home() {
       <Hills />
 
       <header className="site-header relative z-10 mx-auto w-full max-w-6xl px-4 pb-1 pt-4 sm:px-8 sm:py-6">
+        {/* On phones the decorative hero is hidden so the setup card leads
+            the page; keep a heading for assistive tech and search engines. */}
+        <h1 className="sr-only lg:hidden">{t("appTitle")}</h1>
         <Link href="/" className="brand" aria-label={t("appTitle")}>
           <BrandMark size={34} />
           <span className="brand-word">{t("appTitle")}</span>
@@ -284,8 +287,9 @@ export default function Home() {
       </header>
 
       <main className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-5 px-4 pb-8 pt-2 sm:gap-8 sm:px-8 sm:pb-12 sm:pt-5 lg:grid-cols-12 lg:gap-10 lg:pt-8">
-        {/* Hero */}
-        <section className="relative min-w-0 lg:col-span-5">
+        {/* Hero — desktop only. On phones the setup card is the first thing
+            a player sees, so marketing copy never pushes the game down. */}
+        <section className="relative hidden min-w-0 lg:col-span-5 lg:block">
           <p className="eyebrow rise-in" style={delay(60)}>
             <span className="live-dot" aria-hidden="true" />
             {t("eyebrow")}

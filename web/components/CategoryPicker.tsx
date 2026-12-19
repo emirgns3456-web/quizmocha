@@ -69,7 +69,7 @@ export function CategoryPicker({
               <span className="chip-emoji" aria-hidden="true">
                 {categoryEmoji(slug)}
               </span>
-              {categoryLabel(slug, locale)}
+              <span className="chip-label">{categoryLabel(slug, locale)}</span>
             </button>
           );
         })}

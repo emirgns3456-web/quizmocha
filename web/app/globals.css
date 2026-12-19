@@ -902,6 +902,13 @@
     line-height: 1;
   }
 
+  .chip-label {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
   .chip[aria-pressed="true"] .chip-emoji,
   .chip[aria-checked="true"] .chip-emoji {
     background: var(--c-card);
@@ -2186,29 +2193,25 @@
       font-size: 0.78rem;
     }
 
+    /* Phones wrap the category chips in place exactly like the desktop
+       layout — no hidden horizontal strip, so every category is visible
+       and nothing needs a sideways swipe. */
     .chip-wrap {
-      flex-wrap: nowrap;
+      flex-wrap: wrap;
       gap: 7px;
-      width: calc(100% + 32px);
+      width: auto;
       max-width: none;
-      margin: -6px -16px -8px -16px;
-      padding: 6px 16px 8px 16px;
-      overflow-x: auto;
-      overscroll-behavior-x: contain;
-      scroll-snap-type: x proximity;
-      scrollbar-width: none;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .chip-wrap::-webkit-scrollbar {
-      display: none;
+      margin: -6px 0 -8px;
+      padding: 6px 0 8px;
+      overflow: visible;
     }
 
     .chip {
-      flex: none;
-      scroll-snap-align: start;
+      flex: 0 1 auto;
+      min-width: 0;
+      max-width: 100%;
       min-height: 38px;
-      gap: 5px;
+      gap: 6px;
       padding: 0 11px 0 8px;
       border-radius: 11px;
       font-size: 0.8125rem;
@@ -2232,7 +2235,6 @@
     }
 
     .chip-skeleton {
-      flex: none;
       height: 38px;
     }
   }
