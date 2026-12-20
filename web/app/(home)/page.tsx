@@ -12,6 +12,7 @@ import { CategoryPicker } from "@/components/CategoryPicker";
 import { BrandMark } from "@/components/BrandMark";
 import { Hills } from "@/components/Hills";
 import { SiteFooter } from "@/components/SiteFooter";
+import { Top100Content } from "@/components/Top100";
 import {
   ArrowRightIcon,
   BoltIcon,
@@ -24,7 +25,6 @@ import {
   QuestionIcon,
   SettingsIcon,
   ShareIcon,
-  TrophyIcon,
   UsersIcon,
 } from "@/components/icons";
 import { MIXED } from "@/lib/categories";
@@ -231,14 +231,6 @@ export default function Home() {
     }
   }
 
-  function focusJoinField() {
-    // Let the browser jump to the setup card first, then place focus on the
-    // room-code input without a second scroll jump.
-    requestAnimationFrame(() => {
-      joinInputRef.current?.focus({ preventScroll: true });
-    });
-  }
-
   const howSteps = [
     { title: t("how1Title"), text: t("how1Text"), Icon: PlayIcon },
     { title: t("how2Title"), text: t("how2Text"), Icon: ShareIcon },
@@ -341,47 +333,6 @@ export default function Home() {
           </div>
         )}
       </header>
-
-      <nav
-        className="quick-nav relative z-10 mx-auto w-full max-w-6xl px-4 pb-2 sm:px-8"
-        aria-label={t("quickNavLabel")}
-      >
-        <ul className="quick-nav-list">
-          <li>
-            <button
-              type="button"
-              className="quick-action quick-action-primary"
-              onClick={() => void createRoom()}
-              disabled={busy}
-            >
-              <PlayIcon size={16} />
-              <span>{t("quickCreate")}</span>
-            </button>
-          </li>
-          <li>
-            <a
-              href="#masa-kur"
-              className="quick-action"
-              onClick={focusJoinField}
-            >
-              <UsersIcon size={16} />
-              <span>{t("quickJoin")}</span>
-            </a>
-          </li>
-          <li>
-            <Link href="/create" className="quick-action">
-              <PencilIcon size={16} />
-              <span>{t("quickStudio")}</span>
-            </Link>
-          </li>
-          <li>
-            <Link href="/top100" className="quick-action">
-              <TrophyIcon size={16} />
-              <span>{t("quickLeaderboard")}</span>
-            </Link>
-          </li>
-        </ul>
-      </nav>
 
       <main className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-5 px-4 pb-8 pt-2 sm:gap-8 sm:px-8 sm:pb-12 sm:pt-5 lg:grid-cols-12 lg:gap-10 lg:pt-8">
         {/* Hero — desktop only. On phones the setup card is the first thing
@@ -691,6 +642,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Top100Content compact />
 
       <SiteFooter />
     </div>

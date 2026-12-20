@@ -37,7 +37,7 @@ const FULL_COLUMNS = `${BASE_COLUMNS}, games_played, wins, win_rate, total_point
  * applied the board still works with the original columns and shows "—" for
  * the new stats instead of inventing values.
  */
-export function Top100Content() {
+export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
   const { configured, profile } = useAuth();
   const { locale, t } = useLocale();
   const [rows, setRows] = useState<LeaderRow[]>([]);
@@ -168,8 +168,8 @@ export function Top100Content() {
     ].join(" · ");
   }
 
-  return (
-    <AuthShell title={t("top100Title")} subtitle={t("top100Subtitle")}>
+  const boardContent = (
+    <>
       {!configured ? (
         <div className="auth-form">
           <p className="auth-notice">{t("top100NotConfigured")}</p>
@@ -238,7 +238,7 @@ export function Top100Content() {
             )}
           </p>
           <ol className="leader-board" aria-label={t("top100Title")}>
-            {rows.map((row) => {
+            {(compact ? rows.slice(0, 10) : rows).map((row) => {
               const isMe =
                 !!profile &&
                 profile.username.toLowerCase() === row.username.toLowerCase();
@@ -272,13 +272,38 @@ export function Top100Content() {
             })}
           </ol>
           <Link
-            href="/#masa-kur"
+            href={compact ? "/top100" : "/#masa-kur"}
             className="stock stock-primary mt-5 w-full text-lg"
           >
-            {t("footerStart")}
+            {compact ? t("quickLeaderboard") : t("footerStart")}
           </Link>
         </div>
       )}
+    </>
+  );
+
+  if (compact) {
+    return (
+      <section
+        className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-12 sm:px-8 sm:pb-16"
+        aria-labelledby="home-leaderboard-title"
+      >
+        <div className="card p-4 sm:p-7 lg:p-8">
+          <h2 id="home-leaderboard-title" className="section-title text-2xl sm:text-[1.7rem]">
+            {t("top100Title")}
+          </h2>
+          <p className="mb-5 mt-1.5 text-sm font-medium leading-relaxed text-ink-2 sm:text-base">
+            {t("top100Subtitle")}
+          </p>
+          {boardContent}
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <AuthShell title={t("top100Title")} subtitle={t("top100Subtitle")}>
+      {boardContent}
     </AuthShell>
   );
 }
