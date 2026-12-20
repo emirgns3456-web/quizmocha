@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { config } from "@/lib/config";
@@ -22,7 +22,9 @@ import {
   PencilIcon,
   PlayIcon,
   QuestionIcon,
+  SettingsIcon,
   ShareIcon,
+  TrophyIcon,
   UsersIcon,
 } from "@/components/icons";
 import { MIXED } from "@/lib/categories";
@@ -122,8 +124,12 @@ export default function Home() {
   const [joinCode, setJoinCode] = useState("");
   const [category, setCategory] = useState(MIXED);
   const [busy, setBusy] = useState(false);
+  const [joining, setJoining] = useState(false);
+  const busyRef = useRef(false);
+  const joiningRef = useRef(false);
   const [error, setError] = useState<string | null>(null);
   const [errorTick, setErrorTick] = useState(0);
+  const joinInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     // Reading a saved profile from localStorage is inherently client-only
@@ -165,10 +171,14 @@ export default function Home() {
   }
 
   async function createRoom() {
+    // A ref lock rejects duplicate submits synchronously (before React has a
+    // chance to re-render the disabled button).
+    if (busyRef.current) return;
     if (!name.trim()) {
       showError(t("needName"));
       return;
     }
+    busyRef.current = true;
     setBusy(true);
     setError(null);
     try {
@@ -184,25 +194,44 @@ export default function Home() {
       router.push(`/room/${data.code}?${profileQuery()}`);
     } catch {
       showError(t("createFailed"));
+      busyRef.current = false;
       setBusy(false);
     }
   }
 
   function joinRoom() {
+    if (joiningRef.current) return;
     if (!name.trim()) {
       showError(t("needName"));
       return;
     }
-    if (!joinCode.trim()) {
+    const code = joinCode.trim().toUpperCase();
+    if (!code) {
       showError(t("needCode"));
       return;
     }
-    if (joinCode.trim().length !== 6) {
+    if (!/^[A-Z0-9]{6}$/.test(code)) {
       showError(t("invalidRoomCode"));
       return;
     }
     setError(null);
-    router.push(`/room/${joinCode.trim().toUpperCase()}?${profileQuery()}`);
+    joiningRef.current = true;
+    setJoining(true);
+    try {
+      router.push(`/room/${code}?${profileQuery()}`);
+    } catch {
+      joiningRef.current = false;
+      setJoining(false);
+      showError(t("joinFailed"));
+    }
+  }
+
+  function focusJoinField() {
+    // Let the browser jump to the setup card first, then place focus on the
+    // room-code input without a second scroll jump.
+    requestAnimationFrame(() => {
+      joinInputRef.current?.focus({ preventScroll: true });
+    });
   }
 
   const howSteps = [
@@ -257,21 +286,31 @@ export default function Home() {
           <BrandMark size={34} />
           <span className="brand-word">{t("appTitle")}</span>
         </Link>
-        <div className="lang-switch" role="group" aria-label="Dil / Language">
-          <button
-            type="button"
-            aria-pressed={locale === "tr"}
-            onClick={() => setLocale("tr")}
+        <div className="header-utils">
+          <div className="lang-switch" role="group" aria-label="Dil / Language">
+            <button
+              type="button"
+              aria-pressed={locale === "tr"}
+              onClick={() => setLocale("tr")}
+            >
+              TR
+            </button>
+            <button
+              type="button"
+              aria-pressed={locale === "en"}
+              onClick={() => setLocale("en")}
+            >
+              EN
+            </button>
+          </div>
+          <Link
+            href="/settings"
+            className="icon-btn"
+            aria-label={t("settingsTitle")}
+            title={t("settingsTitle")}
           >
-            TR
-          </button>
-          <button
-            type="button"
-            aria-pressed={locale === "en"}
-            onClick={() => setLocale("en")}
-          >
-            EN
-          </button>
+            <SettingsIcon size={19} />
+          </Link>
         </div>
         {user ? (
           <Link href="/account" className="account-chip" title={t("account")}>
@@ -297,6 +336,47 @@ export default function Home() {
           </div>
         )}
       </header>
+
+      <nav
+        className="quick-nav relative z-10 mx-auto w-full max-w-6xl px-4 pb-2 sm:px-8"
+        aria-label={t("quickNavLabel")}
+      >
+        <ul className="quick-nav-list">
+          <li>
+            <button
+              type="button"
+              className="quick-action quick-action-primary"
+              onClick={() => void createRoom()}
+              disabled={busy}
+            >
+              <PlayIcon size={16} />
+              <span>{t("quickCreate")}</span>
+            </button>
+          </li>
+          <li>
+            <a
+              href="#masa-kur"
+              className="quick-action"
+              onClick={focusJoinField}
+            >
+              <UsersIcon size={16} />
+              <span>{t("quickJoin")}</span>
+            </a>
+          </li>
+          <li>
+            <Link href="/create" className="quick-action">
+              <PencilIcon size={16} />
+              <span>{t("quickStudio")}</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/top100" className="quick-action">
+              <TrophyIcon size={16} />
+              <span>{t("quickLeaderboard")}</span>
+            </Link>
+          </li>
+        </ul>
+      </nav>
 
       <main className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-5 px-4 pb-8 pt-2 sm:gap-8 sm:px-8 sm:pb-12 sm:pt-5 lg:grid-cols-12 lg:gap-10 lg:pt-8">
         {/* Hero — desktop only. On phones the setup card is the first thing
@@ -418,11 +498,19 @@ export default function Home() {
 
               <div className="rise-in flex gap-2.5" style={delay(380)}>
                 <input
+                  ref={joinInputRef}
                   className="field min-w-0 flex-1 uppercase tracking-[0.2em] placeholder:normal-case placeholder:tracking-normal"
                   placeholder={t("roomCodePlaceholder")}
                   value={joinCode}
                   onChange={(e) => {
-                    setJoinCode(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, ""));
+                    // Normalise pasted/typed codes: uppercase, no spaces or
+                    // punctuation, max 6 chars; clear any old error.
+                    setJoinCode(
+                      e.target.value
+                        .toUpperCase()
+                        .replace(/[^A-Z0-9]/g, "")
+                        .slice(0, 6)
+                    );
                     if (error) setError(null);
                   }}
                   onKeyDown={(e) => {
@@ -441,8 +529,13 @@ export default function Home() {
                   type="button"
                   className="stock shrink-0 px-5 sm:px-7"
                   onClick={joinRoom}
+                  disabled={joining}
                 >
-                  {t("join")}
+                  {joining ? (
+                    <span className="spinner" aria-hidden="true" />
+                  ) : (
+                    t("join")
+                  )}
                 </button>
               </div>
 
@@ -504,11 +597,14 @@ export default function Home() {
             </li>
           ))}
         </ol>
-        <p className="mt-4 sm:mt-5">
+        <div className="mt-4 flex flex-wrap gap-x-5 sm:mt-5">
+          <Link href="/guides" className="how-more">
+            {t("footerGuides")} <span aria-hidden="true">→</span>
+          </Link>
           <Link href="/rules" className="how-more">
             {t("rulesLink")} <span aria-hidden="true">→</span>
           </Link>
-        </p>
+        </div>
       </section>
 
       {/* Quiz Studio CTA */}

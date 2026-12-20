@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ConsentPreferences } from "./ConsentPreferences";
 import { useLocale } from "@/lib/i18n";
 
 /**
@@ -12,7 +13,12 @@ export function SiteFooter() {
   const { t } = useLocale();
   const links = [
     { href: "/#masa-kur", label: t("footerStart") },
+    { href: "/about", label: t("footerAbout") },
+    { href: "/guides", label: t("footerGuides") },
+    { href: "/rules", label: t("rulesMetaTitle") },
     { href: "/top100", label: t("footerTop100") },
+    { href: "/create", label: t("quickStudio") },
+    { href: "/settings", label: t("quickSettings") },
     { href: "/terms", label: t("footerTerms") },
     { href: "/cookies", label: t("footerCookies") },
     { href: "/privacy", label: t("footerPrivacy") },
@@ -33,6 +39,9 @@ export function SiteFooter() {
                   <Link href={link.href}>{link.label}</Link>
                 </li>
               ))}
+              <li>
+                <ConsentPreferences />
+              </li>
             </ul>
           </nav>
           <div className="site-footer-legal">

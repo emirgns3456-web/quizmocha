@@ -368,6 +368,86 @@ func TestRoom_Reset_keepsRoster(t *testing.T) {
 	}
 }
 
+func TestRoom_SubmitAnswer_rejectsExpiredAndOutOfRange(t *testing.T) {
+	players, questions := twoPlayerQuiz()
+	r := NewRoom(players, questions)
+	now := time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)
+	r.Start(now)
+
+	// After the deadline the answer must be dropped, even before Tick fires.
+	if events := r.SubmitAnswer("alice", 1, now.Add(10*time.Second)); len(events) != 0 {
+		t.Fatalf("expired answer produced events: %v", events)
+	}
+	if len(r.answers) != 0 {
+		t.Fatalf("expired answer was recorded: %v", r.answers)
+	}
+	// Out-of-range choice is dropped too.
+	if events := r.SubmitAnswer("alice", 9, now.Add(time.Second)); len(events) != 0 {
+		t.Fatalf("out-of-range answer produced events: %v", events)
+	}
+	// Unknown player is ignored rather than panicking.
+	if events := r.SubmitAnswer("ghost", 1, now.Add(time.Second)); len(events) != 0 {
+		t.Fatalf("unknown player produced events: %v", events)
+	}
+}
+
+func TestRoom_GameFinished_reportsAuthoritativePerPlayerStats(t *testing.T) {
+	players, questions := twoPlayerQuiz()
+	questions[0].Explanation = "Because one."
+	players = append(players, Player{ID: "carol", Name: "Carol"})
+	r := NewRoom(players, questions)
+	now := time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)
+	r.Start(now)
+
+	// Q1 (10s): alice right at +2s, bob wrong at +4s, carol never answers.
+	r.SubmitAnswer("alice", 1, now.Add(2*time.Second))
+	r.SubmitAnswer("bob", 2, now.Add(4*time.Second))
+	reveal := r.Tick(now.Add(10 * time.Second))
+	qr := findEvent[QuestionRevealed](t, reveal)
+	if qr.Explanation != "Because one." {
+		t.Errorf("reveal explanation = %q, want %q", qr.Explanation, "Because one.")
+	}
+	r.NextQuestion(now.Add(11 * time.Second))
+
+	// Q2 (10s): alice answers quickly and is right, bob answers slow and
+	// right, carol again answers nothing.
+	r.SubmitAnswer("alice", 0, now.Add(12*time.Second))
+	r.SubmitAnswer("bob", 0, now.Add(20*time.Second))
+	r.NextQuestion(now.Add(21 * time.Second))
+	// Carol never answers, so the deadline ends Q2; NextQuestion finishes.
+	r.Tick(now.Add(21 * time.Second))
+	finished := r.NextQuestion(now.Add(22 * time.Second))
+	gf := findEvent[GameFinished](t, finished)
+
+	alice := gf.Stats["alice"]
+	if alice.Correct != 2 || alice.Wrong != 0 || alice.Unanswered != 0 {
+		t.Errorf("alice stats = %+v, want 2 correct / 0 wrong / 0 unanswered", alice)
+	}
+	if alice.LongestStreak != 2 {
+		t.Errorf("alice longest streak = %d, want 2", alice.LongestStreak)
+	}
+	// Responses at 2s and 1s -> average 1500ms.
+	if alice.AvgResponseMs != 1500 {
+		t.Errorf("alice avg response = %dms, want 1500ms", alice.AvgResponseMs)
+	}
+
+	bob := gf.Stats["bob"]
+	if bob.Correct != 1 || bob.Wrong != 1 || bob.Unanswered != 0 {
+		t.Errorf("bob stats = %+v, want 1 correct / 1 wrong / 0 unanswered", bob)
+	}
+	if bob.LongestStreak != 1 {
+		t.Errorf("bob longest streak = %d, want 1", bob.LongestStreak)
+	}
+
+	carol := gf.Stats["carol"]
+	if carol.Correct != 0 || carol.Wrong != 0 || carol.Unanswered != 2 {
+		t.Errorf("carol stats = %+v, want 0 correct / 0 wrong / 2 unanswered", carol)
+	}
+	if carol.AvgResponseMs != 0 || carol.LongestStreak != 0 {
+		t.Errorf("carol avg/streak = %d/%d, want 0/0", carol.AvgResponseMs, carol.LongestStreak)
+	}
+}
+
 // findEvent returns the first event of type T in events, failing the test if none found.
 func findEvent[T any](t *testing.T, events []Event) T {
 	t.Helper()

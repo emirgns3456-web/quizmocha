@@ -82,6 +82,27 @@ func TestServer_CreateRoomHandler_acceptsCustomQuestions(t *testing.T) {
 	}
 }
 
+func TestDecodeCustomQuestions_keepsExplanationAndEnforcesLimit(t *testing.T) {
+	body := `{"questions":[{"text":"Q","choices":["a","b","c","d"],"correct":2,"explanation":"  Because C  "}]}`
+	req := httptest.NewRequest(http.MethodPost, "/rooms", strings.NewReader(body))
+	w := httptest.NewRecorder()
+	questions, ok, err := decodeCustomQuestions(w, req)
+	if err != nil || !ok {
+		t.Fatalf("decodeCustomQuestions() = ok %v, err %v; want ok, nil", ok, err)
+	}
+	if got := questions[0].Explanation; got != "Because C" {
+		t.Fatalf("Explanation = %q, want %q", got, "Because C")
+	}
+
+	overlong := strings.Repeat("x", maxCustomExplLen+1)
+	body = `{"questions":[{"text":"Q","choices":["a","b","c","d"],"correct":0,"explanation":"` + overlong + `"}]}`
+	req = httptest.NewRequest(http.MethodPost, "/rooms", strings.NewReader(body))
+	w = httptest.NewRecorder()
+	if _, _, err := decodeCustomQuestions(w, req); err == nil {
+		t.Fatal("decodeCustomQuestions() accepted an overlong explanation")
+	}
+}
+
 func TestServer_CreateRoomHandler_rejectsInvalidCustomQuestions(t *testing.T) {
 	cases := map[string]string{
 		"empty":            `{}`,

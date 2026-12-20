@@ -18,6 +18,7 @@ const (
 	maxCustomQuestions   = 30
 	maxCustomQuestionLen = 280
 	maxCustomChoiceLen   = 120
+	maxCustomExplLen     = 280
 	maxCustomChoices     = 4
 	maxCustomRoomBytes   = 128 << 10
 	customQuestionTime   = 15 * time.Second
@@ -28,9 +29,10 @@ type customRoomRequest struct {
 }
 
 type customQuestionInput struct {
-	Text    string   `json:"text"`
-	Choices []string `json:"choices"`
-	Correct int      `json:"correct"`
+	Text        string   `json:"text"`
+	Choices     []string `json:"choices"`
+	Correct     int      `json:"correct"`
+	Explanation string   `json:"explanation,omitempty"`
 }
 
 // decodeCustomQuestions reads an optional custom-quiz body from a room
@@ -81,13 +83,18 @@ func decodeCustomQuestions(w http.ResponseWriter, r *http.Request) ([]game.Quest
 		if item.Correct < 0 || item.Correct >= maxCustomChoices {
 			return nil, false, fmt.Errorf("question %d: correct choice is out of range", i+1)
 		}
+		explanation := strings.TrimSpace(item.Explanation)
+		if utf8.RuneCountInString(explanation) > maxCustomExplLen {
+			return nil, false, fmt.Errorf("question %d: explanation is too long", i+1)
+		}
 		out = append(out, game.Question{
-			ID:       fmt.Sprintf("custom-%d", i+1),
-			Category: "custom",
-			Text:     text,
-			Choices:  choices,
-			Correct:  item.Correct,
-			Duration: customQuestionTime,
+			ID:          fmt.Sprintf("custom-%d", i+1),
+			Category:    "custom",
+			Text:        text,
+			Choices:     choices,
+			Correct:     item.Correct,
+			Explanation: explanation,
+			Duration:    customQuestionTime,
 		})
 	}
 	return out, true, nil

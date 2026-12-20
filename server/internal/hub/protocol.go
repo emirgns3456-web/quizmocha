@@ -39,12 +39,22 @@ type questionRevealedPayload struct {
 	CorrectChoice int                   `json:"correct_choice"`
 	PointsAwarded map[game.PlayerID]int `json:"points_awarded"`
 	Scores        map[game.PlayerID]int `json:"scores"`
+	Explanation   string                `json:"explanation,omitempty"`
+}
+
+type playerStatsPayload struct {
+	Correct       int `json:"correct"`
+	Wrong         int `json:"wrong"`
+	Unanswered    int `json:"unanswered"`
+	LongestStreak int `json:"longest_streak"`
+	AvgResponseMs int `json:"avg_response_ms"`
 }
 
 type gameFinishedPayload struct {
-	FinalScores      map[game.PlayerID]int `json:"final_scores"`
-	HasFastestPlayer bool                  `json:"has_fastest_player"`
-	FastestPlayerID  game.PlayerID         `json:"fastest_player_id,omitempty"`
+	FinalScores      map[game.PlayerID]int                `json:"final_scores"`
+	HasFastestPlayer bool                                 `json:"has_fastest_player"`
+	FastestPlayerID  game.PlayerID                        `json:"fastest_player_id,omitempty"`
+	Stats            map[game.PlayerID]playerStatsPayload `json:"stats,omitempty"`
 }
 
 // joinedPayload is sent once, immediately after a WebSocket connection joins
@@ -93,16 +103,28 @@ func EncodeEvent(ev game.Event) []byte {
 			CorrectChoice: e.CorrectChoice,
 			PointsAwarded: e.PointsAwarded,
 			Scores:        e.Scores,
+			Explanation:   e.Explanation,
 		}
 	case game.GameReset:
 		msgType = "game_reset"
 		payload = struct{}{}
 	case game.GameFinished:
 		msgType = "game_finished"
+		stats := make(map[game.PlayerID]playerStatsPayload, len(e.Stats))
+		for id, s := range e.Stats {
+			stats[id] = playerStatsPayload{
+				Correct:       s.Correct,
+				Wrong:         s.Wrong,
+				Unanswered:    s.Unanswered,
+				LongestStreak: s.LongestStreak,
+				AvgResponseMs: s.AvgResponseMs,
+			}
+		}
 		payload = gameFinishedPayload{
 			FinalScores:      e.FinalScores,
 			HasFastestPlayer: e.HasFastestPlayer,
 			FastestPlayerID:  e.FastestPlayerID,
+			Stats:            stats,
 		}
 	default:
 		msgType = "unknown"

@@ -42,6 +42,19 @@ type QuestionRevealed struct {
 	CorrectChoice int
 	PointsAwarded map[PlayerID]int
 	Scores        map[PlayerID]int
+	// Explanation is the optional author-written note for the correct answer.
+	// It travels only with the reveal so it can never leak before lock-in.
+	Explanation string
+}
+
+// PlayerStats is the server-computed per-player summary for one finished
+// round. Correct + Wrong + Unanswered equals the number of questions played.
+type PlayerStats struct {
+	Correct       int
+	Wrong         int
+	Unanswered    int
+	LongestStreak int
+	AvgResponseMs int
 }
 
 // GameFinished is emitted when the last question has been revealed and
@@ -52,4 +65,6 @@ type GameFinished struct {
 	FinalScores      map[PlayerID]int
 	HasFastestPlayer bool
 	FastestPlayerID  PlayerID
+	// Stats holds the authoritative per-player summary of the round.
+	Stats map[PlayerID]PlayerStats
 }

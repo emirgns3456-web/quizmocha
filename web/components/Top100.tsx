@@ -13,24 +13,38 @@ interface LeaderRow {
   rank: number;
   username: string;
   avatar: string;
+  /** Best single-game score (the leaderboard's ranking metric). */
   score: number;
   questions: number;
   played_at: string;
+  /** Added by migration 0004; absent on older views. */
+  games_played?: number | null;
+  wins?: number | null;
+  win_rate?: number | null;
+  total_points?: number | null;
 }
 
 type LoadState = "loading" | "ready" | "error";
 
+const BASE_COLUMNS = "rank, username, avatar, score, questions, played_at";
+const FULL_COLUMNS = `${BASE_COLUMNS}, games_played, wins, win_rate, total_points`;
+
 /**
- * Top 100 leaderboard, backed by the public `top_scores` view from
- * supabase/migrations/0003_top100.sql (each player's best single game).
- * Without Supabase env vars it explains guest mode instead of breaking.
+ * Top 100 leaderboard, backed by the public `top_scores` view
+ * (supabase/migrations/0003_top100.sql + 0004_top100_stats_and_reports.sql).
+ * Ranking is each player's best single game. Migration 0004 adds real
+ * aggregates (games played, wins, win rate, total points); until it is
+ * applied the board still works with the original columns and shows "—" for
+ * the new stats instead of inventing values.
  */
 export function Top100Content() {
   const { configured, profile } = useAuth();
   const { locale, t } = useLocale();
   const [rows, setRows] = useState<LeaderRow[]>([]);
+  const [ownRank, setOwnRank] = useState<LeaderRow | null>(null);
   const [state, setState] = useState<LoadState>(configured ? "loading" : "ready");
   const [reloadTick, setReloadTick] = useState(0);
+  const [statsAvailable, setStatsAvailable] = useState(true);
 
   useEffect(() => {
     if (!configured) return;
@@ -38,30 +52,94 @@ export function Top100Content() {
     if (!supabase) return;
     let active = true;
 
-    void supabase
-      .from("top_scores")
-      .select("rank, username, avatar, score, questions, played_at")
-      .order("rank", { ascending: true })
-      .limit(100)
-      .then(({ data, error }) => {
-        if (!active) return;
-        if (error) {
-          console.warn("QuizMocha: leaderboard could not be loaded", error.message);
-          setRows([]);
-          setState("error");
-          return;
+    void (async () => {
+      type QueryResult = {
+        data: LeaderRow[] | null;
+        error: { message: string } | null;
+      };
+      const fetchBoard = async (columns: string): Promise<QueryResult> =>
+        (await supabase
+          .from("top_scores")
+          .select(columns)
+          .order("rank", { ascending: true })
+          .limit(100)) as unknown as QueryResult;
+
+      let usedFull = true;
+      let board = await fetchBoard(FULL_COLUMNS);
+      if (board.error) {
+        // Before migration 0004 the aggregate columns don't exist yet.
+        usedFull = false;
+        board = await fetchBoard(BASE_COLUMNS);
+      }
+
+      if (!active) return;
+      if (board.error) {
+        console.warn("QuizMocha: leaderboard could not be loaded", board.error.message);
+        setRows([]);
+        setOwnRank(null);
+        setState("error");
+        return;
+      }
+
+      const loaded = (board.data ?? []).slice(0, 100);
+      setRows(loaded);
+      setStatsAvailable(usedFull);
+      setState("ready");
+
+      // Locate the signed-in player's own row. If they are inside the top
+      // 100 it is already in `loaded`; otherwise the view (unlimited since
+      // 0004) can report their real rank.
+      const username = profile?.username?.trim();
+      if (!username) {
+        setOwnRank(null);
+        return;
+      }
+      const inBoard = loaded.find(
+        (row) => row.username.toLowerCase() === username.toLowerCase()
+      );
+      if (inBoard) {
+        setOwnRank(inBoard);
+        return;
+      }
+      const fetchOwn = async (columns: string): Promise<LeaderRow | null> => {
+        const result = (await supabase
+          .from("top_scores")
+          .select(columns)
+          .eq("username", username)
+          .limit(1)
+          .maybeSingle()) as unknown as {
+          data: LeaderRow | null;
+          error: { message: string } | null;
+        };
+        if (result.error) {
+          console.warn("QuizMocha: own rank could not be loaded", result.error.message);
+          return null;
         }
-        setRows(((data as LeaderRow[] | null) ?? []).slice(0, 100));
-        setState("ready");
-      });
+        return result.data;
+      };
+      let own = await fetchOwn(usedFull ? FULL_COLUMNS : BASE_COLUMNS);
+      if (own === null && usedFull) {
+        own = await fetchOwn(BASE_COLUMNS);
+      }
+      if (!active) return;
+      setOwnRank(own);
+    })();
 
     return () => {
       active = false;
     };
-  }, [configured, reloadTick]);
+  }, [configured, reloadTick, profile?.username]);
 
   const numberFormatter = useMemo(
     () => new Intl.NumberFormat(locale === "tr" ? "tr-TR" : "en-US"),
+    [locale]
+  );
+  const percentFormatter = useMemo(
+    () =>
+      new Intl.NumberFormat(locale === "tr" ? "tr-TR" : "en-US", {
+        style: "percent",
+        maximumFractionDigits: 0,
+      }),
     [locale]
   );
   const dateFormatter = useMemo(
@@ -72,6 +150,23 @@ export function Top100Content() {
       }),
     [locale]
   );
+
+  const dash = t("statUnavailable");
+  const fmtInt = (value: number | null | undefined) =>
+    value === null || value === undefined ? dash : numberFormatter.format(value);
+  const fmtPercent = (value: number | null | undefined) =>
+    value === null || value === undefined ? dash : percentFormatter.format(value);
+
+  function statSummary(row: LeaderRow) {
+    return [
+      `${fmtInt(row.games_played)} ${t("gamesPlayed")}`,
+      // win_rate is null until at least one game has a recorded rank, so
+      // wins are shown as unavailable rather than as a misleading zero.
+      `${row.win_rate === null || row.win_rate === undefined ? dash : fmtInt(row.wins)} ${t("wins")}`,
+      `${fmtPercent(row.win_rate)} ${t("winRate")}`,
+      `${fmtInt(row.total_points)} ${t("totalPoints")}`,
+    ].join(" · ");
+  }
 
   return (
     <AuthShell title={t("top100Title")} subtitle={t("top100Subtitle")}>
@@ -112,7 +207,36 @@ export function Top100Content() {
         </div>
       ) : (
         <div>
-          <p className="leader-note">{t("top100RankNote")}</p>
+          {profile && (
+            <section
+              className={`leader-you${ownRank ? "" : " is-unranked"}`}
+              aria-label={t("top100YourRank")}
+            >
+              <p className="leader-you-label">{t("top100YourRank")}</p>
+              {ownRank ? (
+                <>
+                  <p className="leader-you-main">
+                    <span className="leader-you-rank tnum">#{ownRank.rank}</span>
+                    <span className="leader-you-name">{ownRank.username}</span>
+                  </p>
+                  <p className="leader-you-meta tnum">
+                    {fmtInt(ownRank.score)} {t("bestScore")} · {statSummary(ownRank)}
+                  </p>
+                </>
+              ) : (
+                <p className="leader-you-meta">{t("top100NotRanked")}</p>
+              )}
+            </section>
+          )}
+          <p className="leader-note">
+            {t("top100RankNote")}
+            {statsAvailable && (
+              <>
+                {" "}
+                {t("leaderDetailStats")}.
+              </>
+            )}
+          </p>
           <ol className="leader-board" aria-label={t("top100Title")}>
             {rows.map((row) => {
               const isMe =
@@ -135,10 +259,13 @@ export function Top100Content() {
                       {row.questions} {t("questions")} ·{" "}
                       {dateFormatter.format(new Date(row.played_at))}
                     </span>
+                    {statsAvailable && (
+                      <span className="leader-stats tnum">{statSummary(row)}</span>
+                    )}
                   </span>
                   <span className="leader-score tnum">
                     {numberFormatter.format(row.score)}
-                    <small>{t("points")}</small>
+                    <small>{t("bestScore")}</small>
                   </span>
                 </li>
               );

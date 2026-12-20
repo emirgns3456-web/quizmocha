@@ -20,12 +20,19 @@ export function isSoundMuted(): boolean {
   return mutedCache;
 }
 
+export const SOUND_CHANGE_EVENT = "quizmocha:sound";
+
 export function setSoundMuted(next: boolean) {
   mutedCache = next;
   try {
     localStorage.setItem(MUTE_KEY, next ? "1" : "0");
   } catch {
     // Storage can be unavailable in private modes; the in-memory cache still works.
+  }
+  try {
+    window.dispatchEvent(new CustomEvent(SOUND_CHANGE_EVENT, { detail: { muted: next } }));
+  } catch {
+    // CustomEvent is unavailable only in exotic environments; ignore.
   }
 }
 

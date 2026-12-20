@@ -1,9 +1,11 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { AuthShell } from "./AuthShell";
 import { CheckIcon, CrossIcon } from "./icons";
 import { config } from "@/lib/config";
+import { useAuth } from "@/lib/auth/AuthProvider";
+import { getSupabaseBrowserClient } from "@/lib/supabase/client";
 import { useLocale, type TranslationKey } from "@/lib/i18n";
 
 const TOPICS: { id: string; labelKey: TranslationKey }[] = [
@@ -12,6 +14,17 @@ const TOPICS: { id: string; labelKey: TranslationKey }[] = [
   { id: "account", labelKey: "reportTopicAccount" },
   { id: "other", labelKey: "reportTopicOther" },
 ];
+
+const MIN_FILL_MS = 3000;
+const COOLDOWN_MS = 30_000;
+const REPORT_COOLDOWN_KEY = "quizmocha:report:last";
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function fill(template: string, values: Record<string, string | number>): string {
+  return template.replace(/\{(\w+)\}/g, (match, key: string) =>
+    key in values ? String(values[key]) : match
+  );
+}
 
 /**
  * Copies text using the async Clipboard API when allowed and falls back to a
@@ -47,47 +60,159 @@ async function writeClipboard(text: string): Promise<boolean> {
 }
 
 /**
- * "Hata Bildir" page. Works without a backend: the message is either opened
- * in the visitor's mail app with a prefilled subject/body or copied to the
- * clipboard so they can send it from wherever they like.
+ * "Hata Bildir" page. When Supabase is configured, the report is inserted
+ * into the insert-only `support_reports` table (migration 0004) and success
+ * is only claimed after the insert succeeds. Without a configured backend the
+ * page says so explicitly and offers the mailto / clipboard fallbacks.
+ * Basic spam protection: honeypot field, minimum fill time, per-browser
+ * cooldown, and DB length/format checks.
  */
 export function ReportContent() {
   const { t } = useLocale();
+  const { user } = useAuth();
+  const mountedAt = useRef(0);
   const [topic, setTopic] = useState(TOPICS[0].id);
   const [room, setRoom] = useState("");
   const [message, setMessage] = useState("");
+  const [contact, setContact] = useState("");
+  const [honeypot, setHoneypot] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
 
-  function buildReport(): { subject: string; body: string } | null {
+  useEffect(() => {
+    mountedAt.current = Date.now();
+  }, []);
+
+  function clearFeedback() {
+    setCopied(false);
+    setSubmitted(false);
+  }
+
+  function validate(): { clean: string; cleanRoom: string; cleanContact: string } | null {
     const clean = message.trim();
     if (clean.length < 10) {
       setError(t("reportNeedMessage"));
-      setCopied(false);
+      clearFeedback();
       return null;
     }
+    const cleanContact = contact.trim();
+    if (cleanContact && !EMAIL_PATTERN.test(cleanContact)) {
+      setError(t("reportInvalidContact"));
+      clearFeedback();
+      return null;
+    }
+    const cleanRoom = room.trim().toUpperCase();
+    return { clean, cleanRoom, cleanContact };
+  }
+
+  function buildReport(): { subject: string; body: string } | null {
+    const valid = validate();
+    if (!valid) return null;
     const topicLabel = t(
       TOPICS.find((item) => item.id === topic)?.labelKey ?? "reportTopicOther"
     );
-    const cleanRoom = room.trim().toUpperCase();
-    const subject = `[QuizMocha] ${topicLabel}${cleanRoom ? ` · ${cleanRoom}` : ""}`;
+    const subject = `[QuizMocha] ${topicLabel}${valid.cleanRoom ? ` · ${valid.cleanRoom}` : ""}`;
     const body = [
       `${t("reportTopicLabel")}: ${topicLabel}`,
-      ...(cleanRoom ? [`${t("reportRoomLabel")}: ${cleanRoom}`] : []),
+      ...(valid.cleanRoom ? [`${t("reportRoomLabel")}: ${valid.cleanRoom}`] : []),
+      ...(valid.cleanContact
+        ? [`${t("reportContactLabel")}: ${valid.cleanContact}`]
+        : []),
       "",
-      clean,
+      valid.clean,
     ].join("\n");
     return { subject, body };
   }
 
-  function onSubmit(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const report = buildReport();
-    if (!report) return;
-    setError(null);
+  function openMailto(report: { subject: string; body: string }) {
     window.location.href = `mailto:${config.supportEmail}?subject=${encodeURIComponent(
       report.subject
     )}&body=${encodeURIComponent(report.body)}`;
+  }
+
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    if (submitting) return;
+    setSubmitted(false);
+    setCopied(false);
+
+    // Honeypot: real users never see or fill this field. Reject silently
+    // without claiming the report was stored.
+    if (honeypot.trim()) {
+      setError(t("reportSubmitFailed"));
+      return;
+    }
+
+    const valid = validate();
+    if (!valid) return;
+
+    const now = Date.now();
+    if (now - mountedAt.current < MIN_FILL_MS) {
+      setError(t("reportTooFast"));
+      return;
+    }
+    try {
+      const last = Number(localStorage.getItem(REPORT_COOLDOWN_KEY) ?? "0");
+      if (Number.isFinite(last) && now - last < COOLDOWN_MS) {
+        const seconds = Math.ceil((COOLDOWN_MS - (now - last)) / 1000);
+        setError(fill(t("reportCooldown"), { s: seconds }));
+        return;
+      }
+    } catch {
+      // Storage may be unavailable in private modes; the DB still applies
+      // its own checks, and the other client guards still run.
+    }
+
+    const supabase = getSupabaseBrowserClient();
+    if (!supabase) {
+      setError(t("reportNotConfigured"));
+      return;
+    }
+
+    setSubmitting(true);
+    setError(null);
+    const { error: insertError } = await supabase.from("support_reports").insert({
+      topic,
+      room_code: valid.cleanRoom || null,
+      message: valid.clean,
+      contact: valid.cleanContact || null,
+      user_id: user?.id ?? null,
+    });
+    setSubmitting(false);
+
+    if (insertError) {
+      console.warn("QuizMocha: report could not be recorded", insertError.message);
+      const code = (insertError as { code?: string }).code;
+      setError(
+        t(
+          code === "42P01" || code === "PGRST205"
+            ? "reportNotConfigured"
+            : "reportSubmitFailed"
+        )
+      );
+      return;
+    }
+
+    try {
+      localStorage.setItem(REPORT_COOLDOWN_KEY, String(now));
+    } catch {
+      // ignore: storage is optional
+    }
+    setSubmitted(true);
+    setMessage("");
+    setRoom("");
+    setContact("");
+  }
+
+  function onEmail() {
+    setSubmitted(false);
+    setCopied(false);
+    const report = buildReport();
+    if (!report) return;
+    setError(null);
+    openMailto(report);
   }
 
   async function onCopy() {
@@ -116,7 +241,7 @@ export function ReportContent() {
               value={topic}
               onChange={(e) => {
                 setTopic(e.target.value);
-                setCopied(false);
+                clearFeedback();
               }}
             >
               {TOPICS.map((item) => (
@@ -136,9 +261,9 @@ export function ReportContent() {
             value={room}
             onChange={(e) => {
               setRoom(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, ""));
-              setCopied(false);
+              clearFeedback();
             }}
-            maxLength={6}
+            maxLength={8}
             placeholder={t("roomCodePlaceholder")}
             autoComplete="off"
             autoCapitalize="characters"
@@ -155,16 +280,58 @@ export function ReportContent() {
             value={message}
             onChange={(e) => {
               setMessage(e.target.value);
-              setCopied(false);
+              clearFeedback();
               if (error) setError(null);
             }}
             placeholder={t("reportMessagePlaceholder")}
             maxLength={2000}
             required
+            aria-describedby="report-message-hint"
           />
-          <span className="auth-hint">{t("reportMessageHint")}</span>
+          <span id="report-message-hint" className="auth-hint">
+            {t("reportMessageHint")}
+          </span>
         </label>
 
+        <label className="auth-field">
+          <span className="label">{t("reportContactLabel")}</span>
+          <input
+            className="field"
+            type="email"
+            name="contact"
+            value={contact}
+            onChange={(e) => {
+              setContact(e.target.value);
+              clearFeedback();
+            }}
+            placeholder={t("reportContactLabelPlaceholder")}
+            maxLength={200}
+            autoComplete="email"
+          />
+        </label>
+
+        {/* Honeypot — hidden from sighted users and assistive tech. */}
+        <div className="report-hp" aria-hidden="true">
+          <label>
+            {t("reportHoneypot")}
+            <input
+              type="text"
+              name="website"
+              value={honeypot}
+              onChange={(e) => setHoneypot(e.target.value)}
+              tabIndex={-1}
+              autoComplete="off"
+            />
+          </label>
+        </div>
+
+        <p className="auth-hint">{t("reportSubmitHint")}</p>
+
+        {submitted && (
+          <p className="auth-notice is-ok" role="status">
+            <CheckIcon size={16} strokeWidth={3} /> {t("reportSubmitted")}
+          </p>
+        )}
         {copied && (
           <p className="auth-notice is-ok" role="status">
             <CheckIcon size={16} strokeWidth={3} /> {t("reportCopied")}
@@ -179,13 +346,33 @@ export function ReportContent() {
           </p>
         )}
 
-        <button type="submit" className="stock stock-primary w-full text-lg">
+        <button
+          type="submit"
+          className="stock stock-primary w-full text-lg"
+          disabled={submitting}
+        >
+          {submitting ? (
+            <>
+              <span className="spinner" aria-hidden="true" />
+              {t("reportSending")}
+            </>
+          ) : (
+            t("reportSubmit")
+          )}
+        </button>
+        <button
+          type="button"
+          className="stock w-full"
+          onClick={onEmail}
+          disabled={submitting}
+        >
           {t("reportSend")}
         </button>
         <button
           type="button"
           className="stock w-full"
           onClick={() => void onCopy()}
+          disabled={submitting}
         >
           {t("reportCopy")}
         </button>

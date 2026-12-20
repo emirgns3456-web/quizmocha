@@ -34,6 +34,7 @@ import {
   LinkIcon,
   MuteIcon,
   PlayIcon,
+  PlusIcon,
   QuestionIcon,
   RefreshIcon,
   ShareIcon,
@@ -288,23 +289,58 @@ function RoomScreen() {
     if (state.phase !== "finished" || recordedResult.current) return;
     recordedResult.current = true;
 
+    // Signed-in players get their finished games saved to their account. The
+    // score and the per-player summary come from the server's game_finished
+    // payload (never from local UI state). Columns added by migration 0004 are
+    // written first; if that migration isn't applied yet, the original columns
+    // are still saved so existing deployments keep their history.
     const supabase = getSupabaseBrowserClient();
     if (!supabase || !user || !state.selfId) return;
-    const score = state.scores[state.selfId] ?? 0;
-    void supabase
-      .from("game_results")
-      .insert({
-        user_id: user.id,
-        room_code: code,
-        score,
-        questions: state.question?.total ?? 0,
-      })
-      .then(({ error: insertError }) => {
-        if (insertError) {
-          console.warn("QuizMocha: game result could not be saved", insertError.message);
-        }
-      });
-  }, [state.phase, state.scores, state.selfId, state.question?.total, user, code]);
+    const selfId = state.selfId;
+    const score = state.scores[selfId] ?? 0;
+    const totalQuestions = state.question?.total ?? 0;
+    const ps = state.stats[selfId];
+    // Same stable ordering as `sortedScores` below, so the saved rank matches
+    // the rank shown in the results list.
+    const order = Object.entries(state.scores).sort(([, a], [, b]) => b - a);
+    const players = order.length;
+    const rank = order.findIndex(([id]) => id === selfId) + 1;
+    const base = {
+      user_id: user.id,
+      room_code: code,
+      score,
+      questions: totalQuestions,
+    };
+    const enriched = {
+      ...base,
+      correct: ps?.correct ?? null,
+      wrong: ps?.wrong ?? null,
+      unanswered: ps?.unanswered ?? null,
+      best_streak: ps?.longest_streak ?? null,
+      avg_ms: ps?.avg_response_ms ?? null,
+      players,
+      rank: players > 0 ? rank : null,
+    };
+    void (async () => {
+      let insertError: { message: string } | null = (
+        await supabase.from("game_results").insert(enriched)
+      ).error;
+      if (insertError) {
+        insertError = (await supabase.from("game_results").insert(base)).error;
+      }
+      if (insertError) {
+        console.warn("QuizMocha: game result could not be saved", insertError.message);
+      }
+    })();
+  }, [
+    state.phase,
+    state.scores,
+    state.selfId,
+    state.stats,
+    state.question?.total,
+    user,
+    code,
+  ]);
 
   useEffect(() => {
     return () => clearTimeout(copyTimer.current);
@@ -401,6 +437,20 @@ function RoomScreen() {
   const totalPlayers = state.roster.length || 1;
   const streakLabel = fill(t("streakChipLabel"), { n: streak });
   const streakTitle = fill(t("streakTitle"), { n: streak });
+  const myStats = state.selfId ? state.stats[state.selfId] : undefined;
+  const myCorrect = myStats ? myStats.correct : roundStats.correct;
+  const myWrong = myStats ? myStats.wrong : null;
+  const myUnanswered = myStats ? myStats.unanswered : null;
+  const myLongestStreak = myStats ? myStats.longest_streak : null;
+  const myAvgMs = myStats ? myStats.avg_response_ms : null;
+  const decimalFmt = new Intl.NumberFormat(locale === "tr" ? "tr-TR" : "en-US", {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  });
+  const dash = t("statUnavailable");
+  const fmtAvg = (ms: number | null) =>
+    ms === null ? dash : fill(t("avgResponseValue"), { s: decimalFmt.format(ms / 1000) });
+  const fmtCount = (n: number | null) => (n === null ? dash : String(n));
 
   const verdictTone =
     state.myAnswerCorrect === true
@@ -802,6 +852,9 @@ function RoomScreen() {
                     </span>
                   </div>
                   <p className="reveal-answer">{q.choices[state.correctChoice ?? -1]}</p>
+                  {state.explanation && (
+                    <p className="reveal-explanation">{state.explanation}</p>
+                  )}
                   {revealQuip && <p className="quip-line">{revealQuip}</p>}
                 </div>
 
@@ -868,6 +921,13 @@ function RoomScreen() {
                   )}
                 </div>
 
+                {state.explanation && (
+                  <div className="explanation-note" role="note">
+                    <b>{t("editorExplanationLabel")}</b>
+                    <p>{state.explanation}</p>
+                  </div>
+                )}
+
                 {state.myAnswerCorrect && streak >= 2 && (
                   <div key={`streak-${streak}`} className="streak-callout" role="status">
                     <span className="streak-callout-main">
@@ -920,6 +980,13 @@ function RoomScreen() {
                   {champion[1]}
                   <span>{t("points")}</span>
                 </p>
+                {state.stats[champion[0]] && (
+                  <p className="champion-stats">
+                    {t("statCorrectShort")} {state.stats[champion[0]].correct} ·{" "}
+                    {t("longestStreak")} {state.stats[champion[0]].longest_streak} ·{" "}
+                    {fmtAvg(state.stats[champion[0]].avg_response_ms)}
+                  </p>
+                )}
                 <ChampionTitle
                   rank={1}
                   total={sortedScores.length}
@@ -938,7 +1005,7 @@ function RoomScreen() {
                 style={{ "--d": "160ms" } as CSSProperties}
               >
                 <p className="finish-summary-title">{t("yourResult")}</p>
-                <dl className="finish-stats">
+                <dl className="finish-stats finish-stats-rich">
                   <div className="finish-stat tone-accent">
                     <dt>
                       <CrownIcon size={14} />
@@ -955,8 +1022,41 @@ function RoomScreen() {
                       {t("correctAnswers")}
                     </dt>
                     <dd className="tnum">
-                      {roundStats.correct}
+                      {myCorrect}
                       <span>/{totalQuestions}</span>
+                    </dd>
+                  </div>
+                  <div className="finish-stat">
+                    <dt>
+                      <CrossIcon size={14} strokeWidth={3.2} />
+                      {t("wrongAnswers")}
+                    </dt>
+                    <dd className="tnum">{fmtCount(myWrong)}</dd>
+                  </div>
+                  <div className="finish-stat">
+                    <dt>
+                      <QuestionIcon size={14} />
+                      {t("unanswered")}
+                    </dt>
+                    <dd className="tnum">{fmtCount(myUnanswered)}</dd>
+                  </div>
+                  <div className="finish-stat">
+                    <dt>
+                      <ClockIcon size={14} />
+                      {t("avgResponseTime")}
+                    </dt>
+                    <dd className="tnum finish-stat-text">{fmtAvg(myAvgMs)}</dd>
+                  </div>
+                  <div className="finish-stat">
+                    <dt>
+                      <FlameIcon size={14} />
+                      {t("longestStreak")}
+                    </dt>
+                    <dd className="tnum">
+                      {fmtCount(myLongestStreak)}
+                      {myLongestStreak !== null && myLongestStreak > 0 && (
+                        <span className="finish-stat-unit">{t("streakUnit")}</span>
+                      )}
                     </dd>
                   </div>
                 </dl>
@@ -968,6 +1068,7 @@ function RoomScreen() {
                 {rest.map(([id, score], i) => {
                   const rank = i + 2;
                   const self = id === state.selfId;
+                  const rowStats = state.stats[id];
                   const title = finalTitleFor(
                     rank,
                     sortedScores.length,
@@ -978,7 +1079,9 @@ function RoomScreen() {
                   return (
                     <li
                       key={id}
-                      className={`score-row ${self ? "is-self" : ""}`}
+                      className={`score-row ${self ? "is-self" : ""} ${
+                        rank <= 3 ? "is-podium" : ""
+                      }`}
                       style={{ animation: `riseSm 0.42s var(--ease-spring) ${0.16 + i * 0.07}s both` }}
                     >
                       <span className="rank tnum">{rank}</span>
@@ -994,6 +1097,14 @@ function RoomScreen() {
                           <i className={`title-dot tone-${title.tone}`} aria-hidden="true" />
                           <span className="truncate">{title.title}</span>
                         </span>
+                        {rowStats && (
+                          <span className="score-row-sub">
+                            {t("statCorrectShort")} {rowStats.correct} ·{" "}
+                            {t("statWrongShort")} {rowStats.wrong} ·{" "}
+                            {t("statSkipShort")} {rowStats.unanswered} ·{" "}
+                            {fmtAvg(rowStats.avg_response_ms)}
+                          </span>
+                        )}
                       </span>
                       <span className="score-total tnum">{score}</span>
                     </li>
@@ -1002,11 +1113,11 @@ function RoomScreen() {
               </ul>
             )}
 
-            <div className="mt-2 flex flex-col gap-2.5 sm:flex-row">
+            <div className="finish-actions mt-2">
               {isHost ? (
                 <button
                   type="button"
-                  className="stock stock-primary w-full"
+                  className="stock stock-primary"
                   onClick={() => void handleRematch()}
                   disabled={rematching}
                 >
@@ -1018,14 +1129,14 @@ function RoomScreen() {
                   {t("playAgain")}
                 </button>
               ) : (
-                <div className="host-wait w-full" role="status">
+                <div className="host-wait" role="status">
                   <span className="host-wait-dot" aria-hidden="true" />
                   <span>{t("waitingForHostRematch")}</span>
                 </div>
               )}
               <button
                 type="button"
-                className="stock w-full"
+                className="stock"
                 onClick={() => void handleShareResult()}
               >
                 {copied === "result" ? (
@@ -1035,9 +1146,13 @@ function RoomScreen() {
                 )}
                 {copied === "result" ? t("copied") : t("shareResult")}
               </button>
+              <Link href="/#masa-kur" className="stock">
+                <PlusIcon size={17} />
+                {t("createNewRoom")}
+              </Link>
               <button
                 type="button"
-                className="stock w-full"
+                className="stock"
                 onClick={() => router.push("/")}
               >
                 <HomeIcon size={17} />

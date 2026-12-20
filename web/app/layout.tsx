@@ -1,7 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { AuthProvider } from "@/lib/auth/AuthProvider";
 import { LocaleProvider } from "@/lib/i18n";
+import { SettingsProvider } from "@/lib/settings";
+import { PwaRegister } from "@/components/PwaRegister";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://quizmocha.com";
 const title = "QuizMocha — Çok Oyunculu Bilgi Yarışması";
@@ -13,6 +15,20 @@ export const metadata: Metadata = {
   title,
   description,
   applicationName: "QuizMocha",
+  manifest: "/manifest.webmanifest",
+  alternates: { canonical: "/" },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  appleWebApp: {
+    capable: true,
+    title: "QuizMocha",
+    statusBarStyle: "default",
+  },
   keywords: [
     "quizmocha",
     "bilgi yarışması",
@@ -40,6 +56,16 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f7f1e3" },
+    { media: "(prefers-color-scheme: dark)", color: "#14171c" },
+  ],
+};
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
@@ -51,16 +77,31 @@ const jsonLd = {
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
 };
 
+// Applies saved appearance preferences before first paint so there is no
+// light/dark flash. Mirrors resolveTheme/shouldReduceMotion in lib/settings.
+const themeBootScript = `(function(){try{var s=JSON.parse(localStorage.getItem("quizmocha:settings:v1")||"{}");var t=s.theme==="light"||s.theme==="dark"?s.theme:(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var m=s.motion==="reduce"||s.motion==="full"?s.motion:(window.matchMedia("(prefers-reduced-motion: reduce)").matches?"reduce":"full");var d=document.documentElement;d.dataset.theme=t;d.style.colorScheme=t;d.dataset.motion=m;}catch(e){}})();`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="tr" data-scroll-behavior="smooth" className="h-full antialiased">
+    <html
+      lang="tr"
+      data-scroll-behavior="smooth"
+      suppressHydrationWarning
+      className="h-full antialiased"
+    >
       <body className="min-h-full flex flex-col">
+        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <LocaleProvider>
-          <AuthProvider>{children}</AuthProvider>
+          <SettingsProvider>
+            <AuthProvider>
+              {children}
+              <PwaRegister />
+            </AuthProvider>
+          </SettingsProvider>
         </LocaleProvider>
       </body>
     </html>

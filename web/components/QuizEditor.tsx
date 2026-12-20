@@ -19,11 +19,13 @@ import {
   TrashIcon,
   UsersIcon,
 } from "./icons";
-import { useLocale } from "@/lib/i18n";
+import { useLocale, type TranslationKey } from "@/lib/i18n";
 import {
+  DIFFICULTIES,
   MAX_CHOICE_LENGTH,
   MAX_CUSTOM_QUESTIONS,
   MAX_DESCRIPTION_LENGTH,
+  MAX_EXPLANATION_LENGTH,
   MAX_QUESTION_LENGTH,
   MAX_TITLE_LENGTH,
   QUESTION_SECONDS,
@@ -58,6 +60,18 @@ export function QuizEditor({ id }: { id: string }) {
   const [confirmDeleteQuestion, setConfirmDeleteQuestion] = useState<string | null>(null);
   const [confirmDeleteQuiz, setConfirmDeleteQuiz] = useState(false);
   const [focusQuestionId, setFocusQuestionId] = useState<string | null>(null);
+  const [previewOpen, setPreviewOpen] = useState(false);
+  const previewCloseRef = useRef<HTMLButtonElement | null>(null);
+
+  useEffect(() => {
+    if (!previewOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setPreviewOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    previewCloseRef.current?.focus();
+    return () => window.removeEventListener("keydown", onKey);
+  }, [previewOpen]);
 
   const quizRef = useRef<CustomQuiz | null>(null);
   const skipNextSave = useRef(true);
@@ -384,6 +398,14 @@ export function QuizEditor({ id }: { id: string }) {
               {fill(t("editorEstTime"), { n: quiz.questions.length * QUESTION_SECONDS })}
             </span>
           </div>
+          <button
+            type="button"
+            className="editor-chip-btn"
+            onClick={() => setPreviewOpen(true)}
+          >
+            <PlayIcon size={14} />
+            {t("editorPreview")}
+          </button>
           <button type="button" className="editor-chip-btn" onClick={handleExport}>
             <DownloadIcon size={14} />
             {t("editorExportJson")}
@@ -527,6 +549,45 @@ export function QuizEditor({ id }: { id: string }) {
                 })}
               </div>
 
+              <div className="editor-q-extra">
+                <span className="label editor-q-label">{t("editorDifficultyLabel")}</span>
+                <div className="editor-diff" role="group" aria-label={t("editorDifficultyLabel")}>
+                  {DIFFICULTIES.map((level) => (
+                    <button
+                      key={level}
+                      type="button"
+                      className={`editor-chip-btn${
+                        (question.difficulty ?? "medium") === level ? " is-active" : ""
+                      }`}
+                      aria-pressed={(question.difficulty ?? "medium") === level}
+                      onClick={() => updateQuestion(question.id, { difficulty: level })}
+                    >
+                      {t(`editorDifficulty_${level}` as TranslationKey)}
+                    </button>
+                  ))}
+                </div>
+                <label
+                  className="label editor-q-label"
+                  htmlFor={`q-expl-${question.id}`}
+                >
+                  {t("editorExplanationLabel")}
+                </label>
+                <textarea
+                  id={`q-expl-${question.id}`}
+                  className="field editor-textarea"
+                  rows={2}
+                  value={question.explanation ?? ""}
+                  onChange={(event) =>
+                    updateQuestion(question.id, { explanation: event.target.value })
+                  }
+                  placeholder={t("editorExplanationPlaceholder")}
+                  maxLength={MAX_EXPLANATION_LENGTH}
+                />
+                <p className="editor-counter tnum" aria-hidden="true">
+                  {(question.explanation ?? "").length}/{MAX_EXPLANATION_LENGTH}
+                </p>
+              </div>
+
               {confirmDeleteQuestion === question.id && (
                 <div className="editor-confirm mt-4" role="alert">
                   <span>{t("editorDeleteQuestionConfirm")}</span>
@@ -626,6 +687,82 @@ export function QuizEditor({ id }: { id: string }) {
           </button>
         </div>
       </div>
+
+      {previewOpen && (
+        <div
+          className="modal-backdrop"
+          role="presentation"
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setPreviewOpen(false);
+          }}
+        >
+          <div
+            className="modal-card"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="preview-title"
+          >
+            <div className="modal-head">
+              <h2 id="preview-title" className="section-title text-xl">
+                {t("editorPreviewTitle")}
+              </h2>
+              <button
+                ref={previewCloseRef}
+                type="button"
+                className="stock stock-sm"
+                onClick={() => setPreviewOpen(false)}
+              >
+                {t("studioCancel")}
+              </button>
+            </div>
+            <p className="auth-hint">
+              {quiz.title.trim() || t("studioUntitled")} ·{" "}
+              {fill(t("studioQuizCount"), { n: quiz.questions.length })}
+            </p>
+            {quiz.description.trim() && (
+              <p className="preview-desc">{quiz.description.trim()}</p>
+            )}
+            <ol className="preview-list">
+              {quiz.questions.map((question, questionIndex) => (
+                <li key={question.id} className="preview-question">
+                  <div className="preview-q-head">
+                    <span className="question-num tnum" aria-hidden="true">
+                      {String(questionIndex + 1).padStart(2, "0")}
+                    </span>
+                    <span className="preview-q-text">
+                      {question.text.trim() || t("editorQuestionPlaceholder")}
+                    </span>
+                    <span className="difficulty-badge">
+                      {t(`editorDifficulty_${question.difficulty ?? "medium"}` as TranslationKey)}
+                    </span>
+                  </div>
+                  <ul className="preview-options">
+                    {question.choices.map((choice, choiceIndex) => (
+                      <li
+                        key={choiceIndex}
+                        className={choiceIndex === question.correct ? "is-correct" : ""}
+                      >
+                        <span className="option-letter">{LETTERS[choiceIndex]}</span>
+                        <span className="min-w-0 flex-1">
+                          {choice.trim() || fill(t("editorChoicePlaceholder"), { letter: LETTERS[choiceIndex] })}
+                        </span>
+                        {choiceIndex === question.correct && (
+                          <CheckIcon size={15} strokeWidth={3} aria-label={t("correctAnswer")} />
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                  {question.explanation?.trim() && (
+                    <p className="preview-explanation">
+                      <b>{t("editorExplanationLabel")}:</b> {question.explanation.trim()}
+                    </p>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      )}
     </StudioShell>
   );
 }

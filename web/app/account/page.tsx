@@ -12,14 +12,11 @@ import { useAuth } from "@/lib/auth/AuthProvider";
 import { isValidUsername } from "@/lib/auth/errors";
 import { useLocale } from "@/lib/i18n";
 import { getSupabaseBrowserClient } from "@/lib/supabase/client";
-
-interface GameRow {
-  id: string;
-  room_code: string;
-  score: number;
-  questions: number;
-  played_at: string;
-}
+import {
+  deriveGameStats,
+  fetchGameHistory,
+  type GameHistoryRow,
+} from "@/lib/gameHistory";
 
 const NAME_KEY = "quizmocha:profile:name";
 const AVATAR_KEY = "quizmocha:profile:avatar";
@@ -29,7 +26,8 @@ export default function AccountPage() {
   const { configured, loading, user, profile, signOut, refreshProfile } = useAuth();
   const { locale, t } = useLocale();
 
-  const [results, setResults] = useState<GameRow[]>([]);
+  const [results, setResults] = useState<GameHistoryRow[]>([]);
+  const [rich, setRich] = useState(false);
   const [resultsLoading, setResultsLoading] = useState(true);
   const [editing, setEditing] = useState(false);
   const [username, setUsername] = useState("");
@@ -63,34 +61,31 @@ export default function AccountPage() {
     if (!supabase || !user) return;
     let active = true;
 
-    void supabase
-      .from("game_results")
-      .select("id, room_code, score, questions, played_at")
-      .order("played_at", { ascending: false })
-      .limit(500)
-      .then(({ data, error: queryError }) => {
-        if (!active) return;
-        if (queryError) {
-          console.warn("QuizMocha: game history could not be loaded", queryError.message);
-        }
-        setResults(((data as GameRow[] | null) ?? []).slice(0, 500));
-        setResultsLoading(false);
-      });
+    void fetchGameHistory(supabase, user.id).then((result) => {
+      if (!active) return;
+      if (result.error) {
+        console.warn("QuizMocha: game history could not be loaded", result.error);
+      }
+      setResults(result.rows.slice(0, 500));
+      setRich(result.rich);
+      setResultsLoading(false);
+    });
 
     return () => {
       active = false;
     };
   }, [user]);
 
-  const stats = useMemo(() => {
-    let best = 0;
-    let total = 0;
-    for (const row of results) {
-      total += row.score;
-      if (row.score > best) best = row.score;
-    }
-    return { games: results.length, best, total };
-  }, [results]);
+  const stats = useMemo(() => deriveGameStats(results), [results]);
+
+  const percentFormatter = useMemo(
+    () =>
+      new Intl.NumberFormat(locale === "tr" ? "tr-TR" : "en-US", {
+        style: "percent",
+        maximumFractionDigits: 0,
+      }),
+    [locale]
+  );
 
   const dateFormatter = useMemo(
     () =>
@@ -321,11 +316,38 @@ export default function AccountPage() {
             <b className="tnum">{stats.total}</b>
             <span>{t("totalPoints")}</span>
           </div>
+          <div className="stat-tile">
+            <b className="tnum">
+              {rich && stats.rankedGames > 0 ? stats.wins : "—"}
+            </b>
+            <span>{t("wins")}</span>
+          </div>
+          <div className="stat-tile">
+            <b className="tnum">
+              {rich && stats.winRate !== null
+                ? percentFormatter.format(stats.winRate)
+                : "—"}
+            </b>
+            <span>{t("winRate")}</span>
+          </div>
+          <div className="stat-tile">
+            <b className="tnum">
+              {rich && stats.accuracy !== null
+                ? percentFormatter.format(stats.accuracy)
+                : "—"}
+            </b>
+            <span>{t("accuracy")}</span>
+          </div>
         </div>
 
         {/* Recent games */}
         <div>
-          <h2 className="section-title">{t("recentGames")}</h2>
+          <div className="history-section-head">
+            <h2 className="section-title">{t("recentGames")}</h2>
+            <Link href="/history" className="stock stock-sm">
+              {t("historyViewAll")}
+            </Link>
+          </div>
           {resultsLoading ? (
             <p className="auth-hint mt-3">{t("loading")}</p>
           ) : results.length === 0 ? (
@@ -342,6 +364,9 @@ export default function AccountPage() {
                     <span className="game-row-date">
                       {dateFormatter.format(new Date(row.played_at))} · {row.questions}{" "}
                       {t("questions")}
+                      {rich && typeof row.rank === "number"
+                        ? ` · #${row.rank}`
+                        : ""}
                     </span>
                   </span>
                 </li>

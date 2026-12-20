@@ -53,25 +53,37 @@ type Player struct {
 	Score  int
 	Streak int
 
+	// LongestStreak, CorrectCount, WrongCount and AnsweredCount are the
+	// authoritative per-player round summary shown on the results screen.
+	LongestStreak int
+	CorrectCount  int
+	WrongCount    int
+	AnsweredCount int
+
 	// totalElapsedCorrect and correctAnswerCount track response speed only
 	// for the end-of-game FastestPlayerBonus award — they never affect
 	// per-question scoring, so a slower player never loses points to a
 	// faster one.
 	totalElapsedCorrect time.Duration
 	correctAnswerCount  int
+
+	// totalElapsed is the sum of response times for every answer (correct or
+	// not), used for the average response time shown in results.
+	totalElapsed time.Duration
 }
 
 // Question is one round of the quiz. Correct is the index into Choices.
 // Image is an opaque hint the frontend knows how to render (e.g.
 // "flag:TR") — the server never interprets it, just relays it.
 type Question struct {
-	ID       string
-	Category string
-	Text     string
-	Image    string
-	Choices  []string
-	Correct  int
-	Duration time.Duration
+	ID          string
+	Category    string
+	Text        string
+	Image       string
+	Choices     []string
+	Correct     int
+	Explanation string
+	Duration    time.Duration
 }
 
 // Event is a marker interface for anything a Room reports back to its caller.
@@ -168,8 +180,13 @@ func (r *Room) Reset(questions []Question) []Event {
 	for _, p := range r.players {
 		p.Score = 0
 		p.Streak = 0
+		p.LongestStreak = 0
+		p.CorrectCount = 0
+		p.WrongCount = 0
+		p.AnsweredCount = 0
 		p.totalElapsedCorrect = 0
 		p.correctAnswerCount = 0
+		p.totalElapsed = 0
 	}
 	return []Event{GameReset{}}
 }
@@ -183,18 +200,41 @@ func (r *Room) SubmitAnswer(id PlayerID, choice int, now time.Time) []Event {
 	if r.phase != PhaseQuestion {
 		return nil
 	}
+	player := r.players[id]
+	if player == nil {
+		return nil
+	}
 	if _, already := r.answers[id]; already {
 		return nil
 	}
-
-	player := r.players[id]
-	r.answers[id] = answer{choice: choice, at: now, streakBefore: player.Streak}
-
+	// Answers arriving at or after the server deadline are dropped. The
+	// reveal timer may not have fired yet, so the clock must be enforced here
+	// rather than relying on Tick alone.
+	if !now.Before(r.questionEnds) {
+		return nil
+	}
 	q := r.questions[r.currentIdx]
+	if choice < 0 || choice >= len(q.Choices) {
+		return nil
+	}
+
+	elapsed := now.Sub(r.questionStarted)
+	if elapsed < 0 {
+		elapsed = 0
+	}
+	r.answers[id] = answer{choice: choice, at: now, streakBefore: player.Streak}
+	player.AnsweredCount++
+	player.totalElapsed += elapsed
+
 	if choice == q.Correct {
 		player.Streak++
+		player.CorrectCount++
+		if player.Streak > player.LongestStreak {
+			player.LongestStreak = player.Streak
+		}
 	} else {
 		player.Streak = 0
+		player.WrongCount++
 	}
 
 	// Correctness stays on the server until reveal; the client only learns
@@ -242,7 +282,12 @@ func (r *Room) reveal() []Event {
 		scores[id] = p.Score
 	}
 
-	return []Event{QuestionRevealed{CorrectChoice: q.Correct, PointsAwarded: pointsAwarded, Scores: scores}}
+	return []Event{QuestionRevealed{
+		CorrectChoice: q.Correct,
+		PointsAwarded: pointsAwarded,
+		Scores:        scores,
+		Explanation:   q.Explanation,
+	}}
 }
 
 // NextQuestion advances from PhaseReveal to the next question, or to
@@ -261,13 +306,30 @@ func (r *Room) NextQuestion(now time.Time) []Event {
 		}
 
 		scores := make(map[PlayerID]int, len(r.players))
+		stats := make(map[PlayerID]PlayerStats, len(r.players))
 		for id, p := range r.players {
 			scores[id] = p.Score
+			avgMs := 0
+			if p.AnsweredCount > 0 {
+				avgMs = int((p.totalElapsed / time.Duration(p.AnsweredCount)).Milliseconds())
+			}
+			unanswered := len(r.questions) - p.AnsweredCount
+			if unanswered < 0 {
+				unanswered = 0
+			}
+			stats[id] = PlayerStats{
+				Correct:       p.CorrectCount,
+				Wrong:         p.WrongCount,
+				Unanswered:    unanswered,
+				LongestStreak: p.LongestStreak,
+				AvgResponseMs: avgMs,
+			}
 		}
 		return []Event{GameFinished{
 			FinalScores:      scores,
 			HasFastestPlayer: hasFastest,
 			FastestPlayerID:  fastestID,
+			Stats:            stats,
 		}}
 	}
 	return r.beginQuestion(next, now)

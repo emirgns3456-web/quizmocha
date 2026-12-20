@@ -49,6 +49,8 @@ function applyMessage(state: GameState, msg: ServerMessage): GameState {
         myAnswerCorrect: null,
         correctChoice: null,
         pointsAwarded: {},
+        explanation: null,
+        stats: {},
       };
     }
     case "answer_accepted": {
@@ -68,6 +70,7 @@ function applyMessage(state: GameState, msg: ServerMessage): GameState {
         correctChoice: p.correct_choice,
         pointsAwarded: p.points_awarded,
         scores: p.scores,
+        explanation: p.explanation ?? null,
         myAnswerCorrect:
           state.myAnswerChoice === null ? null : state.myAnswerChoice === p.correct_choice,
       };
@@ -80,6 +83,7 @@ function applyMessage(state: GameState, msg: ServerMessage): GameState {
         scores: p.final_scores,
         hasFastestPlayer: p.has_fastest_player,
         fastestPlayerId: p.fastest_player_id ?? null,
+        stats: p.stats ?? {},
       };
     }
     case "game_reset": {
@@ -95,6 +99,8 @@ function applyMessage(state: GameState, msg: ServerMessage): GameState {
         scores: {},
         hasFastestPlayer: false,
         fastestPlayerId: null,
+        stats: {},
+        explanation: null,
       };
     }
     default:

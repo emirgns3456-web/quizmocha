@@ -8,7 +8,11 @@ export const MAX_TITLE_LENGTH = 60;
 export const MAX_DESCRIPTION_LENGTH = 160;
 export const MAX_QUESTION_LENGTH = 280;
 export const MAX_CHOICE_LENGTH = 110;
+export const MAX_EXPLANATION_LENGTH = 280;
 export const QUESTION_SECONDS = 15;
+
+export type Difficulty = "easy" | "medium" | "hard";
+export const DIFFICULTIES: Difficulty[] = ["easy", "medium", "hard"];
 
 export type ChoiceTuple = [string, string, string, string];
 
@@ -17,6 +21,10 @@ export interface CustomQuestion {
   text: string;
   choices: ChoiceTuple;
   correct: number;
+  /** Optional note shown with the correct answer after the reveal. */
+  explanation?: string;
+  /** Optional author estimate; does not change scoring. */
+  difficulty?: Difficulty;
 }
 
 export interface CustomQuiz {
@@ -42,7 +50,13 @@ export interface ExportFile {
   quiz: {
     title: string;
     description: string;
-    questions: { text: string; choices: string[]; correct: number }[];
+    questions: {
+      text: string;
+      choices: string[];
+      correct: number;
+      explanation?: string;
+      difficulty?: Difficulty;
+    }[];
   };
 }
 
@@ -50,6 +64,7 @@ export interface RoomQuestionPayload {
   text: string;
   choices: string[];
   correct: number;
+  explanation?: string;
 }
 
 export function createId(): string {
@@ -69,6 +84,8 @@ export function newQuestion(): CustomQuestion {
     text: "",
     choices: ["", "", "", ""],
     correct: 0,
+    explanation: "",
+    difficulty: "medium",
   };
 }
 
@@ -92,6 +109,12 @@ function isFourChoices(value: unknown): value is ChoiceTuple {
   );
 }
 
+function normalizeDifficulty(value: unknown): Difficulty | undefined {
+  return value === "easy" || value === "medium" || value === "hard"
+    ? value
+    : undefined;
+}
+
 function normalizeQuestion(raw: unknown): CustomQuestion | null {
   if (!raw || typeof raw !== "object") return null;
   const q = raw as Record<string, unknown>;
@@ -101,11 +124,18 @@ function normalizeQuestion(raw: unknown): CustomQuestion | null {
       ? q.correct
       : 0;
   if (correct < 0 || correct > 3) return null;
+  const explanation =
+    typeof q.explanation === "string"
+      ? q.explanation.slice(0, MAX_EXPLANATION_LENGTH)
+      : "";
+  const difficulty = normalizeDifficulty(q.difficulty) ?? "medium";
   return {
     id: typeof q.id === "string" && q.id ? q.id : createId(),
     text: q.text,
     choices: [...q.choices] as ChoiceTuple,
     correct,
+    explanation,
+    difficulty,
   };
 }
 
@@ -229,11 +259,16 @@ export function validateQuiz(quiz: CustomQuiz): QuizIssue[] {
 }
 
 export function toRoomQuestions(quiz: CustomQuiz): RoomQuestionPayload[] {
-  return quiz.questions.map((question) => ({
-    text: question.text.trim(),
-    choices: question.choices.map((choice) => choice.trim()),
-    correct: question.correct,
-  }));
+  return quiz.questions.map((question) => {
+    const payload: RoomQuestionPayload = {
+      text: question.text.trim(),
+      choices: question.choices.map((choice) => choice.trim()),
+      correct: question.correct,
+    };
+    const explanation = question.explanation?.trim();
+    if (explanation) payload.explanation = explanation;
+    return payload;
+  });
 }
 
 export function exportFileFor(quiz: CustomQuiz): ExportFile {
@@ -244,11 +279,17 @@ export function exportFileFor(quiz: CustomQuiz): ExportFile {
     quiz: {
       title: quiz.title.trim(),
       description: quiz.description.trim(),
-      questions: quiz.questions.map((question) => ({
-        text: question.text.trim(),
-        choices: question.choices.map((choice) => choice.trim()),
-        correct: question.correct,
-      })),
+      questions: quiz.questions.map((question) => {
+        const exported: ExportFile["quiz"]["questions"][number] = {
+          text: question.text.trim(),
+          choices: question.choices.map((choice) => choice.trim()),
+          correct: question.correct,
+        };
+        const explanation = question.explanation?.trim();
+        if (explanation) exported.explanation = explanation;
+        if (question.difficulty) exported.difficulty = question.difficulty;
+        return exported;
+      }),
     },
   };
 }
@@ -323,7 +364,21 @@ function parseImportedQuiz(raw: unknown, fallbackTitle: string): CustomQuiz | nu
     ) {
       return null;
     }
-    questions.push({ id: createId(), text, choices, correct: q.correct });
+    if (q.explanation !== undefined && typeof q.explanation !== "string") return null;
+    if (q.difficulty !== undefined && normalizeDifficulty(q.difficulty) === undefined) {
+      return null;
+    }
+    const explanation =
+      typeof q.explanation === "string" ? q.explanation.trim() : "";
+    if (explanation.length > MAX_EXPLANATION_LENGTH) return null;
+    questions.push({
+      id: createId(),
+      text,
+      choices,
+      correct: q.correct,
+      explanation,
+      difficulty: normalizeDifficulty(q.difficulty) ?? "medium",
+    });
   }
 
   const now = new Date().toISOString();

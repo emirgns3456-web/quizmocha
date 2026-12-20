@@ -34,12 +34,24 @@ export interface QuestionRevealedPayload {
   correct_choice: number;
   points_awarded: Record<PlayerId, number>;
   scores: Record<PlayerId, number>;
+  /** Optional author-written note; only sent with the reveal. */
+  explanation?: string;
+}
+
+export interface PlayerStats {
+  correct: number;
+  wrong: number;
+  unanswered: number;
+  longest_streak: number;
+  avg_response_ms: number;
 }
 
 export interface GameFinishedPayload {
   final_scores: Record<PlayerId, number>;
   has_fastest_player: boolean;
   fastest_player_id?: PlayerId;
+  /** Server-computed per-player summary; absent on older backends. */
+  stats?: Record<PlayerId, PlayerStats>;
 }
 
 export type GamePhase = "connecting" | "lobby" | "question" | "reveal" | "finished";
@@ -64,6 +76,8 @@ export interface GameState {
   scores: Record<PlayerId, number>;
   hasFastestPlayer: boolean;
   fastestPlayerId: PlayerId | null;
+  stats: Record<PlayerId, PlayerStats>;
+  explanation: string | null;
   error: string | null;
 }
 
@@ -81,5 +95,7 @@ export const initialGameState: GameState = {
   scores: {},
   hasFastestPlayer: false,
   fastestPlayerId: null,
+  stats: {},
+  explanation: null,
   error: null,
 };

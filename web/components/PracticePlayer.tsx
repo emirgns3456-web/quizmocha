@@ -507,6 +507,13 @@ export function PracticePlayer({ id }: { id: string }) {
                   </div>
                 )}
 
+                {question.explanation?.trim() && (
+                  <div className="explanation-note">
+                    <b>{t("editorExplanationLabel")}</b>
+                    <p>{question.explanation.trim()}</p>
+                  </div>
+                )}
+
                 <button
                   type="button"
                   className="stock stock-primary w-full text-lg"

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { BrandMark } from "./BrandMark";
 import { Hills } from "./Hills";
 import { SiteFooter } from "./SiteFooter";
+import { SettingsIcon } from "./icons";
 import { useLocale } from "@/lib/i18n";
 
 /**
@@ -33,21 +34,31 @@ export function StudioShell({
           <BrandMark size={34} />
           <span className="brand-word">{t("appTitle")}</span>
         </Link>
-        <div className="lang-switch" role="group" aria-label="Dil / Language">
-          <button
-            type="button"
-            aria-pressed={locale === "tr"}
-            onClick={() => setLocale("tr")}
+        <div className="header-utils">
+          <div className="lang-switch" role="group" aria-label="Dil / Language">
+            <button
+              type="button"
+              aria-pressed={locale === "tr"}
+              onClick={() => setLocale("tr")}
+            >
+              TR
+            </button>
+            <button
+              type="button"
+              aria-pressed={locale === "en"}
+              onClick={() => setLocale("en")}
+            >
+              EN
+            </button>
+          </div>
+          <Link
+            href="/settings"
+            className="icon-btn"
+            aria-label={t("settingsTitle")}
+            title={t("settingsTitle")}
           >
-            TR
-          </button>
-          <button
-            type="button"
-            aria-pressed={locale === "en"}
-            onClick={() => setLocale("en")}
-          >
-            EN
-          </button>
+            <SettingsIcon size={18} />
+          </Link>
         </div>
       </header>
 

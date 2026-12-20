@@ -4,7 +4,7 @@ import Link from "next/link";
 import { BrandMark } from "./BrandMark";
 import { Hills } from "./Hills";
 import { SiteFooter } from "./SiteFooter";
-import { ArrowLeftIcon } from "./icons";
+import { ArrowLeftIcon, SettingsIcon } from "./icons";
 import { useLocale } from "@/lib/i18n";
 
 /**
@@ -15,10 +15,13 @@ import { useLocale } from "@/lib/i18n";
 export function AuthShell({
   title,
   subtitle,
+  wide = false,
   children,
 }: {
   title: string;
   subtitle?: string;
+  /** Wider paper sheet for long-form public content (About, Play Guide). */
+  wide?: boolean;
   children: React.ReactNode;
 }) {
   const { locale, setLocale, t } = useLocale();
@@ -30,27 +33,41 @@ export function AuthShell({
       </div>
       <Hills />
 
-      <div className="relative z-10 mx-auto flex w-full max-w-lg flex-1 flex-col gap-5 px-4 pb-12 pt-5 sm:px-6 sm:pt-7">
+      <div
+        className={`relative z-10 mx-auto flex w-full ${
+          wide ? "max-w-3xl" : "max-w-lg"
+        } flex-1 flex-col gap-5 px-4 pb-12 pt-5 sm:px-6 sm:pt-7`}
+      >
         <header className="auth-top">
           <Link href="/" className="brand" aria-label={t("appTitle")}>
             <BrandMark size={34} />
             <span className="brand-word">{t("appTitle")}</span>
           </Link>
-          <div className="lang-switch" role="group" aria-label="Dil / Language">
-            <button
-              type="button"
-              aria-pressed={locale === "tr"}
-              onClick={() => setLocale("tr")}
+          <div className="auth-top-actions">
+            <div className="lang-switch" role="group" aria-label="Dil / Language">
+              <button
+                type="button"
+                aria-pressed={locale === "tr"}
+                onClick={() => setLocale("tr")}
+              >
+                TR
+              </button>
+              <button
+                type="button"
+                aria-pressed={locale === "en"}
+                onClick={() => setLocale("en")}
+              >
+                EN
+              </button>
+            </div>
+            <Link
+              href="/settings"
+              className="icon-btn"
+              aria-label={t("settingsTitle")}
+              title={t("settingsTitle")}
             >
-              TR
-            </button>
-            <button
-              type="button"
-              aria-pressed={locale === "en"}
-              onClick={() => setLocale("en")}
-            >
-              EN
-            </button>
+              <SettingsIcon size={18} />
+            </Link>
           </div>
         </header>
 
