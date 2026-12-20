@@ -47,12 +47,12 @@ func TestValidatePack_rejectsDuplicateChoicesCaseInsensitive(t *testing.T) {
 	}
 }
 
-func TestValidatePack_rejectsMissingTranslation(t *testing.T) {
+func TestValidatePack_acceptsTurkishOnlyQuestion(t *testing.T) {
 	q := validQuestion()
-	q.EN.Text = ""
+	q.EN = Localized{}
 	errs := ValidatePack([]Question{q})
-	if len(errs) == 0 {
-		t.Fatal("expected error for missing EN text, got none")
+	if len(errs) != 0 {
+		t.Fatalf("errs = %v, want none for a Turkish-only question", errs)
 	}
 }
 
@@ -67,12 +67,13 @@ func TestValidatePack_acceptsEnglishOnlyQuestion(t *testing.T) {
 	}
 }
 
-func TestValidatePack_rejectsMissingEnglish(t *testing.T) {
+func TestValidatePack_rejectsMissingAllLanguages(t *testing.T) {
 	q := validQuestion()
 	q.EN = Localized{}
+	q.TR = Localized{}
 	errs := ValidatePack([]Question{q})
 	if len(errs) == 0 {
-		t.Fatal("expected error for a question with no EN block, got none")
+		t.Fatal("expected error for a question with no language blocks, got none")
 	}
 }
 
