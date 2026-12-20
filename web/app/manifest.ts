@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "QuizMocha — Çok Oyunculu Bilgi Yarışması",
     short_name: "QuizMocha",
     description:
-      "Arkadaşlarınla oda koduyla oynanan gerçek zamanlı çok oyunculu bilgi yarışması. Live multiplayer quizzes need an internet connection.",
+      "Arkadaşlarınla oda koduyla oynanan gerçek zamanlı çok oyunculu bilgi yarışması. Ücretsiz, üyelik isteğe bağlı.",
     lang: "tr",
     dir: "ltr",
     start_url: "/",

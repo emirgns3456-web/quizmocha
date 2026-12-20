@@ -624,6 +624,72 @@ const dict = {
     guidesFaq4Q: "Bağlantım koparsa puanım kaybolur mu?",
     guidesFaq4A:
       "Puanın ve serin oyun sunucusunda tutulur; aynı oda kodu ve oturum bilginle geri dönebilirsin. Ancak bağlantın kopmuşken süresi dolan bir soruya cevap veremezsin.",
+    footerCategories: "Kategoriler",
+    footerContact: "İletişim",
+    categoriesTitle: "Kategoriler",
+    categoriesIntro:
+      "QuizMocha'da hangi konularda yarışabilirsin? Her kategori gerçek sorulardan oluşur; bir konu seçip masanı kur ya da karışık modda hepsini birden oyna.",
+    categoriesCountSuffix: "soru",
+    categoriesPlay: "Bu kategoride oyna",
+    categoriesMixedTitle: "Karışık mod",
+    categoriesMixedText:
+      "Hangi konuyu seçeceğine karar veremediysen Karışık seçeneği tüm kategorilerden soru çeker; ana sayfada kategori seçmeden oda kurabilirsin.",
+    categoriesNote:
+      "Kategoriler Türkçe ve İngilizce soru havuzlarına göre değişebilir; bazı konular yalnızca bir dilde yeterli soruya sahip olabilir. Dili üstteki TR / EN düğmesiyle değiştirebilirsin.",
+    categoriesError:
+      "Canlı kategori listesine şu anda ulaşılamadı; aşağıda bilinen tüm kategoriler gösteriliyor. Karışık mod her zaman kullanılabilir.",
+    categoriesCatDescGeneral:
+      "Tarihten coğrafyaya, bilimden gündelik hayata karışık genel kültür soruları.",
+    categoriesCatDescMovies:
+      "Sinema klasiklerinden gişe filmlerine; yönetmenler, karakterler ve unutulmaz sahneler.",
+    categoriesCatDescMusic: "Sanatçılar, albümler, şarkılar ve müzik türleri üzerine sorular.",
+    categoriesCatDescTv: "Dünyaca bilinen diziler, televizyon programları ve ekran karakterleri.",
+    categoriesCatDescVideogames:
+      "Oyun serileri, karakterleri, platformları ve video oyunlarının tarihine dair sorular.",
+    categoriesCatDescCelebrities: "Sinema, müzik, spor ve ekran dünyasından ünlü isimler.",
+    categoriesCatDescGeography: "Ülkeler, şehirler, nehirler, dağlar ve doğa harikaları.",
+    categoriesCatDescHistory: "Uygarlıklar, savaşlar, devrimler ve tarihteki dönüm noktaları.",
+    categoriesCatDescScience: "Fizik, kimya, biyoloji, uzay ve doğa bilimlerinden temel bilgiler.",
+    categoriesCatDescSports: "Futbol, basketbol, olimpiyatlar, rekorlar ve unutulmaz spor anları.",
+    categoriesCatDescAnimals:
+      "Vahşi yaşam, evcil hayvanlar ve hayvanlar aleminin şaşırtıcı gerçekleri.",
+    categoriesCatDescArts: "Resim, heykel, mimari ve sanat tarihinden seçme sorular.",
+    categoriesCatDescFlags:
+      "Dünya ülkelerinin bayraklarını tanıma ve bayrakların ardındaki semboller.",
+    categoriesCatDescCapitals: "Ülkelerin başkentleri ve dünyanın önemli şehirleri.",
+    categoriesCatDescBooks: "Romanlar, yazarlar, edebi karakterler ve edebiyat klasikleri.",
+    categoriesCatDescAnime: "Anime ve manga serileri, karakterleri ve yaratıcıları.",
+    categoriesCatDescComics: "Süper kahramanlar, çizgi roman serileri ve ikonik karakterler.",
+    categoriesCatDescCartoons: "Çizgi filmler, animasyon filmler ve sevilen çizgi karakterler.",
+    categoriesCatDescMythology: "Mitler, destanlar, tanrılar ve farklı kültürlerin efsaneleri.",
+    categoriesCatDescComputers: "Donanım, yazılım, internet ve bilgisayar biliminin temelleri.",
+    categoriesCatDescMath: "Sayılar, geometri, işlemler ve gündelik hayattaki matematik.",
+    categoriesCatDescPolitics: "Ülkelerin yönetim biçimleri, kurumlar ve siyasi tarih.",
+    categoriesCatDescVehicles: "Otomobiller, uçaklar, trenler ve ünlü araç modelleri.",
+    categoriesCatDescBoardgames: "Masa oyunları, kart oyunları, satranç ve klasik oyun kuralları.",
+    categoriesCatDescTheatre: "Tiyatro oyunları, müzikaller ve sahne sanatları.",
+    categoriesCatDescGadgets: "Telefonlar, icatlar, elektronik cihazlar ve teknoloji tarihi.",
+    categoriesCatDescFallback: "Bu kategoride rastgele bilgi soruları.",
+    contactTitle: "İletişim",
+    contactIntro:
+      "Hata bildirimi, hatalı soru, veri talebi veya öneri için bize ulaşabileceğin kanallar.",
+    contact1Title: "Hata veya hatalı soru bildir",
+    contact1Text:
+      "Oyun sırasında karşılaştığın teknik sorunları, yanlış olduğunu düşündüğün soruları ve önerilerini Hata Bildir formundan iletebilirsin. Formda oda kodunu, sorunun metnini ve ne olduğunu yazmak incelemeyi hızlandırır.",
+    contact2Title: "E-posta",
+    contact2Text:
+      "Formu kullanamıyorsan bize aşağıdaki adresten yazabilirsin. Hesabınla ilgili taleplerde kayıtlı kullanıcı adını belirtmen yeterli; şifreni kimseyle paylaşma.",
+    contact3Title: "Gizlilik ve veri talepleri",
+    contact3Text:
+      "Hesabındaki verilere erişme, düzeltme veya silme taleplerini aynı kanallardan iletebilirsin. Hangi verilerin saklandığını ve haklarını Veri Politikası sayfasında bulabilirsin.",
+    contactEmailLabel: "Destek e-postası",
+    contactReportCta: "Hata Bildir formunu aç",
+    contactTip:
+      "Oyun içi bir sorunda oda kodunu, yaklaşık saati ve gördüğün hata mesajını eklemek sorunun kaynağını bulmayı kolaylaştırır.",
+    notFoundTitle: "Sayfa bulunamadı",
+    notFoundIntro: "Aradığın sayfa taşınmış, kaldırılmış veya adres yanlış yazılmış olabilir.",
+    notFoundHint:
+      "Ana sayfadan yeni bir oda kurabilir, oda koduyla bir masaya katılabilir veya oyun rehberine göz atabilirsin.",
   },
   en: {
     appTitle: "QuizMocha",
@@ -1244,6 +1310,75 @@ const dict = {
     guidesFaq4Q: "Do I lose my score if my connection drops?",
     guidesFaq4A:
       "Your score and streak are kept on the game server; the same room code and session details let you reconnect. A question whose time runs out while you are disconnected can't be answered.",
+    footerCategories: "Categories",
+    footerContact: "Contact",
+    categoriesTitle: "Categories",
+    categoriesIntro:
+      "What can you compete on in QuizMocha? Every category is built from real questions; pick a topic and set your table, or play everything together in mixed mode.",
+    categoriesCountSuffix: "questions",
+    categoriesPlay: "Play this category",
+    categoriesMixedTitle: "Mixed mode",
+    categoriesMixedText:
+      "Can't decide on a topic? The Mixed option draws questions from every category; create a room on the home page without picking a category.",
+    categoriesNote:
+      "Categories can differ between the Turkish and English question pools; some topics may only have enough questions in one language. Switch the language with the TR / EN buttons above.",
+    categoriesError:
+      "The live category list is unavailable right now, so every known category is shown below. Mixed mode always works.",
+    categoriesCatDescGeneral:
+      "A mix of general knowledge questions from history and geography to science and everyday life.",
+    categoriesCatDescMovies:
+      "From cinema classics to blockbusters: directors, characters and unforgettable scenes.",
+    categoriesCatDescMusic: "Questions about artists, albums, songs and music genres.",
+    categoriesCatDescTv: "Popular TV series, television shows and on-screen characters.",
+    categoriesCatDescVideogames:
+      "Questions on game franchises, characters, platforms and video game history.",
+    categoriesCatDescCelebrities: "Famous names from film, music, sports and the screen.",
+    categoriesCatDescGeography: "Countries, cities, rivers, mountains and natural wonders.",
+    categoriesCatDescHistory: "Civilisations, wars, revolutions and turning points in history.",
+    categoriesCatDescScience:
+      "The basics of physics, chemistry, biology, space and natural sciences.",
+    categoriesCatDescSports:
+      "Football, basketball, the Olympics, records and memorable sporting moments.",
+    categoriesCatDescAnimals: "Wildlife, pets and surprising facts about the animal kingdom.",
+    categoriesCatDescArts:
+      "Selected questions from painting, sculpture, architecture and art history.",
+    categoriesCatDescFlags: "Recognise the flags of the world and the symbols behind them.",
+    categoriesCatDescCapitals: "National capitals and major cities around the world.",
+    categoriesCatDescBooks: "Novels, authors, literary characters and classics.",
+    categoriesCatDescAnime: "Anime and manga series, characters and creators.",
+    categoriesCatDescComics: "Superheroes, comic book series and iconic characters.",
+    categoriesCatDescCartoons: "Cartoon series, animated films and beloved characters.",
+    categoriesCatDescMythology: "Myths, epics, gods and legends from different cultures.",
+    categoriesCatDescComputers:
+      "Hardware, software, the internet and the basics of computer science.",
+    categoriesCatDescMath: "Numbers, geometry, operations and everyday mathematics.",
+    categoriesCatDescPolitics: "Systems of government, institutions and political history.",
+    categoriesCatDescVehicles: "Cars, planes, trains and famous vehicle models.",
+    categoriesCatDescBoardgames: "Board games, card games, chess and classic game rules.",
+    categoriesCatDescTheatre: "Stage plays, musicals and the performing arts.",
+    categoriesCatDescGadgets: "Phones, inventions, electronic devices and technology history.",
+    categoriesCatDescFallback: "Random trivia questions in this category.",
+    contactTitle: "Contact",
+    contactIntro:
+      "The channels you can use for bug reports, faulty questions, data requests or suggestions.",
+    contact1Title: "Report a bug or a faulty question",
+    contact1Text:
+      "Use the Report a Problem form for technical issues during a game, questions you believe are wrong, or suggestions. Including the room code, the question text and what happened helps us investigate faster.",
+    contact2Title: "Email",
+    contact2Text:
+      "If you cannot use the form, write to us at the address below. For account requests, the username on your account is enough; never share your password with anyone.",
+    contact3Title: "Privacy and data requests",
+    contact3Text:
+      "You can send requests to access, correct or delete your account data through the same channels. The Data Policy page explains what is stored and what rights you have.",
+    contactEmailLabel: "Support email",
+    contactReportCta: "Open the Report form",
+    contactTip:
+      "For an in-game issue, adding the room code, the approximate time and the error message you saw makes the cause easier to find.",
+    notFoundTitle: "Page not found",
+    notFoundIntro:
+      "The page you are looking for may have moved, been removed or the address may be mistyped.",
+    notFoundHint:
+      "From the home page you can create a new room, join a table with a room code or read the play guide.",
   },
 } as const;
 

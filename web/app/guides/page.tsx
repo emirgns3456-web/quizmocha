@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/seo";
 import { GuidesContent } from "@/components/InfoPages";
 
-export const metadata: Metadata = {
+export const metadata = publicPageMetadata({
   title: "Oyun Rehberi — QuizMocha",
   description:
     "QuizMocha'da adım adım nasıl oynanır? Puanlama, seri çarpanları, hız bonusu, bilgi yarışması gecesi düzenleme ve kendi testini yazma ipuçları.",
-  alternates: { canonical: "/guides" },
-};
+  path: "/guides",
+});
 
 export default function GuidesPage() {
   return <GuidesContent />;

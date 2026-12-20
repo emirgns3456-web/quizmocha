@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/seo";
 import { AboutContent } from "@/components/InfoPages";
 
-export const metadata: Metadata = {
+export const metadata = publicPageMetadata({
   title: "Hakkında — QuizMocha",
   description:
     "QuizMocha nasıl çalışır? Ücretsiz, gerçek zamanlı çok oyunculu bilgi yarışmasının oyun sunucusu, puanlama ilkeleri, soru havuzu ve iletişim bilgileri.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
   return <AboutContent />;

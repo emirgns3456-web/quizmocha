@@ -138,6 +138,11 @@ export default function Home() {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setName(localStorage.getItem(NAME_KEY) ?? randomNickname(readStoredLocale()));
     setAvatar(localStorage.getItem(AVATAR_KEY) ?? randomAvatar());
+    // Category links from the public categories page preselect the filter.
+    const requested = new URLSearchParams(window.location.search).get("category");
+    if (requested && /^[a-z0-9-]{2,32}$/.test(requested)) {
+      setCategory(requested);
+    }
   }, []);
 
   // A signed-in player's profile is the source of truth: fill the table
@@ -279,9 +284,9 @@ export default function Home() {
       <Hills />
 
       <header className="site-header relative z-10 mx-auto w-full max-w-6xl px-4 pb-1 pt-4 sm:px-8 sm:py-6">
-        {/* On phones the decorative hero is hidden so the setup card leads
-            the page; keep a heading for assistive tech and search engines. */}
-        <h1 className="sr-only lg:hidden">{t("appTitle")}</h1>
+        {/* One h1 per page: a concise accessible title on every breakpoint.
+            The large desktop wordmark below is decorative. */}
+        <h1 className="sr-only">{t("appTitle")}</h1>
         <Link href="/" className="brand" aria-label={t("appTitle")}>
           <BrandMark size={34} />
           <span className="brand-word">{t("appTitle")}</span>
@@ -386,9 +391,13 @@ export default function Home() {
             <span className="live-dot" aria-hidden="true" />
             {t("eyebrow")}
           </p>
-          <h1 className="hero-title rise-in" style={delay(140)} aria-label={t("appTitle")}>
+          <div
+            className="hero-title rise-in"
+            style={delay(140)}
+            aria-hidden="true"
+          >
             Quiz<span className="marker">Mocha</span>
-          </h1>
+          </div>
           <p
             className="rise-in mt-3 max-w-md text-[0.9375rem] font-medium leading-snug text-ink-2 sm:mt-6 sm:text-lg sm:leading-relaxed"
             style={delay(220)}

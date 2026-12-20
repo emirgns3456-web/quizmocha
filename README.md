@@ -2,7 +2,7 @@
 
 Real-time multiplayer trivia game. Friends join a room with a code, answer four-choice questions against the clock, and score points for speed and streaks. Turkish and English UI, 2 to 20 players. Guest play needs no account; optional email accounts (Supabase) save your username, avatar and finished-game history.
 
-**Live:** https://quizleapp.vercel.app (API: https://quizle-api.fly.dev) — the app is branded **QuizMocha**; the deployment guide targets `https://quizmocha.com`.
+**Live:** https://www.quizmocha.com.tr (API: https://quizle-api-tidy-sunrise-8380.fly.dev) - the app is branded **QuizMocha**; `/` on the apex domain redirects to `www`.
 
 *Türkçe açıklama aşağıda.*
 
@@ -36,11 +36,11 @@ Copy `web/.env.local.example` to `web/.env.local` and fill in the values you nee
 
 | Variable | Purpose |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Public site URL (`http://localhost:3000` locally, `https://quizmocha.com` in production) |
+| `NEXT_PUBLIC_SITE_URL` | Public site URL (`http://localhost:3000` locally, `https://www.quizmocha.com.tr` in production) |
 | `NEXT_PUBLIC_API_BASE` | Go game server (`http://localhost:8080` locally) |
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase Project URL (leave empty for guest-only mode) |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon/public key |
-| `NEXT_PUBLIC_SUPPORT_EMAIL` | Optional inbox shown on `/report` (default `destek@quizmocha.com`) |
+| `NEXT_PUBLIC_SUPPORT_EMAIL` | Optional inbox shown on `/report` (default `destek@quizmocha.com.tr`) |
 
 Accounts need the SQL in `supabase/migrations/0001_profiles_and_results.sql` (profiles, RLS and game history), `supabase/migrations/0002_delete_own_account.sql` ("Hesabımı sil" account deletion) and `supabase/migrations/0003_top100.sql` (public `top_scores` view behind `/top100`) run once in the Supabase SQL Editor. Full setup and deployment steps: [`docs/deploy-supabase-vercel.md`](docs/deploy-supabase-vercel.md).
 
@@ -65,8 +65,8 @@ CI (GitHub Actions) runs `go vet`, a `gofmt` check, `go test -race ./...`, and t
 ## Deployment
 
 - Backend: Fly.io (`cd server && flyctl deploy`) — must be a persistent host, because rooms live in memory and clients hold long-lived WebSockets
-- Frontend: Vercel (`cd web && vercel --prod`, root directory `web`); set `NEXT_PUBLIC_API_BASE` to the backend HTTPS URL, plus the Supabase URL/key, `NEXT_PUBLIC_SITE_URL=https://quizmocha.com` and optionally `NEXT_PUBLIC_SUPPORT_EMAIL` for the `/report` inbox
-- Domain: point `quizmocha.com` (and `www`) at Vercel and `api.quizmocha.com` at Fly.io; add `https://quizmocha.com/auth/callback` to Supabase Auth redirect URLs; set up a real inbox/forwarder for `destek@quizmocha.com` (or whatever you put in `NEXT_PUBLIC_SUPPORT_EMAIL`)
+- Frontend: Vercel (`cd web && vercel --prod`, root directory `web`); set `NEXT_PUBLIC_API_BASE` to the backend HTTPS URL, plus the Supabase URL/key, `NEXT_PUBLIC_SITE_URL=https://www.quizmocha.com.tr` and optionally `NEXT_PUBLIC_SUPPORT_EMAIL` for the `/report` inbox
+- Domain: point `quizmocha.com.tr` (and `www`) at Vercel and `api.quizmocha.com.tr` at Fly.io; add `https://www.quizmocha.com.tr/auth/callback` to Supabase Auth redirect URLs; set up a real inbox/forwarder for `destek@quizmocha.com.tr` (or whatever you put in `NEXT_PUBLIC_SUPPORT_EMAIL`)
 - Step-by-step Turkish guide: [`docs/deploy-supabase-vercel.md`](docs/deploy-supabase-vercel.md)
 
 ---
@@ -99,11 +99,11 @@ npm run dev
 
 Go ve Node.js (npm) kurulu olmalı.
 
-### Üyelik (Supabase) ve yayın (Vercel + quizmocha.com)
+### Üyelik (Supabase) ve yayın (Vercel + quizmocha.com.tr)
 
 - Yerelde üyelik ekranlarını denemek için `web/.env.local` dosyasına Supabase projenizin `NEXT_PUBLIC_SUPABASE_URL` ve `NEXT_PUBLIC_SUPABASE_ANON_KEY` değerlerini yazın; SQL dosyalarını (`supabase/migrations/0001_profiles_and_results.sql`, hesap silme için `0002_delete_own_account.sql` ve Top 100 için `0003_top100.sql`) bir kez Supabase SQL Editor'de çalıştırın.
-- Bu değerler boşsa oyun misafir modunda çalışmaya devam eder; altbilgideki sayfalar (`/rules`, `/top100`, `/terms`, `/cookies`, `/privacy`, `/report`) ve Hata Bildir formu yine de açılır. Hata Bildir sayfasının e-posta adresini değiştirmek için `NEXT_PUBLIC_SUPPORT_EMAIL` kullanabilirsiniz (varsayılan `destek@quizmocha.com`).
-- Supabase projesi açma, SQL'i çalıştırma, Go sunucusunu Fly.io'ya, arayüzü Vercel'e koyma ve `quizmocha.com` alan adını (DNS + SSL + Supabase yönlendirme adresleri) bağlama adımlarının tamamı: [`docs/deploy-supabase-vercel.md`](docs/deploy-supabase-vercel.md).
+- Bu değerler boşsa oyun misafir modunda çalışmaya devam eder; altbilgideki sayfalar (`/rules`, `/top100`, `/terms`, `/cookies`, `/privacy`, `/report`) ve Hata Bildir formu yine de açılır. Hata Bildir sayfasının e-posta adresini değiştirmek için `NEXT_PUBLIC_SUPPORT_EMAIL` kullanabilirsiniz (varsayılan `destek@quizmocha.com.tr`).
+- Supabase projesi açma, SQL'i çalıştırma, Go sunucusunu Fly.io'ya, arayüzü Vercel'e koyma ve `quizmocha.com.tr` alan adını (DNS + SSL + Supabase yönlendirme adresleri) bağlama adımlarının tamamı: [`docs/deploy-supabase-vercel.md`](docs/deploy-supabase-vercel.md).
 
 ### Neden bu proje?
 

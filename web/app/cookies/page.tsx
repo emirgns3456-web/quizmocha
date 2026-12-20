@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { publicPageMetadata } from "@/lib/seo";
 import { CookiesContent } from "@/components/InfoPages";
 
-export const metadata: Metadata = {
+export const metadata = publicPageMetadata({
   title: "Çerez Politikası — QuizMocha",
   description:
-    "QuizMocha'da kullanılan zorunlu oturum çerezleri, tarayıcı yerel depolaması ve 'Beni hatırla' tercihi hakkında bilgi.",
-  alternates: { canonical: "/cookies" },
-};
+    "QuizMocha'da kullanılan zorunlu oturum çerezleri, tarayıcı yerel depolaması, reklam çerezleri ve tercih yönetimi hakkında bilgi.",
+  path: "/cookies",
+});
 
 export default function CookiesPage() {
   return <CookiesContent />;

@@ -2,7 +2,44 @@
 
 import Link from "next/link";
 import { AuthShell } from "./AuthShell";
-import { useLocale } from "@/lib/i18n";
+import { config } from "@/lib/config";
+import { CATEGORY_META, MIXED, categoryEmoji, categoryLabel } from "@/lib/categories";
+import { useLocale, type TranslationKey } from "@/lib/i18n";
+
+export type CategoryCounts = {
+  tr: Record<string, number> | null;
+  en: Record<string, number> | null;
+};
+
+/** Description copy for each category slug (unknown slugs get a neutral line). */
+const CATEGORY_DESC_KEYS: Record<string, TranslationKey> = {
+  general: "categoriesCatDescGeneral",
+  movies: "categoriesCatDescMovies",
+  music: "categoriesCatDescMusic",
+  tv: "categoriesCatDescTv",
+  videogames: "categoriesCatDescVideogames",
+  celebrities: "categoriesCatDescCelebrities",
+  geography: "categoriesCatDescGeography",
+  history: "categoriesCatDescHistory",
+  science: "categoriesCatDescScience",
+  sports: "categoriesCatDescSports",
+  animals: "categoriesCatDescAnimals",
+  arts: "categoriesCatDescArts",
+  flags: "categoriesCatDescFlags",
+  capitals: "categoriesCatDescCapitals",
+  books: "categoriesCatDescBooks",
+  anime: "categoriesCatDescAnime",
+  comics: "categoriesCatDescComics",
+  cartoons: "categoriesCatDescCartoons",
+  mythology: "categoriesCatDescMythology",
+  computers: "categoriesCatDescComputers",
+  math: "categoriesCatDescMath",
+  politics: "categoriesCatDescPolitics",
+  vehicles: "categoriesCatDescVehicles",
+  boardgames: "categoriesCatDescBoardgames",
+  theatre: "categoriesCatDescTheatre",
+  gadgets: "categoriesCatDescGadgets",
+};
 
 interface InfoSection {
   n: number;
@@ -114,7 +151,127 @@ export function AboutContent() {
         links={[
           { href: "/guides", label: t("footerGuides") },
           { href: "/rules", label: t("rulesLink") },
+          { href: "/contact", label: t("footerContact") },
           { href: "/report", label: t("footerReport") },
+        ]}
+      />
+    </AuthShell>
+  );
+}
+
+export function ContactContent() {
+  const { t } = useLocale();
+  const sections = [
+    { n: 1, title: t("contact1Title"), text: t("contact1Text") },
+    { n: 2, title: t("contact2Title"), text: t("contact2Text") },
+    { n: 3, title: t("contact3Title"), text: t("contact3Text") },
+  ];
+
+  return (
+    <AuthShell wide title={t("contactTitle")} subtitle={t("contactIntro")}>
+      <NumberedSections sections={sections} />
+      <div className="contact-card">
+        <span className="label">{t("contactEmailLabel")}</span>
+        <a className="report-mail" href={`mailto:${config.supportEmail}`}>
+          {config.supportEmail}
+        </a>
+        <p className="contact-tip">{t("contactTip")}</p>
+      </div>
+      <InfoActions
+        links={[
+          { href: "/report", label: t("contactReportCta") },
+          { href: "/privacy", label: t("footerPrivacy") },
+          { href: "/cookies", label: t("footerCookies") },
+          { href: "/rules", label: t("rulesLink") },
+        ]}
+      />
+    </AuthShell>
+  );
+}
+
+export function CategoriesContent({ counts }: { counts: CategoryCounts }) {
+  const { locale, t } = useLocale();
+  const live = counts[locale];
+  const liveSlugs = live ? Object.keys(live) : [];
+  const hasLive = liveSlugs.length > 0;
+  const slugs = live && hasLive
+    ? liveSlugs.sort((a, b) => (live[b] ?? 0) - (live[a] ?? 0))
+    : Object.keys(CATEGORY_META).filter((slug) => slug !== MIXED);
+
+  return (
+    <AuthShell wide title={t("categoriesTitle")} subtitle={t("categoriesIntro")}>
+      {!hasLive && (
+        <p className="cat-note" role="status">
+          {t("categoriesError")}
+        </p>
+      )}
+
+      <ul className="cat-grid">
+        {slugs.map((slug) => {
+          const count = live ? live[slug] ?? null : null;
+          const descKey = CATEGORY_DESC_KEYS[slug] ?? "categoriesCatDescFallback";
+          return (
+            <li key={slug}>
+              <Link
+                href={`/?category=${encodeURIComponent(slug)}#masa-kur`}
+                className="cat-card"
+              >
+                <span className="cat-card-head">
+                  <span className="cat-emoji" aria-hidden="true">
+                    {categoryEmoji(slug)}
+                  </span>
+                  <span className="cat-name">{categoryLabel(slug, locale)}</span>
+                  {count !== null && (
+                    <span className="cat-count tnum">
+                      {count} {t("categoriesCountSuffix")}
+                    </span>
+                  )}
+                </span>
+                <span className="cat-desc">{t(descKey)}</span>
+                <span className="cat-go">
+                  {t("categoriesPlay")} <span aria-hidden="true">→</span>
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+
+      <section className="info-block cat-mixed">
+        <h2 className="info-heading">
+          <span className="info-num" aria-hidden="true">
+            <span aria-hidden="true">🎲</span>
+          </span>
+          {t("categoriesMixedTitle")}
+        </h2>
+        <p className="info-text">{t("categoriesMixedText")}</p>
+      </section>
+
+      <p className="cat-note">{t("categoriesNote")}</p>
+
+      <InfoActions
+        links={[
+          { href: "/#masa-kur", label: t("createRoom") },
+          { href: "/guides", label: t("footerGuides") },
+          { href: "/create", label: t("studioHomeCta") },
+        ]}
+      />
+    </AuthShell>
+  );
+}
+
+export function NotFoundContent() {
+  const { t } = useLocale();
+
+  return (
+    <AuthShell title={t("notFoundTitle")} subtitle={t("notFoundIntro")}>
+      <p className="info-text not-found-hint">{t("notFoundHint")}</p>
+      <InfoActions
+        links={[
+          { href: "/", label: t("backToHome") },
+          { href: "/guides", label: t("footerGuides") },
+          { href: "/create", label: t("studioHomeCta") },
+          { href: "/contact", label: t("footerContact") },
         ]}
       />
     </AuthShell>

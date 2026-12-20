@@ -4,8 +4,9 @@ import { AuthProvider } from "@/lib/auth/AuthProvider";
 import { LocaleProvider } from "@/lib/i18n";
 import { SettingsProvider } from "@/lib/settings";
 import { PwaRegister } from "@/components/PwaRegister";
+import { SITE_URL } from "@/lib/site";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://quizmocha.com";
+const siteUrl = SITE_URL;
 const title = "QuizMocha — Çok Oyunculu Bilgi Yarışması";
 const description =
   "Arkadaşlarınla aynı masaya otur; oda kodunu paylaş, sorulara herkesten hızlı ve doğru cevap vererek puanları topla. Gerçek zamanlı, ücretsiz çok oyunculu bilgi yarışması.";
@@ -16,7 +17,6 @@ export const metadata: Metadata = {
   description,
   applicationName: "QuizMocha",
   manifest: "/manifest.webmanifest",
-  alternates: { canonical: "/" },
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },
@@ -46,13 +46,22 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "QuizMocha",
     locale: "tr_TR",
-    alternateLocale: "en_US",
+    alternateLocale: ["en_US"],
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "QuizMocha — Çok Oyunculu Bilgi Yarışması",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description:
       "Arkadaşlarınla oda koduyla aynı masaya otur; hızlı ve doğru cevap ver, puanları topla.",
+    images: ["/opengraph-image"],
   },
 };
 
@@ -70,6 +79,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "QuizMocha",
+  url: siteUrl,
   applicationCategory: "GameApplication",
   description:
     "Arkadaşlarınla oda kodu ile oynanan, gerçek zamanlı çok oyunculu bilgi yarışması.",

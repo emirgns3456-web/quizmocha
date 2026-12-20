@@ -14,6 +14,7 @@ export function SiteFooter() {
   const links = [
     { href: "/#masa-kur", label: t("footerStart") },
     { href: "/about", label: t("footerAbout") },
+    { href: "/categories", label: t("footerCategories") },
     { href: "/guides", label: t("footerGuides") },
     { href: "/rules", label: t("rulesMetaTitle") },
     { href: "/top100", label: t("footerTop100") },
@@ -22,6 +23,7 @@ export function SiteFooter() {
     { href: "/terms", label: t("footerTerms") },
     { href: "/cookies", label: t("footerCookies") },
     { href: "/privacy", label: t("footerPrivacy") },
+    { href: "/contact", label: t("footerContact") },
     { href: "/report", label: t("footerReport") },
   ];
 
