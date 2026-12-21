@@ -294,7 +294,7 @@ const dict = {
       "Hesap açmadan oynayabilirsin. Misafir oyunları hesabına kaydedilmez. İsmin, avatarın, dil tercihin, ses ayarın ve çerez tercihin yalnızca kendi tarayıcının yerel depolamasında tutulur.",
     privacy3Title: "Çerezler ve oturum",
     privacy3Text:
-      "Giriş yaptığında oturumunu hatırlamak için Supabase çerezleri kullanılır. Analitik veya izleme yapmayız. Site sahibi Google AdSense'i etkinleştirirse reklamlar için Google çerezleri kullanılabilir; bu çerezler yalnızca izin verirsen kullanılır (ayrıntılar: Çerez Politikası).",
+      "Giriş yaptığında oturumunu hatırlamak için Supabase çerezleri kullanılır. Ziyaret sayısını çerez kullanmadan, anonim ve toplu olarak ölçmek için Vercel Analytics kullanılır; bu araç seni kişisel olarak tanımlamaz. Site sahibi Google AdSense'i etkinleştirirse reklamlar için Google çerezleri kullanılabilir; bu çerezler yalnızca izin verirsen kullanılır (ayrıntılar: Çerez Politikası).",
     privacy4Title: "Oyun bağlantısı",
     privacy4Text:
       "Oyun sırasında seçtiğin isim, avatar ve cevaplar gerçek zamanlı oyun sunucusuna iletilir; oda sona erdiğinde oyun durumu sunucu belleğinden silinir.",
@@ -303,7 +303,7 @@ const dict = {
       "Hesabım sayfasından profilini düzenleyebilir veya hesabını silebilirsin. Hesabını sildiğinde profil bilgilerin ve oyun geçmişin de silinir.",
     privacy6Title: "Reklamlar ve Google AdSense",
     privacy6Text:
-      "QuizMocha'nın barındırma ve geliştirme masraflarını karşılamak için site sahibi ileride Google AdSense'i etkinleştirebilir. Bu özellik şu anda etkin değildir ve siteye AdSense kodu eklenmemiştir. Etkinleştirilirse Google ve iş ortakları reklamları göstermek ve ölçmek için çerezler (DoubleClick dahil) kullanabilir; reklam çerezleri yalnızca izin verirsen kullanılır. Tercihini altbilgideki 'Çerez tercihleri' düğmesinden yönetebilirsin. Reddettiğinde reklam çerezleri kullanılmaz. Google reklam çerezlerini devre dışı bırakmak için Google Reklam Ayarları'nı (adssettings.google.com) veya aboutads.info adresini kullanabilirsin. Analitik çerez kullanmıyoruz.",
+      "QuizMocha'nın barındırma ve geliştirme masraflarını karşılamak için site sahibi ileride Google AdSense'i etkinleştirebilir. Bu özellik şu anda etkin değildir ve siteye AdSense kodu eklenmemiştir. Etkinleştirilirse Google ve iş ortakları reklamları göstermek ve ölçmek için çerezler (DoubleClick dahil) kullanabilir; reklam çerezleri yalnızca izin verirsen kullanılır. Tercihini altbilgideki 'Çerez tercihleri' düğmesinden yönetebilirsin. Reddettiğinde reklam çerezleri kullanılmaz. Google reklam çerezlerini devre dışı bırakmak için Google Reklam Ayarları'nı (adssettings.google.com) veya aboutads.info adresini kullanabilirsin. Vercel Analytics çerez kullanmaz; reklam çerezleri yalnızca izin verirsen kullanılır.",
     deleteAccount: "Hesabımı sil",
     deleteConfirmTitle: "Hesabın silinsin mi?",
     deleteConfirmText:
@@ -313,6 +313,7 @@ const dict = {
     deleteFailed: "Hesap silinemedi. Tekrar dene.",
     top100Title: "Top 100",
     top100HomeCta: "Tüm listeyi gör",
+    mobilePlayCta: "Hemen oyna",
     top100Subtitle:
       "QuizMocha'da kaydedilen en yüksek puanlar. Sen de oyna, adını listeye yazdır.",
     top100NotConfigured:
@@ -360,7 +361,7 @@ const dict = {
       "Girişte 'Beni hatırla' seçeneğini kapatırsan, oturumunun yalnızca bu sekme açık kaldığı sürece geçerli olması için küçük bir tercih çerezi (qm_tab_only) kullanılır. Bu seçenek açıkken ek bir tercih çerezi yazılmaz.",
     cookies5Title: "Analitik ve reklam çerezleri",
     cookies5Text:
-      "Analitik veya izleme çerezi kullanmıyoruz. Google AdSense yalnızca site sahibi yapılandırdığında yüklenir; bu durumda Google ve iş ortakları reklamları göstermek ve ölçmek için çerez kullanabilir. Altbilgideki 'Çerez tercihleri' düğmesinde 'Kabul et'i seçersen reklam çerezleri kullanılabilir; 'Reddet' seçeneği reklam çerezlerini kapalı tutar. Tercihini dilediğin zaman aynı düğmeden değiştirebilirsin. Zorunlu çerezleri tarayıcı ayarlarından engellersen hesap girişi çalışmayabilir.",
+      "Sayfa görüntüleme sayısını çerez kullanmadan ölçmek için Vercel Analytics kullanılır; bu araç çerez yazmaz ve seni siteler arası izlemez. Google AdSense yalnızca site sahibi yapılandırdığında yüklenir; bu durumda Google ve iş ortakları reklamları göstermek ve ölçmek için çerez kullanabilir. Altbilgideki 'Çerez tercihleri' düğmesinde 'Kabul et'i seçersen reklam çerezleri kullanılabilir; 'Reddet' seçeneği reklam çerezlerini kapalı tutar. Tercihini dilediğin zaman aynı düğmeden değiştirebilirsin. Zorunlu çerezleri tarayıcı ayarlarından engellersen hesap girişi çalışmayabilir.",
     reportTitle: "Hata Bildir",
     reportSubtitle: "Bir sorunla mı karşılaştın ya da önerin mi var? Bize yaz.",
     reportTopicLabel: "Konu",
@@ -590,7 +591,7 @@ const dict = {
     footerConsent: "Çerez tercihleri",
     consentTitle: "Çerez ve reklam tercihleri",
     consentText:
-      "Şu anda analitik, izleme veya reklam çerezi kullanmıyoruz. Tercihin bu tarayıcıda saklanır; site sahibi ileride Google AdSense'i etkinleştirirse reklam çerezleri yalnızca 'Kabul et' seçtiğinde kullanılabilir. 'Reddet' seçimi reklam çerezlerini kapalı tutar.",
+      "Ziyaret sayısını çerez kullanmadan, anonim olarak ölçmek için Vercel Analytics kullanılır; bu araç bu tercihten etkilenmez. Tercihin bu tarayıcıda saklanır; site sahibi ileride Google AdSense'i etkinleştirirse reklam çerezleri yalnızca 'Kabul et' seçtiğinde kullanılabilir. 'Reddet' seçimi reklam çerezlerini kapalı tutar.",
     consentCurrent: "Bu tarayıcıdaki tercihin",
     consentStatusNone: "Henüz seçim yapılmadı",
     consentStatusGranted: "Kabul edildi",
@@ -1005,7 +1006,7 @@ const dict = {
       "You can play without an account. Guest games aren't saved to an account. Your name, avatar, language choice, sound setting and cookie preference live only in your own browser's local storage.",
     privacy3Title: "Cookies and sessions",
     privacy3Text:
-      "When you sign in, Supabase cookies keep you signed in. We do not use analytics or tracking. If the site owner enables Google AdSense, Google cookies may be used for ads; those cookies are used only if you allow them (see the Cookie Policy for details).",
+      "When you sign in, Supabase cookies keep you signed in. We use Vercel Analytics to measure visits anonymously and in aggregate without cookies; it does not identify you personally. If the site owner enables Google AdSense, Google cookies may be used for ads; those cookies are used only if you allow them (see the Cookie Policy for details).",
     privacy4Title: "Game connection",
     privacy4Text:
       "During a game your chosen name, avatar and answers are sent to the real-time game server; the room state is removed from server memory once the room ends.",
@@ -1014,7 +1015,7 @@ const dict = {
       "You can edit your profile or delete your account from the account page. Deleting your account also removes your profile details and game history.",
     privacy6Title: "Ads and Google AdSense",
     privacy6Text:
-      "To cover hosting and development costs, the site owner may enable Google AdSense in the future. This feature is not active right now and no AdSense code has been added to the site. If enabled, Google and its partners may use cookies (including DoubleClick cookies) to serve and measure ads; advertising cookies are used only if you allow them. You can manage your choice with the Cookie preferences button in the footer. If you reject, advertising cookies are not used. You can opt out of Google advertising cookies via Google Ads Settings (adssettings.google.com) or aboutads.info. We do not use analytics cookies.",
+      "To cover hosting and development costs, the site owner may enable Google AdSense in the future. This feature is not active right now and no AdSense code has been added to the site. If enabled, Google and its partners may use cookies (including DoubleClick cookies) to serve and measure ads; advertising cookies are used only if you allow them. You can manage your choice with the Cookie preferences button in the footer. If you reject, advertising cookies are not used. You can opt out of Google advertising cookies via Google Ads Settings (adssettings.google.com) or aboutads.info. Vercel Analytics is cookieless; advertising cookies are used only if you allow them.",
     deleteAccount: "Delete my account",
     deleteConfirmTitle: "Delete your account?",
     deleteConfirmText:
@@ -1024,6 +1025,7 @@ const dict = {
     deleteFailed: "Couldn't delete the account. Try again.",
     top100Title: "Top 100",
     top100HomeCta: "View full list",
+    mobilePlayCta: "Play now",
     top100Subtitle:
       "The highest scores recorded on QuizMocha. Play and put your name on the board.",
     top100NotConfigured:
@@ -1071,7 +1073,7 @@ const dict = {
       "If you turn off 'Remember me' at sign-in, a small preference cookie (qm_tab_only) keeps your session valid only while this tab stays open. No preference cookie is written while the option is on.",
     cookies5Title: "Analytics and advertising cookies",
     cookies5Text:
-      "We do not use analytics or tracking cookies. Google AdSense is loaded only when the site owner configures it; in that case Google and its partners may use cookies to serve and measure ads. Choosing Accept in the Cookie preferences button in the footer allows advertising cookies; Reject keeps them off. You can change your choice at any time with the same button. Blocking essential cookies in your browser may stop account sign-in from working.",
+      "We use Vercel Analytics to count page views without cookies; it sets no cookies and does not track you across sites. Google AdSense is loaded only when the site owner configures it; in that case Google and its partners may use cookies to serve and measure ads. Choosing Accept in the Cookie preferences button in the footer allows advertising cookies; Reject keeps them off. You can change your choice at any time with the same button. Blocking essential cookies in your browser may stop account sign-in from working.",
     reportTitle: "Report a Problem",
     reportSubtitle: "Ran into an issue or have an idea? Tell us about it.",
     reportTopicLabel: "Topic",
@@ -1303,7 +1305,7 @@ const dict = {
     footerConsent: "Cookie preferences",
     consentTitle: "Cookie and ad preferences",
     consentText:
-      "We currently use no analytics, tracking or advertising cookies. Your choice is saved in this browser; if the site owner enables Google AdSense later, advertising cookies may be used only if you choose Accept. Reject keeps advertising cookies off.",
+      "We use Vercel Analytics to measure visits anonymously without cookies; it is not affected by this choice. Your choice is saved in this browser; if the site owner enables Google AdSense later, advertising cookies may be used only if you choose Accept. Reject keeps advertising cookies off.",
     consentCurrent: "Your choice in this browser",
     consentStatusNone: "No choice made yet",
     consentStatusGranted: "Accepted",

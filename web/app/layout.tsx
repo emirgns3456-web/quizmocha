@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { AuthProvider } from "@/lib/auth/AuthProvider";
 import { LocaleProvider } from "@/lib/i18n";
@@ -8,8 +9,12 @@ import { SITE_URL } from "@/lib/site";
 
 const siteUrl = SITE_URL;
 const title = "QuizMocha — Çok Oyunculu Bilgi Yarışması";
+// Kept under 160 characters so search results show the full snippet.
 const description =
-  "Arkadaşlarınla aynı masaya otur; oda kodunu paylaş, sorulara herkesten hızlı ve doğru cevap vererek puanları topla. Gerçek zamanlı, ücretsiz çok oyunculu bilgi yarışması.";
+  "Arkadaşlarınla aynı masaya otur, oda kodunu paylaş; hızlı ve doğru cevap vererek puanları topla. Ücretsiz, gerçek zamanlı bilgi yarışması.";
+// Vercel Web Analytics is cookieless and only served on Vercel production
+// deployments; local builds and previews skip the script entirely.
+const analyticsEnabled = process.env.VERCEL_ENV === "production";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -110,6 +115,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <AuthProvider>
               {children}
               <PwaRegister />
+              {analyticsEnabled && <Analytics />}
             </AuthProvider>
           </SettingsProvider>
         </LocaleProvider>

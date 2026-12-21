@@ -3,7 +3,7 @@ import { publicPageMetadata } from "@/lib/seo";
 export const metadata = publicPageMetadata({
   title: "QuizMocha — Çok Oyunculu Bilgi Yarışması",
   description:
-    "Arkadaşlarınla aynı masaya otur; oda kodunu paylaş, sorulara herkesten hızlı ve doğru cevap vererek puanları topla. Gerçek zamanlı, ücretsiz çok oyunculu bilgi yarışması.",
+    "Arkadaşlarınla aynı masaya otur, oda kodunu paylaş; hızlı ve doğru cevap vererek puanları topla. Ücretsiz, gerçek zamanlı bilgi yarışması.",
   path: "/",
 });
 

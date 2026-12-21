@@ -3,9 +3,10 @@
  *
  * This stores the visitor's choice in their own browser and announces it on
  * `window` so a future ad integration can honour it. No ad script is loaded
- * anywhere in the app today. If AdSense (or analytics) is added later, read
- * this preference before loading optional scripts and keep the default
- * "denied" state for visitors who have not made a choice.
+ * anywhere in the app today. The only measurement tool, Vercel Analytics, is
+ * cookieless and aggregate, so it does not depend on this choice. If AdSense
+ * is added later, read this preference before loading optional scripts and
+ * keep the default "denied" state for visitors who have not made a choice.
  */
 
 export type AdConsent = "granted" | "denied";
