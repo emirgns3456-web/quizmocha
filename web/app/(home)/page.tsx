@@ -242,6 +242,15 @@ export default function Home() {
     { title: t("studioHomeStep3Title"), text: t("studioHomeStep3Text"), Icon: PlayIcon },
   ];
 
+  const homeFaq = [
+    { q: t("homeFaq1Q"), a: t("homeFaq1A") },
+    { q: t("homeFaq2Q"), a: t("homeFaq2A") },
+    { q: t("homeFaq3Q"), a: t("homeFaq3A") },
+    { q: t("homeFaq4Q"), a: t("homeFaq4A") },
+    { q: t("homeFaq5Q"), a: t("homeFaq5A") },
+    { q: t("homeFaq6Q"), a: t("homeFaq6A") },
+  ];
+
   return (
     <div className="relative min-h-screen overflow-x-clip">
       {/* Decorative paper backdrop */}
@@ -337,10 +346,6 @@ export default function Home() {
         {/* Hero — desktop only. On phones the setup card is the first thing
             a player sees, so marketing copy never pushes the game down. */}
         <section className="relative hidden min-w-0 lg:col-span-5 lg:block">
-          <p className="eyebrow rise-in" style={delay(60)}>
-            <span className="live-dot" aria-hidden="true" />
-            {t("eyebrow")}
-          </p>
           <div
             className="hero-title rise-in"
             style={delay(140)}
@@ -515,7 +520,7 @@ export default function Home() {
         className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-10 pt-2 sm:px-8 sm:pb-14"
         aria-labelledby="how-title"
       >
-        <ul className="home-highlights" aria-label={t("eyebrow")}>
+        <ul className="home-highlights">
           <li className="home-highlight">
             <span className="home-highlight-icon" aria-hidden="true">
               <UsersIcon size={17} />
@@ -555,14 +560,6 @@ export default function Home() {
             </li>
           ))}
         </ol>
-        <div className="mt-4 flex flex-wrap gap-x-5 sm:mt-5">
-          <Link href="/guides" className="how-more">
-            {t("footerGuides")} <span aria-hidden="true">→</span>
-          </Link>
-          <Link href="/rules" className="how-more">
-            {t("rulesLink")} <span aria-hidden="true">→</span>
-          </Link>
-        </div>
       </section>
 
       {/* Quiz Studio CTA */}
@@ -634,6 +631,27 @@ export default function Home() {
               <PencilIcon size={26} />
             </span>
           </div>
+        </div>
+      </section>
+
+      {/* FAQ — original answers to the questions new players ask most. */}
+      <section
+        className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-12 sm:px-8 sm:pb-16"
+        aria-labelledby="faq-title"
+      >
+        <h2 id="faq-title" className="section-title text-2xl sm:text-[1.7rem]">
+          {t("homeFaqTitle")}
+        </h2>
+        <p className="mt-1.5 max-w-xl text-sm font-medium leading-snug text-ink-2 sm:text-base">
+          {t("homeFaqSubtitle")}
+        </p>
+        <div className="home-faq-grid mt-5">
+          {homeFaq.map((item) => (
+            <article key={item.q} className="home-faq-card">
+              <h3>{item.q}</h3>
+              <p>{item.a}</p>
+            </article>
+          ))}
         </div>
       </section>
 

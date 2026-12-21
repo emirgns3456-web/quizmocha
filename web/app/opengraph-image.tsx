@@ -117,7 +117,6 @@ export default function OpengraphImage() {
                 }}
               />
             </div>
-            <div style={{ fontSize: 34, fontWeight: 700, color: INK_2 }}>Çok oyunculu bilgi yarışması</div>
           </div>
 
           <div

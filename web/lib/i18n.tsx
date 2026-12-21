@@ -9,7 +9,6 @@ const dict = {
     appTitle: "QuizMocha",
     tagline:
       "Arkadaşlarını masaya çağır; oda kodunu paylaş, sorulara herkesten hızlı cevap ver.",
-    eyebrow: "Çok oyunculu bilgi yarışması",
     perkPlayers: "2–20 oyuncu",
     perkCode: "Oda koduyla katıl",
     perkFree: "Ücretsiz, üyelik isteğe bağlı",
@@ -214,6 +213,26 @@ const dict = {
     how3Title: "Hızlı cevapla, kazan",
     how3Text:
       "Her soruda 15 saniyen var. Hızlı ve doğru cevaplar puanı artırır; en yüksek puan şampiyon olur.",
+    homeFaqTitle: "Sık sorulan sorular",
+    homeFaqSubtitle: "Oyun, puanlama ve hesaplar hakkında merak edilenler.",
+    homeFaq1Q: "QuizMocha nedir ve ücretsiz mi?",
+    homeFaq1A:
+      "QuizMocha, arkadaşlarınla aynı anda oynayabileceğin çok oyunculu bir bilgi yarışmasıdır. Oda kurmak, katılmak ve oynamak tamamen ücretsizdir; reklam, can/enerji sınırı veya zorunlu üyelik yoktur.",
+    homeFaq2Q: "Arkadaşlarımla nasıl oynarım?",
+    homeFaq2A:
+      "Ana sayfada ismini ve avatarını seçip 'Yeni Oda Kur' düğmesine bas. Oluşan 6 karakterli oda kodunu veya davet linkini arkadaşlarınla paylaş. 2–20 oyuncu masaya geldiğinde oda sahibi oyunu başlatır.",
+    homeFaq3Q: "Uygulama indirmem gerekiyor mu?",
+    homeFaq3A:
+      "Hayır. QuizMocha tarayıcıda çalışır; telefon, tablet veya bilgisayardan katılabilirsin. Davet linkine tıklayan arkadaşların da uygulama kurmadan aynı masaya oturur.",
+    homeFaq4Q: "Puanlama nasıl işler?",
+    homeFaq4A:
+      "Her doğru cevap 100 temel puan kazandırır; cevabı erken verenler en fazla 50 hız bonusu alır. Üst üste 3, 5 ve 7 doğru cevaptan sonra seri çarpanı sırasıyla 1,2x, 1,35x ve 1,5x olur. Oyun sonunda ortalama cevap süresi en kısa olan oyuncuya bir defalık +50 bonus verilir.",
+    homeFaq5Q: "Hesap açmak zorunda mıyım?",
+    homeFaq5A:
+      "Hayır, misafir olarak hemen oynayabilirsin. Hesap açmak istersen Google veya e-posta ile kayıt olabilirsin; hesabın oyun geçmişini, başarımlarını ve Top 100'deki sıralamanı takip etmeni sağlar.",
+    homeFaq6Q: "Kendi sorularımla test hazırlayabilir miyim?",
+    homeFaq6A:
+      "Evet. Test Atölyesi'nde kendi sorularını yazıp düzenleyebilir, testini tek başına çözebilir ya da canlı bir odada arkadaşlarına oynatabilirsin. Hazırladığın testler bu cihazın tarayıcı deposunda saklanır.",
     footerStart: "Yarışmaya Başla",
     footerTop100: "Top 100",
     footerTerms: "Kullanım Şartları",
@@ -703,7 +722,6 @@ const dict = {
     appTitle: "QuizMocha",
     tagline:
       "Call your friends to the table; share the room code and answer faster than everyone.",
-    eyebrow: "Multiplayer trivia night",
     perkPlayers: "2–20 players",
     perkCode: "Join with a room code",
     perkFree: "Free, account optional",
@@ -907,6 +925,26 @@ const dict = {
     how3Title: "Answer fast, win",
     how3Text:
       "You get 15 seconds per question. Fast correct answers score more; the top score takes the crown.",
+    homeFaqTitle: "Frequently asked questions",
+    homeFaqSubtitle: "Quick answers about the game, scoring and accounts.",
+    homeFaq1Q: "What is QuizMocha, and is it free?",
+    homeFaq1A:
+      "QuizMocha is a multiplayer trivia game you can play live with friends. Creating a room, joining and playing are completely free — there are no ads, no lives or energy limits, and no account required.",
+    homeFaq2Q: "How do I play with friends?",
+    homeFaq2A:
+      "Pick a name and avatar on the home page, then choose 'Create New Room'. Share the six-character room code or the invite link with your friends. Once 2–20 players are at the table, the host starts the game.",
+    homeFaq3Q: "Do I need to install an app?",
+    homeFaq3A:
+      "No. QuizMocha runs in the browser on phones, tablets and computers. Friends who open the invite link can join the same table without installing anything.",
+    homeFaq4Q: "How does scoring work?",
+    homeFaq4A:
+      "Each correct answer earns 100 base points, plus a speed bonus of up to 50 for answering early. Streaks of 3, 5 and 7 correct answers raise your multiplier to 1.2x, 1.35x and 1.5x. At the end, the player with the fastest average correct answer earns a one-time +50 bonus.",
+    homeFaq5Q: "Do I have to create an account?",
+    homeFaq5A:
+      "No — you can play right away as a guest. If you want one, you can sign up with Google or email to keep your game history, achievements and your place on the Top 100 leaderboard.",
+    homeFaq6Q: "Can I write my own quiz?",
+    homeFaq6A:
+      "Yes. In Quiz Studio you can write and edit your own questions, play the quiz solo, or host it live for friends. Quizzes you create are stored in this device's browser storage.",
     footerStart: "Start Playing",
     footerTop100: "Top 100",
     footerTerms: "Terms of Use",
