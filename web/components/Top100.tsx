@@ -293,13 +293,9 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
         aria-labelledby="home-leaderboard-title"
       >
         <div className="card home-top100-card p-4 sm:p-7 lg:p-8">
-          <p className="eyebrow">
-            <span className="live-dot" aria-hidden="true" />
-            {t("top100HomeEyebrow")}
-          </p>
           <h2
             id="home-leaderboard-title"
-            className="section-title mt-2 text-2xl sm:text-[1.7rem]"
+            className="section-title text-2xl sm:text-[1.7rem]"
           >
             {t("top100Title")}
           </h2>

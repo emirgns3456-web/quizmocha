@@ -572,11 +572,7 @@ export default function Home() {
       >
         <div className="home-studio-card">
           <div className="min-w-0">
-            <p className="eyebrow">
-              <span className="live-dot" aria-hidden="true" />
-              {t("studioHomeEyebrow")}
-            </p>
-            <h2 id="studio-home-title" className="section-title mt-2 text-2xl sm:text-[1.7rem]">
+            <h2 id="studio-home-title" className="section-title text-2xl sm:text-[1.7rem]">
               {t("studioHomeTitle")}
             </h2>
             <p className="mt-2 max-w-xl text-sm font-medium leading-relaxed text-ink-2 sm:text-base">

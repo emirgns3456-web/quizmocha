@@ -925,32 +925,6 @@
     animation: shimmer 1.4s linear infinite;
   }
 
-  .category-all-link {
-    display: inline-flex;
-    align-items: center;
-    align-self: flex-start;
-    gap: 4px;
-    min-height: 40px;
-    color: var(--c-ink-2);
-    font-size: 0.8125rem;
-    font-weight: 600;
-    line-height: 1.2;
-    text-decoration: underline;
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 3px;
-    transition: color 140ms var(--ease-snap);
-  }
-
-  .category-all-link:hover {
-    color: var(--c-ink);
-  }
-
-  .category-all-link:focus-visible {
-    outline: 3px solid var(--c-focus);
-    outline-offset: 2px;
-    border-radius: 6px;
-  }
-
   .ticket-divider {
     display: flex;
     align-items: center;
@@ -2436,8 +2410,15 @@
     flex: none;
   }
 
+  .auth-google-block {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+
   .auth-google-note {
-    margin: 9px 0 0;
+    margin: 0;
     font-size: 0.75rem;
     line-height: 1.5;
     text-align: center;

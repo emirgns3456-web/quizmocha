@@ -38,6 +38,7 @@ function LoginForm() {
   const [error, setError] = useState<string | null>(
     callbackFailed ? t("authGenericError") : null
   );
+  const [googleError, setGoogleError] = useState<string | null>(null);
 
   // Already signed in (or just signed in): continue into the app.
   useEffect(() => {
@@ -48,9 +49,10 @@ function LoginForm() {
     if (busy || googleBusy) return;
     setGoogleBusy(true);
     setError(null);
+    setGoogleError(null);
     const failure = await startGoogleSignIn({ next, remember });
     if (failure) {
-      setError(t(failure));
+      setGoogleError(t(failure));
       setGoogleBusy(false);
     }
   }
@@ -72,6 +74,7 @@ function LoginForm() {
 
     setBusy(true);
     setError(null);
+    setGoogleError(null);
     const { error: authError } = await supabase.auth.signInWithPassword({
       email: cleanEmail,
       password,
@@ -103,27 +106,6 @@ function LoginForm() {
         </div>
       ) : (
         <>
-          <button
-            type="button"
-            className="stock auth-google w-full"
-            onClick={() => void onGoogle()}
-            disabled={busy || googleBusy}
-          >
-            {googleBusy ? (
-              <>
-                <span className="spinner" aria-hidden="true" />
-                {t("googleConnecting")}
-              </>
-            ) : (
-              <>
-                <GoogleIcon size={18} />
-                {t("googleSignIn")}
-              </>
-            )}
-          </button>
-          <div className="auth-divider auth-divider-tight">
-            <span>{t("orEmail")}</span>
-          </div>
           <form className="auth-form" onSubmit={onSubmit} noValidate>
             <label className="auth-field">
               <span className="label">{t("email")}</span>
@@ -220,6 +202,36 @@ function LoginForm() {
       <div className="auth-divider">
         <span>{t("or")}</span>
       </div>
+      {configured && !loading && !user && (
+        <div className="auth-google-block">
+          <button
+            type="button"
+            className="stock auth-google w-full"
+            onClick={() => void onGoogle()}
+            disabled={busy || googleBusy}
+          >
+            {googleBusy ? (
+              <>
+                <span className="spinner" aria-hidden="true" />
+                {t("googleConnecting")}
+              </>
+            ) : (
+              <>
+                <GoogleIcon size={18} />
+                {t("googleSignIn")}
+              </>
+            )}
+          </button>
+          {googleError && (
+            <p key={googleError} role="alert" className="error-note">
+              <span className="error-badge" aria-hidden="true">
+                <CrossIcon size={12} strokeWidth={3.2} />
+              </span>
+              {googleError}
+            </p>
+          )}
+        </div>
+      )}
       <Link href="/" className="stock w-full auth-guest">
         {t("continueAsGuest")}
       </Link>

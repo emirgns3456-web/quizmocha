@@ -21,7 +21,6 @@ const dict = {
     randomAvatar: "Rastgele avatar",
     random: "Rastgele",
     pickCategory: "Kategori",
-    allCategories: "Tüm kategoriler",
     categoriesLoading: "Kategoriler yükleniyor...",
     speedBonus: "Hız Bonusu",
     namePlaceholder: "İsmin",
@@ -294,7 +293,6 @@ const dict = {
     deletingAccount: "Siliniyor...",
     deleteFailed: "Hesap silinemedi. Tekrar dene.",
     top100Title: "Top 100",
-    top100HomeEyebrow: "Liderlik tablosu",
     top100HomeCta: "Tüm listeyi gör",
     top100Subtitle:
       "QuizMocha'da kaydedilen en yüksek puanlar. Sen de oyna, adını listeye yazdır.",
@@ -464,7 +462,6 @@ const dict = {
     offlineText:
       "QuizMocha şu an çevrimdışı. Canlı çok oyunculu oyunlar internet bağlantısı gerektirir; bağlantın döndüğünde sayfayı yenile.",
     offlineRetry: "Tekrar dene",
-    studioHomeEyebrow: "Test Atölyesi",
     studioHomeTitle: "Kendi testini yaz, düzenle, oynat.",
     studioHomeText:
       "Sorularını bir defter gibi hazırla; istersen tek başına çöz, istersen arkadaşlarınla canlı oda kur.",
@@ -718,7 +715,6 @@ const dict = {
     randomAvatar: "Random avatar",
     random: "Random",
     pickCategory: "Category",
-    allCategories: "All categories",
     categoriesLoading: "Loading categories...",
     speedBonus: "Speed Bonus",
     namePlaceholder: "Your name",
@@ -989,7 +985,6 @@ const dict = {
     deletingAccount: "Deleting...",
     deleteFailed: "Couldn't delete the account. Try again.",
     top100Title: "Top 100",
-    top100HomeEyebrow: "Leaderboard",
     top100HomeCta: "View full list",
     top100Subtitle:
       "The highest scores recorded on QuizMocha. Play and put your name on the board.",
@@ -1161,7 +1156,6 @@ const dict = {
     offlineText:
       "QuizMocha is offline right now. Live multiplayer games need an internet connection; refresh the page once you're back online.",
     offlineRetry: "Try again",
-    studioHomeEyebrow: "Quiz Studio",
     studioHomeTitle: "Write, edit and play your own quizzes.",
     studioHomeText:
       "Build your questions like a notebook; solve them solo or open a live room with friends.",

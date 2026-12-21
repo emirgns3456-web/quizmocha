@@ -30,15 +30,17 @@ export default function RegisterPage() {
   const [busy, setBusy] = useState(false);
   const [googleBusy, setGoogleBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [googleError, setGoogleError] = useState<string | null>(null);
   const [checkEmail, setCheckEmail] = useState(false);
 
   async function onGoogle() {
     if (busy || googleBusy) return;
     setGoogleBusy(true);
     setError(null);
+    setGoogleError(null);
     const failure = await startGoogleSignIn({ next: "/account" });
     if (failure) {
-      setError(t(failure));
+      setGoogleError(t(failure));
       setGoogleBusy(false);
     }
   }
@@ -85,6 +87,7 @@ export default function RegisterPage() {
 
     setBusy(true);
     setError(null);
+    setGoogleError(null);
 
     // Nicknames are unique case-insensitively. Compare the returned rows in
     // JS because ILIKE treats `_` (allowed in usernames) as a wildcard.
@@ -155,28 +158,6 @@ export default function RegisterPage() {
         </div>
       ) : (
         <>
-          <button
-            type="button"
-            className="stock auth-google w-full"
-            onClick={() => void onGoogle()}
-            disabled={busy || googleBusy}
-          >
-            {googleBusy ? (
-              <>
-                <span className="spinner" aria-hidden="true" />
-                {t("googleConnecting")}
-              </>
-            ) : (
-              <>
-                <GoogleIcon size={18} />
-                {t("googleSignUp")}
-              </>
-            )}
-          </button>
-          <p className="auth-hint auth-google-note">{t("googleTermsNote")}</p>
-          <div className="auth-divider auth-divider-tight">
-            <span>{t("orEmail")}</span>
-          </div>
           <form className="auth-form" onSubmit={onSubmit} noValidate>
             <div className="auth-avatar">
               <AvatarPicker value={avatar} onChange={setAvatar} />
@@ -317,6 +298,37 @@ export default function RegisterPage() {
       <div className="auth-divider">
         <span>{t("or")}</span>
       </div>
+      {configured && !checkEmail && !loading && !(user && !busy) && (
+        <div className="auth-google-block">
+          <button
+            type="button"
+            className="stock auth-google w-full"
+            onClick={() => void onGoogle()}
+            disabled={busy || googleBusy}
+          >
+            {googleBusy ? (
+              <>
+                <span className="spinner" aria-hidden="true" />
+                {t("googleConnecting")}
+              </>
+            ) : (
+              <>
+                <GoogleIcon size={18} />
+                {t("googleSignUp")}
+              </>
+            )}
+          </button>
+          {googleError && (
+            <p key={googleError} role="alert" className="error-note">
+              <span className="error-badge" aria-hidden="true">
+                <CrossIcon size={12} strokeWidth={3.2} />
+              </span>
+              {googleError}
+            </p>
+          )}
+          <p className="auth-hint auth-google-note">{t("googleTermsNote")}</p>
+        </div>
+      )}
       <Link href="/" className="stock w-full auth-guest">
         {t("continueAsGuest")}
       </Link>
