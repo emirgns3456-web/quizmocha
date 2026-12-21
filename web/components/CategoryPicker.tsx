@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { config } from "@/lib/config";
 import { useLocale } from "@/lib/i18n";
 import { MIXED, categoryEmoji, categoryLabel } from "@/lib/categories";
@@ -83,6 +84,9 @@ export function CategoryPicker({
             />
           ))}
       </div>
+      <Link href="/categories" className="category-all-link">
+        {t("allCategories")} <span aria-hidden="true">→</span>
+      </Link>
       <span className="sr-only" role="status">
         {loading ? t("categoriesLoading") : ""}
       </span>

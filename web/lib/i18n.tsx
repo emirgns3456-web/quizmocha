@@ -21,6 +21,7 @@ const dict = {
     randomAvatar: "Rastgele avatar",
     random: "Rastgele",
     pickCategory: "Kategori",
+    allCategories: "Tüm kategoriler",
     categoriesLoading: "Kategoriler yükleniyor...",
     speedBonus: "Hız Bonusu",
     namePlaceholder: "İsmin",
@@ -116,6 +117,14 @@ const dict = {
     goRegister: "Kayıt ol",
     goLogin: "Giriş yap",
     or: "veya",
+    orEmail: "veya e-posta ile devam et",
+    googleSignIn: "Google ile giriş yap",
+    googleSignUp: "Google ile kayıt ol",
+    googleConnecting: "Google'a yönlendiriliyor...",
+    googleAuthUnavailable:
+      "Google ile giriş şu anda kullanılamıyor. E-posta ile devam edebilirsin.",
+    googleTermsNote:
+      "Google ile devam ederek Kullanım Şartları ve Veri Politikası'nı kabul etmiş olursun.",
     continueAsGuest: "Misafir olarak oynamaya devam et",
     authNotConfigured:
       "Üyelik servisi henüz bağlanmadı (Supabase anahtarları eksik). Misafir olarak oynamaya devam edebilirsin.",
@@ -285,6 +294,8 @@ const dict = {
     deletingAccount: "Siliniyor...",
     deleteFailed: "Hesap silinemedi. Tekrar dene.",
     top100Title: "Top 100",
+    top100HomeEyebrow: "Liderlik tablosu",
+    top100HomeCta: "Tüm listeyi gör",
     top100Subtitle:
       "QuizMocha'da kaydedilen en yüksek puanlar. Sen de oyna, adını listeye yazdır.",
     top100NotConfigured:
@@ -707,6 +718,7 @@ const dict = {
     randomAvatar: "Random avatar",
     random: "Random",
     pickCategory: "Category",
+    allCategories: "All categories",
     categoriesLoading: "Loading categories...",
     speedBonus: "Speed Bonus",
     namePlaceholder: "Your name",
@@ -802,6 +814,14 @@ const dict = {
     goRegister: "Sign up",
     goLogin: "Sign in",
     or: "or",
+    orEmail: "or continue with email",
+    googleSignIn: "Sign in with Google",
+    googleSignUp: "Sign up with Google",
+    googleConnecting: "Redirecting to Google...",
+    googleAuthUnavailable:
+      "Google sign-in is unavailable right now. You can continue with email.",
+    googleTermsNote:
+      "By continuing with Google, you agree to the Terms of Use and Data Policy.",
     continueAsGuest: "Continue playing as a guest",
     authNotConfigured:
       "Accounts aren't connected yet (Supabase keys are missing). You can keep playing as a guest.",
@@ -969,6 +989,8 @@ const dict = {
     deletingAccount: "Deleting...",
     deleteFailed: "Couldn't delete the account. Try again.",
     top100Title: "Top 100",
+    top100HomeEyebrow: "Leaderboard",
+    top100HomeCta: "View full list",
     top100Subtitle:
       "The highest scores recorded on QuizMocha. Play and put your name on the board.",
     top100NotConfigured:

@@ -6,9 +6,10 @@ import { useRouter } from "next/navigation";
 import { AuthShell } from "@/components/AuthShell";
 import { AvatarPicker } from "@/components/AvatarPicker";
 import { BrandMark } from "@/components/BrandMark";
-import { CheckIcon, CrossIcon } from "@/components/icons";
+import { CheckIcon, CrossIcon, GoogleIcon } from "@/components/icons";
 import { useAuth } from "@/lib/auth/AuthProvider";
 import { authErrorKey, isValidEmail, isValidUsername } from "@/lib/auth/errors";
+import { startGoogleSignIn } from "@/lib/auth/oauth";
 import { clearTabOnlySession } from "@/lib/auth/remember";
 import { useLocale } from "@/lib/i18n";
 import { randomAvatar } from "@/lib/quips";
@@ -27,8 +28,20 @@ export default function RegisterPage() {
   const [avatar, setAvatar] = useState("");
   const [accepted, setAccepted] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [googleBusy, setGoogleBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [checkEmail, setCheckEmail] = useState(false);
+
+  async function onGoogle() {
+    if (busy || googleBusy) return;
+    setGoogleBusy(true);
+    setError(null);
+    const failure = await startGoogleSignIn({ next: "/account" });
+    if (failure) {
+      setError(t(failure));
+      setGoogleBusy(false);
+    }
+  }
 
   useEffect(() => {
     // A random starting avatar is only known on the client; picking it after
@@ -142,6 +155,28 @@ export default function RegisterPage() {
         </div>
       ) : (
         <>
+          <button
+            type="button"
+            className="stock auth-google w-full"
+            onClick={() => void onGoogle()}
+            disabled={busy || googleBusy}
+          >
+            {googleBusy ? (
+              <>
+                <span className="spinner" aria-hidden="true" />
+                {t("googleConnecting")}
+              </>
+            ) : (
+              <>
+                <GoogleIcon size={18} />
+                {t("googleSignUp")}
+              </>
+            )}
+          </button>
+          <p className="auth-hint auth-google-note">{t("googleTermsNote")}</p>
+          <div className="auth-divider auth-divider-tight">
+            <span>{t("orEmail")}</span>
+          </div>
           <form className="auth-form" onSubmit={onSubmit} noValidate>
             <div className="auth-avatar">
               <AvatarPicker value={avatar} onChange={setAvatar} />

@@ -129,7 +129,6 @@ export default function Home() {
   const joiningRef = useRef(false);
   const [error, setError] = useState<string | null>(null);
   const [errorTick, setErrorTick] = useState(0);
-  const joinInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     // Reading a saved profile from localStorage is inherently client-only
@@ -458,7 +457,6 @@ export default function Home() {
 
               <div className="rise-in flex gap-2.5" style={delay(380)}>
                 <input
-                  ref={joinInputRef}
                   className="field min-w-0 flex-1 uppercase tracking-[0.2em] placeholder:normal-case placeholder:tracking-normal"
                   placeholder={t("roomCodePlaceholder")}
                   value={joinCode}

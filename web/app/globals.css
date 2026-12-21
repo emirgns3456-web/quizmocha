@@ -925,6 +925,32 @@
     animation: shimmer 1.4s linear infinite;
   }
 
+  .category-all-link {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 4px;
+    min-height: 40px;
+    color: var(--c-ink-2);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+    transition: color 140ms var(--ease-snap);
+  }
+
+  .category-all-link:hover {
+    color: var(--c-ink);
+  }
+
+  .category-all-link:focus-visible {
+    outline: 3px solid var(--c-focus);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
   .ticket-divider {
     display: flex;
     align-items: center;
@@ -2395,6 +2421,28 @@
     background: var(--c-rule);
   }
 
+  .auth-divider-tight {
+    margin-top: 14px;
+  }
+
+  .auth-google {
+    min-height: 48px;
+    justify-content: center;
+    gap: 10px;
+    font-size: 1rem;
+  }
+
+  .auth-google svg {
+    flex: none;
+  }
+
+  .auth-google-note {
+    margin: 9px 0 0;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    text-align: center;
+  }
+
   .auth-notice {
     margin: 0;
     padding: 14px 16px;
@@ -2656,6 +2704,26 @@
     color: var(--c-muted);
     font-size: 0.6875rem;
     font-weight: 600;
+  }
+
+  /* Compact home leaderboard: top 10 in two balanced columns on wide
+     screens, one column on phones. */
+  .home-top100-card .leader-note {
+    text-align: left;
+  }
+
+  @media (min-width: 760px) {
+    .leader-board-compact {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: repeat(5, auto);
+      grid-auto-flow: column;
+      align-items: stretch;
+    }
+
+    .leader-board-compact .leader-row {
+      height: 100%;
+    }
   }
 
   /* ---- Report page -------------------------------------------------- */
@@ -5224,7 +5292,6 @@
 [data-theme="dark"] :is(
   .stock-primary,
   .stock-danger,
-  .quick-action-primary,
   .chip[aria-checked="true"],
   .perk-dot,
   .score-pill,
@@ -5359,84 +5426,6 @@
   .site-header .brand-word {
     font-size: 0.9375rem;
   }
-}
-
-/* ---- Home quick actions ------------------------------------------- */
-.quick-nav-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-@media (min-width: 640px) {
-  .quick-nav-list {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px;
-  }
-}
-
-.quick-action {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 7px;
-  width: 100%;
-  min-height: 46px;
-  padding: 0 10px;
-  border: 0;
-  border-radius: 13px;
-  background: var(--grain), var(--c-card);
-  box-shadow:
-    inset 0 0 0 1px var(--c-rule),
-    0 3px 0 0 var(--c-edge);
-  color: var(--c-ink);
-  font-family: inherit;
-  font-size: 0.84rem;
-  font-weight: 600;
-  line-height: 1.15;
-  text-align: center;
-  text-decoration: none;
-  cursor: pointer;
-  transition:
-    translate 140ms var(--ease-snap),
-    box-shadow 140ms var(--ease-snap),
-    background-color 160ms var(--ease-snap);
-}
-
-.quick-action:hover:not(:disabled) {
-  translate: 0 -2px;
-  box-shadow:
-    inset 0 0 0 1px var(--c-rule),
-    0 5px 0 0 var(--c-edge);
-}
-
-.quick-action:active:not(:disabled) {
-  translate: 0 2px;
-  box-shadow:
-    inset 0 0 0 1px var(--c-rule),
-    0 1px 0 0 var(--c-edge);
-}
-
-.quick-action:disabled {
-  opacity: 0.6;
-  cursor: default;
-}
-
-.quick-action-primary {
-  background: var(--grain), var(--fibre), var(--c-accent);
-  box-shadow:
-    inset 0 0 0 1px rgba(28, 36, 48, 0.08),
-    0 3px 0 0 var(--c-accent-deep);
-  color: var(--c-ink);
-}
-
-.quick-action-primary:hover:not(:disabled) {
-  box-shadow:
-    inset 0 0 0 1px rgba(28, 36, 48, 0.08),
-    0 5px 0 0 var(--c-accent-deep);
 }
 
 /* ---- Settings page ------------------------------------------------ */
@@ -5936,7 +5925,6 @@
 }
 
 .editor-chip-btn:focus-visible,
-.quick-action:focus-visible,
 .settings-seg-btn:focus-visible,
 .settings-switch:focus-visible,
 .icon-btn:focus-visible,

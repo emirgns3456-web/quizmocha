@@ -62,7 +62,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
           .from("top_scores")
           .select(columns)
           .order("rank", { ascending: true })
-          .limit(100)) as unknown as QueryResult;
+          .limit(compact ? 10 : 100)) as unknown as QueryResult;
 
       let usedFull = true;
       let board = await fetchBoard(FULL_COLUMNS);
@@ -81,7 +81,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
         return;
       }
 
-      const loaded = (board.data ?? []).slice(0, 100);
+      const loaded = (board.data ?? []).slice(0, compact ? 10 : 100);
       setRows(loaded);
       setStatsAvailable(usedFull);
       setState("ready");
@@ -128,7 +128,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
     return () => {
       active = false;
     };
-  }, [configured, reloadTick, profile?.username]);
+  }, [configured, reloadTick, profile?.username, compact]);
 
   const numberFormatter = useMemo(
     () => new Intl.NumberFormat(locale === "tr" ? "tr-TR" : "en-US"),
@@ -230,14 +230,17 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
           )}
           <p className="leader-note">
             {t("top100RankNote")}
-            {statsAvailable && (
+            {statsAvailable && !compact && (
               <>
                 {" "}
                 {t("leaderDetailStats")}.
               </>
             )}
           </p>
-          <ol className="leader-board" aria-label={t("top100Title")}>
+          <ol
+            className={`leader-board${compact ? " leader-board-compact" : ""}`}
+            aria-label={t("top100Title")}
+          >
             {(compact ? rows.slice(0, 10) : rows).map((row) => {
               const isMe =
                 !!profile &&
@@ -259,7 +262,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
                       {row.questions} {t("questions")} ·{" "}
                       {dateFormatter.format(new Date(row.played_at))}
                     </span>
-                    {statsAvailable && (
+                    {statsAvailable && !compact && (
                       <span className="leader-stats tnum">{statSummary(row)}</span>
                     )}
                   </span>
@@ -275,7 +278,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
             href={compact ? "/top100" : "/#masa-kur"}
             className="stock stock-primary mt-5 w-full text-lg"
           >
-            {compact ? t("quickLeaderboard") : t("footerStart")}
+            {compact ? t("top100HomeCta") : t("footerStart")}
           </Link>
         </div>
       )}
@@ -285,11 +288,19 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
   if (compact) {
     return (
       <section
-        className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-12 sm:px-8 sm:pb-16"
+        id="top100"
+        className="relative z-10 mx-auto w-full max-w-6xl scroll-mt-6 px-4 pb-12 sm:px-8 sm:pb-16"
         aria-labelledby="home-leaderboard-title"
       >
-        <div className="card p-4 sm:p-7 lg:p-8">
-          <h2 id="home-leaderboard-title" className="section-title text-2xl sm:text-[1.7rem]">
+        <div className="card home-top100-card p-4 sm:p-7 lg:p-8">
+          <p className="eyebrow">
+            <span className="live-dot" aria-hidden="true" />
+            {t("top100HomeEyebrow")}
+          </p>
+          <h2
+            id="home-leaderboard-title"
+            className="section-title mt-2 text-2xl sm:text-[1.7rem]"
+          >
             {t("top100Title")}
           </h2>
           <p className="mb-5 mt-1.5 text-sm font-medium leading-relaxed text-ink-2 sm:text-base">

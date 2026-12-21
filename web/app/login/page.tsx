@@ -5,9 +5,10 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { AuthShell } from "@/components/AuthShell";
 import { BrandMark } from "@/components/BrandMark";
-import { CrossIcon } from "@/components/icons";
+import { CrossIcon, GoogleIcon } from "@/components/icons";
 import { useAuth } from "@/lib/auth/AuthProvider";
 import { authErrorKey, isValidEmail } from "@/lib/auth/errors";
+import { startGoogleSignIn } from "@/lib/auth/oauth";
 import {
   clearTabOnlySession,
   markTabOnlySession,
@@ -33,6 +34,7 @@ function LoginForm() {
   const [showPassword, setShowPassword] = useState(false);
   const [remember, setRemember] = useState(true);
   const [busy, setBusy] = useState(false);
+  const [googleBusy, setGoogleBusy] = useState(false);
   const [error, setError] = useState<string | null>(
     callbackFailed ? t("authGenericError") : null
   );
@@ -41,6 +43,17 @@ function LoginForm() {
   useEffect(() => {
     if (configured && !loading && user) router.replace(next);
   }, [configured, loading, user, next, router]);
+
+  async function onGoogle() {
+    if (busy || googleBusy) return;
+    setGoogleBusy(true);
+    setError(null);
+    const failure = await startGoogleSignIn({ next, remember });
+    if (failure) {
+      setError(t(failure));
+      setGoogleBusy(false);
+    }
+  }
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -90,6 +103,27 @@ function LoginForm() {
         </div>
       ) : (
         <>
+          <button
+            type="button"
+            className="stock auth-google w-full"
+            onClick={() => void onGoogle()}
+            disabled={busy || googleBusy}
+          >
+            {googleBusy ? (
+              <>
+                <span className="spinner" aria-hidden="true" />
+                {t("googleConnecting")}
+              </>
+            ) : (
+              <>
+                <GoogleIcon size={18} />
+                {t("googleSignIn")}
+              </>
+            )}
+          </button>
+          <div className="auth-divider auth-divider-tight">
+            <span>{t("orEmail")}</span>
+          </div>
           <form className="auth-form" onSubmit={onSubmit} noValidate>
             <label className="auth-field">
               <span className="label">{t("email")}</span>

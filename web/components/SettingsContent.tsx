@@ -152,24 +152,16 @@ export function SettingsContent() {
           )}
         </div>
 
-        <div className="settings-links">
-          {configured && user && (
+        {configured && user && (
+          <div className="settings-links">
             <Link href="/account" className="stock stock-sm">
               {t("settingsAccount")}
             </Link>
-          )}
-          {configured && user && (
             <Link href="/history" className="stock stock-sm">
               {t("settingsHistory")}
             </Link>
-          )}
-          <Link href="/create" className="stock stock-sm">
-            {t("quickStudio")}
-          </Link>
-          <Link href="/top100" className="stock stock-sm">
-            {t("quickLeaderboard")}
-          </Link>
-        </div>
+          </div>
+        )}
 
         <p className="auth-hint text-center">{t("settingsSavedLocally")}</p>
       </div>
