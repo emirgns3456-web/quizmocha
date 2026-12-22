@@ -40,12 +40,17 @@ olarak eskisi gibi çalışmaya devam eder.
    dosyasını da çalıştırın. Bu dosya, oyuncunun **Hesabım** sayfasından kendi
    hesabını silebilmesi için `delete_own_account()` fonksiyonunu ekler (silinen
    hesabın profili ve oyun geçmişi de otomatik silinir).
-   Son olarak
-   [`supabase/migrations/0003_top100.sql`](../supabase/migrations/0003_top100.sql)
-   dosyasını çalıştırın. Bu dosya `/top100` sayfasının okuduğu herkese açık
-   `top_scores` görünümünü oluşturur: her oyuncunun en yüksek tek oyun puanına
-   göre sıralama (yalnızca kullanıcı adı, avatar, puan, soru sayısı ve tarih;
-   e-posta veya kullanıcı kimliği görünmez).
+   Ardından sırasıyla
+   [`supabase/migrations/0003_top100.sql`](../supabase/migrations/0003_top100.sql),
+   [`supabase/migrations/0004_top100_stats_and_reports.sql`](../supabase/migrations/0004_top100_stats_and_reports.sql)
+   ve
+   [`supabase/migrations/0005_top100_total_points_ranking.sql`](../supabase/migrations/0005_top100_total_points_ranking.sql)
+   dosyalarını çalıştırın. Bunlar `/top100` sayfasının okuduğu herkese açık
+   `top_scores` görünümünü, oyun istatistiklerini ve kayıtlı destek bildirimlerini
+   oluşturur. `0005` sıralamayı oyuncunun tüm kayıtlı oyunlarındaki toplam
+   puanına göre yapar (eşitlikte en yüksek tek oyun puanı belirleyicidir; yalnızca
+   kullanıcı adı, avatar, puanlar, soru sayısı ve tarih görünür, e-posta veya
+   kullanıcı kimliği görünmez).
 3. **Project Settings → API** (veya **Connect**):
    - `Project URL` → `NEXT_PUBLIC_SUPABASE_URL`
    - `anon` / `public` anahtarı → `NEXT_PUBLIC_SUPABASE_ANON_KEY`
@@ -261,8 +266,9 @@ Vercel ve Fly panelleri sertifikayı kendisi yeniler.
       giriliyor. Oda ekranındaki "Davet et" telefonun paylaşım menüsünü açıyor.
 - [ ] Oyun ekranındaki hoparlör düğmesi sesi kapatıp açıyor; tercih sayfa
       yenilendikten sonra korunuyor.
-- [ ] `/top100` sayfası bitirilen oyunların en iyilerini gösteriyor (Supabase'de
-      `0003_top100.sql` çalıştırıldı); giriş yapmadan da açılıyor.
+- [ ] `/top100` sayfası oyuncuları kayıtlı oyunlardaki toplam puana göre
+      sıralıyor (Supabase'de `0003`, `0004` ve `0005` SQL dosyaları çalıştırıldı);
+      giriş yapmadan da açılıyor.
 - [ ] Kayıt formu Kullanım Şartları + Veri Politikası onayı olmadan gönderilmiyor;
       girişte "Beni hatırla" açıkken oturum tarayıcı yeniden açılınca korunuyor,
       kapalıyken yalnızca o sekmede kalıyor.
@@ -284,7 +290,7 @@ Vercel ve Fly panelleri sertifikayı kendisi yeniler.
 | Girişte "Bir şeyler ters gitti" | `NEXT_PUBLIC_SUPABASE_URL` yanlış ya da `.env.local` sonrası sunucu yeniden başlatılmadı. |
 | Kayıt olunuyor ama profil boş / "Profil bilgisi yüklenemedi" | SQL migration çalıştırılmadı ya da tetikleyici oluşmadı; SQL Editor'de `0001_profiles_and_results.sql` dosyasını çalıştırın. |
 | "Hesabımı sil" hata veriyor | `0002_delete_own_account.sql` dosyası çalıştırılmamış olabilir; SQL Editor'de bir kez çalıştırın. |
-| `/top100` "yüklenemedi" diyor veya liste boş kalıyor | `0003_top100.sql` çalıştırılmamış ya da henüz kayıtlı (girişliyken bitirilmiş) bir oyun yok. SQL'i çalıştırıp bir oyunu hesap açıkken bitirin; Supabase'de RLS'in `top_scores` görünümüne izin verdiğinden emin olun. |
+| `/top100` "yüklenemedi" diyor veya liste boş kalıyor | `0003`–`0005` SQL dosyaları çalıştırılmamış ya da henüz kayıtlı (girişliyken bitirilmiş) bir oyun yok. SQL'i çalıştırıp bir oyunu hesap açıkken bitirin; Supabase'de RLS'in `top_scores` görünümüne izin verdiğinden emin olun. Sıralama hâlâ tek oyun puanına göre çıkıyorsa `0005_top100_total_points_ranking.sql` dosyasını çalıştırın. |
 | Hata Bildir e-postası kimseye ulaşmıyor | `destek@quizmocha.com.tr` adresi için gerçek bir gelen kutusu/yönlendirme kurun veya Vercel'de `NEXT_PUBLIC_SUPPORT_EMAIL` değişkenini kullandığınız adresle değiştirip yeniden deploy edin. |
 | Doğrulama e-postası gelmiyor | Supabase'in varsayılan e-posta servisi sınırlı; Authentication → SMTP ile kendi servisinizi bağlayın veya test için Confirm email'i kapatın. |
 | E-posta bağlantısı `localhost`'a gidiyor | Supabase Site URL / Redirect URLs hâlâ yerel adresi gösteriyor. Canlı adresleri ekleyin. |

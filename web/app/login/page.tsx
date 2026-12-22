@@ -232,9 +232,6 @@ function LoginForm() {
           )}
         </div>
       )}
-      <Link href="/" className="stock w-full auth-guest">
-        {t("continueAsGuest")}
-      </Link>
     </AuthShell>
   );
 }

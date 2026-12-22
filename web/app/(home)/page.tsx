@@ -129,7 +129,6 @@ export default function Home() {
   const joiningRef = useRef(false);
   const [error, setError] = useState<string | null>(null);
   const [errorTick, setErrorTick] = useState(0);
-  const [showPlayBar, setShowPlayBar] = useState(false);
 
   useEffect(() => {
     // Reading a saved profile from localStorage is inherently client-only
@@ -155,38 +154,6 @@ export default function Home() {
     localStorage.setItem(NAME_KEY, profile.username);
     localStorage.setItem(AVATAR_KEY, profile.avatar);
   }, [profile]);
-
-  // Show the mobile quick-play bar only after the setup card has scrolled
-  // away and hide it before the footer so it never covers legal links.
-  useEffect(() => {
-    const setup = document.getElementById("masa-kur");
-    const footer = document.getElementById("site-footer");
-    if (!setup || !footer || typeof IntersectionObserver === "undefined") return;
-    let setupInView = true;
-    let footerInView = false;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.target === setup) setupInView = entry.isIntersecting;
-          if (entry.target === footer) footerInView = entry.isIntersecting;
-        }
-        setShowPlayBar(!setupInView && !footerInView);
-      },
-      { rootMargin: "0px 0px -12% 0px" }
-    );
-    observer.observe(setup);
-    observer.observe(footer);
-    return () => observer.disconnect();
-  }, []);
-
-  function scrollToSetup() {
-    const setup = document.getElementById("masa-kur");
-    if (!setup) return;
-    const reduce =
-      document.documentElement.dataset.motion === "reduce" ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    setup.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-  }
 
   function saveName(v: string) {
     setName(v);
@@ -681,9 +648,6 @@ export default function Home() {
         <div className="home-faq-grid mt-5">
           {homeFaq.map((item) => (
             <article key={item.q} className="home-faq-card">
-              <span className="home-faq-mark" aria-hidden="true">
-                ?
-              </span>
               <h3>{item.q}</h3>
               <p>{item.a}</p>
             </article>
@@ -694,19 +658,6 @@ export default function Home() {
       <Top100Content compact />
 
       <SiteFooter />
-
-      {showPlayBar && (
-        <div className="mobile-playbar">
-          <button
-            type="button"
-            className="stock stock-primary"
-            onClick={scrollToSetup}
-          >
-            <PlayIcon size={18} />
-            {t("mobilePlayCta")}
-          </button>
-        </div>
-      )}
     </div>
   );
 }

@@ -123,7 +123,6 @@ const dict = {
       "Google ile giriş şu anda kullanılamıyor. E-posta ile devam edebilirsin.",
     googleTermsNote:
       "Google ile devam ederek Kullanım Şartları ve Veri Politikası'nı kabul etmiş olursun.",
-    continueAsGuest: "Misafir olarak oynamaya devam et",
     authNotConfigured:
       "Üyelik servisi henüz bağlanmadı (Supabase anahtarları eksik). Misafir olarak oynamaya devam edebilirsin.",
     checkEmail:
@@ -313,15 +312,16 @@ const dict = {
     deleteFailed: "Hesap silinemedi. Tekrar dene.",
     top100Title: "Top 100",
     top100HomeCta: "Tüm listeyi gör",
-    mobilePlayCta: "Hemen oyna",
     top100Subtitle:
-      "QuizMocha'da kaydedilen en yüksek puanlar. Sen de oyna, adını listeye yazdır.",
+      "QuizMocha'da kaydedilen toplam puanlar. Sen de oyna, adını listeye yazdır.",
     top100NotConfigured:
       "Üyelik sistemi henüz yapılandırılmadı (Supabase anahtarları eksik). Misafir olarak oynamaya devam edebilirsin; kayıtlı oyunlar tutulduğunda en iyiler burada listelenir.",
     top100LoadError:
       "En iyiler listesi şu an yüklenemedi. Lütfen biraz sonra tekrar dene.",
     top100Empty: "Henüz listeye giren bir oyun yok. İlk rekoru sen kır!",
     top100RankNote:
+      "Sıralama, oyuncuların kayıtlı oyunlardaki toplam puanına göre yapılır.",
+    top100RankNoteLegacy:
       "Sıralama, her oyuncunun en yüksek tek oyun puanına göre yapılır.",
     termsMetaTitle: "Kullanım Şartları",
     termsIntro:
@@ -475,7 +475,8 @@ const dict = {
     wins: "Galibiyet",
     winRate: "Kazanma oranı",
     accuracy: "İsabet oranı",
-    leaderDetailStats: "Oyun, galibiyet, kazanma oranı ve toplam puan",
+    leaderDetailStats: "Oyun, galibiyet, kazanma oranı ve en yüksek puan",
+    leaderDetailStatsLegacy: "Oyun, galibiyet, kazanma oranı ve toplam puan",
     pwaUpdateReady: "Yeni bir sürüm hazır.",
     pwaRefresh: "Yenile",
     offlineTitle: "Bağlantı yok",
@@ -837,7 +838,6 @@ const dict = {
       "Google sign-in is unavailable right now. You can continue with email.",
     googleTermsNote:
       "By continuing with Google, you agree to the Terms of Use and Data Policy.",
-    continueAsGuest: "Continue playing as a guest",
     authNotConfigured:
       "Accounts aren't connected yet (Supabase keys are missing). You can keep playing as a guest.",
     checkEmail:
@@ -1025,15 +1025,16 @@ const dict = {
     deleteFailed: "Couldn't delete the account. Try again.",
     top100Title: "Top 100",
     top100HomeCta: "View full list",
-    mobilePlayCta: "Play now",
     top100Subtitle:
-      "The highest scores recorded on QuizMocha. Play and put your name on the board.",
+      "Total points earned across QuizMocha games. Play and put your name on the board.",
     top100NotConfigured:
       "Accounts aren't connected yet (Supabase keys are missing). You can keep playing as a guest; the top scores will appear here once recorded games are stored.",
     top100LoadError:
       "Couldn't load the leaderboard right now. Please try again in a moment.",
     top100Empty: "No games on the board yet. Set the first record!",
     top100RankNote:
+      "Ranking is based on each player's total points across saved games.",
+    top100RankNoteLegacy:
       "Ranking is based on each player's highest single-game score.",
     termsMetaTitle: "Terms of Use",
     termsIntro:
@@ -1189,7 +1190,8 @@ const dict = {
     wins: "Wins",
     winRate: "Win rate",
     accuracy: "Accuracy",
-    leaderDetailStats: "Games, wins, win rate and total points",
+    leaderDetailStats: "Games, wins, win rate and best score",
+    leaderDetailStatsLegacy: "Games, wins, win rate and total points",
     pwaUpdateReady: "A new version is ready.",
     pwaRefresh: "Refresh",
     offlineTitle: "You're offline",

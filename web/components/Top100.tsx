@@ -22,20 +22,26 @@ interface LeaderRow {
   wins?: number | null;
   win_rate?: number | null;
   total_points?: number | null;
+  /** Added by migration 0005; "total_points" on the ranked-by-total view. */
+  ranking_basis?: string | null;
 }
 
 type LoadState = "loading" | "ready" | "error";
 
 const BASE_COLUMNS = "rank, username, avatar, score, questions, played_at";
 const FULL_COLUMNS = `${BASE_COLUMNS}, games_played, wins, win_rate, total_points`;
+// 0005 appends `ranking_basis` and orders the view by total_points. If that
+// column is missing we fall back to the 0004 (best single game) view and
+// finally to the 0003 base view before any stats migration is applied.
+const TOTAL_RANK_COLUMNS = `${FULL_COLUMNS}, ranking_basis`;
 
 /**
  * Top 100 leaderboard, backed by the public `top_scores` view
- * (supabase/migrations/0003_top100.sql + 0004_top100_stats_and_reports.sql).
- * Ranking is each player's best single game. Migration 0004 adds real
- * aggregates (games played, wins, win rate, total points); until it is
- * applied the board still works with the original columns and shows "—" for
- * the new stats instead of inventing values.
+ * (supabase/migrations/0003_top100.sql, 0004_top100_stats_and_reports.sql and
+ * 0005_top100_total_points_ranking.sql). With 0005 the ranking is the player's
+ * total points across all saved games; older databases still work with the
+ * previous best-single-game ordering and show "—" for missing stats instead
+ * of inventing values.
  */
 export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
   const { configured, profile } = useAuth();
@@ -45,6 +51,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
   const [state, setState] = useState<LoadState>(configured ? "loading" : "ready");
   const [reloadTick, setReloadTick] = useState(0);
   const [statsAvailable, setStatsAvailable] = useState(true);
+  const [rankingByTotal, setRankingByTotal] = useState(true);
 
   useEffect(() => {
     if (!configured) return;
@@ -64,12 +71,22 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
           .order("rank", { ascending: true })
           .limit(compact ? 10 : 100)) as unknown as QueryResult;
 
+      let columnsUsed = TOTAL_RANK_COLUMNS;
+      let byTotal = true;
       let usedFull = true;
-      let board = await fetchBoard(FULL_COLUMNS);
+      let board = await fetchBoard(columnsUsed);
       if (board.error) {
-        // Before migration 0004 the aggregate columns don't exist yet.
-        usedFull = false;
-        board = await fetchBoard(BASE_COLUMNS);
+        // Migration 0005 (total-points ranking) is not applied yet; use the
+        // 0004 best-single-game view if its stats columns are available.
+        byTotal = false;
+        columnsUsed = FULL_COLUMNS;
+        board = await fetchBoard(columnsUsed);
+        if (board.error) {
+          // Before migration 0004 even the aggregate columns are missing.
+          usedFull = false;
+          columnsUsed = BASE_COLUMNS;
+          board = await fetchBoard(columnsUsed);
+        }
       }
 
       if (!active) return;
@@ -83,6 +100,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
 
       const loaded = (board.data ?? []).slice(0, compact ? 10 : 100);
       setRows(loaded);
+      setRankingByTotal(byTotal);
       setStatsAvailable(usedFull);
       setState("ready");
 
@@ -117,7 +135,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
         }
         return result.data;
       };
-      let own = await fetchOwn(usedFull ? FULL_COLUMNS : BASE_COLUMNS);
+      let own = await fetchOwn(columnsUsed);
       if (own === null && usedFull) {
         own = await fetchOwn(BASE_COLUMNS);
       }
@@ -156,6 +174,9 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
     value === null || value === undefined ? dash : numberFormatter.format(value);
   const fmtPercent = (value: number | null | undefined) =>
     value === null || value === undefined ? dash : percentFormatter.format(value);
+  const primaryScore = (row: LeaderRow) =>
+    rankingByTotal ? row.total_points ?? 0 : row.score;
+  const primaryScoreLabel = t(rankingByTotal ? "totalPoints" : "bestScore");
 
   function statSummary(row: LeaderRow) {
     return [
@@ -164,7 +185,9 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
       // wins are shown as unavailable rather than as a misleading zero.
       `${row.win_rate === null || row.win_rate === undefined ? dash : fmtInt(row.wins)} ${t("wins")}`,
       `${fmtPercent(row.win_rate)} ${t("winRate")}`,
-      `${fmtInt(row.total_points)} ${t("totalPoints")}`,
+      rankingByTotal
+        ? `${fmtInt(row.score)} ${t("bestScore")}`
+        : `${fmtInt(row.total_points)} ${t("totalPoints")}`,
     ].join(" · ");
   }
 
@@ -220,7 +243,8 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
                     <span className="leader-you-name">{ownRank.username}</span>
                   </p>
                   <p className="leader-you-meta tnum">
-                    {fmtInt(ownRank.score)} {t("bestScore")} · {statSummary(ownRank)}
+                    {fmtInt(primaryScore(ownRank))} {primaryScoreLabel} ·{" "}
+                    {statSummary(ownRank)}
                   </p>
                 </>
               ) : (
@@ -229,11 +253,14 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
             </section>
           )}
           <p className="leader-note">
-            {t("top100RankNote")}
+            {t(rankingByTotal ? "top100RankNote" : "top100RankNoteLegacy")}
             {statsAvailable && !compact && (
               <>
                 {" "}
-                {t("leaderDetailStats")}.
+                {t(
+                  rankingByTotal ? "leaderDetailStats" : "leaderDetailStatsLegacy"
+                )}
+                .
               </>
             )}
           </p>
@@ -267,8 +294,8 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
                     )}
                   </span>
                   <span className="leader-score tnum">
-                    {numberFormatter.format(row.score)}
-                    <small>{t("bestScore")}</small>
+                    {numberFormatter.format(primaryScore(row))}
+                    <small>{primaryScoreLabel}</small>
                   </span>
                 </li>
               );

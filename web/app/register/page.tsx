@@ -329,9 +329,6 @@ export default function RegisterPage() {
           <p className="auth-hint auth-google-note">{t("googleTermsNote")}</p>
         </div>
       )}
-      <Link href="/" className="stock w-full auth-guest">
-        {t("continueAsGuest")}
-      </Link>
     </AuthShell>
   );
 }

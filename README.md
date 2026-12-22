@@ -42,7 +42,7 @@ Copy `web/.env.local.example` to `web/.env.local` and fill in the values you nee
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon/public key |
 | `NEXT_PUBLIC_SUPPORT_EMAIL` | Optional inbox shown on `/report` (default `destek@quizmocha.com.tr`) |
 
-Accounts need the SQL in `supabase/migrations/0001_profiles_and_results.sql` (profiles, RLS and game history), `supabase/migrations/0002_delete_own_account.sql` ("Hesabımı sil" account deletion) and `supabase/migrations/0003_top100.sql` (public `top_scores` view behind `/top100`) run once in the Supabase SQL Editor. Full setup and deployment steps: [`docs/deploy-supabase-vercel.md`](docs/deploy-supabase-vercel.md).
+Accounts need the SQL in `supabase/migrations/0001_profiles_and_results.sql` (profiles, RLS and game history), `supabase/migrations/0002_delete_own_account.sql` ("Hesabımı sil" account deletion), `supabase/migrations/0003_top100.sql` (public `top_scores` view behind `/top100`), `supabase/migrations/0004_top100_stats_and_reports.sql` (game stats and support reports) and `supabase/migrations/0005_top100_total_points_ranking.sql` (rank the leaderboard by total points) run once in the Supabase SQL Editor, in order. Full setup and deployment steps: [`docs/deploy-supabase-vercel.md`](docs/deploy-supabase-vercel.md).
 
 **Windows, one click:** double-click `baslat.cmd` in the project root. It opens two small console windows (API on `:8080`, web on `:3000`), installs web dependencies on first run, and opens `http://localhost:3000` in your browser once it is ready. Close both windows to stop.
 
@@ -101,7 +101,7 @@ Go ve Node.js (npm) kurulu olmalı.
 
 ### Üyelik (Supabase) ve yayın (Vercel + quizmocha.com.tr)
 
-- Yerelde üyelik ekranlarını denemek için `web/.env.local` dosyasına Supabase projenizin `NEXT_PUBLIC_SUPABASE_URL` ve `NEXT_PUBLIC_SUPABASE_ANON_KEY` değerlerini yazın; SQL dosyalarını (`supabase/migrations/0001_profiles_and_results.sql`, hesap silme için `0002_delete_own_account.sql` ve Top 100 için `0003_top100.sql`) bir kez Supabase SQL Editor'de çalıştırın.
+- Yerelde üyelik ekranlarını denemek için `web/.env.local` dosyasına Supabase projenizin `NEXT_PUBLIC_SUPABASE_URL` ve `NEXT_PUBLIC_SUPABASE_ANON_KEY` değerlerini yazın; SQL dosyalarını (`supabase/migrations/0001_profiles_and_results.sql`, hesap silme için `0002_delete_own_account.sql`, Top 100 ve istatistikler için `0003_top100.sql`, `0004_top100_stats_and_reports.sql` ve toplam puan sıralaması için `0005_top100_total_points_ranking.sql`) sırayla bir kez Supabase SQL Editor'de çalıştırın.
 - Bu değerler boşsa oyun misafir modunda çalışmaya devam eder; altbilgideki sayfalar (`/rules`, `/top100`, `/terms`, `/cookies`, `/privacy`, `/report`) ve Hata Bildir formu yine de açılır. Hata Bildir sayfasının e-posta adresini değiştirmek için `NEXT_PUBLIC_SUPPORT_EMAIL` kullanabilirsiniz (varsayılan `destek@quizmocha.com.tr`).
 - Supabase projesi açma, SQL'i çalıştırma, Go sunucusunu Fly.io'ya, arayüzü Vercel'e koyma ve `quizmocha.com.tr` alan adını (DNS + SSL + Supabase yönlendirme adresleri) bağlama adımlarının tamamı: [`docs/deploy-supabase-vercel.md`](docs/deploy-supabase-vercel.md).
 

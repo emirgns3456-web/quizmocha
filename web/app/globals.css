@@ -2241,14 +2241,6 @@
     }
   }
 
-  .auth-guest {
-    min-height: 48px;
-    padding: 10px 14px;
-    white-space: normal;
-    text-align: center;
-    line-height: 1.2;
-  }
-
   .auth-top {
     display: flex;
     align-items: center;
@@ -3247,41 +3239,12 @@
   }
 
   .home-faq-card {
-    position: relative;
-    padding: 16px 18px 16px 52px;
+    padding: 16px 18px;
     border-radius: 18px;
     background: var(--grain), var(--c-card);
     box-shadow:
       inset 0 0 0 1.5px var(--c-rule),
       0 3px 0 0 var(--c-edge);
-  }
-
-  .home-faq-mark {
-    position: absolute;
-    top: 15px;
-    left: 16px;
-    display: grid;
-    place-items: center;
-    width: 26px;
-    height: 26px;
-    border-radius: 9px;
-    background: var(--c-accent);
-    box-shadow: 0 2px 0 0 var(--c-accent-deep);
-    color: var(--c-ink);
-    font-size: 0.875rem;
-    font-weight: 700;
-    line-height: 1;
-  }
-
-  .home-faq-card:nth-child(3n + 2) .home-faq-mark {
-    background: var(--c-mint);
-    box-shadow: 0 2px 0 0 var(--c-mint-deep);
-  }
-
-  .home-faq-card:nth-child(3n) .home-faq-mark {
-    background: var(--c-coral-soft);
-    box-shadow: 0 2px 0 0 var(--c-coral);
-    color: var(--c-coral-deep);
   }
 
   .home-faq-card h3 {
@@ -3306,21 +3269,12 @@
     }
 
     .home-faq-card {
-      padding: 14px 14px 14px 48px;
+      padding: 14px;
       border-radius: 16px;
     }
 
     .home-faq-card h3 {
       font-size: 0.9375rem;
-    }
-
-    .home-faq-mark {
-      top: 13px;
-      left: 13px;
-      width: 24px;
-      height: 24px;
-      border-radius: 8px;
-      font-size: 0.8125rem;
     }
   }
 
@@ -3328,46 +3282,6 @@
     .home-faq-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
-    }
-  }
-
-  /* ---- Mobile quick-play bar (home) --------------------------------
-     Shown by scroll state once the setup card leaves the viewport; hidden
-     above 639px and before the footer so it never covers legal links. */
-  .mobile-playbar {
-    display: none;
-  }
-
-  @media (max-width: 639px) {
-    .mobile-playbar {
-      position: fixed;
-      inset: auto 0 0 0;
-      z-index: 45;
-      display: block;
-      padding: 18px 16px calc(10px + env(safe-area-inset-bottom));
-      background: linear-gradient(
-        to top,
-        color-mix(in oklab, var(--c-paper) 96%, transparent) 68%,
-        transparent
-      );
-      pointer-events: none;
-    }
-
-    .mobile-playbar .stock {
-      width: 100%;
-      pointer-events: auto;
-      animation: playbar-in 220ms var(--ease-spring) both;
-    }
-  }
-
-  @keyframes playbar-in {
-    from {
-      opacity: 0;
-      translate: 0 14px;
-    }
-    to {
-      opacity: 1;
-      translate: 0 0;
     }
   }
 
