@@ -448,6 +448,147 @@ func TestRoom_GameFinished_reportsAuthoritativePerPlayerStats(t *testing.T) {
 	}
 }
 
+func TestRoom_SnapshotFor_questionPhaseNeverLeaksCorrectAnswer(t *testing.T) {
+	players, questions := twoPlayerQuiz()
+	questions[0].Explanation = "Because it is."
+	r := NewRoom(players, questions)
+	now := time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)
+	r.Start(now)
+	r.SubmitAnswer("alice", 1, now.Add(time.Second))
+
+	snap := r.SnapshotFor("alice")
+	if snap.Phase != PhaseQuestion {
+		t.Fatalf("Phase = %v, want PhaseQuestion", snap.Phase)
+	}
+	if snap.Question == nil || snap.Question.ID != "q1" {
+		t.Fatalf("Question = %+v, want q1", snap.Question)
+	}
+	if snap.Index != 1 || snap.Total != 2 {
+		t.Errorf("Index/Total = %d/%d, want 1/2", snap.Index, snap.Total)
+	}
+	if snap.CorrectChoice != nil {
+		t.Errorf("CorrectChoice = %d, want nil before reveal", *snap.CorrectChoice)
+	}
+	if snap.Explanation != "" {
+		t.Errorf("Explanation = %q, want empty before reveal", snap.Explanation)
+	}
+	if snap.MyAnswerChoice == nil || *snap.MyAnswerChoice != 1 {
+		t.Errorf("MyAnswerChoice = %v, want 1", snap.MyAnswerChoice)
+	}
+	if len(snap.AnsweredIDs) != 1 || snap.AnsweredIDs[0] != "alice" {
+		t.Errorf("AnsweredIDs = %v, want [alice]", snap.AnsweredIDs)
+	}
+	if !snap.Deadline.Equal(now.Add(10 * time.Second)) {
+		t.Errorf("Deadline = %v, want %v", snap.Deadline, now.Add(10*time.Second))
+	}
+
+	bobSnap := r.SnapshotFor("bob")
+	if bobSnap.MyAnswerChoice != nil {
+		t.Errorf("bob MyAnswerChoice = %d, want nil", *bobSnap.MyAnswerChoice)
+	}
+}
+
+func TestRoom_SnapshotFor_revealIncludesPublicAnswerAndScores(t *testing.T) {
+	players, questions := twoPlayerQuiz()
+	questions[0].Explanation = "Because it is."
+	r := NewRoom(players, questions)
+	now := time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)
+	r.Start(now)
+	r.SubmitAnswer("alice", 1, now.Add(time.Second))
+	r.SubmitAnswer("bob", 2, now.Add(2*time.Second))
+
+	snap := r.SnapshotFor("alice")
+	if snap.Phase != PhaseReveal {
+		t.Fatalf("Phase = %v, want PhaseReveal", snap.Phase)
+	}
+	if snap.CorrectChoice == nil || *snap.CorrectChoice != 1 {
+		t.Errorf("CorrectChoice = %v, want 1", snap.CorrectChoice)
+	}
+	if snap.PointsAwarded["alice"] <= 0 {
+		t.Errorf("alice PointsAwarded = %d, want > 0", snap.PointsAwarded["alice"])
+	}
+	if snap.Scores["alice"] <= 0 {
+		t.Errorf("alice Score = %d, want > 0", snap.Scores["alice"])
+	}
+	if snap.Explanation != "Because it is." {
+		t.Errorf("Explanation = %q, want %q", snap.Explanation, "Because it is.")
+	}
+	if snap.MyAnswerChoice == nil || *snap.MyAnswerChoice != 1 {
+		t.Errorf("MyAnswerChoice = %v, want 1", snap.MyAnswerChoice)
+	}
+}
+
+func TestRoom_SnapshotFor_finishedIncludesStatsAndVerdict(t *testing.T) {
+	players, questions := twoPlayerQuiz()
+	r := NewRoom(players, questions)
+	now := time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)
+	r.Start(now)
+	r.SubmitAnswer("alice", 1, now.Add(time.Second))
+	r.SubmitAnswer("bob", 2, now.Add(2*time.Second))
+	r.NextQuestion(now.Add(3 * time.Second))
+	r.SubmitAnswer("alice", 0, now.Add(4*time.Second))
+	r.SubmitAnswer("bob", 0, now.Add(5*time.Second))
+	r.NextQuestion(now.Add(6 * time.Second))
+
+	snap := r.SnapshotFor("alice")
+	if snap.Phase != PhaseFinished {
+		t.Fatalf("Phase = %v, want PhaseFinished", snap.Phase)
+	}
+	if snap.Stats["alice"].Correct != 2 {
+		t.Errorf("alice Correct = %d, want 2", snap.Stats["alice"].Correct)
+	}
+	if snap.Scores["alice"] <= 0 {
+		t.Errorf("alice final score = %d, want > 0", snap.Scores["alice"])
+	}
+	if snap.CorrectChoice == nil || *snap.CorrectChoice != 0 {
+		t.Errorf("CorrectChoice = %v, want 0", snap.CorrectChoice)
+	}
+	if snap.MyAnswerChoice == nil || *snap.MyAnswerChoice != 0 {
+		t.Errorf("MyAnswerChoice = %v, want 0", snap.MyAnswerChoice)
+	}
+}
+
+func TestRoom_SnapshotFor_afterResetIsEmptyLobby(t *testing.T) {
+	players, questions := twoPlayerQuiz()
+	r := NewRoom(players, questions)
+	now := time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)
+	r.Start(now)
+	r.SubmitAnswer("alice", 1, now.Add(time.Second))
+	r.SubmitAnswer("bob", 2, now.Add(2*time.Second))
+	r.NextQuestion(now.Add(3 * time.Second))
+	r.SubmitAnswer("alice", 0, now.Add(4*time.Second))
+	r.SubmitAnswer("bob", 0, now.Add(5*time.Second))
+	r.NextQuestion(now.Add(6 * time.Second))
+
+	r.Reset([]Question{{ID: "q9", Choices: []string{"a", "b", "c", "d"}, Correct: 0, Duration: 5 * time.Second}})
+
+	snap := r.SnapshotFor("alice")
+	if snap.Phase != PhaseLobby {
+		t.Fatalf("Phase = %v, want PhaseLobby", snap.Phase)
+	}
+	if snap.Question != nil {
+		t.Errorf("Question = %+v, want nil in lobby snapshot", snap.Question)
+	}
+	if len(snap.Scores) != 0 || len(snap.PointsAwarded) != 0 || len(snap.AnsweredIDs) != 0 || len(snap.Stats) != 0 {
+		t.Errorf("lobby snapshot should be empty, got %+v", snap)
+	}
+	if snap.CorrectChoice != nil || snap.MyAnswerChoice != nil {
+		t.Errorf("lobby snapshot leaked answer state: correct=%v mine=%v", snap.CorrectChoice, snap.MyAnswerChoice)
+	}
+}
+
+func TestRoom_Start_emptyQuestionSetStaysInLobby(t *testing.T) {
+	players, _ := twoPlayerQuiz()
+	r := NewRoom(players, nil)
+
+	if events := r.Start(time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)); len(events) != 0 {
+		t.Errorf("events = %v, want none", events)
+	}
+	if r.Phase() != PhaseLobby {
+		t.Errorf("Phase = %v, want PhaseLobby", r.Phase())
+	}
+}
+
 // findEvent returns the first event of type T in events, failing the test if none found.
 func findEvent[T any](t *testing.T, events []Event) T {
 	t.Helper()

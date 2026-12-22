@@ -154,6 +154,16 @@ func (a *RoomActor) Reset(questions []game.Question) {
 	})
 }
 
+// Snapshot returns the current room state for a reconnecting player.
+func (a *RoomActor) Snapshot(id game.PlayerID) game.Snapshot {
+	var snap game.Snapshot
+	a.exec(func(now time.Time) []game.Event {
+		snap = a.room.SnapshotFor(id)
+		return nil
+	})
+	return snap
+}
+
 // QuestionCount returns how many questions the room's current set holds.
 func (a *RoomActor) QuestionCount() int {
 	a.sourceMu.Lock()
@@ -268,6 +278,13 @@ func (a *RoomActor) loop() {
 				deadline = nil
 				stopTimer(next)
 				next = time.NewTimer(a.revealDelay)
+			case game.GameReset:
+				// A rematch can be requested while a question/reveal timer is
+				// still armed through the API; cancel it so it can never fire
+				// against the next round's freshly reset state.
+				stopTimer(deadline)
+				stopTimer(next)
+				deadline, next = nil, nil
 			case game.GameFinished:
 				stopTimer(deadline)
 				stopTimer(next)

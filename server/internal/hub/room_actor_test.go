@@ -100,6 +100,74 @@ func TestRoomActor_AutoAdvancesToNextQuestionAfterRevealDelay(t *testing.T) {
 	}
 }
 
+func TestRoomActor_SnapshotTracksReconnectAndRematchState(t *testing.T) {
+	a := actorFixture(t, time.Hour, time.Hour)
+	sub, unsub := a.Subscribe()
+	defer unsub()
+
+	if snap := a.Snapshot("alice"); snap.Phase != game.PhaseLobby {
+		t.Fatalf("initial snapshot phase = %v, want PhaseLobby", snap.Phase)
+	}
+
+	a.Start()
+	recvEvent[game.QuestionStarted](t, sub)
+	a.SubmitAnswer("alice", 1)
+	recvEvent[game.AnswerAccepted](t, sub)
+
+	snap := a.Snapshot("alice")
+	if snap.Phase != game.PhaseQuestion {
+		t.Fatalf("mid-question snapshot phase = %v, want PhaseQuestion", snap.Phase)
+	}
+	if snap.Question == nil || snap.Question.ID != "q1" {
+		t.Fatalf("mid-question snapshot question = %+v, want q1", snap.Question)
+	}
+	if snap.MyAnswerChoice == nil || *snap.MyAnswerChoice != 1 {
+		t.Errorf("MyAnswerChoice = %v, want 1", snap.MyAnswerChoice)
+	}
+	if snap.CorrectChoice != nil {
+		t.Errorf("CorrectChoice = %d, want nil before reveal", *snap.CorrectChoice)
+	}
+
+	a.Reset([]game.Question{{ID: "q9", Choices: []string{"a", "b", "c", "d"}, Correct: 0, Duration: time.Hour}})
+	recvEvent[game.GameReset](t, sub)
+
+	snap = a.Snapshot("alice")
+	if snap.Phase != game.PhaseLobby {
+		t.Fatalf("post-rematch snapshot phase = %v, want PhaseLobby", snap.Phase)
+	}
+	if snap.Question != nil || len(snap.Scores) != 0 || len(snap.AnsweredIDs) != 0 {
+		t.Errorf("post-rematch snapshot should be empty lobby, got %+v", snap)
+	}
+
+	a.Start()
+	qs := recvEvent[game.QuestionStarted](t, sub)
+	if qs.Question.ID != "q9" {
+		t.Errorf("rematch started %q, want q9", qs.Question.ID)
+	}
+}
+
+func TestRoomActor_ResetCancelsArmedTimers(t *testing.T) {
+	a := actorFixture(t, 40*time.Millisecond, 40*time.Millisecond)
+	sub, unsub := a.Subscribe()
+	defer unsub()
+
+	a.Start()
+	recvEvent[game.QuestionStarted](t, sub)
+	a.Reset([]game.Question{{ID: "q9", Choices: []string{"a", "b", "c", "d"}, Correct: 0, Duration: time.Hour}})
+	recvEvent[game.GameReset](t, sub)
+
+	// Wait past the old question deadline and reveal delay. If either timer
+	// survived the reset it would publish an event against the new lobby.
+	select {
+	case ev := <-sub:
+		t.Fatalf("unexpected event after reset: %T", ev)
+	case <-time.After(150 * time.Millisecond):
+	}
+	if snap := a.Snapshot("alice"); snap.Phase != game.PhaseLobby {
+		t.Errorf("phase after waiting = %v, want PhaseLobby", snap.Phase)
+	}
+}
+
 func TestRoomActor_ReconnectTokenPreservesPlayerIdentity(t *testing.T) {
 	a := actorFixture(t, time.Hour, time.Hour)
 

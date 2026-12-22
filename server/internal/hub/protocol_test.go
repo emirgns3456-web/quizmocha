@@ -122,6 +122,50 @@ func TestEncodeEvent_GameFinished(t *testing.T) {
 	}
 }
 
+func TestEncodeRoomState_questionPhaseDoesNotLeakCorrectAnswer(t *testing.T) {
+	deadline := time.Date(2026, 1, 1, 0, 0, 10, 0, time.UTC)
+	myChoice := 1
+	raw := encodeRoomState(game.Snapshot{
+		Phase:          game.PhaseQuestion,
+		Question:       &game.Question{ID: "q1", Text: "Question?", Choices: []string{"a", "b", "c", "d"}},
+		Index:          1,
+		Total:          2,
+		Deadline:       deadline,
+		Scores:         map[game.PlayerID]int{"alice": 0},
+		AnsweredIDs:    []game.PlayerID{"alice"},
+		MyAnswerChoice: &myChoice,
+	})
+
+	var msg ServerMessage
+	if err := json.Unmarshal(raw, &msg); err != nil {
+		t.Fatalf("unmarshal envelope: %v", err)
+	}
+	if msg.Type != "room_state" {
+		t.Fatalf("Type = %q, want room_state", msg.Type)
+	}
+	var fields map[string]json.RawMessage
+	if err := json.Unmarshal(msg.Payload, &fields); err != nil {
+		t.Fatalf("unmarshal payload fields: %v", err)
+	}
+	if _, ok := fields["correct_choice"]; ok {
+		t.Errorf("question-phase room_state leaks correct_choice: %s", msg.Payload)
+	}
+
+	var payload roomStatePayload
+	if err := json.Unmarshal(msg.Payload, &payload); err != nil {
+		t.Fatalf("unmarshal payload: %v", err)
+	}
+	if payload.Question == nil || payload.Question.QuestionID != "q1" {
+		t.Errorf("Question = %+v, want q1", payload.Question)
+	}
+	if payload.MyAnswerChoice == nil || *payload.MyAnswerChoice != 1 {
+		t.Errorf("MyAnswerChoice = %v, want 1", payload.MyAnswerChoice)
+	}
+	if len(payload.AnsweredIDs) != 1 || payload.AnsweredIDs[0] != "alice" {
+		t.Errorf("AnsweredIDs = %v, want [alice]", payload.AnsweredIDs)
+	}
+}
+
 func TestDecodeClientMessage_SubmitAnswer(t *testing.T) {
 	raw := []byte(`{"type":"submit_answer","choice":2}`)
 

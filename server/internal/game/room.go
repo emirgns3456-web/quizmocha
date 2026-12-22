@@ -8,6 +8,7 @@ package game
 
 import (
 	"errors"
+	"sort"
 	"time"
 )
 
@@ -106,6 +107,33 @@ type Room struct {
 	answers         map[PlayerID]answer
 	questionStarted time.Time
 	questionEnds    time.Time
+
+	// lastReveal and lastFinished keep the most recent reveal/finish payload
+	// so a reconnecting client can be sent the exact screen state it missed.
+	lastReveal   *QuestionRevealed
+	lastFinished *GameFinished
+}
+
+// Snapshot is a point-in-time view of a Room used to resynchronise a client
+// that reconnects after a dropped WebSocket. It carries only information that
+// the reconnecting player is allowed to see: the correct answer is omitted
+// until the room is already in PhaseReveal or PhaseFinished, and
+// MyAnswerChoice only exposes that player's own locked-in pick.
+type Snapshot struct {
+	Phase            Phase
+	Question         *Question
+	Index            int
+	Total            int
+	Deadline         time.Time
+	CorrectChoice    *int
+	PointsAwarded    map[PlayerID]int
+	Scores           map[PlayerID]int
+	Explanation      string
+	HasFastestPlayer bool
+	FastestPlayerID  PlayerID
+	Stats            map[PlayerID]PlayerStats
+	AnsweredIDs      []PlayerID
+	MyAnswerChoice   *int
 }
 
 // NewRoom creates a Room in PhaseLobby, ready for Start.
@@ -151,6 +179,11 @@ func (r *Room) AddPlayer(id PlayerID, name, avatar string) ([]Event, error) {
 
 // Start moves the Room from PhaseLobby into the first question.
 func (r *Room) Start(now time.Time) []Event {
+	if len(r.questions) == 0 {
+		return nil
+	}
+	r.lastReveal = nil
+	r.lastFinished = nil
 	return r.beginQuestion(0, now)
 }
 
@@ -158,6 +191,7 @@ func (r *Room) beginQuestion(idx int, now time.Time) []Event {
 	r.currentIdx = idx
 	r.phase = PhaseQuestion
 	r.answers = make(map[PlayerID]answer)
+	r.lastReveal = nil
 	q := r.questions[idx]
 	r.questionStarted = now
 	r.questionEnds = now.Add(q.Duration)
@@ -177,6 +211,8 @@ func (r *Room) Reset(questions []Question) []Event {
 	r.questions = questions
 	r.currentIdx = 0
 	r.answers = make(map[PlayerID]answer)
+	r.lastReveal = nil
+	r.lastFinished = nil
 	for _, p := range r.players {
 		p.Score = 0
 		p.Streak = 0
@@ -282,12 +318,16 @@ func (r *Room) reveal() []Event {
 		scores[id] = p.Score
 	}
 
-	return []Event{QuestionRevealed{
+	ev := QuestionRevealed{
 		CorrectChoice: q.Correct,
 		PointsAwarded: pointsAwarded,
 		Scores:        scores,
 		Explanation:   q.Explanation,
-	}}
+	}
+	// Keep a private copy for reconnects; the maps are never mutated after
+	// reveal, so sharing them with the snapshot is safe on the actor goroutine.
+	r.lastReveal = &ev
+	return []Event{ev}
 }
 
 // NextQuestion advances from PhaseReveal to the next question, or to
@@ -325,14 +365,82 @@ func (r *Room) NextQuestion(now time.Time) []Event {
 				AvgResponseMs: avgMs,
 			}
 		}
-		return []Event{GameFinished{
+		ev := GameFinished{
 			FinalScores:      scores,
 			HasFastestPlayer: hasFastest,
 			FastestPlayerID:  fastestID,
 			Stats:            stats,
-		}}
+		}
+		r.lastFinished = &ev
+		return []Event{ev}
 	}
 	return r.beginQuestion(next, now)
+}
+
+// SnapshotFor returns a consistent view of the room for the given player,
+// used when that player's WebSocket reconnects. Must be called from the
+// actor goroutine (or while the Room is otherwise exclusively owned).
+func (r *Room) SnapshotFor(id PlayerID) Snapshot {
+	snap := Snapshot{
+		Phase:         r.phase,
+		PointsAwarded: map[PlayerID]int{},
+		Scores:        map[PlayerID]int{},
+		Stats:         map[PlayerID]PlayerStats{},
+		AnsweredIDs:   []PlayerID{},
+	}
+	if r.phase != PhaseLobby && len(r.questions) > 0 && r.currentIdx >= 0 && r.currentIdx < len(r.questions) {
+		q := r.questions[r.currentIdx]
+		snap.Question = &q
+		snap.Index = r.currentIdx + 1
+		snap.Total = len(r.questions)
+	}
+	if r.phase == PhaseQuestion || r.phase == PhaseReveal || r.phase == PhaseFinished {
+		snap.Deadline = r.questionEnds
+	}
+	for playerID, p := range r.players {
+		snap.Scores[playerID] = p.Score
+	}
+	for playerID := range r.answers {
+		snap.AnsweredIDs = append(snap.AnsweredIDs, playerID)
+	}
+	sort.Slice(snap.AnsweredIDs, func(i, j int) bool {
+		return snap.AnsweredIDs[i] < snap.AnsweredIDs[j]
+	})
+	if a, ok := r.answers[id]; ok {
+		choice := a.choice
+		snap.MyAnswerChoice = &choice
+	}
+
+	switch r.phase {
+	case PhaseLobby:
+		// Lobby resets are represented as an empty running state; the client
+		// clears scores/stats/question when it applies this snapshot.
+		snap.Scores = map[PlayerID]int{}
+		snap.AnsweredIDs = []PlayerID{}
+	case PhaseReveal:
+		if r.lastReveal != nil {
+			cc := r.lastReveal.CorrectChoice
+			snap.CorrectChoice = &cc
+			snap.PointsAwarded = r.lastReveal.PointsAwarded
+			snap.Scores = r.lastReveal.Scores
+			snap.Explanation = r.lastReveal.Explanation
+		}
+	case PhaseFinished:
+		if r.lastFinished != nil {
+			snap.Scores = r.lastFinished.FinalScores
+			snap.HasFastestPlayer = r.lastFinished.HasFastestPlayer
+			snap.FastestPlayerID = r.lastFinished.FastestPlayerID
+			snap.Stats = r.lastFinished.Stats
+		}
+		if r.lastReveal != nil {
+			// The last question's correct answer is public once the round is
+			// over, and the result screen needs the player's own verdict.
+			cc := r.lastReveal.CorrectChoice
+			snap.CorrectChoice = &cc
+			snap.Explanation = r.lastReveal.Explanation
+		}
+	}
+	return snap
 }
 
 // fastestPlayer finds whoever had the lowest average response time among

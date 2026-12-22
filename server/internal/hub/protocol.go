@@ -70,6 +70,76 @@ func encodeJoined(id game.PlayerID, token string) []byte {
 	return out
 }
 
+// roomStatePayload resynchronises a client that just (re)connected: without
+// it, a dropped WebSocket could leave the browser stuck on the old screen or
+// in the lobby while the rest of the room is already mid-question.
+type roomStatePayload struct {
+	Phase            string                               `json:"phase"`
+	Question         *questionStartedPayload              `json:"question,omitempty"`
+	CorrectChoice    *int                                 `json:"correct_choice,omitempty"`
+	PointsAwarded    map[game.PlayerID]int                `json:"points_awarded"`
+	Scores           map[game.PlayerID]int                `json:"scores"`
+	Explanation      string                               `json:"explanation,omitempty"`
+	HasFastestPlayer bool                                 `json:"has_fastest_player"`
+	FastestPlayerID  game.PlayerID                        `json:"fastest_player_id,omitempty"`
+	Stats            map[game.PlayerID]playerStatsPayload `json:"stats"`
+	AnsweredIDs      []game.PlayerID                      `json:"answered_ids"`
+	MyAnswerChoice   *int                                 `json:"my_answer_choice,omitempty"`
+}
+
+func encodeRoomState(s game.Snapshot) []byte {
+	payload := roomStatePayload{
+		Phase:            s.Phase.String(),
+		CorrectChoice:    s.CorrectChoice,
+		PointsAwarded:    s.PointsAwarded,
+		Scores:           s.Scores,
+		Explanation:      s.Explanation,
+		HasFastestPlayer: s.HasFastestPlayer,
+		FastestPlayerID:  s.FastestPlayerID,
+		Stats:            make(map[game.PlayerID]playerStatsPayload, len(s.Stats)),
+		AnsweredIDs:      s.AnsweredIDs,
+		MyAnswerChoice:   s.MyAnswerChoice,
+	}
+	if payload.PointsAwarded == nil {
+		payload.PointsAwarded = map[game.PlayerID]int{}
+	}
+	if payload.Scores == nil {
+		payload.Scores = map[game.PlayerID]int{}
+	}
+	if payload.AnsweredIDs == nil {
+		payload.AnsweredIDs = []game.PlayerID{}
+	}
+	if s.Question != nil {
+		payload.Question = &questionStartedPayload{
+			QuestionID: s.Question.ID,
+			Text:       s.Question.Text,
+			Image:      s.Question.Image,
+			Choices:    s.Question.Choices,
+			Deadline:   s.Deadline,
+			Index:      s.Index,
+			Total:      s.Total,
+		}
+	}
+	for id, st := range s.Stats {
+		payload.Stats[id] = playerStatsPayload{
+			Correct:       st.Correct,
+			Wrong:         st.Wrong,
+			Unanswered:    st.Unanswered,
+			LongestStreak: st.LongestStreak,
+			AvgResponseMs: st.AvgResponseMs,
+		}
+	}
+	payloadBytes, err := json.Marshal(payload)
+	if err != nil {
+		payloadBytes = []byte(`{}`)
+	}
+	out, err := json.Marshal(ServerMessage{Type: "room_state", Payload: payloadBytes})
+	if err != nil {
+		return []byte(`{"type":"unknown","payload":{}}`)
+	}
+	return out
+}
+
 // EncodeEvent serializes a game.Event into its wire representation. Unknown
 // event types produce a message with an empty payload rather than panicking,
 // since a malformed broadcast should never crash the server.

@@ -56,6 +56,21 @@ export interface GameFinishedPayload {
 
 export type GamePhase = "connecting" | "lobby" | "question" | "reveal" | "finished";
 
+/** Sent once after (re)joining so a dropped client can resync its screen. */
+export interface RoomStatePayload {
+  phase: Exclude<GamePhase, "connecting">;
+  question?: QuestionStartedPayload | null;
+  correct_choice?: number | null;
+  points_awarded?: Record<PlayerId, number>;
+  scores?: Record<PlayerId, number>;
+  explanation?: string | null;
+  has_fastest_player?: boolean;
+  fastest_player_id?: PlayerId | null;
+  stats?: Record<PlayerId, PlayerStats>;
+  answered_ids?: PlayerId[];
+  my_answer_choice?: number | null;
+}
+
 export interface Player {
   id: PlayerId;
   name: string;

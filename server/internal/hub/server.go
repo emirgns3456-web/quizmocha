@@ -382,6 +382,13 @@ func (s *Server) ServeWS(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 
+	// Bring the (re)connecting client onto the room's current screen. This is
+	// what lets a player recover from a transient drop during a rematch or
+	// mid-question instead of being stranded on a stale lobby/finished view.
+	if err := conn.WriteMessage(gorilla.TextMessage, encodeRoomState(actor.Snapshot(playerID))); err != nil {
+		return
+	}
+
 	readerDone := make(chan struct{})
 	go func() {
 		defer close(readerDone)

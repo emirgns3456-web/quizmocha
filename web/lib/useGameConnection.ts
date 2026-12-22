@@ -11,6 +11,7 @@ import {
   PlayerJoinedPayload,
   QuestionRevealedPayload,
   QuestionStartedPayload,
+  RoomStatePayload,
   ServerMessage,
   initialGameState,
 } from "./gameTypes";
@@ -101,6 +102,30 @@ function applyMessage(state: GameState, msg: ServerMessage): GameState {
         fastestPlayerId: null,
         stats: {},
         explanation: null,
+      };
+    }
+    case "room_state": {
+      const p = msg.payload as RoomStatePayload;
+      const correctChoice = p.correct_choice ?? null;
+      const myAnswerChoice = p.my_answer_choice ?? null;
+      return {
+        ...state,
+        connected: true,
+        phase: p.phase,
+        question: p.question ?? null,
+        answeredIds: p.answered_ids ?? [],
+        myAnswerChoice,
+        myAnswerCorrect:
+          correctChoice !== null && myAnswerChoice !== null
+            ? myAnswerChoice === correctChoice
+            : null,
+        correctChoice,
+        pointsAwarded: p.points_awarded ?? {},
+        scores: p.scores ?? {},
+        hasFastestPlayer: p.has_fastest_player ?? false,
+        fastestPlayerId: p.fastest_player_id ?? null,
+        stats: p.stats ?? {},
+        explanation: p.explanation ?? null,
       };
     }
     default:

@@ -27,6 +27,9 @@ func TestServer_ServeWS_ClosesConnectionOnOversizedMessage(t *testing.T) {
 
 	conn, aliceID := dialPlayer(t, wsURL, code, "Alice")
 	_ = aliceID
+	// The server sends a room_state snapshot right after joined; drain it so
+	// the next ReadMessage observes whether the oversized frame closes us.
+	readServerMessageOfType(t, conn, "room_state")
 
 	oversized := make([]byte, wsMaxMessageBytes+1)
 	if err := conn.WriteMessage(gorilla.TextMessage, oversized); err != nil {
