@@ -4,1247 +4,415 @@
     "category": "geography",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
-    "tr": {
-      "text": "Dünyanın en büyük okyanusu hangisidir?",
-      "choices": [
-        "Atlas Okyanusu",
-        "Hint Okyanusu",
-        "Pasifik Okyanusu",
-        "Arktik Okyanus"
-      ]
-    },
-    "en": {
-      "text": "What is the largest ocean in the world?",
-      "choices": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Pacific Ocean",
-        "Arctic Ocean"
-      ]
-    }
+    "tr": { "text": "Dünyanın en büyük okyanusu hangisidir?", "choices": ["Atlas Okyanusu", "Hint Okyanusu", "Pasifik Okyanusu", "Arktik Okyanus"] },
+    "en": { "text": "What is the largest ocean in the world?", "choices": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"] }
   },
   {
     "id": "geo-sahara-desert",
     "category": "geography",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Sahara",
-    "tr": {
-      "text": "Dünyanın en büyük sıcak çölü hangisidir?",
-      "choices": [
-        "Gobi Çölü",
-        "Sahra Çölü",
-        "Kalahari Çölü",
-        "Atacama Çölü"
-      ]
-    },
-    "en": {
-      "text": "What is the largest hot desert in the world?",
-      "choices": [
-        "Gobi Desert",
-        "Sahara Desert",
-        "Kalahari Desert",
-        "Atacama Desert"
-      ]
-    }
+    "tr": { "text": "Dünyanın en büyük sıcak çölü hangisidir?", "choices": ["Gobi Çölü", "Sahra Çölü", "Kalahari Çölü", "Atacama Çölü"] },
+    "en": { "text": "What is the largest hot desert in the world?", "choices": ["Gobi Desert", "Sahara Desert", "Kalahari Desert", "Atacama Desert"] }
   },
   {
     "id": "geo-tallest-mountain",
     "category": "geography",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Mount_Everest",
-    "tr": {
-      "text": "Deniz seviyesinden en yüksek dağ hangisidir?",
-      "choices": [
-        "K2",
-        "Kilimanjaro",
-        "Everest",
-        "Mont Blanc"
-      ]
-    },
-    "en": {
-      "text": "Which mountain is the tallest above sea level?",
-      "choices": [
-        "K2",
-        "Kilimanjaro",
-        "Everest",
-        "Mont Blanc"
-      ]
-    }
+    "tr": { "text": "Deniz seviyesinden en yüksek dağ hangisidir?", "choices": ["K2", "Kilimanjaro", "Everest", "Mont Blanc"] },
+    "en": { "text": "Which mountain is the tallest above sea level?", "choices": ["K2", "Kilimanjaro", "Everest", "Mont Blanc"] }
   },
   {
     "id": "geo-smallest-country",
     "category": "geography",
     "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Vatican_City",
-    "tr": {
-      "text": "Dünyanın yüzölçümü en küçük ülkesi hangisidir?",
-      "choices": [
-        "Monako",
-        "San Marino",
-        "Malta",
-        "Vatikan"
-      ]
-    },
-    "en": {
-      "text": "What is the smallest country in the world by area?",
-      "choices": [
-        "Monaco",
-        "San Marino",
-        "Malta",
-        "Vatican City"
-      ]
-    }
+    "tr": { "text": "Dünyanın yüzölçümü en küçük ülkesi hangisidir?", "choices": ["Monako", "San Marino", "Malta", "Vatikan"] },
+    "en": { "text": "What is the smallest country in the world by area?", "choices": ["Monaco", "San Marino", "Malta", "Vatican City"] }
   },
   {
     "id": "history-columbus-discovery",
     "category": "history",
     "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Christopher_Columbus",
-    "tr": {
-      "text": "1492'de Amerika kıtasına ulaşan kaşif kimdir?",
-      "choices": [
-        "Christopher Columbus",
-        "Vasco da Gama",
-        "Ferdinand Magellan",
-        "Marco Polo"
-      ]
-    },
-    "en": {
-      "text": "Which explorer reached the Americas in 1492?",
-      "choices": [
-        "Christopher Columbus",
-        "Vasco da Gama",
-        "Ferdinand Magellan",
-        "Marco Polo"
-      ]
-    }
+    "tr": { "text": "1492'de Amerika kıtasına ulaşan kaşif kimdir?", "choices": ["Christopher Columbus", "Vasco da Gama", "Ferdinand Magellan", "Marco Polo"] },
+    "en": { "text": "Which explorer reached the Americas in 1492?", "choices": ["Christopher Columbus", "Vasco da Gama", "Ferdinand Magellan", "Marco Polo"] }
   },
   {
     "id": "history-french-revolution",
     "category": "history",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/French_Revolution",
-    "tr": {
-      "text": "Fransız Devrimi hangi yıl başladı?",
-      "choices": [
-        "1776",
-        "1789",
-        "1804",
-        "1815"
-      ]
-    },
-    "en": {
-      "text": "In which year did the French Revolution begin?",
-      "choices": [
-        "1776",
-        "1789",
-        "1804",
-        "1815"
-      ]
-    }
+    "tr": { "text": "Fransız Devrimi hangi yıl başladı?", "choices": ["1776", "1789", "1804", "1815"] },
+    "en": { "text": "In which year did the French Revolution begin?", "choices": ["1776", "1789", "1804", "1815"] }
   },
   {
     "id": "history-great-wall",
     "category": "history",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
-    "tr": {
-      "text": "Büyük Çin Seddi hangi ülkeyi korumak için inşa edilmiştir?",
-      "choices": [
-        "Japonya",
-        "Moğolistan",
-        "Çin",
-        "Kore"
-      ]
-    },
-    "en": {
-      "text": "The Great Wall was built to protect which country?",
-      "choices": [
-        "Japan",
-        "Mongolia",
-        "China",
-        "Korea"
-      ]
-    }
+    "tr": { "text": "Büyük Çin Seddi hangi ülkeyi korumak için inşa edilmiştir?", "choices": ["Japonya", "Moğolistan", "Çin", "Kore"] },
+    "en": { "text": "The Great Wall was built to protect which country?", "choices": ["Japan", "Mongolia", "China", "Korea"] }
   },
   {
     "id": "science-planets-count",
     "category": "science",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Solar_System",
-    "tr": {
-      "text": "Güneş Sistemi'nde kaç gezegen vardır?",
-      "choices": [
-        "7",
-        "8",
-        "9",
-        "10"
-      ]
-    },
-    "en": {
-      "text": "How many planets are in the Solar System?",
-      "choices": [
-        "7",
-        "8",
-        "9",
-        "10"
-      ]
-    }
+    "tr": { "text": "Güneş Sistemi'nde kaç gezegen vardır?", "choices": ["7", "8", "9", "10"] },
+    "en": { "text": "How many planets are in the Solar System?", "choices": ["7", "8", "9", "10"] }
   },
   {
     "id": "science-water-formula",
     "category": "science",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Water",
-    "tr": {
-      "text": "Suyun kimyasal formülü nedir?",
-      "choices": [
-        "CO2",
-        "NaCl",
-        "H2O",
-        "O2"
-      ]
-    },
-    "en": {
-      "text": "What is the chemical formula of water?",
-      "choices": [
-        "CO2",
-        "NaCl",
-        "H2O",
-        "O2"
-      ]
-    }
+    "tr": { "text": "Suyun kimyasal formülü nedir?", "choices": ["CO2", "NaCl", "H2O", "O2"] },
+    "en": { "text": "What is the chemical formula of water?", "choices": ["CO2", "NaCl", "H2O", "O2"] }
   },
   {
     "id": "science-relativity",
     "category": "science",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Albert_Einstein",
-    "tr": {
-      "text": "Görelilik teorisini kim geliştirmiştir?",
-      "choices": [
-        "Isaac Newton",
-        "Albert Einstein",
-        "Nikola Tesla",
-        "Stephen Hawking"
-      ]
-    },
-    "en": {
-      "text": "Who developed the theory of relativity?",
-      "choices": [
-        "Isaac Newton",
-        "Albert Einstein",
-        "Nikola Tesla",
-        "Stephen Hawking"
-      ]
-    }
+    "tr": { "text": "Görelilik teorisini kim geliştirmiştir?", "choices": ["Isaac Newton", "Albert Einstein", "Nikola Tesla", "Stephen Hawking"] },
+    "en": { "text": "Who developed the theory of relativity?", "choices": ["Isaac Newton", "Albert Einstein", "Nikola Tesla", "Stephen Hawking"] }
   },
   {
     "id": "science-photosynthesis-gas",
     "category": "science",
     "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Photosynthesis",
-    "tr": {
-      "text": "Bitkiler fotosentez için hangi gazı kullanır?",
-      "choices": [
-        "Karbondioksit",
-        "Oksijen",
-        "Azot",
-        "Hidrojen"
-      ]
-    },
-    "en": {
-      "text": "Which gas do plants use for photosynthesis?",
-      "choices": [
-        "Carbon dioxide",
-        "Oxygen",
-        "Nitrogen",
-        "Hydrogen"
-      ]
-    }
+    "tr": { "text": "Bitkiler fotosentez için hangi gazı kullanır?", "choices": ["Karbondioksit", "Oksijen", "Azot", "Hidrojen"] },
+    "en": { "text": "Which gas do plants use for photosynthesis?", "choices": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"] }
   },
   {
     "id": "arts-romeo-juliet-author",
     "category": "arts",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Romeo_and_Juliet",
-    "tr": {
-      "text": "\"Romeo ve Juliet\" oyununu kim yazmıştır?",
-      "choices": [
-        "Charles Dickens",
-        "Oscar Wilde",
-        "William Shakespeare",
-        "Mark Twain"
-      ]
-    },
-    "en": {
-      "text": "Who wrote \"Romeo and Juliet\"?",
-      "choices": [
-        "Charles Dickens",
-        "Oscar Wilde",
-        "William Shakespeare",
-        "Mark Twain"
-      ]
-    }
+    "tr": { "text": "\"Romeo ve Juliet\" oyununu kim yazmıştır?", "choices": ["Charles Dickens", "Oscar Wilde", "William Shakespeare", "Mark Twain"] },
+    "en": { "text": "Who wrote \"Romeo and Juliet\"?", "choices": ["Charles Dickens", "Oscar Wilde", "William Shakespeare", "Mark Twain"] }
   },
   {
     "id": "arts-van-gogh-ear",
     "category": "arts",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
-    "tr": {
-      "text": "Kendi kulağının bir kısmını kesen ünlü ressam kimdir?",
-      "choices": [
-        "Claude Monet",
-        "Vincent van Gogh",
-        "Paul Cézanne",
-        "Edgar Degas"
-      ]
-    },
-    "en": {
-      "text": "Which famous painter cut off part of his own ear?",
-      "choices": [
-        "Claude Monet",
-        "Vincent van Gogh",
-        "Paul Cézanne",
-        "Edgar Degas"
-      ]
-    }
+    "tr": { "text": "Kendi kulağının bir kısmını kesen ünlü ressam kimdir?", "choices": ["Claude Monet", "Vincent van Gogh", "Paul Cézanne", "Edgar Degas"] },
+    "en": { "text": "Which famous painter cut off part of his own ear?", "choices": ["Claude Monet", "Vincent van Gogh", "Paul Cézanne", "Edgar Degas"] }
   },
   {
     "id": "arts-the-scream",
     "category": "arts",
     "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/The_Scream",
-    "tr": {
-      "text": "\"Çığlık\" (The Scream) tablosunun ressamı kimdir?",
-      "choices": [
-        "Gustav Klimt",
-        "Henri Matisse",
-        "Paul Gauguin",
-        "Edvard Munch"
-      ]
-    },
-    "en": {
-      "text": "Who painted \"The Scream\"?",
-      "choices": [
-        "Gustav Klimt",
-        "Henri Matisse",
-        "Paul Gauguin",
-        "Edvard Munch"
-      ]
-    }
+    "tr": { "text": "\"Çığlık\" (The Scream) tablosunun ressamı kimdir?", "choices": ["Gustav Klimt", "Henri Matisse", "Paul Gauguin", "Edvard Munch"] },
+    "en": { "text": "Who painted \"The Scream\"?", "choices": ["Gustav Klimt", "Henri Matisse", "Paul Gauguin", "Edvard Munch"] }
   },
   {
     "id": "sports-basketball-players",
     "category": "sports",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Basketball",
-    "tr": {
-      "text": "Bir basketbol takımının sahada aynı anda kaç oyuncusu bulunur?",
-      "choices": [
-        "4",
-        "5",
-        "6",
-        "7"
-      ]
-    },
-    "en": {
-      "text": "How many players does a basketball team have on the court at once?",
-      "choices": [
-        "4",
-        "5",
-        "6",
-        "7"
-      ]
-    }
+    "tr": { "text": "Bir basketbol takımının sahada aynı anda kaç oyuncusu bulunur?", "choices": ["4", "5", "6", "7"] },
+    "en": { "text": "How many players does a basketball team have on the court at once?", "choices": ["4", "5", "6", "7"] }
   },
   {
     "id": "sports-most-world-cups",
     "category": "sports",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
-    "tr": {
-      "text": "FIFA Dünya Kupası'nı en çok kazanan ülke hangisidir?",
-      "choices": [
-        "Almanya",
-        "Arjantin",
-        "Brezilya",
-        "İtalya"
-      ]
-    },
-    "en": {
-      "text": "Which country has won the FIFA World Cup the most times?",
-      "choices": [
-        "Germany",
-        "Argentina",
-        "Brazil",
-        "Italy"
-      ]
-    }
+    "tr": { "text": "FIFA Dünya Kupası'nı en çok kazanan ülke hangisidir?", "choices": ["Almanya", "Arjantin", "Brezilya", "İtalya"] },
+    "en": { "text": "Which country has won the FIFA World Cup the most times?", "choices": ["Germany", "Argentina", "Brazil", "Italy"] }
   },
   {
     "id": "sports-slam-dunk-sport",
     "category": "sports",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Slam_dunk",
-    "tr": {
-      "text": "\"Slam dunk\" hareketi hangi spor dalında yapılır?",
-      "choices": [
-        "Voleybol",
-        "Basketbol",
-        "Hentbol",
-        "Amerikan Futbolu"
-      ]
-    },
-    "en": {
-      "text": "In which sport would you perform a \"slam dunk\"?",
-      "choices": [
-        "Volleyball",
-        "Basketball",
-        "Handball",
-        "American Football"
-      ]
-    }
+    "tr": { "text": "\"Slam dunk\" hareketi hangi spor dalında yapılır?", "choices": ["Voleybol", "Basketbol", "Hentbol", "Amerikan Futbolu"] },
+    "en": { "text": "In which sport would you perform a \"slam dunk\"?", "choices": ["Volleyball", "Basketball", "Handball", "American Football"] }
   },
   {
     "id": "movies-star-wars-force",
     "category": "movies",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Star_Wars",
-    "tr": {
-      "text": "\"Güç\" (the Force) kavramı hangi film serisinde geçer?",
-      "choices": [
-        "Yıldız Geçidi",
-        "Star Trek",
-        "Star Wars",
-        "Dune"
-      ]
-    },
-    "en": {
-      "text": "Which movie franchise features \"the Force\"?",
-      "choices": [
-        "Stargate",
-        "Star Trek",
-        "Star Wars",
-        "Dune"
-      ]
-    }
+    "tr": { "text": "\"Güç\" (the Force) kavramı hangi film serisinde geçer?", "choices": ["Yıldız Geçidi", "Star Trek", "Star Wars", "Dune"] },
+    "en": { "text": "Which movie franchise features \"the Force\"?", "choices": ["Stargate", "Star Trek", "Star Wars", "Dune"] }
   },
   {
     "id": "movies-iron-man-actor",
     "category": "movies",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
-    "tr": {
-      "text": "Marvel filmlerinde Iron Man'i kim canlandırmıştır?",
-      "choices": [
-        "Chris Evans",
-        "Robert Downey Jr.",
-        "Chris Hemsworth",
-        "Mark Ruffalo"
-      ]
-    },
-    "en": {
-      "text": "Who played Iron Man in the Marvel films?",
-      "choices": [
-        "Chris Evans",
-        "Robert Downey Jr.",
-        "Chris Hemsworth",
-        "Mark Ruffalo"
-      ]
-    }
+    "tr": { "text": "Marvel filmlerinde Iron Man'i kim canlandırmıştır?", "choices": ["Chris Evans", "Robert Downey Jr.", "Chris Hemsworth", "Mark Ruffalo"] },
+    "en": { "text": "Who played Iron Man in the Marvel films?", "choices": ["Chris Evans", "Robert Downey Jr.", "Chris Hemsworth", "Mark Ruffalo"] }
   },
   {
     "id": "geo-longest-wall-location",
     "category": "geography",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
-    "tr": {
-      "text": "Büyük Çin Seddi hangi kıtada bulunur?",
-      "choices": [
-        "Avrupa",
-        "Asya",
-        "Afrika",
-        "Okyanusya"
-      ]
-    },
-    "en": {
-      "text": "On which continent is the Great Wall of China located?",
-      "choices": [
-        "Europe",
-        "Asia",
-        "Africa",
-        "Oceania"
-      ]
-    }
+    "tr": { "text": "Büyük Çin Seddi hangi kıtada bulunur?", "choices": ["Avrupa", "Asya", "Afrika", "Okyanusya"] },
+    "en": { "text": "On which continent is the Great Wall of China located?", "choices": ["Europe", "Asia", "Africa", "Oceania"] }
   },
   {
     "id": "geo-longest-river",
     "category": "geography",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Nile",
-    "tr": {
-      "text": "Dünyanın en uzun nehri hangisidir?",
-      "choices": [
-        "Amazon",
-        "Nil",
-        "Mississippi",
-        "Yangtze"
-      ]
-    },
-    "en": {
-      "text": "What is the longest river in the world?",
-      "choices": [
-        "Amazon",
-        "Nile",
-        "Mississippi",
-        "Yangtze"
-      ]
-    }
+    "tr": { "text": "Dünyanın en uzun nehri hangisidir?", "choices": ["Amazon", "Nil", "Mississippi", "Yangtze"] },
+    "en": { "text": "What is the longest river in the world?", "choices": ["Amazon", "Nile", "Mississippi", "Yangtze"] }
   },
   {
     "id": "geo-most-populous",
     "category": "geography",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)",
-    "tr": {
-      "text": "Dünyanın nüfusu en kalabalık ülkesi hangisidir?",
-      "choices": [
-        "Çin",
-        "Hindistan",
-        "ABD",
-        "Endonezya"
-      ]
-    },
-    "en": {
-      "text": "Which country has the largest population in the world?",
-      "choices": [
-        "China",
-        "India",
-        "USA",
-        "Indonesia"
-      ]
-    }
+    "tr": { "text": "Dünyanın nüfusu en kalabalık ülkesi hangisidir?", "choices": ["Çin", "Hindistan", "ABD", "Endonezya"] },
+    "en": { "text": "Which country has the largest population in the world?", "choices": ["China", "India", "USA", "Indonesia"] }
   },
   {
     "id": "geo-largest-african-country",
     "category": "geography",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Algeria",
-    "tr": {
-      "text": "Yüzölçümü bakımından Afrika'nın en büyük ülkesi hangisidir?",
-      "choices": [
-        "Nijerya",
-        "Mısır",
-        "Cezayir",
-        "Güney Afrika"
-      ]
-    },
-    "en": {
-      "text": "Which is the largest African country by area?",
-      "choices": [
-        "Nigeria",
-        "Egypt",
-        "Algeria",
-        "South Africa"
-      ]
-    }
+    "tr": { "text": "Yüzölçümü bakımından Afrika'nın en büyük ülkesi hangisidir?", "choices": ["Nijerya", "Mısır", "Cezayir", "Güney Afrika"] },
+    "en": { "text": "Which is the largest African country by area?", "choices": ["Nigeria", "Egypt", "Algeria", "South Africa"] }
   },
   {
     "id": "geo-canberra-capital",
     "category": "geography",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Canberra",
-    "tr": {
-      "text": "Avustralya'nın başkenti neresidir?",
-      "choices": [
-        "Sidney",
-        "Melbourne",
-        "Canberra",
-        "Perth"
-      ]
-    },
-    "en": {
-      "text": "What is the capital of Australia?",
-      "choices": [
-        "Sydney",
-        "Melbourne",
-        "Canberra",
-        "Perth"
-      ]
-    }
+    "tr": { "text": "Avustralya'nın başkenti neresidir?", "choices": ["Sidney", "Melbourne", "Canberra", "Perth"] },
+    "en": { "text": "What is the capital of Australia?", "choices": ["Sydney", "Melbourne", "Canberra", "Perth"] }
   },
   {
     "id": "geo-smallest-continent",
     "category": "geography",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Australia_(continent)",
-    "tr": {
-      "text": "Dünyanın en küçük kıtası hangisidir?",
-      "choices": [
-        "Avrupa",
-        "Avustralya",
-        "Antarktika",
-        "Güney Amerika"
-      ]
-    },
-    "en": {
-      "text": "What is the smallest continent in the world?",
-      "choices": [
-        "Europe",
-        "Australia",
-        "Antarctica",
-        "South America"
-      ]
-    }
+    "tr": { "text": "Dünyanın en küçük kıtası hangisidir?", "choices": ["Avrupa", "Avustralya", "Antarktika", "Güney Amerika"] },
+    "en": { "text": "What is the smallest continent in the world?", "choices": ["Europe", "Australia", "Antarctica", "South America"] }
   },
   {
     "id": "geo-amazon-country",
     "category": "geography",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Amazon_rainforest",
-    "tr": {
-      "text": "Amazon Yağmur Ormanları'nın büyük bölümü hangi ülkededir?",
-      "choices": [
-        "Peru",
-        "Kolombiya",
-        "Brezilya",
-        "Venezuela"
-      ]
-    },
-    "en": {
-      "text": "Most of the Amazon rainforest lies within which country?",
-      "choices": [
-        "Peru",
-        "Colombia",
-        "Brazil",
-        "Venezuela"
-      ]
-    }
+    "tr": { "text": "Amazon Yağmur Ormanları'nın büyük bölümü hangi ülkededir?", "choices": ["Peru", "Kolombiya", "Brezilya", "Venezuela"] },
+    "en": { "text": "Most of the Amazon rainforest lies within which country?", "choices": ["Peru", "Colombia", "Brazil", "Venezuela"] }
   },
   {
     "id": "geo-mariana-trench",
     "category": "geography",
     "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Mariana_Trench",
-    "tr": {
-      "text": "Dünyanın en derin okyanus çukuru hangisidir?",
-      "choices": [
-        "Mariana Çukuru",
-        "Puerto Riko Çukuru",
-        "Java Çukuru",
-        "Tonga Çukuru"
-      ]
-    },
-    "en": {
-      "text": "What is the deepest oceanic trench in the world?",
-      "choices": [
-        "Mariana Trench",
-        "Puerto Rico Trench",
-        "Java Trench",
-        "Tonga Trench"
-      ]
-    }
+    "tr": { "text": "Dünyanın en derin okyanus çukuru hangisidir?", "choices": ["Mariana Çukuru", "Puerto Riko Çukuru", "Java Çukuru", "Tonga Çukuru"] },
+    "en": { "text": "What is the deepest oceanic trench in the world?", "choices": ["Mariana Trench", "Puerto Rico Trench", "Java Trench", "Tonga Trench"] }
   },
   {
     "id": "geo-largest-island",
     "category": "geography",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Greenland",
-    "tr": {
-      "text": "Dünyanın en büyük adası hangisidir?",
-      "choices": [
-        "Madagaskar",
-        "Grönland",
-        "Borneo",
-        "Yeni Gine"
-      ]
-    },
-    "en": {
-      "text": "What is the largest island in the world?",
-      "choices": [
-        "Madagascar",
-        "Greenland",
-        "Borneo",
-        "New Guinea"
-      ]
-    }
+    "tr": { "text": "Dünyanın en büyük adası hangisidir?", "choices": ["Madagaskar", "Grönland", "Borneo", "Yeni Gine"] },
+    "en": { "text": "What is the largest island in the world?", "choices": ["Madagascar", "Greenland", "Borneo", "New Guinea"] }
   },
   {
     "id": "sports-wimbledon",
     "category": "sports",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
-    "tr": {
-      "text": "Wimbledon turnuvası hangi spor dalında düzenlenir?",
-      "choices": [
-        "Golf",
-        "Tenis",
-        "Badminton",
-        "Squash"
-      ]
-    },
-    "en": {
-      "text": "In which sport is the Wimbledon tournament held?",
-      "choices": [
-        "Golf",
-        "Tennis",
-        "Badminton",
-        "Squash"
-      ]
-    }
+    "tr": { "text": "Wimbledon turnuvası hangi spor dalında düzenlenir?", "choices": ["Golf", "Tenis", "Badminton", "Squash"] },
+    "en": { "text": "In which sport is the Wimbledon tournament held?", "choices": ["Golf", "Tennis", "Badminton", "Squash"] }
   },
   {
     "id": "sports-volleyball-players",
     "category": "sports",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Volleyball",
-    "tr": {
-      "text": "Bir voleybol takımı sahada aynı anda kaç oyuncu bulundurur?",
-      "choices": [
-        "5",
-        "6",
-        "7",
-        "9"
-      ]
-    },
-    "en": {
-      "text": "How many players does a volleyball team have on the court at once?",
-      "choices": [
-        "5",
-        "6",
-        "7",
-        "9"
-      ]
-    }
+    "tr": { "text": "Bir voleybol takımı sahada aynı anda kaç oyuncu bulundurur?", "choices": ["5", "6", "7", "9"] },
+    "en": { "text": "How many players does a volleyball team have on the court at once?", "choices": ["5", "6", "7", "9"] }
   },
   {
     "id": "sports-f1-first-championship",
     "category": "sports",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Formula_One",
-    "tr": {
-      "text": "İlk Formula 1 Dünya Şampiyonası hangi yıl düzenlendi?",
-      "choices": [
-        "1946",
-        "1950",
-        "1955",
-        "1960"
-      ]
-    },
-    "en": {
-      "text": "In which year was the first Formula One World Championship held?",
-      "choices": [
-        "1946",
-        "1950",
-        "1955",
-        "1960"
-      ]
-    }
+    "tr": { "text": "İlk Formula 1 Dünya Şampiyonası hangi yıl düzenlendi?", "choices": ["1946", "1950", "1955", "1960"] },
+    "en": { "text": "In which year was the first Formula One World Championship held?", "choices": ["1946", "1950", "1955", "1960"] }
   },
   {
     "id": "sports-checkered-flag",
     "category": "sports",
     "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Racing_flags",
-    "tr": {
-      "text": "Bir yarışın bittiğini gösteren bayrak hangisidir?",
-      "choices": [
-        "Kırmızı bayrak",
-        "Sarı bayrak",
-        "Yeşil bayrak",
-        "Damalı bayrak"
-      ]
-    },
-    "en": {
-      "text": "Which flag signals the end of a race?",
-      "choices": [
-        "Red flag",
-        "Yellow flag",
-        "Green flag",
-        "Checkered flag"
-      ]
-    }
+    "tr": { "text": "Bir yarışın bittiğini gösteren bayrak hangisidir?", "choices": ["Kırmızı bayrak", "Sarı bayrak", "Yeşil bayrak", "Damalı bayrak"] },
+    "en": { "text": "Which flag signals the end of a race?", "choices": ["Red flag", "Yellow flag", "Green flag", "Checkered flag"] }
   },
   {
     "id": "music-bohemian-rhapsody",
     "category": "music",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
-    "tr": {
-      "text": "\"Bohemian Rhapsody\" şarkısını hangi grup seslendirmiştir?",
-      "choices": [
-        "The Beatles",
-        "Queen",
-        "Pink Floyd",
-        "Led Zeppelin"
-      ]
-    },
-    "en": {
-      "text": "Which band performed \"Bohemian Rhapsody\"?",
-      "choices": [
-        "The Beatles",
-        "Queen",
-        "Pink Floyd",
-        "Led Zeppelin"
-      ]
-    }
+    "tr": { "text": "\"Bohemian Rhapsody\" şarkısını hangi grup seslendirmiştir?", "choices": ["The Beatles", "Queen", "Pink Floyd", "Led Zeppelin"] },
+    "en": { "text": "Which band performed \"Bohemian Rhapsody\"?", "choices": ["The Beatles", "Queen", "Pink Floyd", "Led Zeppelin"] }
   },
   {
     "id": "music-thriller-artist",
     "category": "music",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Thriller_(album)",
-    "tr": {
-      "text": "\"Thriller\" albümünün sanatçısı kimdir?",
-      "choices": [
-        "Prince",
-        "Michael Jackson",
-        "Stevie Wonder",
-        "Elvis Presley"
-      ]
-    },
-    "en": {
-      "text": "Who is the artist behind the album \"Thriller\"?",
-      "choices": [
-        "Prince",
-        "Michael Jackson",
-        "Stevie Wonder",
-        "Elvis Presley"
-      ]
-    }
+    "tr": { "text": "\"Thriller\" albümünün sanatçısı kimdir?", "choices": ["Prince", "Michael Jackson", "Stevie Wonder", "Elvis Presley"] },
+    "en": { "text": "Who is the artist behind the album \"Thriller\"?", "choices": ["Prince", "Michael Jackson", "Stevie Wonder", "Elvis Presley"] }
   },
   {
     "id": "music-piano-keys",
     "category": "music",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Piano",
-    "tr": {
-      "text": "Standart bir piyanoda kaç tuş bulunur?",
-      "choices": [
-        "76",
-        "82",
-        "88",
-        "96"
-      ]
-    },
-    "en": {
-      "text": "How many keys does a standard piano have?",
-      "choices": [
-        "76",
-        "82",
-        "88",
-        "96"
-      ]
-    }
+    "tr": { "text": "Standart bir piyanoda kaç tuş bulunur?", "choices": ["76", "82", "88", "96"] },
+    "en": { "text": "How many keys does a standard piano have?", "choices": ["76", "82", "88", "96"] }
   },
   {
     "id": "music-beatles-city",
     "category": "music",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/The_Beatles",
-    "tr": {
-      "text": "The Beatles hangi İngiliz şehrinden çıkmıştır?",
-      "choices": [
-        "Londra",
-        "Manchester",
-        "Liverpool",
-        "Birmingham"
-      ]
-    },
-    "en": {
-      "text": "Which English city did The Beatles come from?",
-      "choices": [
-        "London",
-        "Manchester",
-        "Liverpool",
-        "Birmingham"
-      ]
-    }
+    "tr": { "text": "The Beatles hangi İngiliz şehrinden çıkmıştır?", "choices": ["Londra", "Manchester", "Liverpool", "Birmingham"] },
+    "en": { "text": "Which English city did The Beatles come from?", "choices": ["London", "Manchester", "Liverpool", "Birmingham"] }
   },
   {
     "id": "music-mozart-nationality",
     "category": "music",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
-    "tr": {
-      "text": "Wolfgang Amadeus Mozart'ın milliyeti neydi?",
-      "choices": [
-        "Alman",
-        "Avusturyalı",
-        "İtalyan",
-        "İsviçreli"
-      ]
-    },
-    "en": {
-      "text": "What was Wolfgang Amadeus Mozart's nationality?",
-      "choices": [
-        "German",
-        "Austrian",
-        "Italian",
-        "Swiss"
-      ]
-    }
+    "tr": { "text": "Wolfgang Amadeus Mozart'ın milliyeti neydi?", "choices": ["Alman", "Avusturyalı", "İtalyan", "İsviçreli"] },
+    "en": { "text": "What was Wolfgang Amadeus Mozart's nationality?", "choices": ["German", "Austrian", "Italian", "Swiss"] }
   },
   {
     "id": "music-despacito-language",
     "category": "music",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Despacito",
-    "tr": {
-      "text": "\"Despacito\" şarkısı hangi dilde söylenmektedir?",
-      "choices": [
-        "Portekizce",
-        "Fransızca",
-        "İspanyolca",
-        "İtalyanca"
-      ]
-    },
-    "en": {
-      "text": "In which language is the song \"Despacito\" sung?",
-      "choices": [
-        "Portuguese",
-        "French",
-        "Spanish",
-        "Italian"
-      ]
-    }
+    "tr": { "text": "\"Despacito\" şarkısı hangi dilde söylenmektedir?", "choices": ["Portekizce", "Fransızca", "İspanyolca", "İtalyanca"] },
+    "en": { "text": "In which language is the song \"Despacito\" sung?", "choices": ["Portuguese", "French", "Spanish", "Italian"] }
   },
   {
     "id": "music-orchestra-strings",
     "category": "music",
     "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/String_section",
-    "tr": {
-      "text": "Bir senfoni orkestrasında en kalabalık yaylı çalgı grubu hangisidir?",
-      "choices": [
-        "Kontrbas",
-        "Viyola",
-        "Çello",
-        "Keman"
-      ]
-    },
-    "en": {
-      "text": "Which string instrument group is the largest in a symphony orchestra?",
-      "choices": [
-        "Double bass",
-        "Viola",
-        "Cello",
-        "Violin"
-      ]
-    }
+    "tr": { "text": "Bir senfoni orkestrasında en kalabalık yaylı çalgı grubu hangisidir?", "choices": ["Kontrbas", "Viyola", "Çello", "Keman"] },
+    "en": { "text": "Which string instrument group is the largest in a symphony orchestra?", "choices": ["Double bass", "Viola", "Cello", "Violin"] }
   },
   {
     "id": "music-elvis-genre",
     "category": "music",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Elvis_Presley",
-    "tr": {
-      "text": "Elvis Presley en çok hangi müzik türüyle tanınır?",
-      "choices": [
-        "Caz",
-        "Rock and roll",
-        "Opera",
-        "Blues"
-      ]
-    },
-    "en": {
-      "text": "Which music genre is Elvis Presley best known for?",
-      "choices": [
-        "Jazz",
-        "Rock and roll",
-        "Opera",
-        "Blues"
-      ]
-    }
+    "tr": { "text": "Elvis Presley en çok hangi müzik türüyle tanınır?", "choices": ["Caz", "Rock and roll", "Opera", "Blues"] },
+    "en": { "text": "Which music genre is Elvis Presley best known for?", "choices": ["Jazz", "Rock and roll", "Opera", "Blues"] }
   },
   {
     "id": "music-grammy-country",
     "category": "music",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Grammy_Awards",
-    "tr": {
-      "text": "Grammy Ödülleri hangi ülkede verilir?",
-      "choices": [
-        "İngiltere",
-        "Kanada",
-        "ABD",
-        "Avustralya"
-      ]
-    },
-    "en": {
-      "text": "In which country are the Grammy Awards presented?",
-      "choices": [
-        "United Kingdom",
-        "Canada",
-        "United States",
-        "Australia"
-      ]
-    }
+    "tr": { "text": "Grammy Ödülleri hangi ülkede verilir?", "choices": ["İngiltere", "Kanada", "ABD", "Avustralya"] },
+    "en": { "text": "In which country are the Grammy Awards presented?", "choices": ["United Kingdom", "Canada", "United States", "Australia"] }
   },
   {
     "id": "music-anthem-term",
     "category": "music",
     "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/National_anthem",
-    "tr": {
-      "text": "Bir ülkenin resmi olarak kabul ettiği övgü şarkısına ne denir?",
-      "choices": [
-        "Marş",
-        "Senfoni",
-        "Opera",
-        "Konçerto"
-      ]
-    },
-    "en": {
-      "text": "What is a country's official patriotic song called?",
-      "choices": [
-        "Anthem",
-        "Symphony",
-        "Opera",
-        "Concerto"
-      ]
-    }
+    "tr": { "text": "Bir ülkenin resmi olarak kabul ettiği övgü şarkısına ne denir?", "choices": ["Marş", "Senfoni", "Opera", "Konçerto"] },
+    "en": { "text": "What is a country's official patriotic song called?", "choices": ["Anthem", "Symphony", "Opera", "Concerto"] }
   },
   {
     "id": "animals-blue-whale",
     "category": "animals",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Blue_whale",
-    "tr": {
-      "text": "Dünyanın en büyük memelisi hangisidir?",
-      "choices": [
-        "Fil",
-        "Mavi balina",
-        "Zürafa",
-        "Gergedan"
-      ]
-    },
-    "en": {
-      "text": "What is the largest mammal in the world?",
-      "choices": [
-        "Elephant",
-        "Blue whale",
-        "Giraffe",
-        "Rhino"
-      ]
-    }
+    "tr": { "text": "Dünyanın en büyük memelisi hangisidir?", "choices": ["Fil", "Mavi balina", "Zürafa", "Gergedan"] },
+    "en": { "text": "What is the largest mammal in the world?", "choices": ["Elephant", "Blue whale", "Giraffe", "Rhino"] }
   },
   {
     "id": "animals-octopus-arms",
     "category": "animals",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Octopus",
-    "tr": {
-      "text": "Bir ahtapotun kaç kolu vardır?",
-      "choices": [
-        "6",
-        "8",
-        "10",
-        "12"
-      ]
-    },
-    "en": {
-      "text": "How many arms does an octopus have?",
-      "choices": [
-        "6",
-        "8",
-        "10",
-        "12"
-      ]
-    }
+    "tr": { "text": "Bir ahtapotun kaç kolu vardır?", "choices": ["6", "8", "10", "12"] },
+    "en": { "text": "How many arms does an octopus have?", "choices": ["6", "8", "10", "12"] }
   },
   {
     "id": "animals-camel-nickname",
     "category": "animals",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Camel",
-    "tr": {
-      "text": "Çöl ortamına uyumuyla bilinen ve \"çölün gemisi\" olarak anılan hayvan hangisidir?",
-      "choices": [
-        "At",
-        "Deve",
-        "Eşek",
-        "Katır"
-      ]
-    },
-    "en": {
-      "text": "Which desert-adapted animal is nicknamed \"the ship of the desert\"?",
-      "choices": [
-        "Horse",
-        "Camel",
-        "Donkey",
-        "Mule"
-      ]
-    }
+    "tr": { "text": "Çöl ortamına uyumuyla bilinen ve \"çölün gemisi\" olarak anılan hayvan hangisidir?", "choices": ["At", "Deve", "Eşek", "Katır"] },
+    "en": { "text": "Which desert-adapted animal is nicknamed \"the ship of the desert\"?", "choices": ["Horse", "Camel", "Donkey", "Mule"] }
   },
   {
     "id": "animals-fastest-land",
     "category": "animals",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Cheetah",
-    "tr": {
-      "text": "Dünyanın en hızlı kara hayvanı hangisidir?",
-      "choices": [
-        "Aslan",
-        "Antilop",
-        "Çita",
-        "At"
-      ]
-    },
-    "en": {
-      "text": "What is the fastest land animal in the world?",
-      "choices": [
-        "Lion",
-        "Antelope",
-        "Cheetah",
-        "Horse"
-      ]
-    }
+    "tr": { "text": "Dünyanın en hızlı kara hayvanı hangisidir?", "choices": ["Aslan", "Antilop", "Çita", "At"] },
+    "en": { "text": "What is the fastest land animal in the world?", "choices": ["Lion", "Antelope", "Cheetah", "Horse"] }
   },
   {
     "id": "animals-queen-bee",
     "category": "animals",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Queen_bee",
-    "tr": {
-      "text": "Bir arı kovanında üreyebilen tek dişi bireye ne denir?",
-      "choices": [
-        "İşçi arı",
-        "Erkek arı",
-        "Kraliçe arı",
-        "Bal arısı"
-      ]
-    },
-    "en": {
-      "text": "What is the only fertile female in a beehive called?",
-      "choices": [
-        "Worker bee",
-        "Drone",
-        "Queen bee",
-        "Honey bee"
-      ]
-    }
+    "tr": { "text": "Bir arı kovanında üreyebilen tek dişi bireye ne denir?", "choices": ["İşçi arı", "Erkek arı", "Kraliçe arı", "Bal arısı"] },
+    "en": { "text": "What is the only fertile female in a beehive called?", "choices": ["Worker bee", "Drone", "Queen bee", "Honey bee"] }
   },
   {
     "id": "animals-penguin-habitat",
     "category": "animals",
     "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Penguin",
-    "tr": {
-      "text": "Penguenler doğal olarak hangi bölgede yaşamaz?",
-      "choices": [
-        "Antarktika",
-        "Güney Amerika",
-        "Afrika",
-        "Kuzey Kutbu"
-      ]
-    },
-    "en": {
-      "text": "In which region do penguins NOT live naturally?",
-      "choices": [
-        "Antarctica",
-        "South America",
-        "Africa",
-        "The Arctic"
-      ]
-    }
+    "tr": { "text": "Penguenler doğal olarak hangi bölgede yaşamaz?", "choices": ["Antarktika", "Güney Amerika", "Afrika", "Kuzey Kutbu"] },
+    "en": { "text": "In which region do penguins NOT live naturally?", "choices": ["Antarctica", "South America", "Africa", "The Arctic"] }
   },
   {
     "id": "animals-chameleon-trait",
     "category": "animals",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Chameleon",
-    "tr": {
-      "text": "Bukalemunlar en çok hangi özellikleriyle bilinir?",
-      "choices": [
-        "Uçabilmeleri",
-        "Renk değiştirmeleri",
-        "Zehirli olmaları",
-        "Çok hızlı koşmaları"
-      ]
-    },
-    "en": {
-      "text": "What are chameleons best known for?",
-      "choices": [
-        "Flying",
-        "Changing color",
-        "Being venomous",
-        "Running fast"
-      ]
-    }
+    "tr": { "text": "Bukalemunlar en çok hangi özellikleriyle bilinir?", "choices": ["Uçabilmeleri", "Renk değiştirmeleri", "Zehirli olmaları", "Çok hızlı koşmaları"] },
+    "en": { "text": "What are chameleons best known for?", "choices": ["Flying", "Changing color", "Being venomous", "Running fast"] }
   },
   {
     "id": "animals-largest-land",
     "category": "animals",
     "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/African_bush_elephant",
-    "tr": {
-      "text": "Dünyanın en büyük kara hayvanı hangisidir?",
-      "choices": [
-        "Zürafa",
-        "Beyaz gergedan",
-        "Afrika fili",
-        "Suaygırı"
-      ]
-    },
-    "en": {
-      "text": "What is the largest land animal in the world?",
-      "choices": [
-        "Giraffe",
-        "White rhino",
-        "African elephant",
-        "Hippopotamus"
-      ]
-    }
+    "tr": { "text": "Dünyanın en büyük kara hayvanı hangisidir?", "choices": ["Zürafa", "Beyaz gergedan", "Afrika fili", "Suaygırı"] },
+    "en": { "text": "What is the largest land animal in the world?", "choices": ["Giraffe", "White rhino", "African elephant", "Hippopotamus"] }
   },
   {
     "id": "animals-spider-legs",
     "category": "animals",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Spider",
-    "tr": {
-      "text": "Bir örümceğin kaç bacağı vardır?",
-      "choices": [
-        "6",
-        "8",
-        "10",
-        "4"
-      ]
-    },
-    "en": {
-      "text": "How many legs does a spider have?",
-      "choices": [
-        "6",
-        "8",
-        "10",
-        "4"
-      ]
-    }
+    "tr": { "text": "Bir örümceğin kaç bacağı vardır?", "choices": ["6", "8", "10", "4"] },
+    "en": { "text": "How many legs does a spider have?", "choices": ["6", "8", "10", "4"] }
   },
   {
     "id": "animals-koala-diet",
     "category": "animals",
     "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Koala",
-    "tr": {
-      "text": "Koalaların ana besin kaynağı nedir?",
-      "choices": [
-        "Bambu",
-        "Okaliptüs yaprakları",
-        "Meyve",
-        "Ot"
-      ]
-    },
-    "en": {
-      "text": "What is the main food source of koalas?",
-      "choices": [
-        "Bamboo",
-        "Eucalyptus leaves",
-        "Fruit",
-        "Grass"
-      ]
-    }
+    "tr": { "text": "Koalaların ana besin kaynağı nedir?", "choices": ["Bambu", "Okaliptüs yaprakları", "Meyve", "Ot"] },
+    "en": { "text": "What is the main food source of koalas?", "choices": ["Bamboo", "Eucalyptus leaves", "Fruit", "Grass"] }
   }
 ]
