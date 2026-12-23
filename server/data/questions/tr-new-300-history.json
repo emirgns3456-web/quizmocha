@@ -399,25 +399,6 @@
     }
   },
   {
-    "id": "tr-wd-history-q42976",
-    "category": "history",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q42976",
-    "tr": {
-      "text": "Ekim Devrimi hangi yılda gerçekleşmiştir?",
-      "choices": [
-        "1898",
-        "1941",
-        "1959",
-        "1917"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-history-q995653",
     "category": "history",
     "correct": 2,
@@ -904,25 +885,6 @@
         "2004",
         "1282",
         "1402"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-history-q131482",
-    "category": "history",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q131482",
-    "tr": {
-      "text": "Hicret hangi yılda gerçekleşmiştir?",
-      "choices": [
-        "622",
-        "1699",
-        "378",
-        "1356"
       ]
     },
     "en": {
@@ -1867,7 +1829,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q155059",
     "tr": {
-      "text": "leninizm hangi yılda gerçekleşmiştir?",
+      "text": "Leninizm hangi yılda gerçekleşmiştir?",
       "choices": [
         "1932",
         "1923",
@@ -2627,7 +2589,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q139274",
     "tr": {
-      "text": "2012 fenomeni hangi yılda gerçekleşmiştir?",
+      "text": "2012 Fenomeni hangi yılda gerçekleşmiştir?",
       "choices": [
         "1804",
         "1789",
@@ -5344,7 +5306,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q822472",
     "tr": {
-      "text": "47 rōnin hangi yılda gerçekleşmiştir?",
+      "text": "47 Rōnin hangi yılda gerçekleşmiştir?",
       "choices": [
         "1954",
         "1978",

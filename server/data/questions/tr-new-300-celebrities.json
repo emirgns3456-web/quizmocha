@@ -407,7 +407,7 @@
       "text": "Augustus nerede doğmuştur?",
       "choices": [
         "Belgravia",
-        "13. arrondissement",
+        "13. Arrondissement",
         "Napoli",
         "Roma"
       ]
@@ -692,7 +692,7 @@
       "text": "Otto von Bismarck nerede doğmuştur?",
       "choices": [
         "Schönhausen (Elbe)",
-        "9. arrondissement",
+        "9. Arrondissement",
         "Calanda",
         "Sueca"
       ]
@@ -1948,7 +1948,7 @@
         "Hackney",
         "Nahuievyçi",
         "Lahey",
-        "16. arrondissement"
+        "16. Arrondissement"
       ]
     },
     "en": {
@@ -2726,7 +2726,7 @@
       "choices": [
         "La Sterza",
         "Teddington",
-        "17. arrondissement",
+        "17. Arrondissement",
         "Volturara Appula"
       ]
     },
@@ -2821,7 +2821,7 @@
       "choices": [
         "Beverly Hills",
         "Semerkant",
-        "12. arrondissement",
+        "12. Arrondissement",
         "Växjö"
       ]
     },
@@ -3010,7 +3010,7 @@
       "text": "Osman nerede doğmuştur?",
       "choices": [
         "Sirmium",
-        "16. arrondissement",
+        "16. Arrondissement",
         "Taif",
         "Cedar Rapids"
       ]

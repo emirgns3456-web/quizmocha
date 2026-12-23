@@ -1995,25 +1995,6 @@
     }
   },
   {
-    "id": "tr-wd-arts-q735326",
-    "category": "arts",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q735326",
-    "tr": {
-      "text": "“Ölü İsa İçin Yas” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Salvador Dalí",
-        "Gustav Klimt",
-        "Hieronymus Bosch",
-        "Sandro Botticelli"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-arts-q7769468",
     "category": "arts",
     "correct": 2,
@@ -2869,25 +2850,6 @@
     }
   },
   {
-    "id": "tr-wd-arts-q3842482",
-    "category": "arts",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q3842482",
-    "tr": {
-      "text": "“Meryem ve Çocuk İsa” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Jean-Auguste-Dominique Ingres",
-        "Giovanni Bellini",
-        "Jean-Honoré Fragonard",
-        "Gustave Courbet"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-arts-q3842604",
     "category": "arts",
     "correct": 0,
@@ -3097,25 +3059,6 @@
     }
   },
   {
-    "id": "tr-wd-arts-q427390",
-    "category": "arts",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q427390",
-    "tr": {
-      "text": "“Kutsal Aile” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Simon Kozhin",
-        "Raffaello Sanzio",
-        "Valerio Castello",
-        "Isaac Israëls"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-arts-q444078",
     "category": "arts",
     "correct": 0,
@@ -3241,25 +3184,6 @@
         "Piero del Pollaiuolo",
         "Alfred Sisley",
         "Gentile Bellini"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-arts-q742801",
-    "category": "arts",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q742801",
-    "tr": {
-      "text": "“Genç Adam Portresi” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Yaşlı Lukas Cranach",
-        "Sandro Botticelli",
-        "Egon Schiele",
-        "Pontormo"
       ]
     },
     "en": {
@@ -3469,25 +3393,6 @@
         "Andrey Rublyov",
         "Jean-Léon Gérôme",
         "Parmigianino"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-arts-q1760564",
-    "category": "arts",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q1760564",
-    "tr": {
-      "text": "“Genç Adam Portresi” eserinin sanatçısı kimdir?",
-      "choices": [
-        "William Blake",
-        "Sandro Botticelli",
-        "Francesco Melzi",
-        "William Holman Hunt"
       ]
     },
     "en": {
@@ -3933,25 +3838,6 @@
     }
   },
   {
-    "id": "tr-wd-arts-q3937709",
-    "category": "arts",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q3937709",
-    "tr": {
-      "text": "“Genç Adam Portresi” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Jean-Baptiste van Mour",
-        "Tiziano",
-        "Orazio Gentileschi",
-        "Adolph Diedrich Kindermann"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-arts-q3937778",
     "category": "arts",
     "correct": 0,
@@ -4104,25 +3990,6 @@
     }
   },
   {
-    "id": "tr-wd-arts-q4009572",
-    "category": "arts",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q4009572",
-    "tr": {
-      "text": "“Venüs ve Adonis” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Tiziano",
-        "Duccio",
-        "Pisanello",
-        "Arnold Böcklin"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-arts-q48807965",
     "category": "arts",
     "correct": 3,
@@ -4199,25 +4066,6 @@
     }
   },
   {
-    "id": "tr-wd-arts-q55193980",
-    "category": "arts",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q55193980",
-    "tr": {
-      "text": "“Meryem ve Çocuk İsa” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Bartolomeo Montagna",
-        "Antoine Watteau",
-        "Bartolomé Esteban Murillo",
-        "Giovanni Bellini"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-arts-q6048079",
     "category": "arts",
     "correct": 2,
@@ -4229,25 +4077,6 @@
         "Orazio Gentileschi",
         "Osman Hamdi Bey",
         "Carl Frederik von Breda"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-arts-q61767320",
-    "category": "arts",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q61767320",
-    "tr": {
-      "text": "“Meryem'e Müjde” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Albert Lorey Groll",
-        "Tiziano",
-        "Luigi Benfatto",
-        "Anton Melbye"
       ]
     },
     "en": {
@@ -4788,25 +4617,6 @@
     }
   },
   {
-    "id": "tr-wd-arts-q18572532",
-    "category": "arts",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q18572532",
-    "tr": {
-      "text": "“Genç Adam Portresi” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Sandro Botticelli",
-        "Carl Frederik von Breda",
-        "Alonso Berruguete",
-        "Andrea Vanni"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-arts-q18573255",
     "category": "arts",
     "correct": 3,
@@ -4856,25 +4666,6 @@
         "Caspar David Friedrich",
         "Tiziano",
         "Pieter Brueghel"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-arts-q18683108",
-    "category": "arts",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q18683108",
-    "tr": {
-      "text": "“Madonna ve çocuk” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Andrea del Verrocchio",
-        "René Magritte",
-        "Paolo Veronese",
-        "Edgar Degas"
       ]
     },
     "en": {
@@ -5597,25 +5388,6 @@
         "Tenshō Shūbun",
         "Anton Raphael Mengs",
         "Kanō Masanobu"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-arts-q28028706",
-    "category": "arts",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q28028706",
-    "tr": {
-      "text": "“Genç Adam Portresi” eserinin sanatçısı kimdir?",
-      "choices": [
-        "Bedri Rahmi Eyüboğlu",
-        "Giovanni Bellini",
-        "Konstantin Kapıdağlı",
-        "Mehmet Ali Laga"
       ]
     },
     "en": {

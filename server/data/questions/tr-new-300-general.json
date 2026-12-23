@@ -5,7 +5,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q10294",
     "tr": {
-      "text": "“yoksulluk” eserinin yazarı kimdir?",
+      "text": "“Yoksulluk” eserinin yazarı kimdir?",
       "choices": [
         "Lysander Spooner",
         "Vyasa",
@@ -347,7 +347,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q14373",
     "tr": {
-      "text": "“balıkçılık” eserinin yazarı kimdir?",
+      "text": "“Balıkçılık” eserinin yazarı kimdir?",
       "choices": [
         "John le Carré",
         "Gege Akutami",
@@ -2627,7 +2627,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q13915",
     "tr": {
-      "text": "“xkcd” eserinin yazarı kimdir?",
+      "text": "“Xkcd” eserinin yazarı kimdir?",
       "choices": [
         "J. R. R. Tolkien",
         "Antoine de Saint-Exupéry",
@@ -2722,7 +2722,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q213167",
     "tr": {
-      "text": "“Percy Jackson \u0026 Olimposlular” eserinin yazarı kimdir?",
+      "text": "“Percy Jackson & Olimposlular” eserinin yazarı kimdir?",
       "choices": [
         "Charles Dickens",
         "Rick Riordan",
@@ -2819,7 +2819,7 @@
     "tr": {
       "text": "“Kütüb-i Sitte” eserinin yazarı kimdir?",
       "choices": [
-        "revâhü’l-cemâa",
+        "Revâhü’l-cemâa",
         "Hermann Hesse",
         "Rumiko Takahashi",
         "Thomas Hobbes"
@@ -3539,7 +3539,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1050556",
     "tr": {
-      "text": "“el-Muvatta” eserinin yazarı kimdir?",
+      "text": "“El-Muvatta” eserinin yazarı kimdir?",
       "choices": [
         "Hezekiel",
         "Jim Davis",
@@ -4774,7 +4774,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q3241108",
     "tr": {
-      "text": "“itikaf” eserinin yazarı kimdir?",
+      "text": "“İtikaf” eserinin yazarı kimdir?",
       "choices": [
         "Maksim Gorki",
         "Muhammed",
@@ -5178,7 +5178,7 @@
         "Antonín Dvořák",
         "Henryk Sienkiewicz",
         "René Goscinny",
-        "işletme"
+        "İşletme"
       ]
     },
     "en": {

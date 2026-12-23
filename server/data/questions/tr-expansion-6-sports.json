@@ -1,102 +1,1502 @@
 [
-{"id":"tr-50-sports-001","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Summer_Olympic_Games","tr":{"text":"Yaz Olimpiyat Oyunları kaç yılda bir düzenlenir?","choices":["2","5","3","4"]}},
-{"id":"tr-50-sports-002","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Olympic_medal","tr":{"text":"Olimpiyat Oyunları'nda birinci olan sporcu hangi madalyayı kazanır?","choices":["Altın","Platin","Bronz","Gümüş"]}},
-{"id":"tr-50-sports-003","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Marathon","tr":{"text":"Olimpik maraton koşusunun resmi mesafesi kaç kilometredir?","choices":["21,0975","42,195","40","50"]}},
-{"id":"tr-50-sports-004","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Penalty_area","tr":{"text":"Futbolda penaltı noktası kale çizgisinden kaç metre uzaklıktadır?","choices":["15","9","12","11"]}},
-{"id":"tr-50-sports-005","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Corner_kick","tr":{"text":"Futbolda korner yayının yarıçapı kaç metredir?","choices":["1,5","1","3","2"]}},
-{"id":"tr-50-sports-006","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Association_football","tr":{"text":"Normal bir futbol maçının toplam süresi kaç dakikadır?","choices":["80","90","100","120"]}},
-{"id":"tr-50-sports-007","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Hat-trick","tr":{"text":"Futbolda aynı maçta bir oyuncunun attığı üç gole ne denir?","choices":["Clean sheet","Golden goal","Brace","Hat-trick"]}},
-{"id":"tr-50-sports-008","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Own_goal","tr":{"text":"Futbolda bir oyuncunun kendi kalesine attığı gole ne denir?","choices":["Serbest vuruş","Korner golü","Kendi kalesine gol","Penaltı golü"]}},
-{"id":"tr-50-sports-009","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/1930_FIFA_World_Cup","tr":{"text":"FIFA Dünya Kupası ilk kez hangi yılda düzenlenmiştir?","choices":["1930","1926","1950","1934"]}},
-{"id":"tr-50-sports-010","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/1930_FIFA_World_Cup","tr":{"text":"İlk FIFA Dünya Kupası'na ev sahipliği yapan ülke hangisidir?","choices":["Fransa","İtalya","Uruguay","Brezilya"]}},
-{"id":"tr-50-sports-011","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/European_Cup","tr":{"text":"UEFA Şampiyonlar Ligi'nin eski adı hangisidir?","choices":["Avrupa Şampiyon Kulüpler Kupası","Intertoto Kupası","UEFA Kupası","Kupa Galipleri Kupası"]}},
-{"id":"tr-50-sports-012","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/UEFA_Champions_League","tr":{"text":"UEFA Şampiyonlar Ligi'ni en çok kazanan kulüp hangisidir?","choices":["Real Madrid","Bayern Münih","Milan","Liverpool"]}},
-{"id":"tr-50-sports-013","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Goal_(sport)","tr":{"text":"Futbolda kale direklerinin yüksekliği kaç metredir?","choices":["2,44","2,00","3,00","2,50"]}},
-{"id":"tr-50-sports-014","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Basketball","tr":{"text":"Basketbolda potanın yerden yüksekliği kaç metredir?","choices":["3,50","4,00","3,05","2,50"]}},
-{"id":"tr-50-sports-015","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Free_throw","tr":{"text":"Basketbolda serbest atış isabeti kaç puan değerindedir?","choices":["3","4","1","2"]}},
-{"id":"tr-50-sports-016","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Three-point_field_goal","tr":{"text":"FIBA kurallarına göre basketbolda üçlük çizgisi pota merkezinden kaç metre uzaklıktadır?","choices":["8,00","7,50","6,75","5,50"]}},
-{"id":"tr-50-sports-017","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/National_Basketball_Association","tr":{"text":"NBA'de normal süre kaç dakikadır?","choices":["60","48","40","36"]}},
-{"id":"tr-50-sports-018","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/National_Basketball_Association","tr":{"text":"NBA hangi yılda kurulmuştur?","choices":["1936","1946","1960","1950"]}},
-{"id":"tr-50-sports-019","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Boston_Celtics","tr":{"text":"NBA tarihinde en çok şampiyonluk kazanan takımlardan biri hangisidir?","choices":["Golden State Warriors","Miami Heat","Boston Celtics","Chicago Bulls"]}},
-{"id":"tr-50-sports-020","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Double_(basketball)","tr":{"text":"Basketbolda bir oyuncunun üç istatistik dalında çift haneli sayılara ulaşmasına ne denir?","choices":["Triple-double","Buzzer beater","Slam dunk","Hat-trick"]}},
-{"id":"tr-50-sports-021","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Volleyball","tr":{"text":"Voleybolda normal bir set kaç sayıya ulaşınca kazanılır?","choices":["21","20","15","25"]}},
-{"id":"tr-50-sports-022","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Volleyball","tr":{"text":"Voleybolda bir takım sahaya kaç oyuncuyla çıkar?","choices":["8","5","6","7"]}},
-{"id":"tr-50-sports-023","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Handball","tr":{"text":"Hentbolda bir takım sahada kaç oyuncuyla bulunur?","choices":["7","5","6","9"]}},
-{"id":"tr-50-sports-024","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Handball","tr":{"text":"Normal bir hentbol maçının toplam süresi kaç dakikadır?","choices":["60","80","48","90"]}},
-{"id":"tr-50-sports-025","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Ice_hockey","tr":{"text":"Buz hokeyinde bir takımın sahada aynı anda kaç oyuncusu bulunur?","choices":["7","6","5","8"]}},
-{"id":"tr-50-sports-026","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Puck","tr":{"text":"Buz hokeyinde kullanılan diske ne ad verilir?","choices":["Raket","Disket","Puck","Top"]}},
-{"id":"tr-50-sports-027","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Tennis_scoring_system","tr":{"text":"Teniste oyun içinde sıfır sayısı hangi kelimeyle ifade edilir?","choices":["Zero","Nil","Love","Duck"]}},
-{"id":"tr-50-sports-028","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Ace_(tennis)","tr":{"text":"Teniste rakibin karşılayamadığı servise ne denir?","choices":["Ace","Set point","Break","Deuce"]}},
-{"id":"tr-50-sports-029","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Grand_Slam_(tennis)","tr":{"text":"Teniste dört büyük Grand Slam turnuvası dışında kalan turnuvalar hangi kategoridedir?","choices":["Diğer turnuvalar","Grand Slam","Davis Kupası","Masters Kupası"]}},
-{"id":"tr-50-sports-030","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Australian_Open","tr":{"text":"Avustralya Açık tenis turnuvası hangi ülkede düzenlenir?","choices":["Fransa","Avustralya","İngiltere","Amerika Birleşik Devletleri"]}},
-{"id":"tr-50-sports-031","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/French_Open","tr":{"text":"Fransa Açık (Roland Garros) hangi kort türünde düzenlenir?","choices":["Halı kort","Sert kort","Çim kort","Toprak kort"]}},
-{"id":"tr-50-sports-032","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Wimbledon_Championships","tr":{"text":"Wimbledon tenis turnuvası hangi kort türünde düzenlenir?","choices":["Halı kort","Sert kort","Çim kort","Toprak kort"]}},
-{"id":"tr-50-sports-033","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/US_Open_(tennis)","tr":{"text":"ABD Açık tenis turnuvası hangi şehirde düzenlenir?","choices":["Los Angeles","New York","Chicago","Miami"]}},
-{"id":"tr-50-sports-034","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Tennis_scoring_system","tr":{"text":"Bir tenis seti normalde oyuncunun kaç oyun kazanmasıyla tamamlanır?","choices":["5","7","6","4"]}},
-{"id":"tr-50-sports-035","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Glossary_of_tennis_terms","tr":{"text":"Teniste her iki oyuncunun da 40'a ulaştığı eşitlik durumuna ne denir?","choices":["Break point","Deuce","Ace","Tie-break"]}},
-{"id":"tr-50-sports-036","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Table_tennis","tr":{"text":"Masa tenisinde bir set normalde kaç sayıya ulaşınca kazanılır?","choices":["11","21","15","10"]}},
-{"id":"tr-50-sports-037","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Badminton","tr":{"text":"Badmintonda bir set normalde kaç sayıya ulaşınca kazanılır?","choices":["21","25","15","11"]}},
-{"id":"tr-50-sports-038","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Usain_Bolt","tr":{"text":"100 metre dünya rekorunu 9,58 saniyeyle kıran atlet kimdir?","choices":["Carl Lewis","Tyson Gay","Asafa Powell","Usain Bolt"]}},
-{"id":"tr-50-sports-039","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Usain_Bolt","tr":{"text":"Usain Bolt hangi ülkenin atletidir?","choices":["Jamaika","Amerika Birleşik Devletleri","Barbados","Trinidad ve Tobago"]}},
-{"id":"tr-50-sports-040","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Marathon","tr":{"text":"Maraton koşusunun adı hangi antik yerleşimden gelir?","choices":["Delfi","Marathon","Sparta","Atina"]}},
-{"id":"tr-50-sports-041","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Fosbury_flop","tr":{"text":"Yüksek atlamada sırtüstü geçiş tekniğine ne denir?","choices":["Scissors","Western roll","Fosbury flop","Straddle"]}},
-{"id":"tr-50-sports-042","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Decathlon","tr":{"text":"Dekatlon kaç atletizm etkinliğinden oluşur?","choices":["10","7","12","5"]}},
-{"id":"tr-50-sports-043","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Triathlon","tr":{"text":"Triatlon yarışlarında sporcular hangi sırayla yarışır?","choices":["Yüzme, bisiklet, koşu","Yüzme, koşu, bisiklet","Bisiklet, koşu, yüzme","Koşu, yüzme, bisiklet"]}},
-{"id":"tr-50-sports-044","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Modern_pentathlon","tr":{"text":"Modern pentatlon kaç farklı branştan oluşur?","choices":["3","10","7","5"]}},
-{"id":"tr-50-sports-045","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Swimming_pool","tr":{"text":"Olimpiyat yarışlarının yapıldığı standart yüzme havuzu kaç metre uzunluğundadır?","choices":["50","40","100","25"]}},
-{"id":"tr-50-sports-046","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Swimming_style","tr":{"text":"Yüzme yarışlarında kaç temel stil kullanılır?","choices":["4","5","3","2"]}},
-{"id":"tr-50-sports-047","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Water_polo","tr":{"text":"Su topunda bir takım havuzda aynı anda kaç oyuncuyla oynar?","choices":["7","5","8","6"]}},
-{"id":"tr-50-sports-048","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Tour_de_France","tr":{"text":"Tour de France bisiklet turu hangi ülkede düzenlenir?","choices":["Belçika","Fransa","İtalya","İspanya"]}},
-{"id":"tr-50-sports-049","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Giro_d'Italia","tr":{"text":"Giro d'Italia bisiklet turu hangi ülkede düzenlenir?","choices":["İsviçre","Fransa","İtalya","İspanya"]}},
-{"id":"tr-50-sports-050","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Vuelta_a_Espa%C3%B1a","tr":{"text":"Vuelta a España bisiklet turu hangi ülkede düzenlenir?","choices":["İtalya","Portekiz","Fransa","İspanya"]}},
-{"id":"tr-50-sports-051","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Yellow_jersey","tr":{"text":"Tour de France liderinin giydiği forma hangi renktedir?","choices":["Sarı","Yeşil","Kırmızı","Pembe"]}},
-{"id":"tr-50-sports-052","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/General_classification","tr":{"text":"Giro d'Italia liderinin giydiği forma hangi renktedir?","choices":["Sarı","Beyaz","Pembe","Mavi"]}},
-{"id":"tr-50-sports-053","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Lewis_Hamilton","tr":{"text":"Formula 1'de Lewis Hamilton kaç kez dünya şampiyonu olmuştur?","choices":["5","6","8","7"]}},
-{"id":"tr-50-sports-054","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Pole_position","tr":{"text":"Formula 1'de sıralama turlarını ilk sırada bitiren pilotun elde ettiği konuma ne denir?","choices":["Pole position","Pit stop","Fastest lap","Podium"]}},
-{"id":"tr-50-sports-055","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Formula_One_tyres","tr":{"text":"Formula 1'de yumuşak lastikler hangi renkle işaretlenir?","choices":["Mavi","Kırmızı","Beyaz","Sarı"]}},
-{"id":"tr-50-sports-056","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Monaco_Grand_Prix","tr":{"text":"Monaco Grand Prix hangi ülkede yapılır?","choices":["İspanya","Monako","İtalya","Fransa"]}},
-{"id":"tr-50-sports-057","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans","tr":{"text":"24 Saat Le Mans yarışı hangi ülkede düzenlenir?","choices":["Fransa","Almanya","Belçika","İtalya"]}},
-{"id":"tr-50-sports-058","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Muhammad_Ali","tr":{"text":"Muhammed Ali'nin doğum adı nedir?","choices":["Sonny Liston","Joe Louis","Muhammad Ali Jr.","Cassius Clay"]}},
-{"id":"tr-50-sports-059","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Mike_Tyson","tr":{"text":"Boksör Mike Tyson'ın yaygın lakabı nedir?","choices":["The Hitman","The Real Deal","Sugar Ray","Iron Mike"]}},
-{"id":"tr-50-sports-060","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Michael_Phelps","tr":{"text":"Olimpiyat tarihinde en fazla altın madalya kazanan sporcu hangisidir?","choices":["Carl Lewis","Simone Biles","Michael Phelps","Usain Bolt"]}},
-{"id":"tr-50-sports-061","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Michael_Phelps","tr":{"text":"Michael Phelps hangi ülkenin yüzücüsüdür?","choices":["Amerika Birleşik Devletleri","Avustralya","İngiltere","Kanada"]}},
-{"id":"tr-50-sports-062","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Michael_Phelps","tr":{"text":"Michael Phelps kariyerinde toplam kaç Olimpiyat altın madalyası kazanmıştır?","choices":["23","28","20","18"]}},
-{"id":"tr-50-sports-063","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Simone_Biles","tr":{"text":"Simone Biles hangi spor dalıyla ünlüdür?","choices":["Buz pateni","Jimnastik","Atletizm","Yüzme"]}},
-{"id":"tr-50-sports-064","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci","tr":{"text":"1976 Montreal Olimpiyatları'nda jimnastikte ilk kez 10 tam puan alan sporcu kimdir?","choices":["Nadia Comaneci","Nastia Liukin","Larisa Latynina","Simone Biles"]}},
-{"id":"tr-50-sports-065","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Olympic_flame","tr":{"text":"Olimpiyat meşalesi geleneksel olarak hangi antik bölgede yakılır?","choices":["Olympia","Delfi","Atina","Sparta"]}},
-{"id":"tr-50-sports-066","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Miroslav_Klose","tr":{"text":"FIFA Dünya Kupası tarihinde en çok gol atan oyuncu kimdir?","choices":["Gerd Müller","Miroslav Klose","Ronaldo","Pelé"]}},
-{"id":"tr-50-sports-067","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Just_Fontaine","tr":{"text":"Tek bir Dünya Kupası turnuvasında 13 gol atan oyuncu kimdir?","choices":["Just Fontaine","Pelé","Sándor Kocsis","Gerd Müller"]}},
-{"id":"tr-50-sports-068","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Geoff_Hurst","tr":{"text":"1966 Dünya Kupası finalinde hat-trick yapan İngiliz futbolcu kimdir?","choices":["Bobby Charlton","Gary Lineker","Geoff Hurst","Martin Peters"]}},
-{"id":"tr-50-sports-069","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Diego_Maradona","tr":{"text":"1986 Dünya Kupası'ndaki \"Tanrı'nın Eli\" golünü atan futbolcu kimdir?","choices":["Diego Maradona","Jorge Valdano","Mario Kempes","Lionel Messi"]}},
-{"id":"tr-50-sports-070","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Diego_Maradona","tr":{"text":"Diego Maradona hangi ülkenin futbolcusudur?","choices":["Arjantin","İspanya","Brezilya","Uruguay"]}},
-{"id":"tr-50-sports-071","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Pel%C3%A9","tr":{"text":"Pelé hangi ülkenin futbolcusudur?","choices":["Arjantin","Brezilya","Uruguay","Portekiz"]}},
-{"id":"tr-50-sports-072","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/Pel%C3%A9","tr":{"text":"Pelé kaç kez FIFA Dünya Kupası kazanmıştır?","choices":["3","2","4","1"]}},
-{"id":"tr-50-sports-073","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Zinedine_Zidane","tr":{"text":"Zinedine Zidane hangi ülkenin futbolcusudur?","choices":["İspanya","Fransa","İtalya","Cezayir"]}},
-{"id":"tr-50-sports-074","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Marco_Materazzi","tr":{"text":"2006 Dünya Kupası finalinde Zinedine Zidane'ın kafa attığı İtalyan futbolcu kimdir?","choices":["Gennaro Gattuso","Fabio Cannavaro","Andrea Pirlo","Marco Materazzi"]}},
-{"id":"tr-50-sports-075","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final","tr":{"text":"2005 UEFA Şampiyonlar Ligi finalini İstanbul'da kazanan takım hangisidir?","choices":["Liverpool","Milan","Barcelona","Manchester United"]}},
-{"id":"tr-50-sports-076","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/2000_UEFA_Cup_final","tr":{"text":"Galatasaray 2000 yılında UEFA Kupası finalinde hangi takımı yenmiştir?","choices":["Mallorca","Arsenal","Leeds United","Lazio"]}},
-{"id":"tr-50-sports-077","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/2000_UEFA_Super_Cup","tr":{"text":"Galatasaray 2000 UEFA Süper Kupası'nda hangi takımı yenmiştir?","choices":["Milan","Real Madrid","Bayern Münih","Chelsea"]}},
-{"id":"tr-50-sports-078","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/2002_FIFA_World_Cup","tr":{"text":"Türkiye A Millî Futbol Takımı 2002 FIFA Dünya Kupası'nda kaçıncı olmuştur?","choices":["İkinci","Sekizinci","Dördüncü","Üçüncü"]}},
-{"id":"tr-50-sports-079","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/%C4%B0lhan_Mans%C4%B1z","tr":{"text":"2002 Dünya Kupası'nda Senegal'e karşı altın golü atan Türk futbolcu kimdir?","choices":["Hakan Şükür","İlhan Mansız","Hasan Şaş","Ümit Davala"]}},
-{"id":"tr-50-sports-080","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr","tr":{"text":"Türkiye A Millî Futbol Takımı'nın tarihteki en golcü oyuncularından biri kimdir?","choices":["Bülent Korkmaz","Tugay Kerimoğlu","Hakan Şükür","Rüştü Reçber"]}},
-{"id":"tr-50-sports-081","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/UEFA_Euro_2008","tr":{"text":"2008 Avrupa Futbol Şampiyonası'nda Türkiye yarı finalde hangi ülkeye yenilmiştir?","choices":["İspanya","Hırvatistan","Rusya","Almanya"]}},
-{"id":"tr-50-sports-082","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/2010_FIBA_World_Championship","tr":{"text":"2010 FIBA Dünya Basketbol Şampiyonası finalinde Türkiye hangi ülkeye yenilerek ikinci olmuştur?","choices":["Sırbistan","Amerika Birleşik Devletleri","İspanya","Arjantin"]}},
-{"id":"tr-50-sports-083","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Anadolu_Efes","tr":{"text":"2021 EuroLeague şampiyonluğunu kazanan Türk basketbol takımı hangisidir?","choices":["Fenerbahçe","Galatasaray","Anadolu Efes","Türk Telekom"]}},
-{"id":"tr-50-sports-084","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_Basketbol","tr":{"text":"2017 EuroLeague şampiyonluğunu kazanan Türk basketbol takımı hangisidir?","choices":["Galatasaray","Anadolu Efes","Beşiktaş","Fenerbahçe"]}},
-{"id":"tr-50-sports-085","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu","tr":{"text":"Naim Süleymanoğlu hangi spor dalında ünlenmiştir?","choices":["Boks","Halter","Güreş","Atletizm"]}},
-{"id":"tr-50-sports-086","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu","tr":{"text":"Naim Süleymanoğlu kaç Olimpiyat altın madalyası kazanmıştır?","choices":["4","2","1","3"]}},
-{"id":"tr-50-sports-087","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu","tr":{"text":"\"Cep Herkülü\" lakabıyla anılan Türk sporcu kimdir?","choices":["Halil Mutlu","Taha Akgül","Naim Süleymanoğlu","Hamza Yerlikaya"]}},
-{"id":"tr-50-sports-088","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Ya%C5%9Far_Erkan","tr":{"text":"Türkiye'nin ilk Olimpiyat altın madalyasını 1936 Berlin Oyunları'nda kazanan sporcu kimdir?","choices":["Hamza Yerlikaya","Naim Süleymanoğlu","Yaşar Erkan","Celal Atik"]}},
-{"id":"tr-50-sports-089","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Hamza_Yerlikaya","tr":{"text":"Hamza Yerlikaya hangi spor dalında dünya ve olimpiyat şampiyonu olmuştur?","choices":["Halter","Güreş","Atıcılık","Boks"]}},
-{"id":"tr-50-sports-090","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/Taha_Akg%C3%BCl","tr":{"text":"Taha Akgül hangi spor dalında olimpiyat şampiyonu olmuştur?","choices":["Halter","Okçuluk","Güreş","Atletizm"]}},
-{"id":"tr-50-sports-091","category":"sports","correct":1,"source_url":"https://en.wikipedia.org/wiki/Mete_Gazoz","tr":{"text":"Tokyo 2020 Olimpiyatları'nda okçulukta altın madalya kazanan Türk sporcu kimdir?","choices":["Busenaz Sürmeneli","Mete Gazoz","Yusuf Dikeç","Ramil Guliyev"]}},
-{"id":"tr-50-sports-092","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/Yusuf_Dike%C3%A7","tr":{"text":"Yusuf Dikeç hangi spor dalında Olimpiyat madalyası kazanmıştır?","choices":["Halter","Okçuluk","Güreş","Atıcılık"]}},
-{"id":"tr-50-sports-093","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/1950_Formula_One_season","tr":{"text":"Formula 1 Dünya Şampiyonası'nın ilk yarışı 1950'de hangi ülkede yapılmıştır?","choices":["Monako","İtalya","İngiltere","Fransa"]}},
-{"id":"tr-50-sports-094","category":"sports","correct":2,"source_url":"https://en.wikipedia.org/wiki/2022_FIFA_World_Cup","tr":{"text":"2022 FIFA Dünya Kupası'nı kazanan ülke hangisidir?","choices":["Hırvatistan","Fransa","Arjantin","Brezilya"]}},
-{"id":"tr-50-sports-095","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final","tr":{"text":"2022 FIFA Dünya Kupası finalinde Arjantin hangi ülkeyi penaltılarla yenmiştir?","choices":["Fas","Hırvatistan","Brezilya","Fransa"]}},
-{"id":"tr-50-sports-096","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/2018_FIFA_World_Cup","tr":{"text":"2018 FIFA Dünya Kupası'nı kazanan ülke hangisidir?","choices":["Fransa","Brezilya","Almanya","Hırvatistan"]}},
-{"id":"tr-50-sports-097","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/2014_FIFA_World_Cup","tr":{"text":"2014 FIFA Dünya Kupası'nı kazanan ülke hangisidir?","choices":["Almanya","Hollanda","Brezilya","Arjantin"]}},
-{"id":"tr-50-sports-098","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/2010_FIFA_World_Cup","tr":{"text":"2010 FIFA Dünya Kupası'nı kazanan ülke hangisidir?","choices":["İspanya","Almanya","Hollanda","Uruguay"]}},
-{"id":"tr-50-sports-099","category":"sports","correct":0,"source_url":"https://en.wikipedia.org/wiki/2006_FIFA_World_Cup","tr":{"text":"2006 FIFA Dünya Kupası'nı kazanan ülke hangisidir?","choices":["İtalya","Almanya","Portekiz","Fransa"]}},
-{"id":"tr-50-sports-100","category":"sports","correct":3,"source_url":"https://en.wikipedia.org/wiki/2002_FIFA_World_Cup","tr":{"text":"2002 FIFA Dünya Kupası'nı kazanan ülke hangisidir?","choices":["Almanya","Türkiye","Güney Kore","Brezilya"]}}
+  {
+    "id": "tr-50-sports-001",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Summer_Olympic_Games",
+    "tr": {
+      "text": "Yaz Olimpiyat Oyunları kaç yılda bir düzenlenir?",
+      "choices": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-002",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Olympic_medal",
+    "tr": {
+      "text": "Olimpiyat Oyunları'nda birinci olan sporcu hangi madalyayı kazanır?",
+      "choices": [
+        "Altın",
+        "Platin",
+        "Bronz",
+        "Gümüş"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-003",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Marathon",
+    "tr": {
+      "text": "Olimpik maraton koşusunun resmi mesafesi kaç kilometredir?",
+      "choices": [
+        "21,0975",
+        "42,195",
+        "40",
+        "50"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-004",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Penalty_area",
+    "tr": {
+      "text": "Futbolda penaltı noktası kale çizgisinden kaç metre uzaklıktadır?",
+      "choices": [
+        "15",
+        "9",
+        "12",
+        "11"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-005",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Corner_kick",
+    "tr": {
+      "text": "Futbolda korner yayının yarıçapı kaç metredir?",
+      "choices": [
+        "1,5",
+        "1",
+        "3",
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-006",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Association_football",
+    "tr": {
+      "text": "Normal bir futbol maçının toplam süresi kaç dakikadır?",
+      "choices": [
+        "80",
+        "90",
+        "100",
+        "120"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-007",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Hat-trick",
+    "tr": {
+      "text": "Futbolda aynı maçta bir oyuncunun attığı üç gole ne denir?",
+      "choices": [
+        "Clean sheet",
+        "Golden goal",
+        "Brace",
+        "Hat-trick"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-008",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Own_goal",
+    "tr": {
+      "text": "Futbolda bir oyuncunun kendi kalesine attığı gole ne denir?",
+      "choices": [
+        "Serbest vuruş",
+        "Korner golü",
+        "Kendi kalesine gol",
+        "Penaltı golü"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-009",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+    "tr": {
+      "text": "FIFA Dünya Kupası ilk kez hangi yılda düzenlenmiştir?",
+      "choices": [
+        "1930",
+        "1926",
+        "1950",
+        "1934"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-010",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+    "tr": {
+      "text": "İlk FIFA Dünya Kupası'na ev sahipliği yapan ülke hangisidir?",
+      "choices": [
+        "Fransa",
+        "İtalya",
+        "Uruguay",
+        "Brezilya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-011",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/European_Cup",
+    "tr": {
+      "text": "UEFA Şampiyonlar Ligi'nin eski adı hangisidir?",
+      "choices": [
+        "Avrupa Şampiyon Kulüpler Kupası",
+        "Intertoto Kupası",
+        "UEFA Kupası",
+        "Kupa Galipleri Kupası"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-012",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/UEFA_Champions_League",
+    "tr": {
+      "text": "UEFA Şampiyonlar Ligi'ni en çok kazanan kulüp hangisidir?",
+      "choices": [
+        "Real Madrid",
+        "Bayern Münih",
+        "Milan",
+        "Liverpool"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-013",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Goal_(sport)",
+    "tr": {
+      "text": "Futbolda kale direklerinin yüksekliği kaç metredir?",
+      "choices": [
+        "2,44",
+        "2,00",
+        "3,00",
+        "2,50"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-014",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Basketball",
+    "tr": {
+      "text": "Basketbolda potanın yerden yüksekliği kaç metredir?",
+      "choices": [
+        "3,50",
+        "4,00",
+        "3,05",
+        "2,50"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-015",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Free_throw",
+    "tr": {
+      "text": "Basketbolda serbest atış isabeti kaç puan değerindedir?",
+      "choices": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-016",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Three-point_field_goal",
+    "tr": {
+      "text": "FIBA kurallarına göre basketbolda üçlük çizgisi pota merkezinden kaç metre uzaklıktadır?",
+      "choices": [
+        "8,00",
+        "7,50",
+        "6,75",
+        "5,50"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-017",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+    "tr": {
+      "text": "NBA'de normal süre kaç dakikadır?",
+      "choices": [
+        "60",
+        "48",
+        "40",
+        "36"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-018",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+    "tr": {
+      "text": "NBA hangi yılda kurulmuştur?",
+      "choices": [
+        "1936",
+        "1946",
+        "1960",
+        "1950"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-019",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Boston_Celtics",
+    "tr": {
+      "text": "NBA tarihinde en çok şampiyonluk kazanan takımlardan biri hangisidir?",
+      "choices": [
+        "Golden State Warriors",
+        "Miami Heat",
+        "Boston Celtics",
+        "Chicago Bulls"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-020",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Double_(basketball)",
+    "tr": {
+      "text": "Basketbolda bir oyuncunun üç istatistik dalında çift haneli sayılara ulaşmasına ne denir?",
+      "choices": [
+        "Triple-double",
+        "Buzzer beater",
+        "Slam dunk",
+        "Hat-trick"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-021",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Volleyball",
+    "tr": {
+      "text": "Voleybolda normal bir set kaç sayıya ulaşınca kazanılır?",
+      "choices": [
+        "21",
+        "20",
+        "15",
+        "25"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-022",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Volleyball",
+    "tr": {
+      "text": "Voleybolda bir takım sahaya kaç oyuncuyla çıkar?",
+      "choices": [
+        "8",
+        "5",
+        "6",
+        "7"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-023",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Handball",
+    "tr": {
+      "text": "Hentbolda bir takım sahada kaç oyuncuyla bulunur?",
+      "choices": [
+        "7",
+        "5",
+        "6",
+        "9"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-024",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Handball",
+    "tr": {
+      "text": "Normal bir hentbol maçının toplam süresi kaç dakikadır?",
+      "choices": [
+        "60",
+        "80",
+        "48",
+        "90"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-025",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+    "tr": {
+      "text": "Buz hokeyinde bir takımın sahada aynı anda kaç oyuncusu bulunur?",
+      "choices": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-026",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Puck",
+    "tr": {
+      "text": "Buz hokeyinde kullanılan diske ne ad verilir?",
+      "choices": [
+        "Raket",
+        "Disket",
+        "Puck",
+        "Top"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-027",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+    "tr": {
+      "text": "Teniste oyun içinde sıfır sayısı hangi kelimeyle ifade edilir?",
+      "choices": [
+        "Zero",
+        "Nil",
+        "Love",
+        "Duck"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-028",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Ace_(tennis)",
+    "tr": {
+      "text": "Teniste rakibin karşılayamadığı servise ne denir?",
+      "choices": [
+        "Ace",
+        "Set point",
+        "Break",
+        "Deuce"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-029",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)",
+    "tr": {
+      "text": "Teniste dört büyük Grand Slam turnuvası dışında kalan turnuvalar hangi kategoridedir?",
+      "choices": [
+        "Diğer turnuvalar",
+        "Grand Slam",
+        "Davis Kupası",
+        "Masters Kupası"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-030",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Australian_Open",
+    "tr": {
+      "text": "Avustralya Açık tenis turnuvası hangi ülkede düzenlenir?",
+      "choices": [
+        "Fransa",
+        "Avustralya",
+        "İngiltere",
+        "Amerika Birleşik Devletleri"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-031",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/French_Open",
+    "tr": {
+      "text": "Fransa Açık (Roland Garros) hangi kort türünde düzenlenir?",
+      "choices": [
+        "Halı kort",
+        "Sert kort",
+        "Çim kort",
+        "Toprak kort"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-032",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+    "tr": {
+      "text": "Wimbledon tenis turnuvası hangi kort türünde düzenlenir?",
+      "choices": [
+        "Halı kort",
+        "Sert kort",
+        "Çim kort",
+        "Toprak kort"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-033",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/US_Open_(tennis)",
+    "tr": {
+      "text": "ABD Açık tenis turnuvası hangi şehirde düzenlenir?",
+      "choices": [
+        "Los Angeles",
+        "New York",
+        "Chicago",
+        "Miami"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-034",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+    "tr": {
+      "text": "Bir tenis seti normalde oyuncunun kaç oyun kazanmasıyla tamamlanır?",
+      "choices": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-035",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Glossary_of_tennis_terms",
+    "tr": {
+      "text": "Teniste her iki oyuncunun da 40'a ulaştığı eşitlik durumuna ne denir?",
+      "choices": [
+        "Break point",
+        "Deuce",
+        "Ace",
+        "Tie-break"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-036",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Table_tennis",
+    "tr": {
+      "text": "Masa tenisinde bir set normalde kaç sayıya ulaşınca kazanılır?",
+      "choices": [
+        "11",
+        "21",
+        "15",
+        "10"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-037",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Badminton",
+    "tr": {
+      "text": "Badmintonda bir set normalde kaç sayıya ulaşınca kazanılır?",
+      "choices": [
+        "21",
+        "25",
+        "15",
+        "11"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-038",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "tr": {
+      "text": "100 metre dünya rekorunu 9,58 saniyeyle kıran atlet kimdir?",
+      "choices": [
+        "Carl Lewis",
+        "Tyson Gay",
+        "Asafa Powell",
+        "Usain Bolt"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-039",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "tr": {
+      "text": "Usain Bolt hangi ülkenin atletidir?",
+      "choices": [
+        "Jamaika",
+        "Amerika Birleşik Devletleri",
+        "Barbados",
+        "Trinidad ve Tobago"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-040",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Marathon",
+    "tr": {
+      "text": "Maraton koşusunun adı hangi antik yerleşimden gelir?",
+      "choices": [
+        "Delfi",
+        "Marathon",
+        "Sparta",
+        "Atina"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-041",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Fosbury_flop",
+    "tr": {
+      "text": "Yüksek atlamada sırtüstü geçiş tekniğine ne denir?",
+      "choices": [
+        "Scissors",
+        "Western roll",
+        "Fosbury flop",
+        "Straddle"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-042",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Decathlon",
+    "tr": {
+      "text": "Dekatlon kaç atletizm etkinliğinden oluşur?",
+      "choices": [
+        "10",
+        "7",
+        "12",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-043",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Triathlon",
+    "tr": {
+      "text": "Triatlon yarışlarında sporcular hangi sırayla yarışır?",
+      "choices": [
+        "Yüzme, bisiklet, koşu",
+        "Yüzme, koşu, bisiklet",
+        "Bisiklet, koşu, yüzme",
+        "Koşu, yüzme, bisiklet"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-044",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Modern_pentathlon",
+    "tr": {
+      "text": "Modern pentatlon kaç farklı branştan oluşur?",
+      "choices": [
+        "3",
+        "10",
+        "7",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-045",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Swimming_pool",
+    "tr": {
+      "text": "Olimpiyat yarışlarının yapıldığı standart yüzme havuzu kaç metre uzunluğundadır?",
+      "choices": [
+        "50",
+        "40",
+        "100",
+        "25"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-046",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Swimming_style",
+    "tr": {
+      "text": "Yüzme yarışlarında kaç temel stil kullanılır?",
+      "choices": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-047",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Water_polo",
+    "tr": {
+      "text": "Su topunda bir takım havuzda aynı anda kaç oyuncuyla oynar?",
+      "choices": [
+        "7",
+        "5",
+        "8",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-048",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Tour_de_France",
+    "tr": {
+      "text": "Tour de France bisiklet turu hangi ülkede düzenlenir?",
+      "choices": [
+        "Belçika",
+        "Fransa",
+        "İtalya",
+        "İspanya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-049",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Giro_d'Italia",
+    "tr": {
+      "text": "Giro d'Italia bisiklet turu hangi ülkede düzenlenir?",
+      "choices": [
+        "İsviçre",
+        "Fransa",
+        "İtalya",
+        "İspanya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-050",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Vuelta_a_Espa%C3%B1a",
+    "tr": {
+      "text": "Vuelta a España bisiklet turu hangi ülkede düzenlenir?",
+      "choices": [
+        "İtalya",
+        "Portekiz",
+        "Fransa",
+        "İspanya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-051",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Yellow_jersey",
+    "tr": {
+      "text": "Tour de France liderinin giydiği forma hangi renktedir?",
+      "choices": [
+        "Sarı",
+        "Yeşil",
+        "Kırmızı",
+        "Pembe"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-052",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/General_classification",
+    "tr": {
+      "text": "Giro d'Italia liderinin giydiği forma hangi renktedir?",
+      "choices": [
+        "Sarı",
+        "Beyaz",
+        "Pembe",
+        "Mavi"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-053",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+    "tr": {
+      "text": "Formula 1'de Lewis Hamilton kaç kez dünya şampiyonu olmuştur?",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-054",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Pole_position",
+    "tr": {
+      "text": "Formula 1'de sıralama turlarını ilk sırada bitiren pilotun elde ettiği konuma ne denir?",
+      "choices": [
+        "Pole position",
+        "Pit stop",
+        "Fastest lap",
+        "Podium"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-055",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Formula_One_tyres",
+    "tr": {
+      "text": "Formula 1'de yumuşak lastikler hangi renkle işaretlenir?",
+      "choices": [
+        "Mavi",
+        "Kırmızı",
+        "Beyaz",
+        "Sarı"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-056",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Monaco_Grand_Prix",
+    "tr": {
+      "text": "Monaco Grand Prix hangi ülkede yapılır?",
+      "choices": [
+        "İspanya",
+        "Monako",
+        "İtalya",
+        "Fransa"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-057",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans",
+    "tr": {
+      "text": "24 Saat Le Mans yarışı hangi ülkede düzenlenir?",
+      "choices": [
+        "Fransa",
+        "Almanya",
+        "Belçika",
+        "İtalya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-058",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+    "tr": {
+      "text": "Muhammed Ali'nin doğum adı nedir?",
+      "choices": [
+        "Sonny Liston",
+        "Joe Louis",
+        "Muhammad Ali Jr.",
+        "Cassius Clay"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-059",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Mike_Tyson",
+    "tr": {
+      "text": "Boksör Mike Tyson'ın yaygın lakabı nedir?",
+      "choices": [
+        "The Hitman",
+        "The Real Deal",
+        "Sugar Ray",
+        "Iron Mike"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-060",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+    "tr": {
+      "text": "Olimpiyat tarihinde en fazla altın madalya kazanan sporcu hangisidir?",
+      "choices": [
+        "Carl Lewis",
+        "Simone Biles",
+        "Michael Phelps",
+        "Usain Bolt"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-061",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+    "tr": {
+      "text": "Michael Phelps hangi ülkenin yüzücüsüdür?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Avustralya",
+        "İngiltere",
+        "Kanada"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-062",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+    "tr": {
+      "text": "Michael Phelps kariyerinde toplam kaç Olimpiyat altın madalyası kazanmıştır?",
+      "choices": [
+        "23",
+        "28",
+        "20",
+        "18"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-063",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Simone_Biles",
+    "tr": {
+      "text": "Simone Biles hangi spor dalıyla ünlüdür?",
+      "choices": [
+        "Buz pateni",
+        "Jimnastik",
+        "Atletizm",
+        "Yüzme"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-064",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+    "tr": {
+      "text": "1976 Montreal Olimpiyatları'nda jimnastikte ilk kez 10 tam puan alan sporcu kimdir?",
+      "choices": [
+        "Nadia Comaneci",
+        "Nastia Liukin",
+        "Larisa Latynina",
+        "Simone Biles"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-065",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Olympic_flame",
+    "tr": {
+      "text": "Olimpiyat meşalesi geleneksel olarak hangi antik bölgede yakılır?",
+      "choices": [
+        "Olympia",
+        "Delfi",
+        "Atina",
+        "Sparta"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-066",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Miroslav_Klose",
+    "tr": {
+      "text": "FIFA Dünya Kupası tarihinde en çok gol atan oyuncu kimdir?",
+      "choices": [
+        "Gerd Müller",
+        "Miroslav Klose",
+        "Ronaldo",
+        "Pelé"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-067",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Just_Fontaine",
+    "tr": {
+      "text": "Tek bir Dünya Kupası turnuvasında 13 gol atan oyuncu kimdir?",
+      "choices": [
+        "Just Fontaine",
+        "Pelé",
+        "Sándor Kocsis",
+        "Gerd Müller"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-068",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Geoff_Hurst",
+    "tr": {
+      "text": "1966 Dünya Kupası finalinde hat-trick yapan İngiliz futbolcu kimdir?",
+      "choices": [
+        "Bobby Charlton",
+        "Gary Lineker",
+        "Geoff Hurst",
+        "Martin Peters"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-069",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Diego_Maradona",
+    "tr": {
+      "text": "1986 Dünya Kupası'ndaki \"Tanrı'nın Eli\" golünü atan futbolcu kimdir?",
+      "choices": [
+        "Diego Maradona",
+        "Jorge Valdano",
+        "Mario Kempes",
+        "Lionel Messi"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-070",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Diego_Maradona",
+    "tr": {
+      "text": "Diego Maradona hangi ülkenin futbolcusudur?",
+      "choices": [
+        "Arjantin",
+        "İspanya",
+        "Brezilya",
+        "Uruguay"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-071",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "tr": {
+      "text": "Pelé hangi ülkenin futbolcusudur?",
+      "choices": [
+        "Arjantin",
+        "Brezilya",
+        "Uruguay",
+        "Portekiz"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-072",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "tr": {
+      "text": "Pelé kaç kez FIFA Dünya Kupası kazanmıştır?",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-073",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+    "tr": {
+      "text": "Zinedine Zidane hangi ülkenin futbolcusudur?",
+      "choices": [
+        "İspanya",
+        "Fransa",
+        "İtalya",
+        "Cezayir"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-074",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Marco_Materazzi",
+    "tr": {
+      "text": "2006 Dünya Kupası finalinde Zinedine Zidane'ın kafa attığı İtalyan futbolcu kimdir?",
+      "choices": [
+        "Gennaro Gattuso",
+        "Fabio Cannavaro",
+        "Andrea Pirlo",
+        "Marco Materazzi"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-075",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
+    "tr": {
+      "text": "2005 UEFA Şampiyonlar Ligi finalini İstanbul'da kazanan takım hangisidir?",
+      "choices": [
+        "Liverpool",
+        "Milan",
+        "Barcelona",
+        "Manchester United"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-076",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/2000_UEFA_Cup_final",
+    "tr": {
+      "text": "Galatasaray 2000 yılında UEFA Kupası finalinde hangi takımı yenmiştir?",
+      "choices": [
+        "Mallorca",
+        "Arsenal",
+        "Leeds United",
+        "Lazio"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-077",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/2000_UEFA_Super_Cup",
+    "tr": {
+      "text": "Galatasaray 2000 UEFA Süper Kupası'nda hangi takımı yenmiştir?",
+      "choices": [
+        "Milan",
+        "Real Madrid",
+        "Bayern Münih",
+        "Chelsea"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-078",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+    "tr": {
+      "text": "Türkiye A Millî Futbol Takımı 2002 FIFA Dünya Kupası'nda kaçıncı olmuştur?",
+      "choices": [
+        "İkinci",
+        "Sekizinci",
+        "Dördüncü",
+        "Üçüncü"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-079",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/%C4%B0lhan_Mans%C4%B1z",
+    "tr": {
+      "text": "2002 Dünya Kupası'nda Senegal'e karşı altın golü atan Türk futbolcu kimdir?",
+      "choices": [
+        "Hakan Şükür",
+        "İlhan Mansız",
+        "Hasan Şaş",
+        "Ümit Davala"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-080",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr",
+    "tr": {
+      "text": "Türkiye A Millî Futbol Takımı'nın tarihteki en golcü oyuncularından biri kimdir?",
+      "choices": [
+        "Bülent Korkmaz",
+        "Tugay Kerimoğlu",
+        "Hakan Şükür",
+        "Rüştü Reçber"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-081",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/UEFA_Euro_2008",
+    "tr": {
+      "text": "2008 Avrupa Futbol Şampiyonası'nda Türkiye yarı finalde hangi ülkeye yenilmiştir?",
+      "choices": [
+        "İspanya",
+        "Hırvatistan",
+        "Rusya",
+        "Almanya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-082",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/2010_FIBA_World_Championship",
+    "tr": {
+      "text": "2010 FIBA Dünya Basketbol Şampiyonası finalinde Türkiye hangi ülkeye yenilerek ikinci olmuştur?",
+      "choices": [
+        "Sırbistan",
+        "Amerika Birleşik Devletleri",
+        "İspanya",
+        "Arjantin"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-083",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Anadolu_Efes",
+    "tr": {
+      "text": "2021 EuroLeague şampiyonluğunu kazanan Türk basketbol takımı hangisidir?",
+      "choices": [
+        "Fenerbahçe",
+        "Galatasaray",
+        "Anadolu Efes",
+        "Türk Telekom"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-084",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_Basketbol",
+    "tr": {
+      "text": "2017 EuroLeague şampiyonluğunu kazanan Türk basketbol takımı hangisidir?",
+      "choices": [
+        "Galatasaray",
+        "Anadolu Efes",
+        "Beşiktaş",
+        "Fenerbahçe"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-085",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
+    "tr": {
+      "text": "Naim Süleymanoğlu hangi spor dalında ünlenmiştir?",
+      "choices": [
+        "Boks",
+        "Halter",
+        "Güreş",
+        "Atletizm"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-086",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
+    "tr": {
+      "text": "Naim Süleymanoğlu kaç Olimpiyat altın madalyası kazanmıştır?",
+      "choices": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-087",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu",
+    "tr": {
+      "text": "\"Cep Herkülü\" lakabıyla anılan Türk sporcu kimdir?",
+      "choices": [
+        "Halil Mutlu",
+        "Taha Akgül",
+        "Naim Süleymanoğlu",
+        "Hamza Yerlikaya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-088",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ya%C5%9Far_Erkan",
+    "tr": {
+      "text": "Türkiye'nin ilk Olimpiyat altın madalyasını 1936 Berlin Oyunları'nda kazanan sporcu kimdir?",
+      "choices": [
+        "Hamza Yerlikaya",
+        "Naim Süleymanoğlu",
+        "Yaşar Erkan",
+        "Celal Atik"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-089",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Hamza_Yerlikaya",
+    "tr": {
+      "text": "Hamza Yerlikaya hangi spor dalında dünya ve olimpiyat şampiyonu olmuştur?",
+      "choices": [
+        "Halter",
+        "Güreş",
+        "Atıcılık",
+        "Boks"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-090",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Taha_Akg%C3%BCl",
+    "tr": {
+      "text": "Taha Akgül hangi spor dalında olimpiyat şampiyonu olmuştur?",
+      "choices": [
+        "Halter",
+        "Okçuluk",
+        "Güreş",
+        "Atletizm"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-091",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Mete_Gazoz",
+    "tr": {
+      "text": "Tokyo 2020 Olimpiyatları'nda okçulukta altın madalya kazanan Türk sporcu kimdir?",
+      "choices": [
+        "Busenaz Sürmeneli",
+        "Mete Gazoz",
+        "Yusuf Dikeç",
+        "Ramil Guliyev"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-092",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Yusuf_Dike%C3%A7",
+    "tr": {
+      "text": "Yusuf Dikeç hangi spor dalında Olimpiyat madalyası kazanmıştır?",
+      "choices": [
+        "Halter",
+        "Okçuluk",
+        "Güreş",
+        "Atıcılık"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-093",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/1950_Formula_One_season",
+    "tr": {
+      "text": "Formula 1 Dünya Şampiyonası'nın ilk yarışı 1950'de hangi ülkede yapılmıştır?",
+      "choices": [
+        "Monako",
+        "İtalya",
+        "İngiltere",
+        "Fransa"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-094",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "tr": {
+      "text": "2022 FIFA Dünya Kupası'nı kazanan ülke hangisidir?",
+      "choices": [
+        "Hırvatistan",
+        "Fransa",
+        "Arjantin",
+        "Brezilya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-095",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+    "tr": {
+      "text": "2022 FIFA Dünya Kupası finalinde Arjantin hangi ülkeyi penaltılarla yenmiştir?",
+      "choices": [
+        "Fas",
+        "Hırvatistan",
+        "Brezilya",
+        "Fransa"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-096",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+    "tr": {
+      "text": "2018 FIFA Dünya Kupası'nı kazanan ülke hangisidir?",
+      "choices": [
+        "Fransa",
+        "Brezilya",
+        "Almanya",
+        "Hırvatistan"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-097",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+    "tr": {
+      "text": "2014 FIFA Dünya Kupası'nı kazanan ülke hangisidir?",
+      "choices": [
+        "Almanya",
+        "Hollanda",
+        "Brezilya",
+        "Arjantin"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-098",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+    "tr": {
+      "text": "2010 FIFA Dünya Kupası'nı kazanan ülke hangisidir?",
+      "choices": [
+        "İspanya",
+        "Almanya",
+        "Hollanda",
+        "Uruguay"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-099",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+    "tr": {
+      "text": "2006 FIFA Dünya Kupası'nı kazanan ülke hangisidir?",
+      "choices": [
+        "İtalya",
+        "Almanya",
+        "Portekiz",
+        "Fransa"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-sports-100",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+    "tr": {
+      "text": "2002 FIFA Dünya Kupası'nı kazanan ülke hangisidir?",
+      "choices": [
+        "Almanya",
+        "Türkiye",
+        "Güney Kore",
+        "Brezilya"
+      ]
+    }
+  }
 ]

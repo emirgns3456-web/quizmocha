@@ -19,25 +19,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q47703",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q47703",
-    "tr": {
-      "text": "“Baba” filminin yönetmeni kimdir?",
-      "choices": [
-        "Gore Verbinski",
-        "Sergio Leone",
-        "Mel Gibson",
-        "Francis Ford Coppola"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q11252497",
     "category": "movies",
     "correct": 2,
@@ -95,44 +76,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q128518",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q128518",
-    "tr": {
-      "text": "“Gladyatör” filminin yönetmeni kimdir?",
-      "choices": [
-        "Greta Gerwig",
-        "Guillermo del Toro",
-        "Peter Farrelly",
-        "Ridley Scott"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q132689",
-    "category": "movies",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q132689",
-    "tr": {
-      "text": "“Kazablanka” filminin yönetmeni kimdir?",
-      "choices": [
-        "M. Night Shyamalan",
-        "Fritz Lang",
-        "Michael Curtiz",
-        "Oliver Stone"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q172241",
     "category": "movies",
     "correct": 1,
@@ -163,25 +106,6 @@
         "Paul Greengrass",
         "Oliver Hirschbiegel",
         "Florian Henckel von Donnersmarck"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q133654",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q133654",
-    "tr": {
-      "text": "“Kuzuların Sessizliği” filminin yönetmeni kimdir?",
-      "choices": [
-        "Cary Joji Fukunaga",
-        "Francis Lawrence",
-        "Justin Lin",
-        "Jonathan Demme"
       ]
     },
     "en": {
@@ -239,25 +163,6 @@
         "John Schlesinger",
         "Mark Waters",
         "Roger Allers"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q483941",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q483941",
-    "tr": {
-      "text": "“Schindler'in Listesi” filminin yönetmeni kimdir?",
-      "choices": [
-        "Roger Michell",
-        "John A. Davis",
-        "Phyllida Lloyd",
-        "Steven Spielberg"
       ]
     },
     "en": {
@@ -437,25 +342,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q131074",
-    "category": "movies",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q131074",
-    "tr": {
-      "text": "“Yüzüklerin Efendisi: Kralın Dönüşü” filminin yönetmeni kimdir?",
-      "choices": [
-        "Jake Kasdan",
-        "Peter Jackson",
-        "Paolo Sorrentino",
-        "Hiromasa Yonebayashi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q132863",
     "category": "movies",
     "correct": 0,
@@ -467,25 +353,6 @@
         "Asgar Ferhadi",
         "Yasujirō Ozu",
         "Claude Lelouch"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q162729",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q162729",
-    "tr": {
-      "text": "“Cesur Yürek” filminin yönetmeni kimdir?",
-      "choices": [
-        "Elem Klimov",
-        "Kinji Fukasaku",
-        "Jorge Blanco",
-        "Mel Gibson"
       ]
     },
     "en": {
@@ -684,25 +551,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q164103",
-    "category": "movies",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q164103",
-    "tr": {
-      "text": "“Akıl Oyunları” filminin yönetmeni kimdir?",
-      "choices": [
-        "Ron Howard",
-        "Iwao Takamoto",
-        "Sergio Leone",
-        "Mel Gibson"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q165817",
     "category": "movies",
     "correct": 3,
@@ -752,25 +600,6 @@
         "Peter Weir",
         "Alejandro González Iñárritu",
         "Scott Derrickson"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q184768",
-    "category": "movies",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q184768",
-    "tr": {
-      "text": "“Baba II” filminin yönetmeni kimdir?",
-      "choices": [
-        "Francis Ford Coppola",
-        "Carlos Saldanha",
-        "Guillermo del Toro",
-        "Peter Farrelly"
       ]
     },
     "en": {
@@ -1083,25 +912,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q61448040",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q61448040",
-    "tr": {
-      "text": "“Parazit” filminin yönetmeni kimdir?",
-      "choices": [
-        "Stefen Fangmeier",
-        "Alex Garland",
-        "Theodore Melfi",
-        "Bong Joon-ho"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q105031",
     "category": "movies",
     "correct": 2,
@@ -1151,25 +961,6 @@
         "Danis Tanović",
         "Kinji Fukasaku",
         "Jorge Blanco"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q172975",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q172975",
-    "tr": {
-      "text": "“Köstebek” filminin yönetmeni kimdir?",
-      "choices": [
-        "Robert Luketic",
-        "George Nolfi",
-        "Mimi Leder",
-        "Martin Scorsese"
       ]
     },
     "en": {
@@ -1246,44 +1037,6 @@
         "David R. Ellis",
         "Sam Wood",
         "Roberto Benigni"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q25139",
-    "category": "movies",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q25139",
-    "tr": {
-      "text": "“Amerikan Güzeli” filminin yönetmeni kimdir?",
-      "choices": [
-        "Peter Berg",
-        "Bruce Lee",
-        "Sam Mendes",
-        "Otto Preminger"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q160060",
-    "category": "movies",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q160060",
-    "tr": {
-      "text": "“Zoraki Kral” filminin yönetmeni kimdir?",
-      "choices": [
-        "P. J. Hogan",
-        "Tom Hooper",
-        "Mel Stuart",
-        "Ruben Östlund"
       ]
     },
     "en": {
@@ -1398,63 +1151,6 @@
         "David Lean",
         "Steve McQueen",
         "Alfred Hitchcock"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q171669",
-    "category": "movies",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q171669",
-    "tr": {
-      "text": "“Guguk Kuşu” filminin yönetmeni kimdir?",
-      "choices": [
-        "Michel Hazanavicius",
-        "Jon Favreau",
-        "Miloš Forman",
-        "Alejandro González Iñárritu"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q228186",
-    "category": "movies",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q228186",
-    "tr": {
-      "text": "“Arabistanlı Lawrence” filminin yönetmeni kimdir?",
-      "choices": [
-        "Shane Black",
-        "David Lean",
-        "Carlos Saldanha",
-        "Guillermo del Toro"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q3023357",
-    "category": "movies",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q3023357",
-    "tr": {
-      "text": "“12 Yıllık Esaret” filminin yönetmeni kimdir?",
-      "choices": [
-        "Steve McQueen",
-        "Alan Taylor",
-        "Bryan Singer",
-        "Fritz Lang"
       ]
     },
     "en": {
@@ -1702,25 +1398,6 @@
         "Josh Trank",
         "Jim Handley",
         "Wolfgang Petersen"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q188845",
-    "category": "movies",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q188845",
-    "tr": {
-      "text": "“Yağmur Adam” filminin yönetmeni kimdir?",
-      "choices": [
-        "Olivier Dahan",
-        "Alan Parker",
-        "Barry Levinson",
-        "Louis Aimé Augustin Le Prince"
       ]
     },
     "en": {
@@ -2025,25 +1702,6 @@
         "George Lucas",
         "Arthur Penn",
         "Iwao Takamoto"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q211373",
-    "category": "movies",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q211373",
-    "tr": {
-      "text": "“Bayan Daisy'nin Şoförü” filminin yönetmeni kimdir?",
-      "choices": [
-        "Irvin Kershner",
-        "Bruce Beresford",
-        "Orson Welles",
-        "Sam Raimi"
       ]
     },
     "en": {
@@ -2432,25 +2090,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q62665",
-    "category": "movies",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q62665",
-    "tr": {
-      "text": "“Belalılar” filminin yönetmeni kimdir?",
-      "choices": [
-        "George Roy Hill",
-        "Shekhar Kapur",
-        "Gerard Damiano",
-        "Hiroyuki Morita"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q746029",
     "category": "movies",
     "correct": 3,
@@ -2494,31 +2133,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q102180106",
     "tr": {
-      "text": "“Deadpool \u0026 Wolverine” filminin yönetmeni kimdir?",
+      "text": "“Deadpool & Wolverine” filminin yönetmeni kimdir?",
       "choices": [
         "John Krasinski",
         "Shawn Levy",
         "Timur Beymambetov",
         "George Nolfi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q117085614",
-    "category": "movies",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q117085614",
-    "tr": {
-      "text": "“Savaş Üstüne Savaş” filminin yönetmeni kimdir?",
-      "choices": [
-        "Paul Thomas Anderson",
-        "Paweł Pawlikowski",
-        "Baltasar Kormákur",
-        "Andrey Zvyagintsev"
       ]
     },
     "en": {
@@ -2850,25 +2470,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q246656",
-    "category": "movies",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q246656",
-    "tr": {
-      "text": "“Büyük Otel” filminin yönetmeni kimdir?",
-      "choices": [
-        "Gil Junger",
-        "Paul Verhoeven",
-        "Edmund Goulding",
-        "Fred Zinnemann"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q271281",
     "category": "movies",
     "correct": 1,
@@ -2975,25 +2576,6 @@
         "Jonathan Frakes",
         "Bennett Miller",
         "Edmund Goulding"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q463620",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q463620",
-    "tr": {
-      "text": "“Broadway Melodisi” filminin yönetmeni kimdir?",
-      "choices": [
-        "Valerie Faris",
-        "Jane Campion",
-        "Curry Barker",
-        "Harry Beaumont"
       ]
     },
     "en": {
@@ -3477,25 +3059,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q185071",
-    "category": "movies",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q185071",
-    "tr": {
-      "text": "“Sevgi Sözcükleri” filminin yönetmeni kimdir?",
-      "choices": [
-        "Tony Kaye",
-        "James L. Brooks",
-        "Ruben Fleischer",
-        "Luca Guadagnino"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q192073",
     "category": "movies",
     "correct": 0,
@@ -3572,25 +3135,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q218999",
-    "category": "movies",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q218999",
-    "tr": {
-      "text": "“Her Devrin Adamı” filminin yönetmeni kimdir?",
-      "choices": [
-        "Fred Zinnemann",
-        "Don Siegel",
-        "Destin Daniel Cretton",
-        "Matthew Vaughn"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q232000",
     "category": "movies",
     "correct": 3,
@@ -3602,25 +3146,6 @@
         "Shawn Levy",
         "Raja Gosnell",
         "George Roy Hill"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q237134",
-    "category": "movies",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q237134",
-    "tr": {
-      "text": "“Yaratılan Adam” filminin yönetmeni kimdir?",
-      "choices": [
-        "Wolfgang Becker",
-        "Kenneth Branagh",
-        "Billy Wilder",
-        "Robert Mulligan"
       ]
     },
     "en": {
@@ -4275,25 +3800,6 @@
     }
   },
   {
-    "id": "tr-wd-movies-q141359",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q141359",
-    "tr": {
-      "text": "“Oliver!” filminin yönetmeni kimdir?",
-      "choices": [
-        "Wolfgang Becker",
-        "Sam Taylor-Johnson",
-        "Kenneth Branagh",
-        "Carol Reed"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-movies-q14488725",
     "category": "movies",
     "correct": 2,
@@ -4799,25 +4305,6 @@
         "Michel Gondry",
         "Marc Webb",
         "James Wan"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-movies-q27178",
-    "category": "movies",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q27178",
-    "tr": {
-      "text": "“Hamlet” filminin yönetmeni kimdir?",
-      "choices": [
-        "Tony Kaye",
-        "Michael Cimino",
-        "Woody Allen",
-        "Laurence Olivier"
       ]
     },
     "en": {

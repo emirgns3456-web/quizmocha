@@ -1,423 +1,5 @@
 [
   {
-    "id": "tr-wd-general-q35160-0002",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q35160",
-    "tr": {
-      "text": "“Odysseia” eserinin yazarı kimdir?",
-      "choices": [
-        "Thomas Jefferson",
-        "Joseph Smith",
-        "Lewis Carroll",
-        "Homeros"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q15228-0003",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q15228",
-    "tr": {
-      "text": "“Yüzüklerin Efendisi” eserinin yazarı kimdir?",
-      "choices": [
-        "Hans Christian Andersen",
-        "Özgür Yazılım Vakfı",
-        "J. R. R. Tolkien",
-        "Platon"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q34990-0004",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q34990",
-    "tr": {
-      "text": "“Tevrat” eserinin yazarı kimdir?",
-      "choices": [
-        "Ovadya",
-        "Musa",
-        "Muhammed",
-        "Zerdüşt"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q367-0005",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q367",
-    "tr": {
-      "text": "“Vikikitap” eserinin yazarı kimdir?",
-      "choices": [
-        "Jimmy Wales",
-        "Herman Melville",
-        "Alexandre Dumas",
-        "James Murray"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q42614-0006",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q42614",
-    "tr": {
-      "text": "“Tesniye” eserinin yazarı kimdir?",
-      "choices": [
-        "Charles Dickens",
-        "James Joyce",
-        "Carlo Collodi",
-        "Tesniyeci"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q92640-0007",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q92640",
-    "tr": {
-      "text": "“Alis Harikalar Diyarında” eserinin yazarı kimdir?",
-      "choices": [
-        "Reginald Rose",
-        "Vladimir Nabokov",
-        "Lewis Carroll",
-        "Bram Stoker"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q26971382-0008",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q26971382",
-    "tr": {
-      "text": "“Naruto” eserinin yazarı kimdir?",
-      "choices": [
-        "Dünya Sağlık Örgütü",
-        "Masashi Kishimoto",
-        "Charles Messier",
-        "Josephus"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q8265-0009",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q8265",
-    "tr": {
-      "text": "“Kızıl Köşkün Rüyası” eserinin yazarı kimdir?",
-      "choices": [
-        "Cao Xueqin",
-        "Mike Pence",
-        "L. Frank Baum",
-        "Ray Bradbury"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q4579-0010",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q4579",
-    "tr": {
-      "text": "“Süleyman'ın Özdeyişleri” eserinin yazarı kimdir?",
-      "choices": [
-        "Batlamyus",
-        "Selman Rüşdi",
-        "Margaret Mitchell",
-        "Süleyman"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q131104-0011",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q131104",
-    "tr": {
-      "text": "“Filimon'a Pavlus'un Mektubu” eserinin yazarı kimdir?",
-      "choices": [
-        "Snorri Sturluson",
-        "Rumiko Takahashi",
-        "Pavlus",
-        "Isaac Asimov"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q165318-0012",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q165318",
-    "tr": {
-      "text": "“Suç ve Ceza” eserinin yazarı kimdir?",
-      "choices": [
-        "Charlie Chaplin",
-        "Fyodor Dostoyevski",
-        "Georges Méliès",
-        "Akiyuki Nosaka"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q131462-0013",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q131462",
-    "tr": {
-      "text": "“Yuhanna'nın Üçüncü Mektubu” eserinin yazarı kimdir?",
-      "choices": [
-        "Rahip Yuhanna",
-        "Pyotr İlyiç Çaykovski",
-        "James Halliwell-Phillipps",
-        "Jeffrey Reddick"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q48244-0014",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q48244",
-    "tr": {
-      "text": "“Mein Kampf” eserinin yazarı kimdir?",
-      "choices": [
-        "Christopher Paolini",
-        "Desiderius Erasmus",
-        "Jawed Karim",
-        "Hitler"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q170583-0015",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q170583",
-    "tr": {
-      "text": "“Gurur ve Önyargı” eserinin yazarı kimdir?",
-      "choices": [
-        "Mao Zedung",
-        "Elealı Zenon",
-        "Jane Austen",
-        "Alan Crosland"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q131590-0016",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q131590",
-    "tr": {
-      "text": "“Yeremya Kitabı” eserinin yazarı kimdir?",
-      "choices": [
-        "Émile Zola",
-        "Yeremya",
-        "Apuleius",
-        "XIV. Leo"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q744536-0017",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q744536",
-    "tr": {
-      "text": "“Tenten'in Maceraları” eserinin yazarı kimdir?",
-      "choices": [
-        "Hergé",
-        "Daniel Handler",
-        "Kurt Vonnegut",
-        "İvan Sergeyeviç Turgenyev"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q83426-0018",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q83426",
-    "tr": {
-      "text": "“Avesta” eserinin yazarı kimdir?",
-      "choices": [
-        "Henry David Thoreau",
-        "Kıta Kongresi",
-        "Haruki Murakami",
-        "Zerdüşt"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q172891-0019",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q172891",
-    "tr": {
-      "text": "“Elementler” eserinin yazarı kimdir?",
-      "choices": [
-        "Nathaniel Hawthorne",
-        "Yevgeny Zamyatin",
-        "Öklit",
-        "Kenneth Grahame"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q188563-0020",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q188563",
-    "tr": {
-      "text": "“Sefanya Kitabı” eserinin yazarı kimdir?",
-      "choices": [
-        "Thomas Kempis",
-        "Sefanya",
-        "Konfüçyüs",
-        "Ömer Hayyam"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q466087-0021",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q466087",
-    "tr": {
-      "text": "“Çocuk Hakları Sözleşmesi” eserinin yazarı kimdir?",
-      "choices": [
-        "Birleşmiş Milletler Genel Kurulu",
-        "Saxo Grammaticus",
-        "Anton Szandor LaVey",
-        "Nikita Kruşçev"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q21707860-0022",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q21707860",
-    "tr": {
-      "text": "“Paris Anlaşması” eserinin yazarı kimdir?",
-      "choices": [
-        "Fan Ye",
-        "Natsuki Takaya",
-        "Tacitus",
-        "Birleşmiş Milletler"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q116933-0023",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q116933",
-    "tr": {
-      "text": "“Vkontakte” eserinin yazarı kimdir?",
-      "choices": [
-        "Ai Yazawa",
-        "Octave Mirbeau",
-        "Pavel Durov",
-        "Orhan Pamuk"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-general-q183883-0024",
     "category": "general",
     "correct": 1,
@@ -1434,7 +1016,7 @@
       "choices": [
         "Andjey Sapkovski",
         "Elif Şafak",
-        "bell hooks",
+        "Bell hooks",
         "Joe Sacco"
       ]
     },
@@ -1881,424 +1463,6 @@
     }
   },
   {
-    "id": "tr-wd-general-q907568-0101",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q907568",
-    "tr": {
-      "text": "“Kırmızı Leke” eserinin yazarı kimdir?",
-      "choices": [
-        "Nathaniel Hawthorne",
-        "V. Sixtus",
-        "Ebu'l Ala el-Maarri",
-        "Willy Russell"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1345004-0102",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q1345004",
-    "tr": {
-      "text": "“Köpek Kalbi” eserinin yazarı kimdir?",
-      "choices": [
-        "Rabindranath Tagore",
-        "Jim Thompson",
-        "Sarah Waters",
-        "Mihail Afanasyeviç Bulgakov"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1539509-0103",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q1539509",
-    "tr": {
-      "text": "“Görünmez Adam” eserinin yazarı kimdir?",
-      "choices": [
-        "Kadî İyâz",
-        "Robert Burns",
-        "H. G. Wells",
-        "İbn Kayyim el-Cezviye"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q215806-0104",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q215806",
-    "tr": {
-      "text": "“Heimskringla” eserinin yazarı kimdir?",
-      "choices": [
-        "IV. Paulus",
-        "Snorri Sturluson",
-        "Thomas Browne",
-        "Sabahattin Ali"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q467988-0105",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q467988",
-    "tr": {
-      "text": "“La Renaissance” eserinin yazarı kimdir?",
-      "choices": [
-        "Barthélemy Boganda",
-        "Abdülhüseyin Emini",
-        "Heysemi",
-        "Nicolaus Cusanus"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q49182-0106",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q49182",
-    "tr": {
-      "text": "“Cardcaptor Sakura” eserinin yazarı kimdir?",
-      "choices": [
-        "Susan Sontag",
-        "Hatîb el-Bağdâdî",
-        "Lev Troçki",
-        "CLAMP"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q648889-0107",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q648889",
-    "tr": {
-      "text": "“Euthyphron” eserinin yazarı kimdir?",
-      "choices": [
-        "Yū Koyama",
-        "John Norman",
-        "Platon",
-        "Marcus Porcius Cato"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q12411055-0108",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q12411055",
-    "tr": {
-      "text": "“Hayvanlardan Tanrılara Sapiens” eserinin yazarı kimdir?",
-      "choices": [
-        "Ottaviano Petrucci",
-        "Yuval Noah Harari",
-        "Huang Xianfan",
-        "John Verdon"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q157360-0109",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q157360",
-    "tr": {
-      "text": "“At ve Çocuk” eserinin yazarı kimdir?",
-      "choices": [
-        "Clive Staples Lewis",
-        "Afanasiy Nikitin",
-        "Wilbur Smith",
-        "Günter Wallraff"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q213167-0110",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q213167",
-    "tr": {
-      "text": "“Percy Jackson & Olimposlular” eserinin yazarı kimdir?",
-      "choices": [
-        "Bernard Pomerance",
-        "Tonke Dragt",
-        "William Hope Hodgson",
-        "Rick Riordan"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q310756-0111",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q310756",
-    "tr": {
-      "text": "“Kütüb-i Sitte” eserinin yazarı kimdir?",
-      "choices": [
-        "Kekavmenos",
-        "David Benatar",
-        "revâhü’l-cemâa",
-        "Hatifi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q622634-0112",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q622634",
-    "tr": {
-      "text": "“Balonla Beş Hafta” eserinin yazarı kimdir?",
-      "choices": [
-        "Jacob Burckhardt",
-        "Jules Verne",
-        "Abdülkâhir el-Cürcânî",
-        "İbn Hacer el-Heytemi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q837140-0113",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q837140",
-    "tr": {
-      "text": "“Ateşi Yakalamak” eserinin yazarı kimdir?",
-      "choices": [
-        "Suzanne Collins",
-        "Muhammed b. Hasan Şeybani",
-        "Frederick Winslow Taylor",
-        "Ian Marter"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q939074-0114",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q939074",
-    "tr": {
-      "text": "“Gesta Danorum” eserinin yazarı kimdir?",
-      "choices": [
-        "Antakyalı İgnatius",
-        "Ben Aaronovitch",
-        "Georges Cuvier",
-        "Saxo Grammaticus"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1369122-0115",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q1369122",
-    "tr": {
-      "text": "“İslam'da Zebur” eserinin yazarı kimdir?",
-      "choices": [
-        "Farabi",
-        "Burton Malkiel",
-        "İslam'da Tanrı",
-        "Jerzy Andrzejewski"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q275956-0116",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q275956",
-    "tr": {
-      "text": "“Saint Seiya” eserinin yazarı kimdir?",
-      "choices": [
-        "P. G. Wodehouse",
-        "Masami Kurumada",
-        "Adam Johnson",
-        "Eric Hoffer"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q402673-0117",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q402673",
-    "tr": {
-      "text": "“Palto” eserinin yazarı kimdir?",
-      "choices": [
-        "Nikolay Vasilyeviç Gogol",
-        "George S. Patton",
-        "Betty Smith",
-        "John Berger"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q650063-0118",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q650063",
-    "tr": {
-      "text": "“Martı” eserinin yazarı kimdir?",
-      "choices": [
-        "Kasani",
-        "José de Acosta",
-        "I. İsmail",
-        "Anton Çehov"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q75840-0119",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q75840",
-    "tr": {
-      "text": "“Ve Durgun Akardı Don” eserinin yazarı kimdir?",
-      "choices": [
-        "Robert Bellarmine",
-        "Vicki Myron",
-        "Mihail Şolohov",
-        "Necmeddin Kazvini"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1259616-0120",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q1259616",
-    "tr": {
-      "text": "“Mukaddime” eserinin yazarı kimdir?",
-      "choices": [
-        "Emir Hüsrev-i Dihlevi",
-        "İbn Haldun",
-        "Marsha Norman",
-        "Michael D. Ward"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q28306-0121",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q28306",
-    "tr": {
-      "text": "“Ejderhaların Dansı” eserinin yazarı kimdir?",
-      "choices": [
-        "George R. R. Martin",
-        "George Orwell",
-        "Valmiki",
-        "Jimmy Wales"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q45127-0122",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q45127",
-    "tr": {
-      "text": "“ICD-10” eserinin yazarı kimdir?",
-      "choices": [
-        "Akira Toriyama",
-        "Süleyman",
-        "Gene Roddenberry",
-        "Dünya Sağlık Örgütü"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-general-q6507-0123",
     "category": "general",
     "correct": 2,
@@ -2629,7 +1793,7 @@
     "tr": {
       "text": "“Stack Overflow” eserinin yazarı kimdir?",
       "choices": [
-        "revâhü’l-cemâa",
+        "Revâhü’l-cemâa",
         "Joel Spolsky",
         "II. Theodosius",
         "Philip K. Dick"
@@ -3047,7 +2211,7 @@
     "tr": {
       "text": "“Şulhan Aruh” eserinin yazarı kimdir?",
       "choices": [
-        "işletme",
+        "İşletme",
         "Henryk Sienkiewicz",
         "René Goscinny",
         "Yosef ben Efraim Karo"
@@ -3276,7 +2440,7 @@
       "text": "“Parma Manastırı” eserinin yazarı kimdir?",
       "choices": [
         "Keiichi Sigsawa",
-        "yeminli ifade veren",
+        "Yeminli ifade veren",
         "Cassandra Clare",
         "Stendhal"
       ]
@@ -3563,7 +2727,7 @@
         "İslam'da Tanrı",
         "Mizuki Kawashita",
         "Alfred Bester",
-        "toplu"
+        "Toplu"
       ]
     },
     "en": {
@@ -3754,443 +2918,6 @@
         "Shiori Ōta",
         "Henrik Ibsen",
         "Igor Witkowski"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q276722-0200",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q276722",
-    "tr": {
-      "text": "“Kalpazanlar” eserinin yazarı kimdir?",
-      "choices": [
-        "Hiroyuki Yoshino",
-        "André Gide",
-        "Yūichirō Higashide",
-        "Tsuina Miura"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q4537991-0201",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q4537991",
-    "tr": {
-      "text": "“Yandex Çeviri” eserinin yazarı kimdir?",
-      "choices": [
-        "Yandex",
-        "Belazuri",
-        "Rudolf Vrba",
-        "Nick Hornby"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q617357-0202",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q617357",
-    "tr": {
-      "text": "“Ubik” eserinin yazarı kimdir?",
-      "choices": [
-        "Jo Nesbø",
-        "Jean Giraudoux",
-        "Luca Pacioli",
-        "Philip K. Dick"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q645906-0203",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q645906",
-    "tr": {
-      "text": "“Günlerin Köpüğü” eserinin yazarı kimdir?",
-      "choices": [
-        "Aliya İzzetbegoviç",
-        "XI. Clemens",
-        "Boris Vian",
-        "Rainbow Rowell"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q810863-0204",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q810863",
-    "tr": {
-      "text": "“Kara Şövalye Dönüyor” eserinin yazarı kimdir?",
-      "choices": [
-        "Michiharu Kusunoki",
-        "Frank Miller",
-        "Henry Kissinger",
-        "Willa Cather"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q937023-0205",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q937023",
-    "tr": {
-      "text": "“Gesta Hungarorum” eserinin yazarı kimdir?",
-      "choices": [
-        "Bele Regis Notarius",
-        "Beyzavi",
-        "İbn Malik et-Tai",
-        "Heinrich Mann"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1142887-0206",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q1142887",
-    "tr": {
-      "text": "“Soğukkanlılıkla” eserinin yazarı kimdir?",
-      "choices": [
-        "Birleşmiş Milletler İnsan Hakları Yüksek Komiserliği",
-        "Wei Boyang",
-        "Françoise Sagan",
-        "Truman Capote"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1163227-0207",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q1163227",
-    "tr": {
-      "text": "“Bir Katedralin Öyküsü” eserinin yazarı kimdir?",
-      "choices": [
-        "Linus Torvalds",
-        "Amin Maalouf",
-        "Ken Follett",
-        "Amerika Birleşik Devletleri Senatosu İstihbarat Seçilmiş Komitesi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1410482-0208",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q1410482",
-    "tr": {
-      "text": "“Ay Zalim Bir Sevgilidir” eserinin yazarı kimdir?",
-      "choices": [
-        "Iain Banks",
-        "Robert A. Heinlein",
-        "Pierre-Joseph Proudhon",
-        "Jean Anouilh"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1768303-0209",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q1768303",
-    "tr": {
-      "text": "“İki Büyük Dünya Sistemi Hakkında Diyalog” eserinin yazarı kimdir?",
-      "choices": [
-        "Galileo Galilei",
-        "Reiji Kaitō",
-        "Hamza ibn Ali ibn Ahmed",
-        "Hermann Göring"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q258953-0210",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q258953",
-    "tr": {
-      "text": "“Seçilmiş Kişi” eserinin yazarı kimdir?",
-      "choices": [
-        "Patricia Crone",
-        "Takeru Kasukabe",
-        "John Dee",
-        "Lois Lowry"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q3241108-0211",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q3241108",
-    "tr": {
-      "text": "“itikaf” eserinin yazarı kimdir?",
-      "choices": [
-        "Philippe Bouchet",
-        "Ichirō Sakaki",
-        "Muhammed",
-        "VII. Pius"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q4196458-0212",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q4196458",
-    "tr": {
-      "text": "“Küresel İnovasyon Endeksi” eserinin yazarı kimdir?",
-      "choices": [
-        "John Flanagan",
-        "Dünya Fikri Mülkiyet Örgütü",
-        "Adolf Stieler",
-        "Taku Sakamoto"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q512082-0213",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q512082",
-    "tr": {
-      "text": "“Berenice” eserinin yazarı kimdir?",
-      "choices": [
-        "Edgar Allan Poe",
-        "Irving Stone",
-        "Raymond Radiguet",
-        "Guan Hanqing"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q63981675-0214",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q63981675",
-    "tr": {
-      "text": "“Tokyo İntikamcıları” eserinin yazarı kimdir?",
-      "choices": [
-        "Julius Wellhausen",
-        "Robert Muchamore",
-        "Elbert Hubbard",
-        "Ken Wakui"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q715723-0215",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q715723",
-    "tr": {
-      "text": "“Urusei Yatsura” eserinin yazarı kimdir?",
-      "choices": [
-        "Zirikli",
-        "Rodrigo Jiménez de Rada",
-        "Rumiko Takahashi",
-        "Silius Italicus"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q831255-0216",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q831255",
-    "tr": {
-      "text": "“Rusalka” eserinin yazarı kimdir?",
-      "choices": [
-        "Kazumi Yumoto",
-        "Antonín Dvořák",
-        "Francis Darwin",
-        "IV. Eugenius"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q897685-0217",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q897685",
-    "tr": {
-      "text": "“Kuzuların Sessizliği” eserinin yazarı kimdir?",
-      "choices": [
-        "Thomas Harris",
-        "Michel Butor",
-        "Robert Bolt",
-        "İbn Manzur"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q978723-0218",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q978723",
-    "tr": {
-      "text": "“Fatih Robur” eserinin yazarı kimdir?",
-      "choices": [
-        "Aziz Justin",
-        "Daniel Kehlmann",
-        "Nikolay Çavuşesku",
-        "Jules Verne"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1125687-0219",
-    "category": "general",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q1125687",
-    "tr": {
-      "text": "“Teheran 43” eserinin yazarı kimdir?",
-      "choices": [
-        "Jean Racine",
-        "Herbert Marcuse",
-        "Vladimir Naumov",
-        "Nizameddin Şami"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1194558-0220",
-    "category": "general",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q1194558",
-    "tr": {
-      "text": "“Emperyalizm” eserinin yazarı kimdir?",
-      "choices": [
-        "Ziaur Rehman Azmi",
-        "Vladimir Lenin",
-        "Nick Stafford",
-        "Mário de Andrade"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1198883-0221",
-    "category": "general",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q1198883",
-    "tr": {
-      "text": "“Yeşil Işın” eserinin yazarı kimdir?",
-      "choices": [
-        "Jules Verne",
-        "Alan Dean Foster",
-        "Matüridi",
-        "Michael Frayn"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-general-q1269573-0222",
-    "category": "general",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q1269573",
-    "tr": {
-      "text": "“Geceyarısı Arkadaşı Benzetmesi” eserinin yazarı kimdir?",
-      "choices": [
-        "Christopher Isherwood",
-        "Beyhakî",
-        "Norman Angell",
-        "İsa"
       ]
     },
     "en": {
@@ -5173,7 +3900,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q222909",
     "tr": {
-      "text": "“2channel” eserinin yazarı kimdir?",
+      "text": "“2Channel” eserinin yazarı kimdir?",
       "choices": [
         "Lois Lowry",
         "Diana Wynne Jones",
@@ -5496,7 +4223,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1896045",
     "tr": {
-      "text": "“aristotel” eserinin yazarı kimdir?",
+      "text": "“Aristotel” eserinin yazarı kimdir?",
       "choices": [
         "Daniel Kahneman",
         "Bruce Perens",
@@ -8935,7 +7662,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q4116230",
     "tr": {
-      "text": "“el-Kamil” eserinin yazarı kimdir?",
+      "text": "“El-Kamil” eserinin yazarı kimdir?",
       "choices": [
         "Henri Poincaré",
         "Ali ibn el-Esir",
@@ -9410,7 +8137,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q2249142",
     "tr": {
-      "text": "“ex nihilo nihil fit” eserinin yazarı kimdir?",
+      "text": "“Ex nihilo nihil fit” eserinin yazarı kimdir?",
       "choices": [
         "Parmenides",
         "Anna Komnini",
@@ -10360,7 +9087,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q731038",
     "tr": {
-      "text": "“hypotheses non fingo” eserinin yazarı kimdir?",
+      "text": "“Hypotheses non fingo” eserinin yazarı kimdir?",
       "choices": [
         "Tozen Ujiie",
         "Tsutomu Nihei",
@@ -10683,7 +9410,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q2083240",
     "tr": {
-      "text": "“el-Fihrist” eserinin yazarı kimdir?",
+      "text": "“El-Fihrist” eserinin yazarı kimdir?",
       "choices": [
         "Muhammed Hüseyin Tabatabai",
         "İbnünnedim",
@@ -11595,7 +10322,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q4721943",
     "tr": {
-      "text": "“el-Elfiye” eserinin yazarı kimdir?",
+      "text": "“El-Elfiye” eserinin yazarı kimdir?",
       "choices": [
         "Leonid Brejnev",
         "İbn Malik et-Tai",
@@ -11671,7 +10398,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q8215805",
     "tr": {
-      "text": "“el-Mizan” eserinin yazarı kimdir?",
+      "text": "“El-Mizan” eserinin yazarı kimdir?",
       "choices": [
         "François Rabelais",
         "Muhammed Hüseyin Tabatabai",
@@ -11901,7 +10628,7 @@
     "tr": {
       "text": "“Arapların Gözüyle Haçlı Seferleri” eserinin yazarı kimdir?",
       "choices": [
-        "film",
+        "Film",
         "Amin Maalouf",
         "Carlos Ruiz Zafón",
         "Joanot Martorell"
@@ -12775,7 +11502,7 @@
     "tr": {
       "text": "“The Drowned World” eserinin yazarı kimdir?",
       "choices": [
-        "bell hooks",
+        "Bell hooks",
         "George Bernard Shaw",
         "Elif Şafak",
         "J. G. Ballard"
@@ -13077,7 +11804,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q4702895",
     "tr": {
-      "text": "“el-Milel ve'n-Nihal” eserinin yazarı kimdir?",
+      "text": "“El-Milel ve'n-Nihal” eserinin yazarı kimdir?",
       "choices": [
         "Adolfo Bioy Casares",
         "Kōsuke Hamada",
@@ -13974,7 +12701,7 @@
       "choices": [
         "Aleksandr Puşkin",
         "Chen Shou",
-        "revâhü’l-cemâa",
+        "Revâhü’l-cemâa",
         "II. Theodosius"
       ]
     },
@@ -14103,7 +12830,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q7216266",
     "tr": {
-      "text": "“el-İsabe” eserinin yazarı kimdir?",
+      "text": "“El-İsabe” eserinin yazarı kimdir?",
       "choices": [
         "Ursula K. Le Guin",
         "İbn Hacer el-Askalani",
@@ -14160,7 +12887,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q777828",
     "tr": {
-      "text": "“didaktik şiir” eserinin yazarı kimdir?",
+      "text": "“Didaktik şiir” eserinin yazarı kimdir?",
       "choices": [
         "Şerif er-Radi",
         "Yūki Tabata",
@@ -14350,7 +13077,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q12183295",
     "tr": {
-      "text": "“el-Ahkamü's-Sultaniye” eserinin yazarı kimdir?",
+      "text": "“El-Ahkamü's-Sultaniye” eserinin yazarı kimdir?",
       "choices": [
         "Maverdi",
         "David Wechsler",
@@ -14618,7 +13345,7 @@
     "tr": {
       "text": "“Muhbir” eserinin yazarı kimdir?",
       "choices": [
-        "yeminli ifade veren",
+        "Yeminli ifade veren",
         "Kazuki Sakuraba",
         "Liam O'Flaherty",
         "Cassandra Clare"
@@ -14787,7 +13514,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q31303228",
     "tr": {
-      "text": "“es-Sünenü'l-Kübra” eserinin yazarı kimdir?",
+      "text": "“Es-Sünenü'l-Kübra” eserinin yazarı kimdir?",
       "choices": [
         "Hui Neng",
         "Beyhakî",
@@ -14958,7 +13685,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q4120006",
     "tr": {
-      "text": "“eş-Şifâ” eserinin yazarı kimdir?",
+      "text": "“Eş-Şifâ” eserinin yazarı kimdir?",
       "choices": [
         "Kadî İyâz",
         "Lawrence M. Krauss",
@@ -15813,7 +14540,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q2714768",
     "tr": {
-      "text": "“ad astra” eserinin yazarı kimdir?",
+      "text": "“Ad astra” eserinin yazarı kimdir?",
       "choices": [
         "Zygmunt Bauman",
         "Hiyoko Kobayashi",
@@ -16725,7 +15452,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q16117637",
     "tr": {
-      "text": "“el-İtkan” eserinin yazarı kimdir?",
+      "text": "“El-İtkan” eserinin yazarı kimdir?",
       "choices": [
         "Arthur Koestler",
         "Joseph Goebbels",
@@ -16858,7 +15585,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q19570774",
     "tr": {
-      "text": "“el-Cevabü's-Sahih” eserinin yazarı kimdir?",
+      "text": "“El-Cevabü's-Sahih” eserinin yazarı kimdir?",
       "choices": [
         "İbn Teymiye",
         "Ebu Cafer Taberi",
@@ -17713,7 +16440,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q6417674",
     "tr": {
-      "text": "“er-Ravzü'l-Mi'tar” eserinin yazarı kimdir?",
+      "text": "“Er-Ravzü'l-Mi'tar” eserinin yazarı kimdir?",
       "choices": [
         "Savinien Cyrano de Bergerac",
         "Oliver Bowden",
@@ -17865,7 +16592,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q9017720",
     "tr": {
-      "text": "“el-Müfredat” eserinin yazarı kimdir?",
+      "text": "“El-Müfredat” eserinin yazarı kimdir?",
       "choices": [
         "Woody Allen",
         "Susan Sontag",
@@ -18074,7 +16801,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q14151685",
     "tr": {
-      "text": "“el-Hasaisü'l-Kübra” eserinin yazarı kimdir?",
+      "text": "“El-Hasaisü'l-Kübra” eserinin yazarı kimdir?",
       "choices": [
         "Suyuti",
         "John Berger",
@@ -18169,7 +16896,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q18643682",
     "tr": {
-      "text": "“el-Külliyat fi't-Tıb” eserinin yazarı kimdir?",
+      "text": "“El-Külliyat fi't-Tıb” eserinin yazarı kimdir?",
       "choices": [
         "Rahip Yuhanna",
         "Akira Toriyama",
@@ -18777,7 +17504,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q5952632",
     "tr": {
-      "text": "“en-Nihaye” eserinin yazarı kimdir?",
+      "text": "“En-Nihaye” eserinin yazarı kimdir?",
       "choices": [
         "Kanehito Yamada",
         "Robert Baden-Powell, 1st Baron Baden-Powell",
@@ -18932,7 +17659,7 @@
       "text": "“Akıllı Küçük Terzi” eserinin yazarı kimdir?",
       "choices": [
         "Rusya hükûmeti",
-        "işletme",
+        "İşletme",
         "Denis Diderot",
         "Grimm Kardeşler"
       ]

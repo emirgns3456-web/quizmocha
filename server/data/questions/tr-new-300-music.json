@@ -5,12 +5,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q2599",
     "tr": {
-      "text": "Paul McCartney hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Paul McCartney hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "piccolo",
+        "Kontrbas",
+        "Piccolo",
         "ARP 2600",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -24,11 +24,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q182665",
     "tr": {
-      "text": "Iggy Pop hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Iggy Pop hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
         "FL Studio",
-        "piccolo",
+        "Piccolo",
         "Akustik gitar"
       ]
     },
@@ -43,10 +43,10 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q20145",
     "tr": {
-      "text": "IU hangi müzik aletini çalmasıyla bilinir?",
+      "text": "IU hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "girift",
+        "Kontrbas",
+        "Girift",
         "Akustik gitar",
         "FL Studio"
       ]
@@ -62,12 +62,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q130799",
     "tr": {
-      "text": "James Blunt hangi müzik aletini çalmasıyla bilinir?",
+      "text": "James Blunt hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Akustik gitar",
-        "nakkare",
-        "girift"
+        "Nakkare",
+        "Girift"
       ]
     },
     "en": {
@@ -81,12 +81,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q108560",
     "tr": {
-      "text": "A. R. Rahman hangi müzik aletini çalmasıyla bilinir?",
+      "text": "A. R. Rahman hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Cura",
         "Cubase",
-        "tulum"
+        "Tulum"
       ]
     },
     "en": {
@@ -100,11 +100,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q206112",
     "tr": {
-      "text": "Willie Nelson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Willie Nelson hangi enstrümanı çalar?",
       "choices": [
         "Cura",
         "Ableton Live",
-        "cümbüş",
+        "Cümbüş",
         "Akustik gitar"
       ]
     },
@@ -119,7 +119,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q14544318",
     "tr": {
-      "text": "Martin Garrix hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Martin Garrix hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
         "Bendir",
@@ -138,11 +138,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q229940",
     "tr": {
-      "text": "Lucy Hale hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Lucy Hale hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "Akustik gitar",
-        "davul",
+        "Davul",
         "Bendir"
       ]
     },
@@ -157,9 +157,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q157635",
     "tr": {
-      "text": "Zubin Mehta hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Zubin Mehta hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "DJ mikseri",
         "Erhu",
         "Logic Pro"
@@ -176,12 +176,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q185928",
     "tr": {
-      "text": "Henry Mancini hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Henry Mancini hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
         "ARP 2600",
-        "lavta",
-        "piccolo"
+        "Lavta",
+        "Piccolo"
       ]
     },
     "en": {
@@ -195,9 +195,9 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q167850",
     "tr": {
-      "text": "Zaz hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Zaz hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "FL Studio",
         "Akustik gitar",
         "ARP 2600"
@@ -214,12 +214,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q201204",
     "tr": {
-      "text": "Dana International hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Dana International hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -233,12 +233,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q231259",
     "tr": {
-      "text": "Billy Ray Cyrus hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Billy Ray Cyrus hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "nakkare",
-        "girift",
-        "kontrbas"
+        "Nakkare",
+        "Girift",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -252,11 +252,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q26933",
     "tr": {
-      "text": "Pete Townshend hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Pete Townshend hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
+        "Nakkare",
         "Cubase",
-        "tulum",
+        "Tulum",
         "ARP 2600"
       ]
     },
@@ -271,10 +271,10 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q194287",
     "tr": {
-      "text": "Joe Satriani hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Joe Satriani hangi enstrümanı çalar?",
       "choices": [
         "Cura",
-        "cümbüş",
+        "Cümbüş",
         "Akustik gitar",
         "Cubase"
       ]
@@ -290,12 +290,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q272203",
     "tr": {
-      "text": "Van Morrison hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Van Morrison hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
         "Akustik gitar",
         "Ableton Live",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -309,10 +309,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q107432",
     "tr": {
-      "text": "Charles Mingus hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Charles Mingus hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "davul",
+        "Kontrbas",
+        "Davul",
         "Bendir",
         "Mellotron"
       ]
@@ -328,12 +328,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q192958",
     "tr": {
-      "text": "Carlo Gesualdo hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Carlo Gesualdo hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Erhu",
         "Logic Pro",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -347,10 +347,10 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q508202",
     "tr": {
-      "text": "George Jones hangi müzik aletini çalmasıyla bilinir?",
+      "text": "George Jones hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
-        "lavta",
+        "Lavta",
         "Akustik gitar",
         "Erhu"
       ]
@@ -366,12 +366,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q160772",
     "tr": {
-      "text": "Viki Leandros hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Viki Leandros hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "Akustik gitar",
         "ARP 2600",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -385,11 +385,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q215310",
     "tr": {
-      "text": "Anna Bergendahl hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Anna Bergendahl hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
         "FL Studio",
-        "piccolo",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -404,11 +404,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q77034",
     "tr": {
-      "text": "Paul van Dyk hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Paul van Dyk hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "girift",
-        "kontrbas",
+        "Girift",
+        "Kontrbas",
         "DJ mikseri"
       ]
     },
@@ -423,12 +423,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q238819",
     "tr": {
-      "text": "Jay Chou hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jay Chou hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
-        "tulum",
+        "Nakkare",
+        "Tulum",
         "Erhu",
-        "girift"
+        "Girift"
       ]
     },
     "en": {
@@ -442,12 +442,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q20029978",
     "tr": {
-      "text": "Finneas O'Connell hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Finneas O'Connell hangi enstrümanı çalar?",
       "choices": [
         "Cura",
         "Logic Pro",
         "Cubase",
-        "tulum"
+        "Tulum"
       ]
     },
     "en": {
@@ -461,11 +461,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q207355",
     "tr": {
-      "text": "John Dowland hangi müzik aletini çalmasıyla bilinir?",
+      "text": "John Dowland hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "Ableton Live",
-        "cümbüş",
+        "Cümbüş",
         "Cura"
       ]
     },
@@ -480,7 +480,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q215182",
     "tr": {
-      "text": "Michael Stipe hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Michael Stipe hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Bendir",
@@ -499,11 +499,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q312559",
     "tr": {
-      "text": "Bill Wyman hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bill Wyman hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Logic Pro",
-        "kontrbas",
+        "Kontrbas",
         "Bendir"
       ]
     },
@@ -518,7 +518,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q213887",
     "tr": {
-      "text": "Pat Metheny hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Pat Metheny hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
         "Akustik gitar",
@@ -537,11 +537,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q236066",
     "tr": {
-      "text": "AJ Michalka hangi müzik aletini çalmasıyla bilinir?",
+      "text": "AJ Michalka hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
         "ARP 2600",
-        "lavta",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -556,12 +556,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q313683",
     "tr": {
-      "text": "Jack Bruce hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jack Bruce hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
         "FL Studio",
-        "piccolo",
-        "kontrbas"
+        "Piccolo",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -575,12 +575,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q230594",
     "tr": {
-      "text": "Mary Hopkin hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Mary Hopkin hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "kontrbas",
+        "Kontrbas",
         "Akustik gitar",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -594,12 +594,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q314319",
     "tr": {
-      "text": "Cody Simpson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Cody Simpson hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
+        "Nakkare",
         "Akustik gitar",
-        "girift",
-        "kontrbas"
+        "Girift",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -613,12 +613,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q505493",
     "tr": {
-      "text": "Marco Hietala hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Marco Hietala hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
         "Cubase",
-        "tulum",
-        "nakkare"
+        "Tulum",
+        "Nakkare"
       ]
     },
     "en": {
@@ -632,12 +632,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q216986",
     "tr": {
-      "text": "Tony Levin hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Tony Levin hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
-        "cümbüş",
+        "Cümbüş",
         "Cura",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -651,12 +651,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q313217",
     "tr": {
-      "text": "Pyotr Naliç hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Pyotr Naliç hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Mellotron",
         "Akustik gitar",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -670,9 +670,9 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q332035",
     "tr": {
-      "text": "Facundo Cabral hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Facundo Cabral hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Akustik gitar",
         "Bendir",
         "Mellotron"
@@ -689,12 +689,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q57213",
     "tr": {
-      "text": "James Last hangi müzik aletini çalmasıyla bilinir?",
+      "text": "James Last hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Erhu",
         "Logic Pro",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -708,12 +708,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q232235",
     "tr": {
-      "text": "Barbara Strozzi hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Barbara Strozzi hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "DJ mikseri",
         "Erhu",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -727,12 +727,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q238705",
     "tr": {
-      "text": "Esperanza Spalding hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Esperanza Spalding hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
-        "piccolo",
-        "kontrbas",
-        "lavta"
+        "Piccolo",
+        "Kontrbas",
+        "Lavta"
       ]
     },
     "en": {
@@ -746,12 +746,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q204092",
     "tr": {
-      "text": "Willie Dixon hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Willie Dixon hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -765,11 +765,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q256813",
     "tr": {
-      "text": "Lucinda Williams hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Lucinda Williams hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "girift",
-        "kontrbas",
+        "Girift",
+        "Kontrbas",
         "FL Studio"
       ]
     },
@@ -784,12 +784,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q5386029",
     "tr": {
-      "text": "Eric André hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Eric André hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "tulum",
-        "nakkare",
-        "kontrbas"
+        "Girift",
+        "Tulum",
+        "Nakkare",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -803,12 +803,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q232035",
     "tr": {
-      "text": "Francesca Caccini hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Francesca Caccini hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
         "Cura",
-        "lavta",
-        "tulum"
+        "Lavta",
+        "Tulum"
       ]
     },
     "en": {
@@ -822,11 +822,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q256856",
     "tr": {
-      "text": "Elisabeth Andreassen hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Elisabeth Andreassen hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
-        "kontrbas",
-        "cümbüş",
+        "Kontrbas",
+        "Cümbüş",
         "Cura"
       ]
     },
@@ -841,9 +841,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q268615",
     "tr": {
-      "text": "Warda El-Djazairia hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Warda El-Djazairia hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "Bendir",
         "Mellotron",
         "Ableton Live"
@@ -860,12 +860,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q353449",
     "tr": {
-      "text": "Serge Koussevitzky hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Serge Koussevitzky hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
         "Logic Pro",
-        "davul",
-        "kontrbas"
+        "Davul",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -879,7 +879,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q380927",
     "tr": {
-      "text": "Alan Jackson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Alan Jackson hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
         "DJ mikseri",
@@ -898,11 +898,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q697188",
     "tr": {
-      "text": "Gigi Proietti hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Gigi Proietti hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
-        "kontrbas",
-        "lavta",
+        "Kontrbas",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -917,11 +917,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q323467",
     "tr": {
-      "text": "Marcus Miller hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Marcus Miller hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -936,12 +936,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q343394",
     "tr": {
-      "text": "İbrahim Tatlıses hangi müzik aletini çalmasıyla bilinir?",
+      "text": "İbrahim Tatlıses hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "kontrbas",
+        "Kontrbas",
         "Akustik gitar",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -955,11 +955,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q434593",
     "tr": {
-      "text": "Ron Carter hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ron Carter hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "nakkare",
-        "kontrbas",
+        "Girift",
+        "Nakkare",
+        "Kontrbas",
         "Akustik gitar"
       ]
     },
@@ -974,12 +974,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q453583",
     "tr": {
-      "text": "Julian Bream hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Julian Bream hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
-        "lavta",
-        "tulum",
-        "nakkare"
+        "Lavta",
+        "Tulum",
+        "Nakkare"
       ]
     },
     "en": {
@@ -993,10 +993,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q560746",
     "tr": {
-      "text": "Constantijn Huygens hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Constantijn Huygens hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "cümbüş",
+        "Lavta",
+        "Cümbüş",
         "Cura",
         "Cubase"
       ]
@@ -1012,12 +1012,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q365400",
     "tr": {
-      "text": "Arsenie Todiraş hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Arsenie Todiraş hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Mellotron",
         "Ableton Live",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -1031,11 +1031,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q436169",
     "tr": {
-      "text": "Narciso Yepes hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Narciso Yepes hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
-        "davul",
-        "lavta",
+        "Davul",
+        "Lavta",
         "Mellotron"
       ]
     },
@@ -1050,12 +1050,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q2272870",
     "tr": {
-      "text": "Idir hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Idir hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
         "Bendir",
         "Logic Pro",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -1069,10 +1069,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q24040310",
     "tr": {
-      "text": "Marília Mendonça hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Marília Mendonça hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "lavta",
+        "Lavta",
         "DJ mikseri",
         "Erhu"
       ]
@@ -1088,10 +1088,10 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q42397176",
     "tr": {
-      "text": "Pomme hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Pomme hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "piccolo",
+        "Lavta",
+        "Piccolo",
         "ARP 2600",
         "Akustik gitar"
       ]
@@ -1107,12 +1107,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q24900882",
     "tr": {
-      "text": "Jacob Collier hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jacob Collier hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
         "Akustik gitar",
-        "kontrbas",
-        "piccolo"
+        "Kontrbas",
+        "Piccolo"
       ]
     },
     "en": {
@@ -1126,10 +1126,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q354101",
     "tr": {
-      "text": "Giovanni Bottesini hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Giovanni Bottesini hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "kontrbas",
+        "Girift",
+        "Kontrbas",
         "Akustik gitar",
         "FL Studio"
       ]
@@ -1145,12 +1145,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q558162",
     "tr": {
-      "text": "Miroslav Vitouš hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Miroslav Vitouš hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "tulum",
-        "nakkare",
-        "girift"
+        "Kontrbas",
+        "Tulum",
+        "Nakkare",
+        "Girift"
       ]
     },
     "en": {
@@ -1164,9 +1164,9 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q28348",
     "tr": {
-      "text": "Nicky Hopkins hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Nicky Hopkins hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Cura",
         "Cubase",
         "Mellotron"
@@ -1183,11 +1183,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q764843",
     "tr": {
-      "text": "Nathan East hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Nathan East hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Ableton Live",
-        "kontrbas",
+        "Kontrbas",
         "Cura"
       ]
     },
@@ -1202,10 +1202,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q382815",
     "tr": {
-      "text": "Gerardo Diego hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Gerardo Diego hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
-        "piccolo",
+        "Piccolo",
         "Mellotron",
         "Ableton Live"
       ]
@@ -1221,11 +1221,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q4038837",
     "tr": {
-      "text": "Flume hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Flume hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Logic Pro",
-        "davul",
+        "Davul",
         "Bendir"
       ]
     },
@@ -1240,12 +1240,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q918484",
     "tr": {
-      "text": "Roy Wood hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Roy Wood hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "DJ mikseri",
         "Erhu",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -1259,9 +1259,9 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q271045",
     "tr": {
-      "text": "Jackie DeShannon hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jackie DeShannon hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "ARP 2600",
         "Akustik gitar",
         "DJ mikseri"
@@ -1278,11 +1278,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q504646",
     "tr": {
-      "text": "John Patitucci hangi müzik aletini çalmasıyla bilinir?",
+      "text": "John Patitucci hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "kontrbas",
-        "piccolo",
+        "Kontrbas",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -1297,12 +1297,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q53453",
     "tr": {
-      "text": "Alain Souchon hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Alain Souchon hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -1316,12 +1316,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q541659",
     "tr": {
-      "text": "Paul Chambers hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Paul Chambers hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "nakkare",
-        "girift",
-        "kontrbas"
+        "Nakkare",
+        "Girift",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -1335,12 +1335,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1802",
     "tr": {
-      "text": "Daniel Balavoine hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Daniel Balavoine hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Cubase",
         "Akustik gitar",
-        "nakkare"
+        "Nakkare"
       ]
     },
     "en": {
@@ -1354,9 +1354,9 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q464833",
     "tr": {
-      "text": "Ian McDonald (müzisyen) hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ian McDonald (müzisyen) hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Mellotron",
         "Cura",
         "Cubase"
@@ -1373,12 +1373,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q788956",
     "tr": {
-      "text": "Bálint Bakfark hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bálint Bakfark hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "Mellotron",
         "Ableton Live",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -1392,12 +1392,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q921496",
     "tr": {
-      "text": "Sergey Shnurov hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Sergey Shnurov hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
-        "davul",
+        "Davul",
         "Bendir",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -1411,12 +1411,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q981283",
     "tr": {
-      "text": "Percy Heath hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Percy Heath hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "Erhu",
-        "kontrbas",
-        "davul"
+        "Kontrbas",
+        "Davul"
       ]
     },
     "en": {
@@ -1430,10 +1430,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1382418",
     "tr": {
-      "text": "Orhan Gencebay hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Orhan Gencebay hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "cümbüş",
+        "Lavta",
+        "Cümbüş",
         "DJ mikseri",
         "Erhu"
       ]
@@ -1449,12 +1449,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q497183",
     "tr": {
-      "text": "Oscar Pettiford hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Oscar Pettiford hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "piccolo",
+        "Kontrbas",
+        "Piccolo",
         "ARP 2600",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -1468,12 +1468,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q580371",
     "tr": {
-      "text": "Robert de Visée hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Robert de Visée hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "Akustik gitar",
         "FL Studio",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -1487,10 +1487,10 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q17254154",
     "tr": {
-      "text": "Estas Tonne hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Estas Tonne hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "girift",
+        "Kontrbas",
+        "Girift",
         "Akustik gitar",
         "FL Studio"
       ]
@@ -1506,12 +1506,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q368393",
     "tr": {
-      "text": "Eberhard Weber hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Eberhard Weber hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
-        "kontrbas",
-        "nakkare",
-        "girift"
+        "Tulum",
+        "Kontrbas",
+        "Nakkare",
+        "Girift"
       ]
     },
     "en": {
@@ -1525,12 +1525,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q447032",
     "tr": {
-      "text": "Nanci Griffith hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Nanci Griffith hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
         "Cura",
         "Cubase",
-        "tulum"
+        "Tulum"
       ]
     },
     "en": {
@@ -1544,11 +1544,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q493733",
     "tr": {
-      "text": "Lasse Berghagen hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Lasse Berghagen hangi enstrümanı çalar?",
       "choices": [
         "Cura",
         "Ableton Live",
-        "cümbüş",
+        "Cümbüş",
         "Akustik gitar"
       ]
     },
@@ -1563,11 +1563,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q504490",
     "tr": {
-      "text": "Domenico Dragonetti hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Domenico Dragonetti hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
         "Bendir",
-        "kontrbas",
+        "Kontrbas",
         "Ableton Live"
       ]
     },
@@ -1582,11 +1582,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q76490",
     "tr": {
-      "text": "Helge Schneider hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Helge Schneider hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
-        "kontrbas",
-        "davul",
+        "Kontrbas",
+        "Davul",
         "Bendir"
       ]
     },
@@ -1601,9 +1601,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q943804",
     "tr": {
-      "text": "Jan Akkerman hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jan Akkerman hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "DJ mikseri",
         "Erhu",
         "Logic Pro"
@@ -1620,11 +1620,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q259405",
     "tr": {
-      "text": "Erkin Koray hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Erkin Koray hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
         "ARP 2600",
-        "lavta",
+        "Lavta",
         "Cura"
       ]
     },
@@ -1639,9 +1639,9 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q432302",
     "tr": {
-      "text": "George Winston hangi müzik aletini çalmasıyla bilinir?",
+      "text": "George Winston hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "FL Studio",
         "Akustik gitar",
         "ARP 2600"
@@ -1658,12 +1658,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q862055",
     "tr": {
-      "text": "Bill Daily hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bill Daily hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -1677,11 +1677,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q976575",
     "tr": {
-      "text": "Kyle Eastwood hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kyle Eastwood hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "nakkare",
-        "girift",
+        "Kontrbas",
+        "Nakkare",
+        "Girift",
         "Akustik gitar"
       ]
     },
@@ -1696,12 +1696,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q347932",
     "tr": {
-      "text": "Red Mitchell hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Red Mitchell hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
+        "Nakkare",
         "Cubase",
-        "tulum",
-        "kontrbas"
+        "Tulum",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -1715,10 +1715,10 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q445648",
     "tr": {
-      "text": "Kaki King hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kaki King hangi enstrümanı çalar?",
       "choices": [
         "Cura",
-        "cümbüş",
+        "Cümbüş",
         "Akustik gitar",
         "Cubase"
       ]
@@ -1734,12 +1734,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q502307",
     "tr": {
-      "text": "Biréli Lagrène hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Biréli Lagrène hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
         "Akustik gitar",
         "Ableton Live",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -1753,10 +1753,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q533128",
     "tr": {
-      "text": "Julie Felix hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Julie Felix hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "davul",
+        "Davul",
         "Bendir",
         "Mellotron"
       ]
@@ -1772,12 +1772,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q562148",
     "tr": {
-      "text": "Cachao hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Cachao hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Erhu",
         "Logic Pro",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -1791,10 +1791,10 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q930143",
     "tr": {
-      "text": "Susumu Hirasawa hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Susumu Hirasawa hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
-        "lavta",
+        "Lavta",
         "Akustik gitar",
         "Erhu"
       ]
@@ -1810,12 +1810,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q21931273",
     "tr": {
-      "text": "Johnny Orlando hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Johnny Orlando hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "Akustik gitar",
         "ARP 2600",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -1829,11 +1829,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q2238008",
     "tr": {
-      "text": "Creed Bratton hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Creed Bratton hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
         "FL Studio",
-        "piccolo",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -1848,11 +1848,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q320775",
     "tr": {
-      "text": "Billy Joe Shaver hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Billy Joe Shaver hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "girift",
-        "kontrbas",
+        "Girift",
+        "Kontrbas",
         "Akustik gitar"
       ]
     },
@@ -1867,12 +1867,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q55128479",
     "tr": {
-      "text": "Clara Luciani hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Clara Luciani hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
-        "tulum",
+        "Nakkare",
+        "Tulum",
         "Akustik gitar",
-        "girift"
+        "Girift"
       ]
     },
     "en": {
@@ -1886,12 +1886,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1196965",
     "tr": {
-      "text": "Rie fu hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Rie fu hangi enstrümanı çalar?",
       "choices": [
         "Cura",
         "Akustik gitar",
         "Cubase",
-        "tulum"
+        "Tulum"
       ]
     },
     "en": {
@@ -1905,11 +1905,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q887444",
     "tr": {
-      "text": "Bo Stief hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bo Stief hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Ableton Live",
-        "cümbüş",
+        "Cümbüş",
         "Cura"
       ]
     },
@@ -1924,12 +1924,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1077846",
     "tr": {
-      "text": "Chris White hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Chris White hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Bendir",
         "Mellotron",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -1943,11 +1943,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1210556",
     "tr": {
-      "text": "Didier Levallet hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Didier Levallet hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Logic Pro",
-        "kontrbas",
+        "Kontrbas",
         "Bendir"
       ]
     },
@@ -1962,10 +1962,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1321507",
     "tr": {
-      "text": "Eivind Opsvik hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Eivind Opsvik hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
-        "kontrbas",
+        "Kontrbas",
         "Erhu",
         "Logic Pro"
       ]
@@ -1981,9 +1981,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1617274",
     "tr": {
-      "text": "Robert Ballard hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Robert Ballard hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "ARP 2600",
         "DJ mikseri",
         "Erhu"
@@ -2000,12 +2000,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q16194846",
     "tr": {
-      "text": "Ugonna Okegwo hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ugonna Okegwo hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
         "FL Studio",
-        "piccolo",
-        "kontrbas"
+        "Piccolo",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2019,11 +2019,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1684613",
     "tr": {
-      "text": "Jean-Baptiste Besard hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jean-Baptiste Besard hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
-        "lavta",
+        "Kontrbas",
+        "Lavta",
         "FL Studio"
       ]
     },
@@ -2038,11 +2038,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1818977",
     "tr": {
-      "text": "Leonard Gaskin hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Leonard Gaskin hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
-        "kontrbas",
-        "girift",
+        "Nakkare",
+        "Kontrbas",
+        "Girift",
         "Akustik gitar"
       ]
     },
@@ -2057,12 +2057,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1974890",
     "tr": {
-      "text": "Neil Swainson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Neil Swainson hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Cubase",
-        "tulum",
-        "nakkare"
+        "Tulum",
+        "Nakkare"
       ]
     },
     "en": {
@@ -2076,12 +2076,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q2129728",
     "tr": {
-      "text": "Ralph Peña hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ralph Peña hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
-        "cümbüş",
+        "Cümbüş",
         "Cura",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2095,12 +2095,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q2364370",
     "tr": {
-      "text": "Jennifer Ayache hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jennifer Ayache hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Mellotron",
         "Akustik gitar",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -2114,10 +2114,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q254460",
     "tr": {
-      "text": "Aaron Bell hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Aaron Bell hangi enstrümanı çalar?",
       "choices": [
-        "davul",
-        "kontrbas",
+        "Davul",
+        "Kontrbas",
         "Bendir",
         "Mellotron"
       ]
@@ -2133,12 +2133,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q2787750",
     "tr": {
-      "text": "Emmanuel Adriaenssen hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Emmanuel Adriaenssen hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "Erhu",
         "Logic Pro",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -2152,12 +2152,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q2910026",
     "tr": {
-      "text": "Bones Hillman hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bones Hillman hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
-        "lavta",
+        "Lavta",
         "DJ mikseri",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2171,11 +2171,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q3086351",
     "tr": {
-      "text": "François du Fault hangi müzik aletini çalmasıyla bilinir?",
+      "text": "François du Fault hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
-        "piccolo",
-        "lavta",
+        "Piccolo",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -2190,12 +2190,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q3158968",
     "tr": {
-      "text": "Jacques Gallot hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jacques Gallot hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "lavta",
+        "Lavta",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -2209,11 +2209,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q326745",
     "tr": {
-      "text": "Jakub Polak hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jakub Polak hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "girift",
-        "kontrbas",
+        "Lavta",
+        "Girift",
+        "Kontrbas",
         "Akustik gitar"
       ]
     },
@@ -2228,11 +2228,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q360256",
     "tr": {
-      "text": "Kazuki Tomokawa hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kazuki Tomokawa hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "tulum",
-        "nakkare",
+        "Girift",
+        "Tulum",
+        "Nakkare",
         "Akustik gitar"
       ]
     },
@@ -2247,12 +2247,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q3638920",
     "tr": {
-      "text": "Berto Pisano hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Berto Pisano hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
         "Cura",
-        "kontrbas",
-        "tulum"
+        "Kontrbas",
+        "Tulum"
       ]
     },
     "en": {
@@ -2266,11 +2266,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q507903",
     "tr": {
-      "text": "Athol Guy hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Athol Guy hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
-        "kontrbas",
-        "cümbüş",
+        "Kontrbas",
+        "Cümbüş",
         "Cura"
       ]
     },
@@ -2285,9 +2285,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q512768",
     "tr": {
-      "text": "Mats Eilertsen hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Mats Eilertsen hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Bendir",
         "Mellotron",
         "Ableton Live"
@@ -2304,12 +2304,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q516781",
     "tr": {
-      "text": "André Amellér hangi müzik aletini çalmasıyla bilinir?",
+      "text": "André Amellér hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
         "Logic Pro",
-        "davul",
-        "kontrbas"
+        "Davul",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2323,11 +2323,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q6046566",
     "tr": {
-      "text": "Mehmed Cemaleddin Efendi hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Mehmed Cemaleddin Efendi hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
         "DJ mikseri",
-        "lavta",
+        "Lavta",
         "Logic Pro"
       ]
     },
@@ -2342,11 +2342,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q66937797",
     "tr": {
-      "text": "Y2K (prodüktör) hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Y2K (prodüktör) hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
         "Ableton Live",
-        "lavta",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -2361,11 +2361,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q766914",
     "tr": {
-      "text": "Ron Mathewson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ron Mathewson hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -2380,12 +2380,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q7704919",
     "tr": {
-      "text": "Terry Plumeri hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Terry Plumeri hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "Akustik gitar",
         "FL Studio",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2399,12 +2399,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q874756",
     "tr": {
-      "text": "Karl Kohaut hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Karl Kohaut hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "nakkare",
-        "lavta",
-        "kontrbas"
+        "Girift",
+        "Nakkare",
+        "Lavta",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2418,12 +2418,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q968555",
     "tr": {
-      "text": "Philippe Aerts hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Philippe Aerts hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
-        "kontrbas",
-        "tulum",
-        "nakkare"
+        "Kontrbas",
+        "Tulum",
+        "Nakkare"
       ]
     },
     "en": {
@@ -2437,10 +2437,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q982807",
     "tr": {
-      "text": "Christian Kjellvander hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Christian Kjellvander hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "cümbüş",
+        "Cümbüş",
         "Cura",
         "Cubase"
       ]
@@ -2456,12 +2456,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q11715492",
     "tr": {
-      "text": "Jacek Ostaszewski hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jacek Ostaszewski hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Mellotron",
         "Ableton Live",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2475,11 +2475,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q12045064",
     "tr": {
-      "text": "Petr Ulrych hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Petr Ulrych hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
-        "davul",
-        "kontrbas",
+        "Davul",
+        "Kontrbas",
         "Mellotron"
       ]
     },
@@ -2494,12 +2494,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1237564",
     "tr": {
-      "text": "Dominic Duval hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Dominic Duval hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
-        "kontrbas",
+        "Kontrbas",
         "Logic Pro",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -2513,10 +2513,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1239541",
     "tr": {
-      "text": "Don Thompson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Don Thompson hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "lavta",
+        "Kontrbas",
+        "Lavta",
         "DJ mikseri",
         "Erhu"
       ]
@@ -2532,12 +2532,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1247311",
     "tr": {
-      "text": "Spike Heatley hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Spike Heatley hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "piccolo",
+        "Lavta",
+        "Piccolo",
         "ARP 2600",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2551,12 +2551,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1355349",
     "tr": {
-      "text": "Konrad Ragossnig hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Konrad Ragossnig hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
         "Akustik gitar",
-        "lavta",
-        "piccolo"
+        "Lavta",
+        "Piccolo"
       ]
     },
     "en": {
@@ -2570,10 +2570,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1414840",
     "tr": {
-      "text": "Reggie Johnson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Reggie Johnson hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "kontrbas",
+        "Girift",
+        "Kontrbas",
         "Akustik gitar",
         "FL Studio"
       ]
@@ -2589,12 +2589,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q15546914",
     "tr": {
-      "text": "Jarren Benton hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jarren Benton hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "tulum",
-        "nakkare",
-        "girift"
+        "Tulum",
+        "Nakkare",
+        "Girift"
       ]
     },
     "en": {
@@ -2608,12 +2608,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1628257",
     "tr": {
-      "text": "Riccardo Del Fra hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Riccardo Del Fra hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Cura",
         "Cubase",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2627,11 +2627,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1679584",
     "tr": {
-      "text": "Robert Hurst hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Robert Hurst hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Ableton Live",
-        "kontrbas",
+        "Kontrbas",
         "Cura"
       ]
     },
@@ -2646,10 +2646,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1681364",
     "tr": {
-      "text": "Jamey Aebersold hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jamey Aebersold hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
-        "kontrbas",
+        "Kontrbas",
         "Mellotron",
         "Ableton Live"
       ]
@@ -2665,11 +2665,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1691539",
     "tr": {
-      "text": "Joe Mondragon hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Joe Mondragon hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Logic Pro",
-        "davul",
+        "Davul",
         "Bendir"
       ]
     },
@@ -2684,12 +2684,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1738183",
     "tr": {
-      "text": "Paul Westwood hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Paul Westwood hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "DJ mikseri",
         "Erhu",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2703,9 +2703,9 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q17687371",
     "tr": {
-      "text": "Sakura Fujiwara hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Sakura Fujiwara hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "ARP 2600",
         "Akustik gitar",
         "DJ mikseri"
@@ -2722,11 +2722,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1989590",
     "tr": {
-      "text": "Nigel North hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Nigel North hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "lavta",
-        "piccolo",
+        "Lavta",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -2741,12 +2741,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q20007864",
     "tr": {
-      "text": "Caterina Palazzi hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Caterina Palazzi hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Akustik gitar",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -2760,12 +2760,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q21285432",
     "tr": {
-      "text": "Giona Ostinelli hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Giona Ostinelli hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "nakkare",
-        "girift",
-        "kontrbas"
+        "Nakkare",
+        "Girift",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -2779,12 +2779,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q2577014",
     "tr": {
-      "text": "Yasunori Imamura hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Yasunori Imamura hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Cubase",
-        "lavta",
-        "nakkare"
+        "Lavta",
+        "Nakkare"
       ]
     },
     "en": {
@@ -2798,10 +2798,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q2646741",
     "tr": {
-      "text": "Ali Ryerson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ali Ryerson hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
-        "piccolo",
+        "Cümbüş",
+        "Piccolo",
         "Cura",
         "Cubase"
       ]
@@ -2817,12 +2817,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q2743406",
     "tr": {
-      "text": "Atalante Migliorotti hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Atalante Migliorotti hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "Mellotron",
         "Ableton Live",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -2836,10 +2836,10 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q3024027",
     "tr": {
-      "text": "Deryl Dodd hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Deryl Dodd hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
-        "davul",
+        "Davul",
         "Bendir",
         "Akustik gitar"
       ]
@@ -2855,12 +2855,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q3028888",
     "tr": {
-      "text": "Patricia Day hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Patricia Day hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "Erhu",
-        "kontrbas",
-        "davul"
+        "Kontrbas",
+        "Davul"
       ]
     },
     "en": {
@@ -2874,10 +2874,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q322222",
     "tr": {
-      "text": "François Rabbath hangi müzik aletini çalmasıyla bilinir?",
+      "text": "François Rabbath hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "kontrbas",
+        "Lavta",
+        "Kontrbas",
         "DJ mikseri",
         "Erhu"
       ]
@@ -2893,12 +2893,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q356775",
     "tr": {
-      "text": "Don Bagley hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Don Bagley hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "piccolo",
+        "Kontrbas",
+        "Piccolo",
         "ARP 2600",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -2912,12 +2912,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q3961247",
     "tr": {
-      "text": "Simone Molinaro hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Simone Molinaro hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "Akustik gitar",
         "FL Studio",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -2931,11 +2931,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q4088321",
     "tr": {
-      "text": "Suzanne Bloch hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Suzanne Bloch hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "girift",
-        "lavta",
+        "Kontrbas",
+        "Girift",
+        "Lavta",
         "Akustik gitar"
       ]
     },
@@ -2950,12 +2950,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q4711541",
     "tr": {
-      "text": "Albert de Rippe hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Albert de Rippe hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
-        "lavta",
-        "nakkare",
-        "girift"
+        "Tulum",
+        "Lavta",
+        "Nakkare",
+        "Girift"
       ]
     },
     "en": {
@@ -2969,12 +2969,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q513781",
     "tr": {
-      "text": "Frederick Zimmermann hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Frederick Zimmermann hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Cura",
         "Cubase",
-        "tulum"
+        "Tulum"
       ]
     },
     "en": {
@@ -2988,12 +2988,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q6697277",
     "tr": {
-      "text": "Lucille Dixon Robertson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Lucille Dixon Robertson hangi enstrümanı çalar?",
       "choices": [
         "Cura",
         "Ableton Live",
-        "cümbüş",
-        "kontrbas"
+        "Cümbüş",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3007,11 +3007,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q6699550",
     "tr": {
-      "text": "Luděk Hulan hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Luděk Hulan hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
         "Bendir",
-        "kontrbas",
+        "Kontrbas",
         "Ableton Live"
       ]
     },
@@ -3026,11 +3026,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q6757513",
     "tr": {
-      "text": "Marco Dall'Aquila hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Marco Dall'Aquila hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
-        "lavta",
-        "davul",
+        "Lavta",
+        "Davul",
         "Bendir"
       ]
     },
@@ -3045,9 +3045,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q7085792",
     "tr": {
-      "text": "Ole Amund Gjersvik hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ole Amund Gjersvik hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "DJ mikseri",
         "Erhu",
         "Logic Pro"
@@ -3064,12 +3064,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q8082495",
     "tr": {
-      "text": "Şerif Muhiddin Targan hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Şerif Muhiddin Targan hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
         "ARP 2600",
         "DJ mikseri",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -3083,11 +3083,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q887872",
     "tr": {
-      "text": "Bob Cuningham hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bob Cuningham hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "FL Studio",
-        "kontrbas",
+        "Kontrbas",
         "ARP 2600"
       ]
     },
@@ -3102,12 +3102,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1039832",
     "tr": {
-      "text": "Carl Morten Iversen hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Carl Morten Iversen hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -3121,11 +3121,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1063718",
     "tr": {
-      "text": "Charlie Biddle hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Charlie Biddle hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "nakkare",
-        "girift",
+        "Kontrbas",
+        "Nakkare",
+        "Girift",
         "Akustik gitar"
       ]
     },
@@ -3140,12 +3140,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q11836336",
     "tr": {
-      "text": "Dušan Vančura hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Dušan Vančura hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
+        "Nakkare",
         "Cubase",
-        "tulum",
-        "kontrbas"
+        "Tulum",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3159,10 +3159,10 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1243700",
     "tr": {
-      "text": "Dorado Schmitt hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Dorado Schmitt hangi enstrümanı çalar?",
       "choices": [
         "Cura",
-        "cümbüş",
+        "Cümbüş",
         "Akustik gitar",
         "Cubase"
       ]
@@ -3178,12 +3178,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q126326",
     "tr": {
-      "text": "Mark Helias hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Mark Helias hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
-        "kontrbas",
+        "Kontrbas",
         "Ableton Live",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -3197,10 +3197,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1282491",
     "tr": {
-      "text": "Ed Schuller hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ed Schuller hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "davul",
+        "Kontrbas",
+        "Davul",
         "Bendir",
         "Mellotron"
       ]
@@ -3216,12 +3216,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1282848",
     "tr": {
-      "text": "Eddie Jones hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Eddie Jones hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Erhu",
         "Logic Pro",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3235,11 +3235,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1351593",
     "tr": {
-      "text": "Eric Revis hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Eric Revis hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
-        "lavta",
-        "kontrbas",
+        "Lavta",
+        "Kontrbas",
         "Erhu"
       ]
     },
@@ -3254,12 +3254,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1444328",
     "tr": {
-      "text": "Frank Tusa hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Frank Tusa hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
-        "kontrbas",
+        "Piccolo",
+        "Kontrbas",
         "ARP 2600",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -3273,12 +3273,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q15444371",
     "tr": {
-      "text": "Joshua Abrams hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Joshua Abrams hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Akustik gitar",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -3292,12 +3292,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q15487893",
     "tr": {
-      "text": "Henry Franklin hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Henry Franklin hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "girift",
+        "Girift",
         "Akustik gitar",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3311,12 +3311,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1561194",
     "tr": {
-      "text": "Larry Gales hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Larry Gales hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
-        "tulum",
-        "kontrbas",
-        "girift"
+        "Nakkare",
+        "Tulum",
+        "Kontrbas",
+        "Girift"
       ]
     },
     "en": {
@@ -3330,12 +3330,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q15733799",
     "tr": {
-      "text": "Noriko Ueda hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Noriko Ueda hangi enstrümanı çalar?",
       "choices": [
         "Cura",
-        "kontrbas",
+        "Kontrbas",
         "Cubase",
-        "tulum"
+        "Tulum"
       ]
     },
     "en": {
@@ -3349,11 +3349,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q16232450",
     "tr": {
-      "text": "Christian Meaas Svendsen hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Christian Meaas Svendsen hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Ableton Live",
-        "cümbüş",
+        "Cümbüş",
         "Cura"
       ]
     },
@@ -3368,12 +3368,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1642931",
     "tr": {
-      "text": "Hélène Labarrière hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Hélène Labarrière hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Bendir",
         "Mellotron",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3387,11 +3387,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1662741",
     "tr": {
-      "text": "Nobuyoshi Ino hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Nobuyoshi Ino hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Logic Pro",
-        "kontrbas",
+        "Kontrbas",
         "Bendir"
       ]
     },
@@ -3406,10 +3406,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1677101",
     "tr": {
-      "text": "Jack Lesberg hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jack Lesberg hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
-        "kontrbas",
+        "Kontrbas",
         "Erhu",
         "Logic Pro"
       ]
@@ -3425,11 +3425,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1684832",
     "tr": {
-      "text": "Jean-François Jenny-Clark hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jean-François Jenny-Clark hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "ARP 2600",
-        "lavta",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -3444,12 +3444,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1701758",
     "tr": {
-      "text": "John Simmons hangi müzik aletini çalmasıyla bilinir?",
+      "text": "John Simmons hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
         "FL Studio",
-        "piccolo",
-        "kontrbas"
+        "Piccolo",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3463,11 +3463,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1705009",
     "tr": {
-      "text": "Joseph Kohaut hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Joseph Kohaut hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
-        "lavta",
+        "Kontrbas",
+        "Lavta",
         "FL Studio"
       ]
     },
@@ -3482,11 +3482,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q17352868",
     "tr": {
-      "text": "Kiyoshi Kitagawa hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kiyoshi Kitagawa hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
-        "kontrbas",
-        "girift",
+        "Nakkare",
+        "Kontrbas",
+        "Girift",
         "Akustik gitar"
       ]
     },
@@ -3501,12 +3501,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1752903",
     "tr": {
-      "text": "Michael Moore hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Michael Moore hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Cubase",
-        "tulum",
-        "nakkare"
+        "Tulum",
+        "Nakkare"
       ]
     },
     "en": {
@@ -3520,12 +3520,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q185820",
     "tr": {
-      "text": "Bruno Tommaso hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bruno Tommaso hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
-        "cümbüş",
+        "Cümbüş",
         "Cura",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3539,12 +3539,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q19663263",
     "tr": {
-      "text": "Selcuk Sun hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Selcuk Sun hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Mellotron",
-        "kontrbas",
-        "cümbüş"
+        "Kontrbas",
+        "Cümbüş"
       ]
     },
     "en": {
@@ -3558,10 +3558,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q2164546",
     "tr": {
-      "text": "Roman Dyląg hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Roman Dyląg hangi enstrümanı çalar?",
       "choices": [
-        "davul",
-        "kontrbas",
+        "Davul",
+        "Kontrbas",
         "Bendir",
         "Mellotron"
       ]
@@ -3577,12 +3577,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q2570121",
     "tr": {
-      "text": "Wilber Morris hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Wilber Morris hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Erhu",
         "Logic Pro",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -3596,12 +3596,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q2593183",
     "tr": {
-      "text": "Manke Nelis hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Manke Nelis hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
-        "lavta",
+        "Lavta",
         "DJ mikseri",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3615,11 +3615,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q284138",
     "tr": {
-      "text": "François de Chancy hangi müzik aletini çalmasıyla bilinir?",
+      "text": "François de Chancy hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
-        "piccolo",
-        "lavta",
+        "Piccolo",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -3634,12 +3634,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q303375",
     "tr": {
-      "text": "Jay Leonhart hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jay Leonhart hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -3653,11 +3653,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q3179509",
     "tr": {
-      "text": "Joachim Thibault de Courville hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Joachim Thibault de Courville hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "girift",
-        "kontrbas",
+        "Lavta",
+        "Girift",
+        "Kontrbas",
         "Akustik gitar"
       ]
     },
@@ -3672,12 +3672,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q3360333",
     "tr": {
-      "text": "Paddy Bush hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Paddy Bush hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "tulum",
-        "nakkare",
-        "lavta"
+        "Girift",
+        "Tulum",
+        "Nakkare",
+        "Lavta"
       ]
     },
     "en": {
@@ -3691,12 +3691,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q3981458",
     "tr": {
-      "text": "Tata Giacobetti hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Tata Giacobetti hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
         "Cura",
-        "kontrbas",
-        "tulum"
+        "Kontrbas",
+        "Tulum"
       ]
     },
     "en": {
@@ -3710,11 +3710,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q4121122",
     "tr": {
-      "text": "David Pomeranz hangi müzik aletini çalmasıyla bilinir?",
+      "text": "David Pomeranz hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Akustik gitar",
-        "cümbüş",
+        "Cümbüş",
         "Cura"
       ]
     },
@@ -3729,9 +3729,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q4348910",
     "tr": {
-      "text": "John Addison hangi müzik aletini çalmasıyla bilinir?",
+      "text": "John Addison hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Bendir",
         "Mellotron",
         "Ableton Live"
@@ -3748,12 +3748,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q5077710",
     "tr": {
-      "text": "Charles Fleury hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Charles Fleury hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
         "Logic Pro",
-        "davul",
-        "lavta"
+        "Davul",
+        "Lavta"
       ]
     },
     "en": {
@@ -3767,11 +3767,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q523833",
     "tr": {
-      "text": "Saskia Laroo hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Saskia Laroo hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
         "DJ mikseri",
-        "kontrbas",
+        "Kontrbas",
         "Logic Pro"
       ]
     },
@@ -3786,11 +3786,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q5291282",
     "tr": {
-      "text": "Domna Samiu hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Domna Samiu hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
-        "davul",
-        "lavta",
+        "Davul",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -3805,11 +3805,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q7802873",
     "tr": {
-      "text": "Tillman Franks hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Tillman Franks hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -3824,12 +3824,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q7808655",
     "tr": {
-      "text": "Tiny Winters hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Tiny Winters hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "Akustik gitar",
         "FL Studio",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3843,11 +3843,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q791038",
     "tr": {
-      "text": "József Bartók hangi müzik aletini çalmasıyla bilinir?",
+      "text": "József Bartók hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "nakkare",
-        "kontrbas",
+        "Girift",
+        "Nakkare",
+        "Kontrbas",
         "Akustik gitar"
       ]
     },
@@ -3862,12 +3862,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q813508",
     "tr": {
-      "text": "Beb Guérin hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Beb Guérin hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
-        "kontrbas",
-        "tulum",
-        "nakkare"
+        "Kontrbas",
+        "Tulum",
+        "Nakkare"
       ]
     },
     "en": {
@@ -3881,10 +3881,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q818067",
     "tr": {
-      "text": "Benny Moten hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Benny Moten hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "cümbüş",
+        "Kontrbas",
+        "Cümbüş",
         "Cura",
         "Cubase"
       ]
@@ -3900,12 +3900,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q84043942",
     "tr": {
-      "text": "Ca7riel hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ca7riel hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Mellotron",
         "Ableton Live",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3919,11 +3919,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q102435954",
     "tr": {
-      "text": "Peter Cudek hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Peter Cudek hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
-        "davul",
-        "kontrbas",
+        "Davul",
+        "Kontrbas",
         "Mellotron"
       ]
     },
@@ -3938,12 +3938,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q11368349",
     "tr": {
-      "text": "Riko Marumoto hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Riko Marumoto hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
         "Akustik gitar",
         "Logic Pro",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -3957,10 +3957,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q11405835",
     "tr": {
-      "text": "Hidenori Chiwata hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Hidenori Chiwata hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "lavta",
+        "Lavta",
         "DJ mikseri",
         "Erhu"
       ]
@@ -3976,12 +3976,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q11464163",
     "tr": {
-      "text": "Mitsuru Ono hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Mitsuru Ono hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "piccolo",
+        "Lavta",
+        "Piccolo",
         "ARP 2600",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -3995,12 +3995,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q114895101",
     "tr": {
-      "text": "DJ Scheme hangi müzik aletini çalmasıyla bilinir?",
+      "text": "DJ Scheme hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
         "Akustik gitar",
         "Ableton Live",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -4014,10 +4014,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q11511305",
     "tr": {
-      "text": "Takeharu Hayakawa hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Takeharu Hayakawa hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "kontrbas",
+        "Girift",
+        "Kontrbas",
         "Akustik gitar",
         "FL Studio"
       ]
@@ -4033,12 +4033,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q115733314",
     "tr": {
-      "text": "Joesef hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Joesef hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "tulum",
-        "nakkare",
-        "girift"
+        "Tulum",
+        "Nakkare",
+        "Girift"
       ]
     },
     "en": {
@@ -4052,9 +4052,9 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q11590938",
     "tr": {
-      "text": "Tōma Kanbe hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Tōma Kanbe hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Cura",
         "Cubase",
         "Akustik gitar"
@@ -4071,11 +4071,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q11723646",
     "tr": {
-      "text": "Jean-Claude Gillier hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jean-Claude Gillier hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Ableton Live",
-        "kontrbas",
+        "Kontrbas",
         "Cura"
       ]
     },
@@ -4090,7 +4090,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q11725464",
     "tr": {
-      "text": "Jerzy Styczyński hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jerzy Styczyński hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
         "Akustik gitar",
@@ -4109,11 +4109,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q11767762",
     "tr": {
-      "text": "Marcin Pospieszalski hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Marcin Pospieszalski hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Logic Pro",
-        "davul",
+        "Davul",
         "Bendir"
       ]
     },
@@ -4128,12 +4128,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q11926131",
     "tr": {
-      "text": "Vojtěch Kuchynka hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Vojtěch Kuchynka hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "DJ mikseri",
         "Erhu",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4147,11 +4147,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q12037596",
     "tr": {
-      "text": "Miloš Smatek hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Miloš Smatek hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "ARP 2600",
-        "kontrbas",
+        "Kontrbas",
         "DJ mikseri"
       ]
     },
@@ -4166,11 +4166,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1417878",
     "tr": {
-      "text": "Alby Cullaz hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Alby Cullaz hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "kontrbas",
-        "piccolo",
+        "Kontrbas",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -4185,12 +4185,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1443687",
     "tr": {
-      "text": "Frank Luther hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Frank Luther hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Akustik gitar",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -4204,12 +4204,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1447870",
     "tr": {
-      "text": "François Méchali hangi müzik aletini çalmasıyla bilinir?",
+      "text": "François Méchali hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "nakkare",
-        "girift",
-        "kontrbas"
+        "Nakkare",
+        "Girift",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4223,12 +4223,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1451138",
     "tr": {
-      "text": "François Moutin hangi müzik aletini çalmasıyla bilinir?",
+      "text": "François Moutin hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Cubase",
-        "kontrbas",
-        "nakkare"
+        "Kontrbas",
+        "Nakkare"
       ]
     },
     "en": {
@@ -4242,10 +4242,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q1524064",
     "tr": {
-      "text": "Bibi Rovère hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bibi Rovère hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
-        "kontrbas",
+        "Cümbüş",
+        "Kontrbas",
         "Cura",
         "Cubase"
       ]
@@ -4261,12 +4261,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1570828",
     "tr": {
-      "text": "Jean-Paul Celea hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jean-Paul Celea hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Mellotron",
         "Ableton Live",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -4280,12 +4280,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q166286",
     "tr": {
-      "text": "Emmanuel Soudieux hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Emmanuel Soudieux hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
-        "davul",
+        "Davul",
         "Bendir",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4299,12 +4299,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q1691420",
     "tr": {
-      "text": "Joe Fonda hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Joe Fonda hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "Erhu",
-        "kontrbas",
-        "davul"
+        "Kontrbas",
+        "Davul"
       ]
     },
     "en": {
@@ -4318,9 +4318,9 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q17226185",
     "tr": {
-      "text": "Chihiro Nakamura hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Chihiro Nakamura hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "Akustik gitar",
         "DJ mikseri",
         "Erhu"
@@ -4337,12 +4337,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q1740136",
     "tr": {
-      "text": "Kevin Ellington Mingus hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kevin Ellington Mingus hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "piccolo",
+        "Kontrbas",
+        "Piccolo",
         "ARP 2600",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -4356,12 +4356,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q1744014",
     "tr": {
-      "text": "Kiyoto Fujiwara hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kiyoto Fujiwara hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "Akustik gitar",
         "FL Studio",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4375,11 +4375,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q2065107",
     "tr": {
-      "text": "Pawel Jarzebski hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Pawel Jarzebski hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "girift",
-        "kontrbas",
+        "Girift",
+        "Kontrbas",
         "FL Studio"
       ]
     },
@@ -4394,12 +4394,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q21033723",
     "tr": {
-      "text": "Cyrus St. Clair hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Cyrus St. Clair hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
-        "kontrbas",
-        "nakkare",
-        "girift"
+        "Tulum",
+        "Kontrbas",
+        "Nakkare",
+        "Girift"
       ]
     },
     "en": {
@@ -4413,12 +4413,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q21683978",
     "tr": {
-      "text": "Al Smith hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Al Smith hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Cura",
         "Cubase",
-        "tulum"
+        "Tulum"
       ]
     },
     "en": {
@@ -4432,12 +4432,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q22248576",
     "tr": {
-      "text": "Charles Hurel hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Charles Hurel hangi enstrümanı çalar?",
       "choices": [
         "Cura",
         "Ableton Live",
-        "cümbüş",
-        "lavta"
+        "Cümbüş",
+        "Lavta"
       ]
     },
     "en": {
@@ -4451,11 +4451,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q23884053",
     "tr": {
-      "text": "Gerard Beljon hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Gerard Beljon hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
         "Bendir",
-        "lavta",
+        "Lavta",
         "Ableton Live"
       ]
     },
@@ -4470,11 +4470,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q23988290",
     "tr": {
-      "text": "Johannes Hegner hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Johannes Hegner hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
-        "kontrbas",
-        "davul",
+        "Kontrbas",
+        "Davul",
         "Bendir"
       ]
     },
@@ -4489,9 +4489,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q25267492",
     "tr": {
-      "text": "Janusz Marynowski hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Janusz Marynowski hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "DJ mikseri",
         "Erhu",
         "Logic Pro"
@@ -4508,12 +4508,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q25982854",
     "tr": {
-      "text": "Michael Morrow hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Michael Morrow hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
         "ARP 2600",
         "DJ mikseri",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -4527,11 +4527,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q28105513",
     "tr": {
-      "text": "Peter Slavov hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Peter Slavov hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "FL Studio",
-        "kontrbas",
+        "Kontrbas",
         "ARP 2600"
       ]
     },
@@ -4546,10 +4546,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q2958566",
     "tr": {
-      "text": "Charles Bocquet hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Charles Bocquet hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "lavta",
+        "Kontrbas",
+        "Lavta",
         "Akustik gitar",
         "FL Studio"
       ]
@@ -4565,12 +4565,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q2976999",
     "tr": {
-      "text": "Claude Besson hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Claude Besson hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "nakkare",
-        "girift",
-        "kontrbas"
+        "Nakkare",
+        "Girift",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4584,11 +4584,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q3014015",
     "tr": {
-      "text": "Daniel Facérias hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Daniel Facérias hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
+        "Nakkare",
         "Cubase",
-        "tulum",
+        "Tulum",
         "Akustik gitar"
       ]
     },
@@ -4603,11 +4603,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q30240457",
     "tr": {
-      "text": "Kenny Napper hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kenny Napper hangi enstrümanı çalar?",
       "choices": [
         "Cura",
-        "cümbüş",
-        "kontrbas",
+        "Cümbüş",
+        "Kontrbas",
         "Cubase"
       ]
     },
@@ -4622,12 +4622,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q3081412",
     "tr": {
-      "text": "Francis Décamps hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Francis Décamps hangi enstrümanı çalar?",
       "choices": [
         "Mellotron",
         "Akustik gitar",
         "Ableton Live",
-        "cümbüş"
+        "Cümbüş"
       ]
     },
     "en": {
@@ -4641,10 +4641,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q3085574",
     "tr": {
-      "text": "François Pinel hangi müzik aletini çalmasıyla bilinir?",
+      "text": "François Pinel hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "davul",
+        "Lavta",
+        "Davul",
         "Bendir",
         "Mellotron"
       ]
@@ -4660,12 +4660,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q3167777",
     "tr": {
-      "text": "Jean-Marie Poirier hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jean-Marie Poirier hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Erhu",
         "Logic Pro",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -4679,11 +4679,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q3219568",
     "tr": {
-      "text": "Laurent Vernerey hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Laurent Vernerey hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
-        "lavta",
-        "kontrbas",
+        "Lavta",
+        "Kontrbas",
         "Erhu"
       ]
     },
@@ -4698,12 +4698,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q32626",
     "tr": {
-      "text": "Daniel Yvinec hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Daniel Yvinec hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
-        "kontrbas",
+        "Piccolo",
+        "Kontrbas",
         "ARP 2600",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -4717,12 +4717,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q3262863",
     "tr": {
-      "text": "Louis Pernot hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Louis Pernot hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "Akustik gitar",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -4736,12 +4736,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q3286681",
     "tr": {
-      "text": "Manu Galure hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Manu Galure hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "girift",
+        "Girift",
         "Akustik gitar",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4755,12 +4755,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q3351055",
     "tr": {
-      "text": "Olivier Gatto hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Olivier Gatto hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
-        "tulum",
-        "kontrbas",
-        "girift"
+        "Nakkare",
+        "Tulum",
+        "Kontrbas",
+        "Girift"
       ]
     },
     "en": {
@@ -4774,12 +4774,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q3659318",
     "tr": {
-      "text": "Carlo Faiello hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Carlo Faiello hangi enstrümanı çalar?",
       "choices": [
         "Cura",
-        "kontrbas",
+        "Kontrbas",
         "Cubase",
-        "tulum"
+        "Tulum"
       ]
     },
     "en": {
@@ -4793,11 +4793,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q37850001",
     "tr": {
-      "text": "Masanaga Harada hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Masanaga Harada hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Ableton Live",
-        "cümbüş",
+        "Cümbüş",
         "Cura"
       ]
     },
@@ -4812,12 +4812,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q42844799",
     "tr": {
-      "text": "Kenneth Dahl Knudsen hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kenneth Dahl Knudsen hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Bendir",
         "Mellotron",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4831,11 +4831,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q4723295",
     "tr": {
-      "text": "Alfred Planyavsky hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Alfred Planyavsky hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Logic Pro",
-        "kontrbas",
+        "Kontrbas",
         "Bendir"
       ]
     },
@@ -4850,10 +4850,10 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q511027",
     "tr": {
-      "text": "Jean-Luc Fillon hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jean-Luc Fillon hangi enstrümanı çalar?",
       "choices": [
         "DJ mikseri",
-        "kontrbas",
+        "Kontrbas",
         "Erhu",
         "Logic Pro"
       ]
@@ -4869,11 +4869,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q5294977",
     "tr": {
-      "text": "Donald Palma hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Donald Palma hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "ARP 2600",
-        "lavta",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -4888,12 +4888,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q5752251",
     "tr": {
-      "text": "Carlos del Puerto hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Carlos del Puerto hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
         "FL Studio",
-        "piccolo",
-        "kontrbas"
+        "Piccolo",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4907,12 +4907,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q59638916",
     "tr": {
-      "text": "Neal Miner hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Neal Miner hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
         "Akustik gitar",
-        "kontrbas",
-        "piccolo"
+        "Kontrbas",
+        "Piccolo"
       ]
     },
     "en": {
@@ -4926,12 +4926,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q6015289",
     "tr": {
-      "text": "Miguel Vilanova hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Miguel Vilanova hangi enstrümanı çalar?",
       "choices": [
-        "nakkare",
+        "Nakkare",
         "Akustik gitar",
-        "girift",
-        "kontrbas"
+        "Girift",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4945,12 +4945,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q60544294",
     "tr": {
-      "text": "Jack de Vries hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Jack de Vries hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Cubase",
-        "tulum",
-        "nakkare"
+        "Tulum",
+        "Nakkare"
       ]
     },
     "en": {
@@ -4964,12 +4964,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q6084881",
     "tr": {
-      "text": "Volkan Hürsever hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Volkan Hürsever hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
-        "cümbüş",
+        "Cümbüş",
         "Cura",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -4983,12 +4983,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q6087711",
     "tr": {
-      "text": "Behçet Gülas hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Behçet Gülas hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
         "Mellotron",
-        "tulum",
-        "cümbüş"
+        "Tulum",
+        "Cümbüş"
       ]
     },
     "en": {
@@ -5002,9 +5002,9 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q64759499",
     "tr": {
-      "text": "Matthew and the Atlas hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Matthew and the Atlas hangi enstrümanı çalar?",
       "choices": [
-        "davul",
+        "Davul",
         "Akustik gitar",
         "Bendir",
         "Mellotron"
@@ -5021,12 +5021,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q6524531",
     "tr": {
-      "text": "Leon Bosch hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Leon Bosch hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Erhu",
         "Logic Pro",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -5040,12 +5040,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q7116453",
     "tr": {
-      "text": "Ozan Musluoğlu hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ozan Musluoğlu hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
-        "lavta",
+        "Lavta",
         "DJ mikseri",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -5059,12 +5059,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q7312954",
     "tr": {
-      "text": "Rene Van Verseveld hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Rene Van Verseveld hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
-        "piccolo",
-        "kontrbas",
-        "lavta"
+        "Piccolo",
+        "Kontrbas",
+        "Lavta"
       ]
     },
     "en": {
@@ -5078,12 +5078,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q750715",
     "tr": {
-      "text": "Christophe Wallemme hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Christophe Wallemme hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -5097,10 +5097,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q7627060",
     "tr": {
-      "text": "Stuart Sankey hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Stuart Sankey hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "girift",
+        "Kontrbas",
+        "Girift",
         "Akustik gitar",
         "FL Studio"
       ]
@@ -5116,12 +5116,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q7830664",
     "tr": {
-      "text": "Toyohiko Satoh hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Toyohiko Satoh hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "tulum",
-        "nakkare",
-        "lavta"
+        "Girift",
+        "Tulum",
+        "Nakkare",
+        "Lavta"
       ]
     },
     "en": {
@@ -5135,12 +5135,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q8012260",
     "tr": {
-      "text": "William Herbert York hangi müzik aletini çalmasıyla bilinir?",
+      "text": "William Herbert York hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
         "Cura",
-        "kontrbas",
-        "tulum"
+        "Kontrbas",
+        "Tulum"
       ]
     },
     "en": {
@@ -5154,11 +5154,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q8043231",
     "tr": {
-      "text": "Xavier Diaz-Latorre hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Xavier Diaz-Latorre hangi enstrümanı çalar?",
       "choices": [
         "Ableton Live",
-        "lavta",
-        "cümbüş",
+        "Lavta",
+        "Cümbüş",
         "Cura"
       ]
     },
@@ -5173,9 +5173,9 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q85958682",
     "tr": {
-      "text": "Conor Chaplin hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Conor Chaplin hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
+        "Kontrbas",
         "Bendir",
         "Mellotron",
         "Ableton Live"
@@ -5192,12 +5192,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q91087174",
     "tr": {
-      "text": "Silvia Bolognesi hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Silvia Bolognesi hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
         "Logic Pro",
-        "davul",
-        "kontrbas"
+        "Davul",
+        "Kontrbas"
       ]
     },
     "en": {
@@ -5211,11 +5211,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q9169195",
     "tr": {
-      "text": "Bernard Chmielarz hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bernard Chmielarz hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
         "DJ mikseri",
-        "kontrbas",
+        "Kontrbas",
         "Logic Pro"
       ]
     },
@@ -5230,11 +5230,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q927520",
     "tr": {
-      "text": "Bronisław Suchanek hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bronisław Suchanek hangi enstrümanı çalar?",
       "choices": [
         "ARP 2600",
-        "kontrbas",
-        "lavta",
+        "Kontrbas",
+        "Lavta",
         "DJ mikseri"
       ]
     },
@@ -5249,11 +5249,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q9281924",
     "tr": {
-      "text": "Grzegorz Kupczyk hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Grzegorz Kupczyk hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
         "FL Studio",
-        "piccolo",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -5268,12 +5268,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q9310931",
     "tr": {
-      "text": "Robert Kubiszyn hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Robert Kubiszyn hangi enstrümanı çalar?",
       "choices": [
-        "piccolo",
+        "Piccolo",
         "Akustik gitar",
         "FL Studio",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -5287,11 +5287,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q99677385",
     "tr": {
-      "text": "Hector Console hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Hector Console hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "nakkare",
-        "kontrbas",
+        "Girift",
+        "Nakkare",
+        "Kontrbas",
         "Akustik gitar"
       ]
     },
@@ -5306,12 +5306,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q99767741",
     "tr": {
-      "text": "Bruno Rousselet hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Bruno Rousselet hangi enstrümanı çalar?",
       "choices": [
         "Cubase",
-        "kontrbas",
-        "tulum",
-        "nakkare"
+        "Kontrbas",
+        "Tulum",
+        "Nakkare"
       ]
     },
     "en": {
@@ -5325,10 +5325,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q100687626",
     "tr": {
-      "text": "Ace Tesone hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Ace Tesone hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "cümbüş",
+        "Kontrbas",
+        "Cümbüş",
         "Cura",
         "Cubase"
       ]
@@ -5344,12 +5344,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q104724730",
     "tr": {
-      "text": "Mario Mas hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Mario Mas hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Mellotron",
         "Ableton Live",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -5363,11 +5363,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q105226768",
     "tr": {
-      "text": "Blanche Baillargeon hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Blanche Baillargeon hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
-        "davul",
-        "kontrbas",
+        "Davul",
+        "Kontrbas",
         "Mellotron"
       ]
     },
@@ -5382,12 +5382,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q105572625",
     "tr": {
-      "text": "Roberto Miranda hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Roberto Miranda hangi enstrümanı çalar?",
       "choices": [
         "Erhu",
-        "kontrbas",
+        "Kontrbas",
         "Logic Pro",
-        "davul"
+        "Davul"
       ]
     },
     "en": {
@@ -5401,10 +5401,10 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q105687625",
     "tr": {
-      "text": "Mathæus Bech hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Mathæus Bech hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "lavta",
+        "Kontrbas",
+        "Lavta",
         "DJ mikseri",
         "Erhu"
       ]
@@ -5420,12 +5420,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q106389193",
     "tr": {
-      "text": "Keala Kaumeheiwa hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Keala Kaumeheiwa hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "piccolo",
+        "Lavta",
+        "Piccolo",
         "ARP 2600",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -5439,12 +5439,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q106482712",
     "tr": {
-      "text": "Andrew Downing hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Andrew Downing hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
         "Akustik gitar",
-        "kontrbas",
-        "piccolo"
+        "Kontrbas",
+        "Piccolo"
       ]
     },
     "en": {
@@ -5458,11 +5458,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q106603945",
     "tr": {
-      "text": "Caterina Compagno hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Caterina Compagno hangi enstrümanı çalar?",
       "choices": [
-        "girift",
-        "piccolo",
-        "kontrbas",
+        "Girift",
+        "Piccolo",
+        "Kontrbas",
         "Akustik gitar"
       ]
     },
@@ -5477,12 +5477,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q107510822",
     "tr": {
-      "text": "Israel Pourel hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Israel Pourel hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
-        "tulum",
-        "nakkare",
-        "girift"
+        "Lavta",
+        "Tulum",
+        "Nakkare",
+        "Girift"
       ]
     },
     "en": {
@@ -5496,12 +5496,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q110078366",
     "tr": {
-      "text": "Yōsuke Inoue hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Yōsuke Inoue hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Cura",
         "Cubase",
-        "kontrbas"
+        "Kontrbas"
       ]
     },
     "en": {
@@ -5515,11 +5515,11 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q112078453",
     "tr": {
-      "text": "Márton Soós hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Márton Soós hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Ableton Live",
-        "kontrbas",
+        "Kontrbas",
         "Cura"
       ]
     },
@@ -5534,7 +5534,7 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q11261318",
     "tr": {
-      "text": "Yūichi Ōhata hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Yūichi Ōhata hangi enstrümanı çalar?",
       "choices": [
         "Bendir",
         "Akustik gitar",
@@ -5553,11 +5553,11 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q11356336",
     "tr": {
-      "text": "Hisashi Miura hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Hisashi Miura hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
         "Logic Pro",
-        "davul",
+        "Davul",
         "Bendir"
       ]
     },
@@ -5572,12 +5572,12 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q113627163",
     "tr": {
-      "text": "Gusta Goldschmidt hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Gusta Goldschmidt hangi enstrümanı çalar?",
       "choices": [
         "Logic Pro",
         "DJ mikseri",
         "Erhu",
-        "lavta"
+        "Lavta"
       ]
     },
     "en": {
@@ -5591,9 +5591,9 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q11366569",
     "tr": {
-      "text": "Nobuyoshi Nakazawa hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Nobuyoshi Nakazawa hangi enstrümanı çalar?",
       "choices": [
-        "lavta",
+        "Lavta",
         "ARP 2600",
         "Akustik gitar",
         "DJ mikseri"
@@ -5610,11 +5610,11 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q11376702",
     "tr": {
-      "text": "Yū Imai hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Yū Imai hangi enstrümanı çalar?",
       "choices": [
         "FL Studio",
-        "kontrbas",
-        "piccolo",
+        "Kontrbas",
+        "Piccolo",
         "ARP 2600"
       ]
     },
@@ -5629,12 +5629,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q11376776",
     "tr": {
-      "text": "Tsuyoshi Kon hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Tsuyoshi Kon hangi enstrümanı çalar?",
       "choices": [
         "Akustik gitar",
-        "kontrbas",
+        "Kontrbas",
         "FL Studio",
-        "piccolo"
+        "Piccolo"
       ]
     },
     "en": {
@@ -5648,11 +5648,11 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q11385514",
     "tr": {
-      "text": "Sarasa Ifu hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Sarasa Ifu hangi enstrümanı çalar?",
       "choices": [
-        "kontrbas",
-        "nakkare",
-        "girift",
+        "Kontrbas",
+        "Nakkare",
+        "Girift",
         "Akustik gitar"
       ]
     },
@@ -5667,12 +5667,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q11413447",
     "tr": {
-      "text": "Yōji Yoshizawa hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Yōji Yoshizawa hangi enstrümanı çalar?",
       "choices": [
-        "tulum",
+        "Tulum",
         "Cubase",
-        "lavta",
-        "nakkare"
+        "Lavta",
+        "Nakkare"
       ]
     },
     "en": {
@@ -5686,9 +5686,9 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q11425108",
     "tr": {
-      "text": "Kōnosuke Sakazaki hangi müzik aletini çalmasıyla bilinir?",
+      "text": "Kōnosuke Sakazaki hangi enstrümanı çalar?",
       "choices": [
-        "cümbüş",
+        "Cümbüş",
         "Akustik gitar",
         "Cura",
         "Cubase"

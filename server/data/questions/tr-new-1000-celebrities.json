@@ -1,404 +1,5 @@
 [
   {
-    "id": "tr-wd-celebrities-q517-0002",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q517",
-    "tr": {
-      "text": "Napolyon Bonapart nerede doğmuştur?",
-      "choices": [
-        "Figueres",
-        "Andes",
-        "Roma",
-        "Ajaccio"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q855-0003",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q855",
-    "tr": {
-      "text": "Josef Stalin nerede doğmuştur?",
-      "choices": [
-        "Rouen",
-        "Şikago",
-        "Gori",
-        "Tupelo"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q882-0004",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q882",
-    "tr": {
-      "text": "Charlie Chaplin nerede doğmuştur?",
-      "choices": [
-        "Allahabad",
-        "Walworth",
-        "Manhattan",
-        "Bay City"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q5682-0005",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q5682",
-    "tr": {
-      "text": "Miguel de Cervantes nerede doğmuştur?",
-      "choices": [
-        "Alcalá de Henares",
-        "Marbach am Neckar",
-        "Nijni Novgorod",
-        "New Orleans"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q5673-0006",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q5673",
-    "tr": {
-      "text": "Hans Christian Andersen nerede doğmuştur?",
-      "choices": [
-        "Kopenhag",
-        "Yangon",
-        "Venosa",
-        "Odense"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q5816-0007",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q5816",
-    "tr": {
-      "text": "Mao Zedung nerede doğmuştur?",
-      "choices": [
-        "Calw",
-        "Shinjuku",
-        "Shaoshan",
-        "Victoria Zirvesi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q30875-0008",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q30875",
-    "tr": {
-      "text": "Oscar Wilde nerede doğmuştur?",
-      "choices": [
-        "Bronx",
-        "Dublin",
-        "Kopus",
-        "Velyki Soroçyntsi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q8704-0009",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q8704",
-    "tr": {
-      "text": "Walt Disney nerede doğmuştur?",
-      "choices": [
-        "Şikago",
-        "Pentonville",
-        "Cakarta",
-        "Nola"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q619-0010",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q619",
-    "tr": {
-      "text": "Nicolaus Copernicus nerede doğmuştur?",
-      "choices": [
-        "Aradan",
-        "Kinderhook",
-        "Köln",
-        "Toruń"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q1511-0011",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q1511",
-    "tr": {
-      "text": "Richard Wagner nerede doğmuştur?",
-      "choices": [
-        "Kartaca",
-        "Białystok",
-        "Leipzig",
-        "New York"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q7198-0012",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q7198",
-    "tr": {
-      "text": "Ovidius nerede doğmuştur?",
-      "choices": [
-        "Antium",
-        "Sulmona",
-        "Belleville",
-        "Belo Horizonte"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q1047-0013",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q1047",
-    "tr": {
-      "text": "Cevahirlal Nehru nerede doğmuştur?",
-      "choices": [
-        "Allahabad",
-        "Agrigento",
-        "Lichfield",
-        "Montauban"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q909-0014",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q909",
-    "tr": {
-      "text": "Jorge Luis Borges nerede doğmuştur?",
-      "choices": [
-        "Odessa",
-        "Hartford",
-        "Gent",
-        "Buenos Aires"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q33977-0015",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q33977",
-    "tr": {
-      "text": "Jules Verne nerede doğmuştur?",
-      "choices": [
-        "Saginaw",
-        "Abardeen",
-        "Nantes",
-        "Shaoxing"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q8440-0016",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q8440",
-    "tr": {
-      "text": "Hugo Chávez nerede doğmuştur?",
-      "choices": [
-        "Stockholm",
-        "Sabaneta",
-        "Kita",
-        "Versay Sarayı"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q7742-0017",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q7742",
-    "tr": {
-      "text": "XIV. Louis nerede doğmuştur?",
-      "choices": [
-        "Saint-Germain-en-Laye Şatosu",
-        "Maisons-Laffitte",
-        "St. Paul",
-        "Singapur"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q7317-0018",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q7317",
-    "tr": {
-      "text": "Giuseppe Verdi nerede doğmuştur?",
-      "choices": [
-        "Verona",
-        "Birmingham",
-        "El Centro",
-        "Roncole Verdi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q40909-0019",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q40909",
-    "tr": {
-      "text": "Virginia Woolf nerede doğmuştur?",
-      "choices": [
-        "Kiev",
-        "La Ferté-Milon",
-        "Londra",
-        "Neuilly-sur-Seine"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q15869-0020",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q15869",
-    "tr": {
-      "text": "Freddie Mercury nerede doğmuştur?",
-      "choices": [
-        "Portland",
-        "Zanzibar City",
-        "Minot",
-        "Delhi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q38337-0021",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q38337",
-    "tr": {
-      "text": "Alexandre Dumas nerede doğmuştur?",
-      "choices": [
-        "Villers-Cotterêts",
-        "Velia",
-        "Tahran",
-        "Hemedan"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q6197-0022",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q6197",
-    "tr": {
-      "text": "Horatius nerede doğmuştur?",
-      "choices": [
-        "Middletown",
-        "Napoli",
-        "Belgravia",
-        "Venosa"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-celebrities-q8877-0023",
     "category": "celebrities",
     "correct": 2,
@@ -579,7 +180,7 @@
       "choices": [
         "La Sterza",
         "Tourville-sur-Arques",
-        "17. arrondissement",
+        "17. Arrondissement",
         "Volturara Appula"
       ]
     },
@@ -674,7 +275,7 @@
       "choices": [
         "Karaçi",
         "Semerkant",
-        "12. arrondissement",
+        "12. Arrondissement",
         "Växjö"
       ]
     },
@@ -862,7 +463,7 @@
     "tr": {
       "text": "William Wordsworth nerede doğmuştur?",
       "choices": [
-        "16. arrondissement",
+        "16. Arrondissement",
         "Hackney",
         "Cockermouth",
         "Sirmium"
@@ -1053,7 +654,7 @@
       "text": "Toni Morrison nerede doğmuştur?",
       "choices": [
         "Lorain",
-        "château de Sully",
+        "Château de Sully",
         "İslimye",
         "Toowoomba"
       ]
@@ -1605,7 +1206,7 @@
       "choices": [
         "Iga",
         "Châteldon",
-        "14. arrondissement",
+        "14. Arrondissement",
         "Pinner"
       ]
     },
@@ -1834,7 +1435,7 @@
         "Wolframs-Eschenbach",
         "Liré",
         "Abington Township, Montgomery County, Pensilvanya",
-        "13. arrondissement"
+        "13. Arrondissement"
       ]
     },
     "en": {
@@ -1854,405 +1455,6 @@
         "Limoges",
         "Middletown",
         "Valensiya"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q133054-0100",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q133054",
-    "tr": {
-      "text": "Sylvia Plath nerede doğmuştur?",
-      "choices": [
-        "Oxford",
-        "Jamaica Plain",
-        "Shubra Khit",
-        "Asheville"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q43182-0101",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q43182",
-    "tr": {
-      "text": "Eratosthenes nerede doğmuştur?",
-      "choices": [
-        "Kirene",
-        "Buffalo",
-        "Várzea da Ovelha e Aliviada",
-        "Uxbridge"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q80069-0102",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q80069",
-    "tr": {
-      "text": "Megan Fox nerede doğmuştur?",
-      "choices": [
-        "Kingston upon Hull",
-        "Janesville",
-        "Durgapur",
-        "Oak Ridge"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q2448709-0103",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q2448709",
-    "tr": {
-      "text": "Benedicta Boccoli nerede doğmuştur?",
-      "choices": [
-        "La Nava de Ricomalillo",
-        "Zhucheng",
-        "Milano",
-        "Husum"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q43989-0104",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q43989",
-    "tr": {
-      "text": "Grigori Rasputin nerede doğmuştur?",
-      "choices": [
-        "Maribor",
-        "Pokrovskoye, Tyumen Ovası",
-        "Çernihiv",
-        "Grinnell"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q79031-0105",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q79031",
-    "tr": {
-      "text": "Mike Tyson nerede doğmuştur?",
-      "choices": [
-        "Brownsville",
-        "Yukarı Panaya",
-        "Pöchlarn",
-        "Park Slope"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q158957-0106",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q158957",
-    "tr": {
-      "text": "Priyanka Chopra nerede doğmuştur?",
-      "choices": [
-        "Scarsdale",
-        "Malibu",
-        "Stirling Kalesi",
-        "Cemşidpur"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q183492-0107",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q183492",
-    "tr": {
-      "text": "Margaret Atwood nerede doğmuştur?",
-      "choices": [
-        "Emmett",
-        "Cotonou",
-        "Ottawa",
-        "Ronda"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q42455-0108",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q42455",
-    "tr": {
-      "text": "Björk nerede doğmuştur?",
-      "choices": [
-        "Cork",
-        "Reykjavík",
-        "Sain Philip",
-        "Chattanooga"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q1064-0109",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q1064",
-    "tr": {
-      "text": "Alessandro Manzoni nerede doğmuştur?",
-      "choices": [
-        "Milano",
-        "Southampton",
-        "Clermont-Ferrand",
-        "Goyang"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q1459699-0110",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q1459699",
-    "tr": {
-      "text": "Viktor Yuşçenko nerede doğmuştur?",
-      "choices": [
-        "Cobourg",
-        "Gwacheon",
-        "Evansville",
-        "Horujivka"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q193236-0111",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q193236",
-    "tr": {
-      "text": "Gabriele D'Annunzio nerede doğmuştur?",
-      "choices": [
-        "Brno",
-        "Banaluka",
-        "Pescara",
-        "Paltamo"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q4593-0112",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q4593",
-    "tr": {
-      "text": "Rajiv Gandhi nerede doğmuştur?",
-      "choices": [
-        "Ružomberok",
-        "Mumbai",
-        "Süleymaniye",
-        "San Mateo"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q81819-0113",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q81819",
-    "tr": {
-      "text": "Monica Bellucci nerede doğmuştur?",
-      "choices": [
-        "Città di Castello",
-        "Laon",
-        "Camden",
-        "Zamora"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q20875-0114",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q20875",
-    "tr": {
-      "text": "VII. Edward nerede doğmuştur?",
-      "choices": [
-        "Vologda",
-        "Serove",
-        "Korfu",
-        "Buckingham Sarayı"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q57074-0115",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q57074",
-    "tr": {
-      "text": "Nelly Sachs nerede doğmuştur?",
-      "choices": [
-        "Nevrekop",
-        "Zoloçiv",
-        "Schöneberg",
-        "Sampson ilçesi"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q129006-0116",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q129006",
-    "tr": {
-      "text": "Clement Attlee nerede doğmuştur?",
-      "choices": [
-        "Forest Hills",
-        "Putney",
-        "Suryaka",
-        "Bushwick"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q228546-0117",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q228546",
-    "tr": {
-      "text": "Alphonse Daudet nerede doğmuştur?",
-      "choices": [
-        "Nîmes",
-        "West Palm Beach",
-        "Sion",
-        "Pontedera"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q544387-0118",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q544387",
-    "tr": {
-      "text": "Ray Charles nerede doğmuştur?",
-      "choices": [
-        "Huittinen",
-        "Putnam Valley",
-        "Dreux",
-        "Albany"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q134180-0119",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q134180",
-    "tr": {
-      "text": "Truman Capote nerede doğmuştur?",
-      "choices": [
-        "Avanca",
-        "Angus",
-        "New Orleans",
-        "Princeton"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q178166-0120",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q178166",
-    "tr": {
-      "text": "Vin Diesel nerede doğmuştur?",
-      "choices": [
-        "Esterabad",
-        "Alameda",
-        "Gökçedam",
-        "Koumi"
       ]
     },
     "en": {
@@ -3334,7 +2536,7 @@
       "choices": [
         "Sueca",
         "La Sterza",
-        "17. arrondissement",
+        "17. Arrondissement",
         "Volturara Appula"
       ]
     },
@@ -3354,7 +2556,7 @@
         "Rostock",
         "Aldwincle",
         "Enugu",
-        "12. arrondissement"
+        "12. Arrondissement"
       ]
     },
     "en": {
@@ -3429,7 +2631,7 @@
       "choices": [
         "Växjö",
         "Semerkant",
-        "12. arrondissement",
+        "12. Arrondissement",
         "Indianapolis"
       ]
     },
@@ -3619,7 +2821,7 @@
       "choices": [
         "Hackney",
         "Osnabrück",
-        "16. arrondissement",
+        "16. Arrondissement",
         "Sirmium"
       ]
     },
@@ -3697,424 +2899,6 @@
         "Johannesburg",
         "Addis Ababa",
         "Parepare"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q168724-0197",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q168724",
-    "tr": {
-      "text": "Emma Thompson nerede doğmuştur?",
-      "choices": [
-        "Paddington",
-        "Bergen",
-        "Oklahoma City",
-        "Schönau im Schwarzwald"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q183713-0198",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q183713",
-    "tr": {
-      "text": "Théophile Gautier nerede doğmuştur?",
-      "choices": [
-        "Oş",
-        "Passaic",
-        "North",
-        "Tarbes"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q233289-0199",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q233289",
-    "tr": {
-      "text": "Atal Bihari Vajpayee nerede doğmuştur?",
-      "choices": [
-        "Somma Lombardo",
-        "Morley, West Yorkshire",
-        "Gevaliyar",
-        "Şerşel"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q483148-0200",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q483148",
-    "tr": {
-      "text": "Michael Clarke Duncan nerede doğmuştur?",
-      "choices": [
-        "Münestir",
-        "Şikago",
-        "Kadıköy",
-        "Newton"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q125904-0201",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q125904",
-    "tr": {
-      "text": "Edward Norton nerede doğmuştur?",
-      "choices": [
-        "Boston",
-        "Vernal",
-        "Bazarak",
-        "Saint-Julien"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q160456-0202",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q160456",
-    "tr": {
-      "text": "Angela Davis nerede doğmuştur?",
-      "choices": [
-        "Toowoomba",
-        "château de Sully",
-        "İslimye",
-        "Birmingham"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q191480-0203",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q191480",
-    "tr": {
-      "text": "İvan Krilov nerede doğmuştur?",
-      "choices": [
-        "Marşyntsi",
-        "Wareham",
-        "Moskova",
-        "Terre Haute"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q2098-0204",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q2098",
-    "tr": {
-      "text": "Marco Valerio Marcial nerede doğmuştur?",
-      "choices": [
-        "Perth Amboy",
-        "Augusta Bilbilis",
-        "Umurbey",
-        "Great Barrington"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q272416-0205",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q272416",
-    "tr": {
-      "text": "Salomé Zourabichvili nerede doğmuştur?",
-      "choices": [
-        "Paris",
-        "Sheepshead Bay",
-        "Thornaby-on-Tees",
-        "Glen Cove"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q42939-0206",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q42939",
-    "tr": {
-      "text": "Bronislav Komorovski nerede doğmuştur?",
-      "choices": [
-        "Kikui-chō",
-        "Asmara",
-        "Bridgeport",
-        "Oborniki Śląskie"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q51114-0207",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q51114",
-    "tr": {
-      "text": "John Ford nerede doğmuştur?",
-      "choices": [
-        "Bahr el Ghazal",
-        "Tarkwa",
-        "Cape Elizabeth",
-        "Kragujevac"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q80424-0208",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q80424",
-    "tr": {
-      "text": "Nelly Furtado nerede doğmuştur?",
-      "choices": [
-        "Norwich",
-        "Victoria",
-        "Palma de Mallorca",
-        "Rieti"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q126188-0209",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q126188",
-    "tr": {
-      "text": "II. James nerede doğmuştur?",
-      "choices": [
-        "Londra",
-        "Haarlem",
-        "Monsummano Terme",
-        "Bar Harbor"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q159178-0210",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q159178",
-    "tr": {
-      "text": "Deepika Padukone nerede doğmuştur?",
-      "choices": [
-        "New Rochelle",
-        "Lebedyan",
-        "Abbeville",
-        "Kopenhag"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q184935-0211",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q184935",
-    "tr": {
-      "text": "Mihai Eminescu nerede doğmuştur?",
-      "choices": [
-        "Zomba",
-        "Ballybricken North",
-        "Botoșani",
-        "Bankya"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q36290-0212",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q36290",
-    "tr": {
-      "text": "Diana Ross nerede doğmuştur?",
-      "choices": [
-        "Gagnoa",
-        "Detroit",
-        "Blue Island",
-        "Muskegon"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q53068-0213",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q53068",
-    "tr": {
-      "text": "Claudio Monteverdi nerede doğmuştur?",
-      "choices": [
-        "Cremona",
-        "Montmartre",
-        "Landstrasse",
-        "San José"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q115541-0214",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q115541",
-    "tr": {
-      "text": "Dakota Fanning nerede doğmuştur?",
-      "choices": [
-        "Rojas, Buenos Aires",
-        "Vyazma",
-        "Sardinya",
-        "Conyers"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q167828-0215",
-    "category": "celebrities",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q167828",
-    "tr": {
-      "text": "Lev Yashin nerede doğmuştur?",
-      "choices": [
-        "Parchim",
-        "Brisbane",
-        "Moskova",
-        "Ballıca"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q179558-0216",
-    "category": "celebrities",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q179558",
-    "tr": {
-      "text": "Aleksandra Kollontay nerede doğmuştur?",
-      "choices": [
-        "Nancy",
-        "Sankt-Peterburg",
-        "Aberdeen",
-        "Fyresdal"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q189732-0217",
-    "category": "celebrities",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q189732",
-    "tr": {
-      "text": "Leonid Kravçuk nerede doğmuştur?",
-      "choices": [
-        "Velykyi Jytyn",
-        "Pittsfield",
-        "Plainfield",
-        "Akad İmparatorluğu"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-celebrities-q23301-0218",
-    "category": "celebrities",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q23301",
-    "tr": {
-      "text": "Roberto Benigni nerede doğmuştur?",
-      "choices": [
-        "Westminster",
-        "Motal",
-        "Flushing",
-        "Castiglion Fibocchi"
       ]
     },
     "en": {
@@ -4358,7 +3142,7 @@
     "tr": {
       "text": "I. Bayezid nerede doğmuştur?",
       "choices": [
-        "14. arrondissement",
+        "14. Arrondissement",
         "Châteldon",
         "Edirne",
         "Iga"
@@ -5062,7 +3846,7 @@
       "text": "Luc Besson nerede doğmuştur?",
       "choices": [
         "Islington",
-        "15. arrondissement",
+        "15. Arrondissement",
         "Millville",
         "Épinal"
       ]
@@ -6089,7 +4873,7 @@
       "choices": [
         "Volturara Appula",
         "La Sterza",
-        "17. arrondissement",
+        "17. Arrondissement",
         "Dardania (Roma eyaleti)"
       ]
     },
@@ -6182,7 +4966,7 @@
     "tr": {
       "text": "Guillermo del Toro nerede doğmuştur?",
       "choices": [
-        "12. arrondissement",
+        "12. Arrondissement",
         "Semerkant",
         "Guadalajara",
         "Växjö"
@@ -6374,7 +5158,7 @@
       "choices": [
         "Anillaco",
         "Hackney",
-        "16. arrondissement",
+        "16. Arrondissement",
         "Sirmium"
       ]
     },
@@ -6563,7 +5347,7 @@
       "text": "Ahmet Necdet Sezer nerede doğmuştur?",
       "choices": [
         "İslimye",
-        "château de Sully",
+        "Château de Sully",
         "Afyonkarahisar",
         "Toowoomba"
       ]
@@ -7115,7 +5899,7 @@
       "choices": [
         "Châteldon",
         "Vyazma",
-        "14. arrondissement",
+        "14. Arrondissement",
         "Iga"
       ]
     },
@@ -8842,7 +7626,7 @@
     "tr": {
       "text": "Manuel Noriega nerede doğmuştur?",
       "choices": [
-        "17. arrondissement",
+        "17. Arrondissement",
         "La Sterza",
         "Panama",
         "Volturara Appula"
@@ -8939,7 +7723,7 @@
       "choices": [
         "Semerkant",
         "Basra",
-        "12. arrondissement",
+        "12. Arrondissement",
         "Växjö"
       ]
     },
@@ -9129,7 +7913,7 @@
       "choices": [
         "Sirmium",
         "Hackney",
-        "16. arrondissement",
+        "16. Arrondissement",
         "Saratov"
       ]
     },
@@ -9317,7 +8101,7 @@
     "tr": {
       "text": "Rex Tillerson nerede doğmuştur?",
       "choices": [
-        "château de Sully",
+        "Château de Sully",
         "Wichita Falls",
         "İslimye",
         "Toowoomba"
@@ -9564,7 +8348,7 @@
     "tr": {
       "text": "Anouk Aimée nerede doğmuştur?",
       "choices": [
-        "17. arrondissement",
+        "17. Arrondissement",
         "Brisbane",
         "Parchim",
         "Ballıca"
@@ -9870,7 +8654,7 @@
       "choices": [
         "Charlotte Amalie",
         "Châteldon",
-        "14. arrondissement",
+        "14. Arrondissement",
         "Iga"
       ]
     },
@@ -11599,7 +10383,7 @@
       "choices": [
         "La Sterza",
         "Bişkek",
-        "17. arrondissement",
+        "17. Arrondissement",
         "Volturara Appula"
       ]
     },
@@ -11694,7 +10478,7 @@
       "choices": [
         "Le Havre",
         "Semerkant",
-        "12. arrondissement",
+        "12. Arrondissement",
         "Växjö"
       ]
     },
@@ -11882,7 +10666,7 @@
     "tr": {
       "text": "Candice Accola nerede doğmuştur?",
       "choices": [
-        "16. arrondissement",
+        "16. Arrondissement",
         "Hackney",
         "Houston",
         "Sirmium"
@@ -12073,7 +10857,7 @@
       "text": "Yehudi Menuhin nerede doğmuştur?",
       "choices": [
         "New York",
-        "château de Sully",
+        "Château de Sully",
         "İslimye",
         "Toowoomba"
       ]
@@ -12625,7 +11409,7 @@
       "choices": [
         "Iga",
         "Châteldon",
-        "14. arrondissement",
+        "14. Arrondissement",
         "Zungeru"
       ]
     },
@@ -12832,7 +11616,7 @@
     "tr": {
       "text": "Mélanie Laurent nerede doğmuştur?",
       "choices": [
-        "13. arrondissement",
+        "13. Arrondissement",
         "Davenport",
         "Aşkabat",
         "Breton"
@@ -14354,7 +13138,7 @@
       "choices": [
         "Londra",
         "La Sterza",
-        "17. arrondissement",
+        "17. Arrondissement",
         "Volturara Appula"
       ]
     },
@@ -14449,7 +13233,7 @@
       "choices": [
         "Växjö",
         "Semerkant",
-        "12. arrondissement",
+        "12. Arrondissement",
         "Bronx"
       ]
     },
@@ -14639,7 +13423,7 @@
       "choices": [
         "Hackney",
         "Westwood",
-        "16. arrondissement",
+        "16. Arrondissement",
         "Sirmium"
       ]
     },
@@ -14828,7 +13612,7 @@
       "text": "Ewa Farna nerede doğmuştur?",
       "choices": [
         "Toowoomba",
-        "château de Sully",
+        "Château de Sully",
         "İslimye",
         "Třinec"
       ]
@@ -15378,7 +14162,7 @@
     "tr": {
       "text": "Matthew Lillard nerede doğmuştur?",
       "choices": [
-        "14. arrondissement",
+        "14. Arrondissement",
         "Châteldon",
         "Lansing",
         "Iga"
@@ -17109,7 +15893,7 @@
       "choices": [
         "Volturara Appula",
         "La Sterza",
-        "17. arrondissement",
+        "17. Arrondissement",
         "Kahire"
       ]
     },
@@ -17202,7 +15986,7 @@
     "tr": {
       "text": "Marcus Aemilius Lepidus nerede doğmuştur?",
       "choices": [
-        "12. arrondissement",
+        "12. Arrondissement",
         "Semerkant",
         "Antik Roma",
         "Växjö"
@@ -17394,7 +16178,7 @@
       "choices": [
         "Stockwell",
         "Hackney",
-        "16. arrondissement",
+        "16. Arrondissement",
         "Sirmium"
       ]
     },
@@ -17583,7 +16367,7 @@
       "text": "Hiram Bingham III nerede doğmuştur?",
       "choices": [
         "İslimye",
-        "château de Sully",
+        "Château de Sully",
         "Honolulu",
         "Toowoomba"
       ]
@@ -17906,7 +16690,7 @@
       "text": "Jacques Audiard nerede doğmuştur?",
       "choices": [
         "Corte",
-        "14. arrondissement",
+        "14. Arrondissement",
         "Ville-d'Avray",
         "West Covina"
       ]
@@ -18116,7 +16900,7 @@
       "choices": [
         "Fréjus",
         "Maaretünnuman",
-        "20. arrondissement",
+        "20. Arrondissement",
         "Bellac"
       ]
     },
@@ -18135,7 +16919,7 @@
       "choices": [
         "Châteldon",
         "Vancouver",
-        "14. arrondissement",
+        "14. Arrondissement",
         "Iga"
       ]
     },

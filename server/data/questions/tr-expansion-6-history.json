@@ -1,102 +1,1502 @@
 [
-{"id":"tr-50-history-001","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Papyrus","tr":{"text":"Antik Mısırlıların yazı yazmak için kullandığı, papirüs bitkisinden üretilen malzeme hangisidir?","choices":["Papirüs","Parşömen","Kil tablet","Bal mumu"]}},
-{"id":"tr-50-history-002","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Code_of_Hammurabi","tr":{"text":"Hammurabi Kanunları hangi antik uygarlığa aittir?","choices":["Asur","Sümer","Hitit","Babil"]}},
-{"id":"tr-50-history-003","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Hattusa","tr":{"text":"Hititlerin başkenti hangi şehirdi?","choices":["Hattuşa","Efes","Gordion","Truva"]}},
-{"id":"tr-50-history-004","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Ancient_Olympic_Games","tr":{"text":"Antik Olimpiyat Oyunları ilk kez hangi bölgede düzenlenmiştir?","choices":["Olympia","Delfi","Atina","Sparta"]}},
-{"id":"tr-50-history-005","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Roman_Empire","tr":{"text":"Roma İmparatorluğu hangi yılda ikiye bölünmüştür?","choices":["330","476","1453","395"]}},
-{"id":"tr-50-history-006","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire","tr":{"text":"Batı Roma İmparatorluğu hangi yılda yıkılmıştır?","choices":["410","395","553","476"]}},
-{"id":"tr-50-history-007","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Byzantium","tr":{"text":"Konstantinopolis'in fethinden önceki antik adı neydi?","choices":["Bizans","Antakya","İznik","Trabzon"]}},
-{"id":"tr-50-history-008","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Treaty_of_Kadesh","tr":{"text":"Kadeş Antlaşması hangi iki uygarlık arasında imzalanmıştır?","choices":["Hititler ve Mısırlılar","Romalılar ve Kartacalılar","Sümerler ve Akadlar","Persler ve Yunanlar"]}},
-{"id":"tr-50-history-009","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Cyrus_the_Great","tr":{"text":"Pers İmparatorluğu'nun kurucusu kimdir?","choices":["Kiros","Serhas","Artakserkses","Daryus"]}},
-{"id":"tr-50-history-010","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Battle_of_Gaugamela","tr":{"text":"Büyük İskender Pers ordusunu hangi savaşta kesin yenilgiye uğratmıştır?","choices":["Gaugamela","Granikos","Hidaspis","Issos"]}},
-{"id":"tr-50-history-011","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Augustus","tr":{"text":"Roma İmparatorluğu'nun ilk imparatoru kimdir?","choices":["Trajan","Nero","Augustus","Jül Sezar"]}},
-{"id":"tr-50-history-012","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Julius_Caesar","tr":{"text":"Jül Sezar hangi yılda öldürülmüştür?","choices":["MÖ 100","MÖ 27","MS 14","MÖ 44"]}},
-{"id":"tr-50-history-013","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Punic_Wars","tr":{"text":"Pön Savaşları hangi iki güç arasında yapılmıştır?","choices":["Persler ve Mısırlılar","Roma ve Makedonya","Roma ve Kartaca","Atina ve Sparta"]}},
-{"id":"tr-50-history-014","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Edict_of_Milan","tr":{"text":"Milano Fermanı ile Hristiyanlığa hoşgörü tanıyan Roma imparatoru kimdir?","choices":["Justinianus","Diyokletianus","Konstantin","Theodosius"]}},
-{"id":"tr-50-history-015","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Romulus_Augustulus","tr":{"text":"Batı Roma İmparatorluğu'nun son imparatoru kimdir?","choices":["Romulus Augustulus","Julius Nepos","Honorius","Odoacer"]}},
-{"id":"tr-50-history-016","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Corpus_Juris_Civilis","tr":{"text":"Bizans hukuk sistemini derleyen Corpus Juris Civilis hangi imparator döneminde hazırlanmıştır?","choices":["Leo III","Herakleios","Basileios II","Justinianus"]}},
-{"id":"tr-50-history-017","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Hagia_Sophia","tr":{"text":"Ayasofya ilk kez hangi Bizans imparatoru döneminde inşa edilmiştir?","choices":["Justinianus","Herakleios","Theodosius","Konstantin"]}},
-{"id":"tr-50-history-018","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Hegira","tr":{"text":"Hz. Muhammed'in Mekke'den Medine'ye göçü hangi yılda olmuştur?","choices":["632","750","622","610"]}},
-{"id":"tr-50-history-019","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Abu_Bakr","tr":{"text":"İslam'ın ilk halifesi kimdir?","choices":["Osman","Ebu Bekir","Ömer","Ali"]}},
-{"id":"tr-50-history-020","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Damascus","tr":{"text":"Emevilerin başkenti hangi şehirdi?","choices":["Şam","Bağdat","Kurtuba","Kahire"]}},
-{"id":"tr-50-history-021","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Baghdad","tr":{"text":"Abbasilerin başkenti hangi şehirdi?","choices":["Semerkant","Medine","Bağdat","Şam"]}},
-{"id":"tr-50-history-022","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Spain","tr":{"text":"Endülüs Emevi Devleti'nin merkezi hangi şehirdi?","choices":["Sevilla","Gırnata","Kurtuba","Toledo"]}},
-{"id":"tr-50-history-023","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/First_Crusade","tr":{"text":"Birinci Haçlı Seferi hangi yüzyılda düzenlenmiştir?","choices":["12. yüzyıl","13. yüzyıl","11. yüzyıl","10. yüzyıl"]}},
-{"id":"tr-50-history-024","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Saladin","tr":{"text":"Kudüs'ü 1187'de Haçlılardan geri alan hükümdar kimdir?","choices":["Kutbeddin","Nureddin Zengi","Baybars","Selahaddin Eyyubi"]}},
-{"id":"tr-50-history-025","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Genghis_Khan","tr":{"text":"Cengiz Han'ın kurduğu imparatorluk hangisidir?","choices":["Timur","Hülagü Han","Cengiz Han","Kubilay Han"]}},
-{"id":"tr-50-history-026","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)","tr":{"text":"Moğollar 1258'de hangi Abbasi başkentini yakıp yıkmıştır?","choices":["Kahire","Bağdat","Şam","Kudüs"]}},
-{"id":"tr-50-history-027","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Black_Death","tr":{"text":"Orta Çağ Avrupa'sını kasıp kavuran büyük veba salgını hangi adla bilinir?","choices":["Kolera","İspanyol Gribi","Çiçek Hastalığı","Kara Ölüm"]}},
-{"id":"tr-50-history-028","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Hundred_Years'_War","tr":{"text":"Yüz Yıl Savaşları hangi iki ülke arasında yapılmıştır?","choices":["Fransa ve Almanya","İngiltere ve Fransa","İtalya ve Avusturya","İngiltere ve İspanya"]}},
-{"id":"tr-50-history-029","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Magna_Carta","tr":{"text":"1215'te imzalanan Magna Carta hangi ülkenin tarihinde önemli bir anayasal belgedir?","choices":["Fransa","İtalya","İngiltere","Almanya"]}},
-{"id":"tr-50-history-030","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Fall_of_Constantinople","tr":{"text":"İstanbul'u 1453'te fetheden Osmanlı padişahı kimdir?","choices":["II. Mehmet","II. Murat","Kanuni Sultan Süleyman","Yıldırım Bayezid"]}},
-{"id":"tr-50-history-031","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Osman_I","tr":{"text":"Osmanlı Beyliği'ni bağımsız bir devlete dönüştüren lider kimdir?","choices":["Orhan Bey","I. Murat","Osman Bey","Ertuğrul Gazi"]}},
-{"id":"tr-50-history-032","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/S%C3%B6%C4%9F%C3%BCt,_Bilecik","tr":{"text":"Osmanlı Devleti'nin ilk başkenti hangi şehirdir?","choices":["Söğüt","Bursa","Edirne","İstanbul"]}},
-{"id":"tr-50-history-033","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Orhan","tr":{"text":"Bursa'yı fethederek Osmanlı başkenti yapan padişah kimdir?","choices":["I. Murat","Osman Bey","Orhan Bey","Yıldırım Bayezid"]}},
-{"id":"tr-50-history-034","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Battle_of_Kosovo","tr":{"text":"I. Kosova Savaşı hangi yılda yapılmıştır?","choices":["1389","1402","1396","1371"]}},
-{"id":"tr-50-history-035","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Battle_of_Nicopolis","tr":{"text":"Niğbolu Savaşı'nı kazanan Osmanlı padişahı kimdir?","choices":["I. Murat","II. Murat","Yıldırım Bayezid","Çelebi Mehmet"]}},
-{"id":"tr-50-history-036","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Battle_of_Ankara","tr":{"text":"Ankara Savaşı'nda Timur'a yenilen Osmanlı padişahı kimdir?","choices":["I. Murat","Çelebi Mehmet","II. Murat","Yıldırım Bayezid"]}},
-{"id":"tr-50-history-037","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Mehmed_I","tr":{"text":"Fetret Devri'ni sona erdirip Osmanlı'yı yeniden birleştiren padişah kimdir?","choices":["Yıldırım Bayezid","Çelebi Mehmet","Fatih Sultan Mehmet","II. Murat"]}},
-{"id":"tr-50-history-038","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Middle_Ages","tr":{"text":"İstanbul'un fethiyle sona erdiği kabul edilen tarihî dönem hangisidir?","choices":["Orta Çağ","Antik Çağ","Yakın Çağ","Tunç Çağı"]}},
-{"id":"tr-50-history-039","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Renaissance","tr":{"text":"Rönesans hareketinin doğduğu İtalyan şehri hangisidir?","choices":["Floransa","Roma","Venedik","Milano"]}},
-{"id":"tr-50-history-040","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Johannes_Gutenberg","tr":{"text":"Matbaayı Avrupa'da geliştirerek kitap basımını yaygınlaştıran kişi kimdir?","choices":["Johannes Gutenberg","William Caxton","Galileo Galilei","Leonardo da Vinci"]}},
-{"id":"tr-50-history-041","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Martin_Luther","tr":{"text":"Reform hareketini başlatan din adamı kimdir?","choices":["Erasmus","Martin Luther","Jean Calvin","Papa X. Leo"]}},
-{"id":"tr-50-history-042","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Spanish_Armada","tr":{"text":"İspanyol Armadası hangi yılda yenilgiye uğramıştır?","choices":["1607","1588","1517","1492"]}},
-{"id":"tr-50-history-043","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Peace_of_Westphalia","tr":{"text":"Otuz Yıl Savaşları'nı sona erdiren antlaşma hangisidir?","choices":["Utrecht Antlaşması","Westphalia Barışı","Versay Antlaşması","Viyana Antlaşması"]}},
-{"id":"tr-50-history-044","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Battle_of_Vienna","tr":{"text":"1683'te Viyana'yı kuşatan Osmanlı sadrazamı kimdir?","choices":["Merzifonlu Kara Mustafa Paşa","Nevşehirli Damat İbrahim Paşa","Sokollu Mehmet Paşa","Köprülü Fazıl Ahmet Paşa"]}},
-{"id":"tr-50-history-045","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Tulip_period","tr":{"text":"Lale Devri'nde yenilikçi politikalarıyla tanınan sadrazam kimdir?","choices":["Nevşehirli Damat İbrahim Paşa","Sokollu Mehmet Paşa","Köprülü Mehmet Paşa","Merzifonlu Kara Mustafa Paşa"]}},
-{"id":"tr-50-history-046","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/%C4%B0brahim_M%C3%BCteferrika","tr":{"text":"Osmanlı Devleti'nde ilk matbaayı kuran kişi kimdir?","choices":["Said Efendi","Katip Çelebi","İbrahim Müteferrika","Evliya Çelebi"]}},
-{"id":"tr-50-history-047","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Takvim-i_Vekayi","tr":{"text":"Osmanlı Devleti'nin ilk Türkçe gazetesi hangisidir?","choices":["Ceride-i Havadis","Takvim-i Vekayi","Tasvir-i Efkâr","Tercüman-ı Ahval"]}},
-{"id":"tr-50-history-048","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Storming_of_the_Bastille","tr":{"text":"Fransız Devrimi'nin simgesi haline gelen hapishane hangisidir?","choices":["La Force","Conciergerie","Bastille","Châtelet"]}},
-{"id":"tr-50-history-049","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen","tr":{"text":"Fransız Devrimi'nde yayımlanan insan hakları belgesi hangisidir?","choices":["Haklar Bill'i","Özgürlük Bildirgesi","İnsan ve Yurttaş Hakları Bildirisi","Magna Carta"]}},
-{"id":"tr-50-history-050","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Battle_of_Waterloo","tr":{"text":"Napolyon Bonapart'ın 1815'teki son yenilgisi hangi savaşta olmuştur?","choices":["Leipzig","Waterloo","Austerlitz","Borodino"]}},
-{"id":"tr-50-history-051","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Saint_Helena","tr":{"text":"Napolyon'un son sürgün yeri hangi adadır?","choices":["Saint Helena","Korsika","Malta","Elba"]}},
-{"id":"tr-50-history-052","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence","tr":{"text":"Amerika Birleşik Devletleri Bağımsızlık Bildirgesi'ni kaleme alan kişi kimdir?","choices":["George Washington","Benjamin Franklin","John Adams","Thomas Jefferson"]}},
-{"id":"tr-50-history-053","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Louisiana_Purchase","tr":{"text":"ABD'nin 1803'te Fransa'dan geniş topraklar satın alması hangi adla bilinir?","choices":["Teksas İlhakı","Alaska Alımı","Louisiana Alımı","Gadsden Alımı"]}},
-{"id":"tr-50-history-054","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar","tr":{"text":"Latin Amerika bağımsızlık mücadelesinde \"El Libertador\" olarak anılan lider kimdir?","choices":["Bernardo O'Higgins","Simón Bolívar","Miguel Hidalgo","José de San Martín"]}},
-{"id":"tr-50-history-055","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Greek_War_of_Independence","tr":{"text":"Yunanistan'ın bağımsızlık savaşı hangi yılda başlamıştır?","choices":["1848","1830","1776","1821"]}},
-{"id":"tr-50-history-056","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Crimean_War","tr":{"text":"Kırım Savaşı hangi yıllar arasında sürmüştür?","choices":["1861-1865","1877-1878","1853-1856","1848-1852"]}},
-{"id":"tr-50-history-057","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/American_Civil_War","tr":{"text":"Amerikan İç Savaşı hangi yıllar arasında yaşanmıştır?","choices":["1846-1848","1812-1815","1775-1783","1861-1865"]}},
-{"id":"tr-50-history-058","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Abraham_Lincoln","tr":{"text":"Amerikan İç Savaşı sırasında köleliği kaldıran başkan kimdir?","choices":["Ulysses S. Grant","Thomas Jefferson","Andrew Jackson","Abraham Lincoln"]}},
-{"id":"tr-50-history-059","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Meiji_Restoration","tr":{"text":"Japonya'da 1868'de başlayan modernleşme hareketi hangisidir?","choices":["Edo Dönemi","Kamakura Dönemi","Şova Devrimi","Meiji Restorasyonu"]}},
-{"id":"tr-50-history-060","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Kanun-i_Esasi","tr":{"text":"Osmanlı Devleti'nde Meşrutiyet dönemini başlatan anayasa hangisidir?","choices":["Sened-i İttifak","Islahat Fermanı","Tanzimat Fermanı","Kanun-i Esasi"]}},
-{"id":"tr-50-history-061","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/First_Constitutional_Era","tr":{"text":"Kanun-i Esasi hangi padişah döneminde ilan edilmiştir?","choices":["Abdülmecit","V. Murat","Abdülaziz","II. Abdülhamit"]}},
-{"id":"tr-50-history-062","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Italo-Turkish_War","tr":{"text":"Trablusgarp Savaşı hangi ülkeye karşı yapılmıştır?","choices":["İtalya","Fransa","Yunanistan","Rusya"]}},
-{"id":"tr-50-history-063","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Balkan_Wars","tr":{"text":"Balkan Savaşları hangi yıllarda yaşanmıştır?","choices":["1912-1913","1914-1918","1919-1922","1908-1909"]}},
-{"id":"tr-50-history-064","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand","tr":{"text":"I. Dünya Savaşı'nı tetikleyen suikast nerede gerçekleşmiştir?","choices":["Belgrad","Saraybosna","Prag","Viyana"]}},
-{"id":"tr-50-history-065","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand","tr":{"text":"Saraybosna'da öldürülen Avusturya-Macaristan veliahtı kimdir?","choices":["Nikola Pašić","Gavrilo Princip","II. Wilhelm","Franz Ferdinand"]}},
-{"id":"tr-50-history-066","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Gallipoli_campaign","tr":{"text":"Çanakkale Savaşları hangi yılda yaşanmıştır?","choices":["1916","1914","1918","1915"]}},
-{"id":"tr-50-history-067","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Armistice_of_Mudros","tr":{"text":"Osmanlı Devleti'nin I. Dünya Savaşı'ndan çekilmesini sağlayan ateşkes hangisidir?","choices":["Lozan Antlaşması","Mondros Ateşkes Antlaşması","Mudanya Ateşkes Antlaşması","Sevr Antlaşması"]}},
-{"id":"tr-50-history-068","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk","tr":{"text":"Kurtuluş Savaşı'nın başlangıcı kabul edilen olay hangisidir?","choices":["Amasya Genelgesi","Mustafa Kemal'in Samsun'a çıkışı","Erzurum Kongresi","Sakarya Muharebesi"]}},
-{"id":"tr-50-history-069","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Amasya_Circular","tr":{"text":"Amasya Genelgesi hangi yıl yayımlanmıştır?","choices":["1918","1921","1920","1919"]}},
-{"id":"tr-50-history-070","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Sivas_Congress","tr":{"text":"Sivas Kongresi hangi yıl toplanmıştır?","choices":["1918","1920","1921","1919"]}},
-{"id":"tr-50-history-071","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey","tr":{"text":"Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?","choices":["29 Ekim 1923","23 Nisan 1920","1 Kasım 1922","19 Mayıs 1919"]}},
-{"id":"tr-50-history-072","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/%C4%B0stiklal_Mar%C5%9F%C4%B1","tr":{"text":"İstiklal Marşı'nın şairi kimdir?","choices":["Ziya Gökalp","Mehmet Akif Ersoy","Tevfik Fikret","Yahya Kemal Beyatlı"]}},
-{"id":"tr-50-history-073","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Battle_of_Sakarya","tr":{"text":"Sakarya Muharebesi hangi yılda yapılmıştır?","choices":["1921","1919","1922","1920"]}},
-{"id":"tr-50-history-074","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Great_Offensive","tr":{"text":"Büyük Taarruz hangi yılda başlatılmıştır?","choices":["1920","1922","1923","1921"]}},
-{"id":"tr-50-history-075","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Liberation_of_Izmir","tr":{"text":"İzmir'in kurtuluş tarihi hangisidir?","choices":["26 Ağustos 1922","18 Eylül 1922","9 Eylül 1922","30 Ağustos 1922"]}},
-{"id":"tr-50-history-076","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Armistice_of_Mudanya","tr":{"text":"Mudanya Ateşkes Antlaşması hangi yılda imzalanmıştır?","choices":["1920","1922","1921","1923"]}},
-{"id":"tr-50-history-077","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Treaty_of_Lausanne","tr":{"text":"Lozan Barış Antlaşması hangi yılda imzalanmıştır?","choices":["1920","1922","1924","1923"]}},
-{"id":"tr-50-history-078","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Abolition_of_the_Ottoman_sultanate","tr":{"text":"Osmanlı saltanatı hangi yılda kaldırılmıştır?","choices":["1924","1923","1922","1918"]}},
-{"id":"tr-50-history-079","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Abolition_of_the_Caliphate","tr":{"text":"Halifelik hangi yılda kaldırılmıştır?","choices":["1922","1928","1923","1924"]}},
-{"id":"tr-50-history-080","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Surname_Law","tr":{"text":"Soyadı Kanunu hangi yılda kabul edilmiştir?","choices":["1937","1934","1926","1928"]}},
-{"id":"tr-50-history-081","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Women's_suffrage_in_Turkey","tr":{"text":"Türk kadınlarına milletvekili seçme ve seçilme hakkı hangi yılda verilmiştir?","choices":["1945","1934","1926","1930"]}},
-{"id":"tr-50-history-082","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk","tr":{"text":"Mustafa Kemal Atatürk hangi tarihte vefat etmiştir?","choices":["29 Ekim 1938","10 Kasım 1937","19 Mayıs 1938","10 Kasım 1938"]}},
-{"id":"tr-50-history-083","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Titanic","tr":{"text":"RMS Titanic hangi yılda batmıştır?","choices":["1914","1912","1920","1905"]}},
-{"id":"tr-50-history-084","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/October_Revolution","tr":{"text":"Ekim Devrimi hangi yılda gerçekleşmiştir?","choices":["1918","1921","1905","1917"]}},
-{"id":"tr-50-history-085","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Vladimir_Lenin","tr":{"text":"Sovyetler Birliği'nin ilk lideri kimdir?","choices":["Nikita Kruşçev","Vladimir Lenin","Leon Troçki","Josef Stalin"]}},
-{"id":"tr-50-history-086","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Treaty_of_Versailles","tr":{"text":"Versay Antlaşması hangi ülkeye dayatılmıştır?","choices":["Osmanlı Devleti","Avusturya-Macaristan","Almanya","Bulgaristan"]}},
-{"id":"tr-50-history-087","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929","tr":{"text":"1929 Büyük Buhranı hangi borsanın çöküşüyle başlamıştır?","choices":["Londra Borsası","New York Borsası","Tokyo Borsası","Paris Borsası"]}},
-{"id":"tr-50-history-088","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor","tr":{"text":"Pearl Harbor saldırısını hangi ülke gerçekleştirmiştir?","choices":["Çin","Almanya","İtalya","Japonya"]}},
-{"id":"tr-50-history-089","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Normandy_landings","tr":{"text":"Normandiya Çıkarması'nın yaygın olarak kullanılan adı nedir?","choices":["Kızıl Tayfun","V-Day","D-Day","Barbarossa"]}},
-{"id":"tr-50-history-090","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki","tr":{"text":"II. Dünya Savaşı'nda atom bombası ilk hangi şehre atılmıştır?","choices":["Tokyo","Hiroşima","Nagasaki","Osaka"]}},
-{"id":"tr-50-history-091","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/United_Nations","tr":{"text":"Birleşmiş Milletler hangi yılda kurulmuştur?","choices":["1919","1950","1945","1949"]}},
-{"id":"tr-50-history-092","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/NATO","tr":{"text":"NATO hangi yılda kurulmuştur?","choices":["1949","1952","1945","1955"]}},
-{"id":"tr-50-history-093","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Enlargement_of_NATO","tr":{"text":"Türkiye NATO'ya hangi yılda katılmıştır?","choices":["1960","1955","1949","1952"]}},
-{"id":"tr-50-history-094","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Korean_War","tr":{"text":"Kore Savaşı hangi yıllar arasında sürmüştür?","choices":["1955-1960","1960-1965","1950-1953","1945-1949"]}},
-{"id":"tr-50-history-095","category":"history","correct":3,"source_url":"https://en.wikipedia.org/wiki/Berlin_Wall","tr":{"text":"Berlin Duvarı hangi yılda inşa edilmiştir?","choices":["1953","1989","1949","1961"]}},
-{"id":"tr-50-history-096","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Cuban_Missile_Crisis","tr":{"text":"Küba Füze Krizi hangi yılda yaşanmıştır?","choices":["1968","1962","1974","1959"]}},
-{"id":"tr-50-history-097","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Vietnam_War","tr":{"text":"Vietnam Savaşı hangi yılda sona ermiştir?","choices":["1975","1968","1973","1979"]}},
-{"id":"tr-50-history-098","category":"history","correct":1,"source_url":"https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus","tr":{"text":"Kıbrıs Barış Harekâtı hangi yılda düzenlenmiştir?","choices":["1983","1974","1964","1991"]}},
-{"id":"tr-50-history-099","category":"history","correct":0,"source_url":"https://en.wikipedia.org/wiki/Industrial_Revolution","tr":{"text":"Sanayi Devrimi ilk hangi ülkede başlamıştır?","choices":["İngiltere","Amerika Birleşik Devletleri","Almanya","Fransa"]}},
-{"id":"tr-50-history-100","category":"history","correct":2,"source_url":"https://en.wikipedia.org/wiki/Apollo_11","tr":{"text":"Apollo 11 ile Ay'a ilk ayak basan astronot kimdir?","choices":["Buzz Aldrin","Michael Collins","Neil Armstrong","Yuri Gagarin"]}}
+  {
+    "id": "tr-50-history-001",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Papyrus",
+    "tr": {
+      "text": "Antik Mısırlıların yazı yazmak için kullandığı, papirüs bitkisinden üretilen malzeme hangisidir?",
+      "choices": [
+        "Papirüs",
+        "Parşömen",
+        "Kil tablet",
+        "Bal mumu"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-002",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+    "tr": {
+      "text": "Hammurabi Kanunları hangi antik uygarlığa aittir?",
+      "choices": [
+        "Asur",
+        "Sümer",
+        "Hitit",
+        "Babil"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-003",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Hattusa",
+    "tr": {
+      "text": "Hititlerin başkenti hangi şehirdi?",
+      "choices": [
+        "Hattuşa",
+        "Efes",
+        "Gordion",
+        "Truva"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-004",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+    "tr": {
+      "text": "Antik Olimpiyat Oyunları ilk kez hangi bölgede düzenlenmiştir?",
+      "choices": [
+        "Olympia",
+        "Delfi",
+        "Atina",
+        "Sparta"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-005",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Roman_Empire",
+    "tr": {
+      "text": "Roma İmparatorluğu hangi yılda ikiye bölünmüştür?",
+      "choices": [
+        "330",
+        "476",
+        "1453",
+        "395"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-006",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire",
+    "tr": {
+      "text": "Batı Roma İmparatorluğu hangi yılda yıkılmıştır?",
+      "choices": [
+        "410",
+        "395",
+        "553",
+        "476"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-007",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Byzantium",
+    "tr": {
+      "text": "Konstantinopolis'in fethinden önceki antik adı neydi?",
+      "choices": [
+        "Bizans",
+        "Antakya",
+        "İznik",
+        "Trabzon"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-008",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Kadesh",
+    "tr": {
+      "text": "Kadeş Antlaşması hangi iki uygarlık arasında imzalanmıştır?",
+      "choices": [
+        "Hititler ve Mısırlılar",
+        "Romalılar ve Kartacalılar",
+        "Sümerler ve Akadlar",
+        "Persler ve Yunanlar"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-009",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+    "tr": {
+      "text": "Pers İmparatorluğu'nun kurucusu kimdir?",
+      "choices": [
+        "Kiros",
+        "Serhas",
+        "Artakserkses",
+        "Daryus"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-010",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Gaugamela",
+    "tr": {
+      "text": "Büyük İskender Pers ordusunu hangi savaşta kesin yenilgiye uğratmıştır?",
+      "choices": [
+        "Gaugamela",
+        "Granikos",
+        "Hidaspis",
+        "Issos"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-011",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Augustus",
+    "tr": {
+      "text": "Roma İmparatorluğu'nun ilk imparatoru kimdir?",
+      "choices": [
+        "Trajan",
+        "Nero",
+        "Augustus",
+        "Jül Sezar"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-012",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Julius_Caesar",
+    "tr": {
+      "text": "Jül Sezar hangi yılda öldürülmüştür?",
+      "choices": [
+        "MÖ 100",
+        "MÖ 27",
+        "MS 14",
+        "MÖ 44"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-013",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Punic_Wars",
+    "tr": {
+      "text": "Pön Savaşları hangi iki güç arasında yapılmıştır?",
+      "choices": [
+        "Persler ve Mısırlılar",
+        "Roma ve Makedonya",
+        "Roma ve Kartaca",
+        "Atina ve Sparta"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-014",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Edict_of_Milan",
+    "tr": {
+      "text": "Milano Fermanı ile Hristiyanlığa hoşgörü tanıyan Roma imparatoru kimdir?",
+      "choices": [
+        "Justinianus",
+        "Diyokletianus",
+        "Konstantin",
+        "Theodosius"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-015",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Romulus_Augustulus",
+    "tr": {
+      "text": "Batı Roma İmparatorluğu'nun son imparatoru kimdir?",
+      "choices": [
+        "Romulus Augustulus",
+        "Julius Nepos",
+        "Honorius",
+        "Odoacer"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-016",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis",
+    "tr": {
+      "text": "Bizans hukuk sistemini derleyen Corpus Juris Civilis hangi imparator döneminde hazırlanmıştır?",
+      "choices": [
+        "Leo III",
+        "Herakleios",
+        "Basileios II",
+        "Justinianus"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-017",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "tr": {
+      "text": "Ayasofya ilk kez hangi Bizans imparatoru döneminde inşa edilmiştir?",
+      "choices": [
+        "Justinianus",
+        "Herakleios",
+        "Theodosius",
+        "Konstantin"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-018",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Hegira",
+    "tr": {
+      "text": "Hz. Muhammed'in Mekke'den Medine'ye göçü hangi yılda olmuştur?",
+      "choices": [
+        "632",
+        "750",
+        "622",
+        "610"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-019",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Abu_Bakr",
+    "tr": {
+      "text": "İslam'ın ilk halifesi kimdir?",
+      "choices": [
+        "Osman",
+        "Ebu Bekir",
+        "Ömer",
+        "Ali"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-020",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Damascus",
+    "tr": {
+      "text": "Emevilerin başkenti hangi şehirdi?",
+      "choices": [
+        "Şam",
+        "Bağdat",
+        "Kurtuba",
+        "Kahire"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-021",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Baghdad",
+    "tr": {
+      "text": "Abbasilerin başkenti hangi şehirdi?",
+      "choices": [
+        "Semerkant",
+        "Medine",
+        "Bağdat",
+        "Şam"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-022",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Spain",
+    "tr": {
+      "text": "Endülüs Emevi Devleti'nin merkezi hangi şehirdi?",
+      "choices": [
+        "Sevilla",
+        "Gırnata",
+        "Kurtuba",
+        "Toledo"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-023",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/First_Crusade",
+    "tr": {
+      "text": "Birinci Haçlı Seferi hangi yüzyılda düzenlenmiştir?",
+      "choices": [
+        "12. Yüzyıl",
+        "13. Yüzyıl",
+        "11. Yüzyıl",
+        "10. Yüzyıl"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-024",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Saladin",
+    "tr": {
+      "text": "Kudüs'ü 1187'de Haçlılardan geri alan hükümdar kimdir?",
+      "choices": [
+        "Kutbeddin",
+        "Nureddin Zengi",
+        "Baybars",
+        "Selahaddin Eyyubi"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-025",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Genghis_Khan",
+    "tr": {
+      "text": "Cengiz Han'ın kurduğu imparatorluk hangisidir?",
+      "choices": [
+        "Timur",
+        "Hülagü Han",
+        "Cengiz Han",
+        "Kubilay Han"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-026",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)",
+    "tr": {
+      "text": "Moğollar 1258'de hangi Abbasi başkentini yakıp yıkmıştır?",
+      "choices": [
+        "Kahire",
+        "Bağdat",
+        "Şam",
+        "Kudüs"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-027",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Black_Death",
+    "tr": {
+      "text": "Orta Çağ Avrupa'sını kasıp kavuran büyük veba salgını hangi adla bilinir?",
+      "choices": [
+        "Kolera",
+        "İspanyol Gribi",
+        "Çiçek Hastalığı",
+        "Kara Ölüm"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-028",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Hundred_Years'_War",
+    "tr": {
+      "text": "Yüz Yıl Savaşları hangi iki ülke arasında yapılmıştır?",
+      "choices": [
+        "Fransa ve Almanya",
+        "İngiltere ve Fransa",
+        "İtalya ve Avusturya",
+        "İngiltere ve İspanya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-029",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Magna_Carta",
+    "tr": {
+      "text": "1215'te imzalanan Magna Carta hangi ülkenin tarihinde önemli bir anayasal belgedir?",
+      "choices": [
+        "Fransa",
+        "İtalya",
+        "İngiltere",
+        "Almanya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-030",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+    "tr": {
+      "text": "İstanbul'u 1453'te fetheden Osmanlı padişahı kimdir?",
+      "choices": [
+        "II. Mehmet",
+        "II. Murat",
+        "Kanuni Sultan Süleyman",
+        "Yıldırım Bayezid"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-031",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Osman_I",
+    "tr": {
+      "text": "Osmanlı Beyliği'ni bağımsız bir devlete dönüştüren lider kimdir?",
+      "choices": [
+        "Orhan Bey",
+        "I. Murat",
+        "Osman Bey",
+        "Ertuğrul Gazi"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-032",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/S%C3%B6%C4%9F%C3%BCt,_Bilecik",
+    "tr": {
+      "text": "Osmanlı Devleti'nin ilk başkenti hangi şehirdir?",
+      "choices": [
+        "Söğüt",
+        "Bursa",
+        "Edirne",
+        "İstanbul"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-033",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Orhan",
+    "tr": {
+      "text": "Bursa'yı fethederek Osmanlı başkenti yapan padişah kimdir?",
+      "choices": [
+        "I. Murat",
+        "Osman Bey",
+        "Orhan Bey",
+        "Yıldırım Bayezid"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-034",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Kosovo",
+    "tr": {
+      "text": "I. Kosova Savaşı hangi yılda yapılmıştır?",
+      "choices": [
+        "1389",
+        "1402",
+        "1396",
+        "1371"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-035",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+    "tr": {
+      "text": "Niğbolu Savaşı'nı kazanan Osmanlı padişahı kimdir?",
+      "choices": [
+        "I. Murat",
+        "II. Murat",
+        "Yıldırım Bayezid",
+        "Çelebi Mehmet"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-036",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Ankara",
+    "tr": {
+      "text": "Ankara Savaşı'nda Timur'a yenilen Osmanlı padişahı kimdir?",
+      "choices": [
+        "I. Murat",
+        "Çelebi Mehmet",
+        "II. Murat",
+        "Yıldırım Bayezid"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-037",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Mehmed_I",
+    "tr": {
+      "text": "Fetret Devri'ni sona erdirip Osmanlı'yı yeniden birleştiren padişah kimdir?",
+      "choices": [
+        "Yıldırım Bayezid",
+        "Çelebi Mehmet",
+        "Fatih Sultan Mehmet",
+        "II. Murat"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-038",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Middle_Ages",
+    "tr": {
+      "text": "İstanbul'un fethiyle sona erdiği kabul edilen tarihî dönem hangisidir?",
+      "choices": [
+        "Orta Çağ",
+        "Antik Çağ",
+        "Yakın Çağ",
+        "Tunç Çağı"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-039",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Renaissance",
+    "tr": {
+      "text": "Rönesans hareketinin doğduğu İtalyan şehri hangisidir?",
+      "choices": [
+        "Floransa",
+        "Roma",
+        "Venedik",
+        "Milano"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-040",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+    "tr": {
+      "text": "Matbaayı Avrupa'da geliştirerek kitap basımını yaygınlaştıran kişi kimdir?",
+      "choices": [
+        "Johannes Gutenberg",
+        "William Caxton",
+        "Galileo Galilei",
+        "Leonardo da Vinci"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-041",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Martin_Luther",
+    "tr": {
+      "text": "Reform hareketini başlatan din adamı kimdir?",
+      "choices": [
+        "Erasmus",
+        "Martin Luther",
+        "Jean Calvin",
+        "Papa X. Leo"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-042",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Spanish_Armada",
+    "tr": {
+      "text": "İspanyol Armadası hangi yılda yenilgiye uğramıştır?",
+      "choices": [
+        "1607",
+        "1588",
+        "1517",
+        "1492"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-043",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+    "tr": {
+      "text": "Otuz Yıl Savaşları'nı sona erdiren antlaşma hangisidir?",
+      "choices": [
+        "Utrecht Antlaşması",
+        "Westphalia Barışı",
+        "Versay Antlaşması",
+        "Viyana Antlaşması"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-044",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
+    "tr": {
+      "text": "1683'te Viyana'yı kuşatan Osmanlı sadrazamı kimdir?",
+      "choices": [
+        "Merzifonlu Kara Mustafa Paşa",
+        "Nevşehirli Damat İbrahim Paşa",
+        "Sokollu Mehmet Paşa",
+        "Köprülü Fazıl Ahmet Paşa"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-045",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Tulip_period",
+    "tr": {
+      "text": "Lale Devri'nde yenilikçi politikalarıyla tanınan sadrazam kimdir?",
+      "choices": [
+        "Nevşehirli Damat İbrahim Paşa",
+        "Sokollu Mehmet Paşa",
+        "Köprülü Mehmet Paşa",
+        "Merzifonlu Kara Mustafa Paşa"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-046",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/%C4%B0brahim_M%C3%BCteferrika",
+    "tr": {
+      "text": "Osmanlı Devleti'nde ilk matbaayı kuran kişi kimdir?",
+      "choices": [
+        "Said Efendi",
+        "Katip Çelebi",
+        "İbrahim Müteferrika",
+        "Evliya Çelebi"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-047",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Takvim-i_Vekayi",
+    "tr": {
+      "text": "Osmanlı Devleti'nin ilk Türkçe gazetesi hangisidir?",
+      "choices": [
+        "Ceride-i Havadis",
+        "Takvim-i Vekayi",
+        "Tasvir-i Efkâr",
+        "Tercüman-ı Ahval"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-048",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+    "tr": {
+      "text": "Fransız Devrimi'nin simgesi haline gelen hapishane hangisidir?",
+      "choices": [
+        "La Force",
+        "Conciergerie",
+        "Bastille",
+        "Châtelet"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-049",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen",
+    "tr": {
+      "text": "Fransız Devrimi'nde yayımlanan insan hakları belgesi hangisidir?",
+      "choices": [
+        "Haklar Bill'i",
+        "Özgürlük Bildirgesi",
+        "İnsan ve Yurttaş Hakları Bildirisi",
+        "Magna Carta"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-050",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+    "tr": {
+      "text": "Napolyon Bonapart'ın 1815'teki son yenilgisi hangi savaşta olmuştur?",
+      "choices": [
+        "Leipzig",
+        "Waterloo",
+        "Austerlitz",
+        "Borodino"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-051",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Saint_Helena",
+    "tr": {
+      "text": "Napolyon'un son sürgün yeri hangi adadır?",
+      "choices": [
+        "Saint Helena",
+        "Korsika",
+        "Malta",
+        "Elba"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-052",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence",
+    "tr": {
+      "text": "Amerika Birleşik Devletleri Bağımsızlık Bildirgesi'ni kaleme alan kişi kimdir?",
+      "choices": [
+        "George Washington",
+        "Benjamin Franklin",
+        "John Adams",
+        "Thomas Jefferson"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-053",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Louisiana_Purchase",
+    "tr": {
+      "text": "ABD'nin 1803'te Fransa'dan geniş topraklar satın alması hangi adla bilinir?",
+      "choices": [
+        "Teksas İlhakı",
+        "Alaska Alımı",
+        "Louisiana Alımı",
+        "Gadsden Alımı"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-054",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+    "tr": {
+      "text": "Latin Amerika bağımsızlık mücadelesinde \"El Libertador\" olarak anılan lider kimdir?",
+      "choices": [
+        "Bernardo O'Higgins",
+        "Simón Bolívar",
+        "Miguel Hidalgo",
+        "José de San Martín"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-055",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Greek_War_of_Independence",
+    "tr": {
+      "text": "Yunanistan'ın bağımsızlık savaşı hangi yılda başlamıştır?",
+      "choices": [
+        "1848",
+        "1830",
+        "1776",
+        "1821"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-056",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Crimean_War",
+    "tr": {
+      "text": "Kırım Savaşı hangi yıllar arasında sürmüştür?",
+      "choices": [
+        "1861-1865",
+        "1877-1878",
+        "1853-1856",
+        "1848-1852"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-057",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/American_Civil_War",
+    "tr": {
+      "text": "Amerikan İç Savaşı hangi yıllar arasında yaşanmıştır?",
+      "choices": [
+        "1846-1848",
+        "1812-1815",
+        "1775-1783",
+        "1861-1865"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-058",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+    "tr": {
+      "text": "Amerikan İç Savaşı sırasında köleliği kaldıran başkan kimdir?",
+      "choices": [
+        "Ulysses S. Grant",
+        "Thomas Jefferson",
+        "Andrew Jackson",
+        "Abraham Lincoln"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-059",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Meiji_Restoration",
+    "tr": {
+      "text": "Japonya'da 1868'de başlayan modernleşme hareketi hangisidir?",
+      "choices": [
+        "Edo Dönemi",
+        "Kamakura Dönemi",
+        "Şova Devrimi",
+        "Meiji Restorasyonu"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-060",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Kanun-i_Esasi",
+    "tr": {
+      "text": "Osmanlı Devleti'nde Meşrutiyet dönemini başlatan anayasa hangisidir?",
+      "choices": [
+        "Sened-i İttifak",
+        "Islahat Fermanı",
+        "Tanzimat Fermanı",
+        "Kanun-i Esasi"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-061",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/First_Constitutional_Era",
+    "tr": {
+      "text": "Kanun-i Esasi hangi padişah döneminde ilan edilmiştir?",
+      "choices": [
+        "Abdülmecit",
+        "V. Murat",
+        "Abdülaziz",
+        "II. Abdülhamit"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-062",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Italo-Turkish_War",
+    "tr": {
+      "text": "Trablusgarp Savaşı hangi ülkeye karşı yapılmıştır?",
+      "choices": [
+        "İtalya",
+        "Fransa",
+        "Yunanistan",
+        "Rusya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-063",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Balkan_Wars",
+    "tr": {
+      "text": "Balkan Savaşları hangi yıllarda yaşanmıştır?",
+      "choices": [
+        "1912-1913",
+        "1914-1918",
+        "1919-1922",
+        "1908-1909"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-064",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+    "tr": {
+      "text": "I. Dünya Savaşı'nı tetikleyen suikast nerede gerçekleşmiştir?",
+      "choices": [
+        "Belgrad",
+        "Saraybosna",
+        "Prag",
+        "Viyana"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-065",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Archduke_Franz_Ferdinand",
+    "tr": {
+      "text": "Saraybosna'da öldürülen Avusturya-Macaristan veliahtı kimdir?",
+      "choices": [
+        "Nikola Pašić",
+        "Gavrilo Princip",
+        "II. Wilhelm",
+        "Franz Ferdinand"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-066",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+    "tr": {
+      "text": "Çanakkale Savaşları hangi yılda yaşanmıştır?",
+      "choices": [
+        "1916",
+        "1914",
+        "1918",
+        "1915"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-067",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Armistice_of_Mudros",
+    "tr": {
+      "text": "Osmanlı Devleti'nin I. Dünya Savaşı'ndan çekilmesini sağlayan ateşkes hangisidir?",
+      "choices": [
+        "Lozan Antlaşması",
+        "Mondros Ateşkes Antlaşması",
+        "Mudanya Ateşkes Antlaşması",
+        "Sevr Antlaşması"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-068",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk",
+    "tr": {
+      "text": "Kurtuluş Savaşı'nın başlangıcı kabul edilen olay hangisidir?",
+      "choices": [
+        "Amasya Genelgesi",
+        "Mustafa Kemal'in Samsun'a çıkışı",
+        "Erzurum Kongresi",
+        "Sakarya Muharebesi"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-069",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Amasya_Circular",
+    "tr": {
+      "text": "Amasya Genelgesi hangi yıl yayımlanmıştır?",
+      "choices": [
+        "1918",
+        "1921",
+        "1920",
+        "1919"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-070",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Sivas_Congress",
+    "tr": {
+      "text": "Sivas Kongresi hangi yıl toplanmıştır?",
+      "choices": [
+        "1918",
+        "1920",
+        "1921",
+        "1919"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-071",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Grand_National_Assembly_of_Turkey",
+    "tr": {
+      "text": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+      "choices": [
+        "29 Ekim 1923",
+        "23 Nisan 1920",
+        "1 Kasım 1922",
+        "19 Mayıs 1919"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-072",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/%C4%B0stiklal_Mar%C5%9F%C4%B1",
+    "tr": {
+      "text": "İstiklal Marşı'nın şairi kimdir?",
+      "choices": [
+        "Ziya Gökalp",
+        "Mehmet Akif Ersoy",
+        "Tevfik Fikret",
+        "Yahya Kemal Beyatlı"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-073",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Sakarya",
+    "tr": {
+      "text": "Sakarya Muharebesi hangi yılda yapılmıştır?",
+      "choices": [
+        "1921",
+        "1919",
+        "1922",
+        "1920"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-074",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Great_Offensive",
+    "tr": {
+      "text": "Büyük Taarruz hangi yılda başlatılmıştır?",
+      "choices": [
+        "1920",
+        "1922",
+        "1923",
+        "1921"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-075",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Liberation_of_Izmir",
+    "tr": {
+      "text": "İzmir'in kurtuluş tarihi hangisidir?",
+      "choices": [
+        "26 Ağustos 1922",
+        "18 Eylül 1922",
+        "9 Eylül 1922",
+        "30 Ağustos 1922"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-076",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Armistice_of_Mudanya",
+    "tr": {
+      "text": "Mudanya Ateşkes Antlaşması hangi yılda imzalanmıştır?",
+      "choices": [
+        "1920",
+        "1922",
+        "1921",
+        "1923"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-077",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Lausanne",
+    "tr": {
+      "text": "Lozan Barış Antlaşması hangi yılda imzalanmıştır?",
+      "choices": [
+        "1920",
+        "1922",
+        "1924",
+        "1923"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-078",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Abolition_of_the_Ottoman_sultanate",
+    "tr": {
+      "text": "Osmanlı saltanatı hangi yılda kaldırılmıştır?",
+      "choices": [
+        "1924",
+        "1923",
+        "1922",
+        "1918"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-079",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Abolition_of_the_Caliphate",
+    "tr": {
+      "text": "Halifelik hangi yılda kaldırılmıştır?",
+      "choices": [
+        "1922",
+        "1928",
+        "1923",
+        "1924"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-080",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Surname_Law",
+    "tr": {
+      "text": "Soyadı Kanunu hangi yılda kabul edilmiştir?",
+      "choices": [
+        "1937",
+        "1934",
+        "1926",
+        "1928"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-081",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Women's_suffrage_in_Turkey",
+    "tr": {
+      "text": "Türk kadınlarına milletvekili seçme ve seçilme hakkı hangi yılda verilmiştir?",
+      "choices": [
+        "1945",
+        "1934",
+        "1926",
+        "1930"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-082",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk",
+    "tr": {
+      "text": "Mustafa Kemal Atatürk hangi tarihte vefat etmiştir?",
+      "choices": [
+        "29 Ekim 1938",
+        "10 Kasım 1937",
+        "19 Mayıs 1938",
+        "10 Kasım 1938"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-083",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Titanic",
+    "tr": {
+      "text": "RMS Titanic hangi yılda batmıştır?",
+      "choices": [
+        "1914",
+        "1912",
+        "1920",
+        "1905"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-084",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/October_Revolution",
+    "tr": {
+      "text": "Ekim Devrimi hangi yılda gerçekleşmiştir?",
+      "choices": [
+        "1918",
+        "1921",
+        "1905",
+        "1917"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-085",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+    "tr": {
+      "text": "Sovyetler Birliği'nin ilk lideri kimdir?",
+      "choices": [
+        "Nikita Kruşçev",
+        "Vladimir Lenin",
+        "Leon Troçki",
+        "Josef Stalin"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-086",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles",
+    "tr": {
+      "text": "Versay Antlaşması hangi ülkeye dayatılmıştır?",
+      "choices": [
+        "Osmanlı Devleti",
+        "Avusturya-Macaristan",
+        "Almanya",
+        "Bulgaristan"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-087",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929",
+    "tr": {
+      "text": "1929 Büyük Buhranı hangi borsanın çöküşüyle başlamıştır?",
+      "choices": [
+        "Londra Borsası",
+        "New York Borsası",
+        "Tokyo Borsası",
+        "Paris Borsası"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-088",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+    "tr": {
+      "text": "Pearl Harbor saldırısını hangi ülke gerçekleştirmiştir?",
+      "choices": [
+        "Çin",
+        "Almanya",
+        "İtalya",
+        "Japonya"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-089",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Normandy_landings",
+    "tr": {
+      "text": "Normandiya Çıkarması'nın yaygın olarak kullanılan adı nedir?",
+      "choices": [
+        "Kızıl Tayfun",
+        "V-Day",
+        "D-Day",
+        "Barbarossa"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-090",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+    "tr": {
+      "text": "II. Dünya Savaşı'nda atom bombası ilk hangi şehre atılmıştır?",
+      "choices": [
+        "Tokyo",
+        "Hiroşima",
+        "Nagasaki",
+        "Osaka"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-091",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/United_Nations",
+    "tr": {
+      "text": "Birleşmiş Milletler hangi yılda kurulmuştur?",
+      "choices": [
+        "1919",
+        "1950",
+        "1945",
+        "1949"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-092",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/NATO",
+    "tr": {
+      "text": "NATO hangi yılda kurulmuştur?",
+      "choices": [
+        "1949",
+        "1952",
+        "1945",
+        "1955"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-093",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Enlargement_of_NATO",
+    "tr": {
+      "text": "Türkiye NATO'ya hangi yılda katılmıştır?",
+      "choices": [
+        "1960",
+        "1955",
+        "1949",
+        "1952"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-094",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Korean_War",
+    "tr": {
+      "text": "Kore Savaşı hangi yıllar arasında sürmüştür?",
+      "choices": [
+        "1955-1960",
+        "1960-1965",
+        "1950-1953",
+        "1945-1949"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-095",
+    "category": "history",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Berlin_Wall",
+    "tr": {
+      "text": "Berlin Duvarı hangi yılda inşa edilmiştir?",
+      "choices": [
+        "1953",
+        "1989",
+        "1949",
+        "1961"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-096",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis",
+    "tr": {
+      "text": "Küba Füze Krizi hangi yılda yaşanmıştır?",
+      "choices": [
+        "1968",
+        "1962",
+        "1974",
+        "1959"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-097",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Vietnam_War",
+    "tr": {
+      "text": "Vietnam Savaşı hangi yılda sona ermiştir?",
+      "choices": [
+        "1975",
+        "1968",
+        "1973",
+        "1979"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-098",
+    "category": "history",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
+    "tr": {
+      "text": "Kıbrıs Barış Harekâtı hangi yılda düzenlenmiştir?",
+      "choices": [
+        "1983",
+        "1974",
+        "1964",
+        "1991"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-099",
+    "category": "history",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+    "tr": {
+      "text": "Sanayi Devrimi ilk hangi ülkede başlamıştır?",
+      "choices": [
+        "İngiltere",
+        "Amerika Birleşik Devletleri",
+        "Almanya",
+        "Fransa"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-history-100",
+    "category": "history",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Apollo_11",
+    "tr": {
+      "text": "Apollo 11 ile Ay'a ilk ayak basan astronot kimdir?",
+      "choices": [
+        "Buzz Aldrin",
+        "Michael Collins",
+        "Neil Armstrong",
+        "Yuri Gagarin"
+      ]
+    }
+  }
 ]

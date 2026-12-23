@@ -2,15 +2,15 @@
   {
     "id": "capital-TR",
     "category": "capitals",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Turkey",
     "tr": {
       "text": "Türkiye ülkesinin başkenti neresidir?",
       "choices": [
+        "Aşkabat",
+        "Dili",
         "Ankara",
-        "Berlin",
-        "Paris",
-        "Roma"
+        "Tunus"
       ]
     },
     "en": {
@@ -26,15 +26,15 @@
   {
     "id": "capital-DE",
     "category": "capitals",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Germany",
     "tr": {
       "text": "Almanya ülkesinin başkenti neresidir?",
       "choices": [
-        "Paris",
+        "Amman",
+        "Kingston",
         "Berlin",
-        "Roma",
-        "Madrid"
+        "Tokyo"
       ]
     },
     "en": {
@@ -50,15 +50,15 @@
   {
     "id": "capital-FR",
     "category": "capitals",
-    "correct": 2,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/France",
     "tr": {
       "text": "Fransa ülkesinin başkenti neresidir?",
       "choices": [
-        "Roma",
-        "Madrid",
-        "Paris",
-        "Londra"
+        "Doha",
+        "Ngerulmud",
+        "Asunción",
+        "Paris"
       ]
     },
     "en": {
@@ -79,9 +79,9 @@
     "tr": {
       "text": "İtalya ülkesinin başkenti neresidir?",
       "choices": [
-        "Madrid",
-        "Londra",
-        "Washington D.C.",
+        "Mogadişu",
+        "San Marino",
+        "Dakar",
         "Roma"
       ]
     },
@@ -104,9 +104,9 @@
       "text": "İspanya ülkesinin başkenti neresidir?",
       "choices": [
         "Madrid",
-        "Londra",
-        "Washington D.C.",
-        "Tokyo"
+        "Palikir",
+        "Paris",
+        "Libreville"
       ]
     },
     "en": {
@@ -127,10 +127,10 @@
     "tr": {
       "text": "Birleşik Krallık ülkesinin başkenti neresidir?",
       "choices": [
-        "Washington D.C.",
+        "Port of Spain",
         "Londra",
-        "Tokyo",
-        "Pekin"
+        "Funafuti",
+        "Dodoma"
       ]
     },
     "en": {
@@ -146,15 +146,15 @@
   {
     "id": "capital-US",
     "category": "capitals",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/United_States",
     "tr": {
       "text": "Amerika Birleşik Devletleri ülkesinin başkenti neresidir?",
       "choices": [
-        "Tokyo",
-        "Pekin",
         "Washington D.C.",
-        "Moskova"
+        "Kudüs",
+        "Yeni Delhi",
+        "Bağdat"
       ]
     },
     "en": {
@@ -170,15 +170,15 @@
   {
     "id": "capital-JP",
     "category": "capitals",
-    "correct": 3,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Japan",
     "tr": {
       "text": "Japonya ülkesinin başkenti neresidir?",
       "choices": [
-        "Pekin",
-        "Moskova",
-        "Brasília",
-        "Tokyo"
+        "Tokyo",
+        "Ouagadougou",
+        "Sofya",
+        "Mename"
       ]
     },
     "en": {
@@ -194,15 +194,15 @@
   {
     "id": "capital-CN",
     "category": "capitals",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/China",
     "tr": {
       "text": "Çin ülkesinin başkenti neresidir?",
       "choices": [
+        "Doha",
+        "Asunción",
         "Pekin",
-        "Moskova",
-        "Brasília",
-        "Ottawa"
+        "Bükreş"
       ]
     },
     "en": {
@@ -218,15 +218,15 @@
   {
     "id": "capital-RU",
     "category": "capitals",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Russia",
     "tr": {
       "text": "Rusya ülkesinin başkenti neresidir?",
       "choices": [
-        "Brasília",
+        "Phnom Penh",
+        "Bişkek",
         "Moskova",
-        "Ottawa",
-        "Canberra"
+        "Güney Tarava"
       ]
     },
     "en": {
@@ -242,15 +242,15 @@
   {
     "id": "capital-BR",
     "category": "capitals",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Brazil",
     "tr": {
       "text": "Brezilya ülkesinin başkenti neresidir?",
       "choices": [
-        "Ottawa",
-        "Canberra",
+        "Amman",
         "Brasília",
-        "Kahire"
+        "Tokyo",
+        "Nairobi"
       ]
     },
     "en": {
@@ -271,9 +271,9 @@
     "tr": {
       "text": "Kanada ülkesinin başkenti neresidir?",
       "choices": [
-        "Canberra",
-        "Kahire",
-        "Yeni Delhi",
+        "Port Vila",
+        "Karakas",
+        "Hanoi",
         "Ottawa"
       ]
     },
@@ -290,15 +290,15 @@
   {
     "id": "capital-AU",
     "category": "capitals",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Australia",
     "tr": {
       "text": "Avustralya ülkesinin başkenti neresidir?",
       "choices": [
-        "Canberra",
-        "Kahire",
-        "Yeni Delhi",
-        "Meksika City"
+        "Cibuti",
+        "Prag",
+        "Berlin",
+        "Canberra"
       ]
     },
     "en": {
@@ -314,15 +314,15 @@
   {
     "id": "capital-EG",
     "category": "capitals",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Egypt",
     "tr": {
       "text": "Mısır ülkesinin başkenti neresidir?",
       "choices": [
-        "Yeni Delhi",
+        "Minsk",
+        "Gaborone",
         "Kahire",
-        "Meksika City",
-        "Seul"
+        "Belmopán"
       ]
     },
     "en": {
@@ -338,15 +338,15 @@
   {
     "id": "capital-IN",
     "category": "capitals",
-    "correct": 2,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/India",
     "tr": {
       "text": "Hindistan ülkesinin başkenti neresidir?",
       "choices": [
-        "Meksika City",
-        "Seul",
-        "Yeni Delhi",
-        "Amsterdam"
+        "Pyongyang",
+        "Moroni",
+        "Basseterre",
+        "Yeni Delhi"
       ]
     },
     "en": {
@@ -362,15 +362,15 @@
   {
     "id": "capital-MX",
     "category": "capitals",
-    "correct": 3,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Mexico",
     "tr": {
       "text": "Meksika ülkesinin başkenti neresidir?",
       "choices": [
-        "Seul",
-        "Amsterdam",
-        "Stockholm",
-        "Meksika City"
+        "Meksika City",
+        "San José",
+        "Havana",
+        "Praia"
       ]
     },
     "en": {
@@ -392,9 +392,9 @@
       "text": "Güney Kore ülkesinin başkenti neresidir?",
       "choices": [
         "Seul",
-        "Amsterdam",
-        "Stockholm",
-        "Oslo"
+        "Riyad",
+        "Honiara",
+        "Victoria"
       ]
     },
     "en": {
@@ -415,10 +415,10 @@
     "tr": {
       "text": "Hollanda ülkesinin başkenti neresidir?",
       "choices": [
-        "Stockholm",
+        "Bratislava",
         "Amsterdam",
-        "Oslo",
-        "Atina"
+        "Freetown",
+        "San Marino"
       ]
     },
     "en": {
@@ -434,15 +434,15 @@
   {
     "id": "capital-SE",
     "category": "capitals",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Sweden",
     "tr": {
       "text": "İsveç ülkesinin başkenti neresidir?",
       "choices": [
-        "Oslo",
-        "Atina",
         "Stockholm",
-        "Lizbon"
+        "Apia",
+        "Priştine",
+        "Pretoria"
       ]
     },
     "en": {
@@ -458,15 +458,15 @@
   {
     "id": "capital-NO",
     "category": "capitals",
-    "correct": 3,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Norway",
     "tr": {
       "text": "Norveç ülkesinin başkenti neresidir?",
       "choices": [
-        "Atina",
-        "Lizbon",
-        "Varşova",
-        "Oslo"
+        "Oslo",
+        "Tunus",
+        "Nuku'alofa",
+        "Ankara"
       ]
     },
     "en": {
@@ -482,15 +482,15 @@
   {
     "id": "capital-GR",
     "category": "capitals",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Greece",
     "tr": {
       "text": "Yunanistan ülkesinin başkenti neresidir?",
       "choices": [
+        "Monrovia",
+        "Vaduz",
         "Atina",
-        "Lizbon",
-        "Varşova",
-        "Buenos Aires"
+        "Maseru"
       ]
     },
     "en": {
@@ -506,15 +506,15 @@
   {
     "id": "capital-PT",
     "category": "capitals",
-    "correct": 1,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Portugal",
     "tr": {
       "text": "Portekiz ülkesinin başkenti neresidir?",
       "choices": [
-        "Varşova",
         "Lizbon",
-        "Buenos Aires",
-        "Kiev"
+        "Washington D.C.",
+        "Montevideo",
+        "Taşkent"
       ]
     },
     "en": {
@@ -530,15 +530,15 @@
   {
     "id": "capital-PL",
     "category": "capitals",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Poland",
     "tr": {
       "text": "Polonya ülkesinin başkenti neresidir?",
       "choices": [
-        "Buenos Aires",
-        "Kiev",
+        "San Salvador",
         "Varşova",
-        "Bern"
+        "Philipsburg",
+        "Şam"
       ]
     },
     "en": {
@@ -554,15 +554,15 @@
   {
     "id": "capital-AR",
     "category": "capitals",
-    "correct": 3,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Argentina",
     "tr": {
       "text": "Arjantin ülkesinin başkenti neresidir?",
       "choices": [
-        "Kiev",
-        "Bern",
-        "Viyana",
-        "Buenos Aires"
+        "Bakü",
+        "Buenos Aires",
+        "Saraybosna",
+        "Bridgetown"
       ]
     },
     "en": {
@@ -578,15 +578,15 @@
   {
     "id": "capital-UA",
     "category": "capitals",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Ukraine",
     "tr": {
       "text": "Ukrayna ülkesinin başkenti neresidir?",
       "choices": [
+        "Cibuti",
+        "Berlin",
         "Kiev",
-        "Bern",
-        "Viyana",
-        "Brüksel"
+        "Kopenhag"
       ]
     },
     "en": {
@@ -602,15 +602,15 @@
   {
     "id": "capital-CH",
     "category": "capitals",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Switzerland",
     "tr": {
       "text": "İsviçre ülkesinin başkenti neresidir?",
       "choices": [
-        "Viyana",
-        "Bern",
-        "Brüksel",
-        "Dublin"
+        "Londra",
+        "Paris",
+        "Libreville",
+        "Bern"
       ]
     },
     "en": {
@@ -626,15 +626,15 @@
   {
     "id": "capital-AT",
     "category": "capitals",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Austria",
     "tr": {
       "text": "Avusturya ülkesinin başkenti neresidir?",
       "choices": [
-        "Brüksel",
-        "Dublin",
         "Viyana",
-        "Kopenhag"
+        "Belmopán",
+        "Ottawa",
+        "Kinşasa"
       ]
     },
     "en": {
@@ -650,15 +650,15 @@
   {
     "id": "capital-BE",
     "category": "capitals",
-    "correct": 3,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Belgium",
     "tr": {
       "text": "Belçika ülkesinin başkenti neresidir?",
       "choices": [
-        "Dublin",
-        "Kopenhag",
-        "Helsinki",
-        "Brüksel"
+        "Doha",
+        "Brüksel",
+        "Bükreş",
+        "Belgrad"
       ]
     },
     "en": {
@@ -674,15 +674,15 @@
   {
     "id": "capital-IE",
     "category": "capitals",
-    "correct": 0,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Ireland",
     "tr": {
       "text": "İrlanda ülkesinin başkenti neresidir?",
       "choices": [
+        "Suva",
         "Dublin",
-        "Kopenhag",
-        "Helsinki",
-        "Reykjavik"
+        "Palikir",
+        "Paris"
       ]
     },
     "en": {
@@ -698,15 +698,15 @@
   {
     "id": "capital-DK",
     "category": "capitals",
-    "correct": 1,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Denmark",
     "tr": {
       "text": "Danimarka ülkesinin başkenti neresidir?",
       "choices": [
-        "Helsinki",
         "Kopenhag",
-        "Reykjavik",
-        "Wellington"
+        "Valletta",
+        "Port Louis",
+        "Malé"
       ]
     },
     "en": {
@@ -727,10 +727,10 @@
     "tr": {
       "text": "Finlandiya ülkesinin başkenti neresidir?",
       "choices": [
-        "Reykjavik",
-        "Wellington",
+        "Pyongyang",
+        "Basseterre",
         "Helsinki",
-        "Cakarta"
+        "Seul"
       ]
     },
     "en": {
@@ -746,15 +746,15 @@
   {
     "id": "capital-IS",
     "category": "capitals",
-    "correct": 3,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Iceland",
     "tr": {
       "text": "İzlanda ülkesinin başkenti neresidir?",
       "choices": [
-        "Wellington",
-        "Cakarta",
-        "Bangkok",
-        "Reykjavik"
+        "Reykjavik",
+        "Lizbon",
+        "Ngerulmud",
+        "Asunción"
       ]
     },
     "en": {
@@ -776,9 +776,9 @@
       "text": "Yeni Zelanda ülkesinin başkenti neresidir?",
       "choices": [
         "Wellington",
-        "Cakarta",
-        "Bangkok",
-        "Hanoi"
+        "Kopenhag",
+        "Roseau",
+        "Santo Domingo"
       ]
     },
     "en": {
@@ -794,15 +794,15 @@
   {
     "id": "capital-ID",
     "category": "capitals",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Indonesia",
     "tr": {
       "text": "Endonezya ülkesinin başkenti neresidir?",
       "choices": [
-        "Bangkok",
+        "Willemstad",
+        "Praia",
         "Cakarta",
-        "Hanoi",
-        "Manila"
+        "Lefkoşa"
       ]
     },
     "en": {
@@ -818,15 +818,15 @@
   {
     "id": "capital-TH",
     "category": "capitals",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Thailand",
     "tr": {
       "text": "Tayland ülkesinin başkenti neresidir?",
       "choices": [
-        "Hanoi",
-        "Manila",
         "Bangkok",
-        "Kuala Lumpur"
+        "Bissau",
+        "Georgetown",
+        "Tegucigalpa"
       ]
     },
     "en": {
@@ -842,15 +842,15 @@
   {
     "id": "capital-VN",
     "category": "capitals",
-    "correct": 3,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Vietnam",
     "tr": {
       "text": "Vietnam ülkesinin başkenti neresidir?",
       "choices": [
-        "Manila",
-        "Kuala Lumpur",
-        "Singapur",
-        "Hanoi"
+        "Kampala",
+        "Kiev",
+        "Hanoi",
+        "Washington D.C."
       ]
     },
     "en": {
@@ -866,15 +866,15 @@
   {
     "id": "capital-PH",
     "category": "capitals",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Philippines",
     "tr": {
       "text": "Filipinler ülkesinin başkenti neresidir?",
       "choices": [
-        "Manila",
-        "Kuala Lumpur",
-        "Singapur",
-        "İslamabad"
+        "Alofi",
+        "Katmandu",
+        "Yaren",
+        "Manila"
       ]
     },
     "en": {
@@ -890,15 +890,15 @@
   {
     "id": "capital-MY",
     "category": "capitals",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Malaysia",
     "tr": {
       "text": "Malezya ülkesinin başkenti neresidir?",
       "choices": [
-        "Singapur",
-        "Kuala Lumpur",
-        "İslamabad",
-        "Riyad"
+        "Suva",
+        "Addis Ababa",
+        "Helsinki",
+        "Kuala Lumpur"
       ]
     },
     "en": {
@@ -914,15 +914,15 @@
   {
     "id": "capital-SG",
     "category": "capitals",
-    "correct": 2,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Singapore",
     "tr": {
       "text": "Singapur ülkesinin başkenti neresidir?",
       "choices": [
-        "İslamabad",
-        "Riyad",
-        "Singapur",
-        "Abu Dabi"
+        "Brüksel",
+        "Bridgetown",
+        "Dakka",
+        "Singapur"
       ]
     },
     "en": {
@@ -938,15 +938,15 @@
   {
     "id": "capital-PK",
     "category": "capitals",
-    "correct": 3,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Pakistan",
     "tr": {
       "text": "Pakistan ülkesinin başkenti neresidir?",
       "choices": [
-        "Riyad",
-        "Abu Dabi",
-        "Kudüs",
-        "İslamabad"
+        "Kigali",
+        "Moskova",
+        "İslamabad",
+        "Riyad"
       ]
     },
     "en": {
@@ -968,9 +968,9 @@
       "text": "Suudi Arabistan ülkesinin başkenti neresidir?",
       "choices": [
         "Riyad",
-        "Abu Dabi",
-        "Kudüs",
-        "Tahran"
+        "Meksika City",
+        "Kuala Lumpur",
+        "Maputo"
       ]
     },
     "en": {
@@ -986,15 +986,15 @@
   {
     "id": "capital-AE",
     "category": "capitals",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
     "tr": {
       "text": "Birleşik Arap Emirlikleri ülkesinin başkenti neresidir?",
       "choices": [
-        "Kudüs",
+        "Lilongwe",
+        "Malé",
         "Abu Dabi",
-        "Tahran",
-        "Abuja"
+        "Meksika City"
       ]
     },
     "en": {
@@ -1010,15 +1010,15 @@
   {
     "id": "capital-IL",
     "category": "capitals",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Israel",
     "tr": {
       "text": "İsrail ülkesinin başkenti neresidir?",
       "choices": [
-        "Tahran",
-        "Abuja",
         "Kudüs",
-        "Pretoria"
+        "Port-au-Prince",
+        "Budapeşte",
+        "Cakarta"
       ]
     },
     "en": {
@@ -1034,15 +1034,15 @@
   {
     "id": "capital-IR",
     "category": "capitals",
-    "correct": 3,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Iran",
     "tr": {
       "text": "İran ülkesinin başkenti neresidir?",
       "choices": [
-        "Abuja",
-        "Pretoria",
-        "Nairobi",
-        "Tahran"
+        "Windhoek",
+        "Tahran",
+        "Niamey",
+        "Abuja"
       ]
     },
     "en": {
@@ -1058,15 +1058,15 @@
   {
     "id": "capital-NG",
     "category": "capitals",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Nigeria",
     "tr": {
       "text": "Nijerya ülkesinin başkenti neresidir?",
       "choices": [
-        "Abuja",
-        "Pretoria",
-        "Nairobi",
-        "Rabat"
+        "Windhoek",
+        "Kuala Lumpur",
+        "Maputo",
+        "Abuja"
       ]
     },
     "en": {
@@ -1082,15 +1082,15 @@
   {
     "id": "capital-ZA",
     "category": "capitals",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/South_Africa",
     "tr": {
       "text": "Güney Afrika ülkesinin başkenti neresidir?",
       "choices": [
-        "Nairobi",
+        "Asmara",
+        "Kahire",
         "Pretoria",
-        "Rabat",
-        "Bogota"
+        "Madrid"
       ]
     },
     "en": {
@@ -1106,15 +1106,15 @@
   {
     "id": "capital-KE",
     "category": "capitals",
-    "correct": 2,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Kenya",
     "tr": {
       "text": "Kenya ülkesinin başkenti neresidir?",
       "choices": [
-        "Rabat",
-        "Bogota",
-        "Nairobi",
-        "Santiago"
+        "Avarua",
+        "Bern",
+        "Yamoussoukro",
+        "Nairobi"
       ]
     },
     "en": {
@@ -1135,9 +1135,9 @@
     "tr": {
       "text": "Fas ülkesinin başkenti neresidir?",
       "choices": [
-        "Bogota",
-        "Santiago",
-        "Lima",
+        "Port of Spain",
+        "Nuku'alofa",
+        "Ankara",
         "Rabat"
       ]
     },
@@ -1154,15 +1154,15 @@
   {
     "id": "capital-CO",
     "category": "capitals",
-    "correct": 0,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Colombia",
     "tr": {
       "text": "Kolombiya ülkesinin başkenti neresidir?",
       "choices": [
+        "Mogadişu",
         "Bogota",
-        "Santiago",
-        "Lima",
-        "Havana"
+        "Paramaribo",
+        "Cuba"
       ]
     },
     "en": {
@@ -1178,15 +1178,15 @@
   {
     "id": "capital-CL",
     "category": "capitals",
-    "correct": 1,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Chile",
     "tr": {
       "text": "Şili ülkesinin başkenti neresidir?",
       "choices": [
-        "Lima",
         "Santiago",
-        "Havana",
-        "Prag"
+        "Podgorica",
+        "Antananarivo",
+        "Majuro"
       ]
     },
     "en": {
@@ -1202,15 +1202,15 @@
   {
     "id": "capital-PE",
     "category": "capitals",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Peru",
     "tr": {
       "text": "Peru ülkesinin başkenti neresidir?",
       "choices": [
-        "Havana",
-        "Prag",
+        "Vientiane",
         "Lima",
-        "Budapeşte"
+        "Beyrut",
+        "Castries"
       ]
     },
     "en": {
@@ -1231,9 +1231,9 @@
     "tr": {
       "text": "Küba ülkesinin başkenti neresidir?",
       "choices": [
-        "Prag",
-        "Budapeşte",
-        "Bükreş",
+        "Kabil",
+        "Andorra la Vella",
+        "Abu Dabi",
         "Havana"
       ]
     },
@@ -1250,15 +1250,15 @@
   {
     "id": "capital-CZ",
     "category": "capitals",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Czech_Republic",
     "tr": {
       "text": "Çekya ülkesinin başkenti neresidir?",
       "choices": [
-        "Prag",
-        "Budapeşte",
-        "Bükreş",
-        "Sofya"
+        "Guatemala",
+        "Ciudad de la Paz",
+        "Atina",
+        "Prag"
       ]
     },
     "en": {
@@ -1274,15 +1274,15 @@
   {
     "id": "capital-HU",
     "category": "capitals",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Hungary",
     "tr": {
       "text": "Macaristan ülkesinin başkenti neresidir?",
       "choices": [
-        "Bükreş",
-        "Budapeşte",
-        "Sofya",
-        "Zagreb"
+        "Minsk",
+        "Thimphu",
+        "Gaborone",
+        "Budapeşte"
       ]
     },
     "en": {
@@ -1298,15 +1298,15 @@
   {
     "id": "capital-RO",
     "category": "capitals",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Romania",
     "tr": {
       "text": "Romanya ülkesinin başkenti neresidir?",
       "choices": [
-        "Sofya",
-        "Zagreb",
         "Bükreş",
-        "Belgrad"
+        "Madrid",
+        "Addis Ababa",
+        "Helsinki"
       ]
     },
     "en": {
@@ -1327,9 +1327,9 @@
     "tr": {
       "text": "Bulgaristan ülkesinin başkenti neresidir?",
       "choices": [
-        "Zagreb",
-        "Belgrad",
-        "Bakü",
+        "Kampala",
+        "Dodoma",
+        "Kiev",
         "Sofya"
       ]
     },
@@ -1346,15 +1346,15 @@
   {
     "id": "capital-HR",
     "category": "capitals",
-    "correct": 0,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Croatia",
     "tr": {
       "text": "Hırvatistan ülkesinin başkenti neresidir?",
       "choices": [
+        "Vatikan",
         "Zagreb",
-        "Belgrad",
-        "Bakü",
-        "Tiflis"
+        "Kingstown",
+        "Karakas"
       ]
     },
     "en": {
@@ -1370,15 +1370,15 @@
   {
     "id": "capital-RS",
     "category": "capitals",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Serbia",
     "tr": {
       "text": "Sırbistan ülkesinin başkenti neresidir?",
       "choices": [
-        "Bakü",
-        "Belgrad",
-        "Tiflis",
-        "Astana"
+        "Zagreb",
+        "Georgetown",
+        "Tegucigalpa",
+        "Belgrad"
       ]
     },
     "en": {
@@ -1394,15 +1394,15 @@
   {
     "id": "capital-AZ",
     "category": "capitals",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Azerbaijan",
     "tr": {
       "text": "Azerbaycan ülkesinin başkenti neresidir?",
       "choices": [
-        "Tiflis",
-        "Astana",
+        "Dublin",
         "Bakü",
-        "Doha"
+        "Kudüs",
+        "Yeni Delhi"
       ]
     },
     "en": {
@@ -1423,9 +1423,9 @@
     "tr": {
       "text": "Gürcistan ülkesinin başkenti neresidir?",
       "choices": [
-        "Astana",
-        "Doha",
-        "Kuveyt",
+        "Gietaga",
+        "Sofya",
+        "Mename",
         "Tiflis"
       ]
     },
@@ -1442,15 +1442,15 @@
   {
     "id": "capital-KZ",
     "category": "capitals",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Kazakhstan",
     "tr": {
       "text": "Kazakistan ülkesinin başkenti neresidir?",
       "choices": [
+        "Vatikan",
+        "Taşkent",
         "Astana",
-        "Doha",
-        "Kuveyt",
-        "Tunus"
+        "Kingstown"
       ]
     },
     "en": {
@@ -1471,10 +1471,10 @@
     "tr": {
       "text": "Katar ülkesinin başkenti neresidir?",
       "choices": [
-        "Kuveyt",
+        "Bogota",
         "Doha",
-        "Tunus",
-        "Cezayir"
+        "San José",
+        "Havana"
       ]
     },
     "en": {
@@ -1490,15 +1490,15 @@
   {
     "id": "capital-KW",
     "category": "capitals",
-    "correct": 2,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Kuwait",
     "tr": {
       "text": "Kuveyt ülkesinin başkenti neresidir?",
       "choices": [
-        "Tunus",
-        "Cezayir",
-        "Kuveyt",
-        "Addis Ababa"
+        "Lomé",
+        "Şam",
+        "Encemine",
+        "Kuveyt"
       ]
     },
     "en": {
@@ -1514,15 +1514,15 @@
   {
     "id": "capital-TN",
     "category": "capitals",
-    "correct": 3,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Tunisia",
     "tr": {
       "text": "Tunus ülkesinin başkenti neresidir?",
       "choices": [
-        "Cezayir",
-        "Addis Ababa",
-        "Akra",
-        "Tunus"
+        "Tunus",
+        "Port Moresby",
+        "Manila",
+        "İslamabad"
       ]
     },
     "en": {
@@ -1538,15 +1538,15 @@
   {
     "id": "capital-DZ",
     "category": "capitals",
-    "correct": 0,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Algeria",
     "tr": {
       "text": "Cezayir ülkesinin başkenti neresidir?",
       "choices": [
+        "Lomé",
         "Cezayir",
-        "Addis Ababa",
-        "Akra",
-        "Quito"
+        "Bangkok",
+        "Duşanbe"
       ]
     },
     "en": {
@@ -1562,15 +1562,15 @@
   {
     "id": "capital-ET",
     "category": "capitals",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Ethiopia",
     "tr": {
       "text": "Etiyopya ülkesinin başkenti neresidir?",
       "choices": [
-        "Akra",
-        "Addis Ababa",
-        "Quito",
-        "Montevideo"
+        "Dublin",
+        "Budapeşte",
+        "Cakarta",
+        "Addis Ababa"
       ]
     },
     "en": {
@@ -1591,10 +1591,10 @@
     "tr": {
       "text": "Gana ülkesinin başkenti neresidir?",
       "choices": [
-        "Quito",
-        "Montevideo",
+        "Avarua",
+        "Yamoussoukro",
         "Akra",
-        "Sucre"
+        "Santiago"
       ]
     },
     "en": {
@@ -1610,15 +1610,15 @@
   {
     "id": "capital-EC",
     "category": "capitals",
-    "correct": 3,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Ecuador",
     "tr": {
       "text": "Ekvador ülkesinin başkenti neresidir?",
       "choices": [
-        "Montevideo",
-        "Sucre",
-        "Ankara",
-        "Quito"
+        "Quito",
+        "Kingstown",
+        "Karakas",
+        "Hanoi"
       ]
     },
     "en": {
@@ -1634,15 +1634,15 @@
   {
     "id": "capital-UY",
     "category": "capitals",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Uruguay",
     "tr": {
       "text": "Uruguay ülkesinin başkenti neresidir?",
       "choices": [
-        "Montevideo",
-        "Sucre",
-        "Ankara",
-        "Berlin"
+        "Vientiane",
+        "Kuveyt",
+        "Astana",
+        "Montevideo"
       ]
     },
     "en": {
@@ -1658,15 +1658,15 @@
   {
     "id": "capital-BO",
     "category": "capitals",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Bolivia",
     "tr": {
       "text": "Bolivya ülkesinin başkenti neresidir?",
       "choices": [
-        "Ankara",
+        "Guatemala",
+        "Atina",
         "Sucre",
-        "Berlin",
-        "Paris"
+        "Bissau"
       ]
     },
     "en": {

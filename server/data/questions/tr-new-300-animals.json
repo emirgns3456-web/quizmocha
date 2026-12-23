@@ -5,31 +5,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q140",
     "tr": {
-      "text": "aslan hangi familyaya aittir?",
+      "text": "Aslan hangi familyaya aittir?",
       "choices": [
         "Kedigiller",
         "Patlıcangiller",
         "Rutaceae",
         "Kabakgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q11575",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q11575",
-    "tr": {
-      "text": "Mısır hangi familyaya aittir?",
-      "choices": [
-        "Lythraceae",
-        "Papatyagiller",
-        "Karabibergiller",
-        "buğdaygiller"
       ]
     },
     "en": {
@@ -46,7 +27,7 @@
       "text": "Kaplan hangi familyaya aittir?",
       "choices": [
         "Sıçangiller",
-        "büyük insansı maymunlar",
+        "Büyük insansı maymunlar",
         "Kedigiller",
         "Gugukgiller"
       ]
@@ -62,50 +43,12 @@
     "correct": 1,
     "source_url": "https://www.wikidata.org/wiki/Q18498",
     "tr": {
-      "text": "kurt hangi familyaya aittir?",
+      "text": "Kurt hangi familyaya aittir?",
       "choices": [
         "Oluklu balinagiller",
-        "köpekgiller",
+        "Köpekgiller",
         "Sincap",
         "Sazangiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q23501",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q23501",
-    "tr": {
-      "text": "Domates hangi familyaya aittir?",
-      "choices": [
-        "Patlıcangiller",
-        "Devegiller",
-        "Peçeli baykuşgiller",
-        "Turnagiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q10998",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q10998",
-    "tr": {
-      "text": "patates hangi familyaya aittir?",
-      "choices": [
-        "Çaygiller",
-        "Toygargiller",
-        "Servigiller",
-        "Patlıcangiller"
       ]
     },
     "en": {
@@ -133,139 +76,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q500",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q500",
-    "tr": {
-      "text": "limon hangi familyaya aittir?",
-      "choices": [
-        "Yayın balığı",
-        "Rutaceae",
-        "Yeni Dünya akbabaları",
-        "Anonagiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q23425",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q23425",
-    "tr": {
-      "text": "salatalık hangi familyaya aittir?",
-      "choices": [
-        "Kabakgiller",
-        "Poeciliidae",
-        "Sittidae",
-        "Hanımeligiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q17507129",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q17507129",
-    "tr": {
-      "text": "karpuz hangi familyaya aittir?",
-      "choices": [
-        "Opisthocomidae",
-        "Asıl sırtlanlar",
-        "Kocagözgiller",
-        "Kabakgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q11577",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q11577",
-    "tr": {
-      "text": "arpa hangi familyaya aittir?",
-      "choices": [
-        "Fokgiller",
-        "Dağ bülbülügiller",
-        "buğdaygiller",
-        "Kakadu"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q7540",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q7540",
-    "tr": {
-      "text": "patlıcan hangi familyaya aittir?",
-      "choices": [
-        "Clupeidae",
-        "Patlıcangiller",
-        "Sümsük kuşugiller",
-        "Drosophilidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q35625",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q35625",
-    "tr": {
-      "text": "zencefil hangi familyaya aittir?",
-      "choices": [
-        "Zencefilgiller",
-        "Süsengiller",
-        "Kadıntuzluğugiller",
-        "İğdegiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q34887",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q34887",
-    "tr": {
-      "text": "Papaya hangi familyaya aittir?",
-      "choices": [
-        "Tırmaşık kuşugiller",
-        "Zambakgiller",
-        "Meliaceae",
-        "Caricaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q58697",
     "category": "animals",
     "correct": 2,
@@ -275,7 +85,7 @@
       "choices": [
         "Ulmaridae",
         "Locustellidae",
-        "domuzgiller",
+        "Domuzgiller",
         "Çulha kuşugiller"
       ]
     },
@@ -293,7 +103,7 @@
       "text": "Kutup ayısı hangi familyaya aittir?",
       "choices": [
         "Somniosidae",
-        "ayıgiller",
+        "Ayıgiller",
         "Trogonidae",
         "Araucariaceae"
       ]
@@ -309,145 +119,12 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q8332",
     "tr": {
-      "text": "kızıl tilki hangi familyaya aittir?",
+      "text": "Kızıl tilki hangi familyaya aittir?",
       "choices": [
-        "köpekgiller",
+        "Köpekgiller",
         "Lecythidaceae",
         "Bağırtlakgiller",
         "Mycobacteriaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q13187",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q13187",
-    "tr": {
-      "text": "Hindistan Cevizi hangi familyaya aittir?",
-      "choices": [
-        "Physaliidae",
-        "Crassulaceae",
-        "Jakana",
-        "Palmiye"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q1493",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q1493",
-    "tr": {
-      "text": "ananas hangi familyaya aittir?",
-      "choices": [
-        "Çiklitgiller",
-        "Kara kaplumbağası",
-        "Ananasgiller",
-        "Sphingidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q36146",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q36146",
-    "tr": {
-      "text": "incir hangi familyaya aittir?",
-      "choices": [
-        "Entamoebidae",
-        "Moraceae",
-        "loğusa otugiller",
-        "Geraniaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q12104",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q12104",
-    "tr": {
-      "text": "Beyaz yulaf hangi familyaya aittir?",
-      "choices": [
-        "buğdaygiller",
-        "Casuarinaceae",
-        "Nitrariaceae",
-        "Gryllotalpidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q37937",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q37937",
-    "tr": {
-      "text": "Tatlı patates hangi familyaya aittir?",
-      "choices": [
-        "Struthionidae",
-        "Baklagiller",
-        "Su aygırıgiller",
-        "Kahkahaçiçeğigiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q11006",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q11006",
-    "tr": {
-      "text": "Soya hangi familyaya aittir?",
-      "choices": [
-        "Pedaliaceae",
-        "Phascolarctidae",
-        "Baklagiller",
-        "Sansargiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q12099",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q12099",
-    "tr": {
-      "text": "çavdar hangi familyaya aittir?",
-      "choices": [
-        "Ailuridae",
-        "buğdaygiller",
-        "Baştankaragiller",
-        "Yılanyastığıgiller"
       ]
     },
     "en": {
@@ -513,25 +190,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q37153",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q37153",
-    "tr": {
-      "text": "avokado hangi familyaya aittir?",
-      "choices": [
-        "Kiraz kuşugiller",
-        "Defnegiller",
-        "Ağaçkakangiller",
-        "Aynakgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q33602",
     "category": "animals",
     "correct": 0,
@@ -539,48 +197,10 @@
     "tr": {
       "text": "Dev panda hangi familyaya aittir?",
       "choices": [
-        "ayıgiller",
+        "Ayıgiller",
         "Penguen",
         "Ambystomatidae",
         "Capparaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q37083",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q37083",
-    "tr": {
-      "text": "Zeytin hangi familyaya aittir?",
-      "choices": [
-        "Bombycillidae",
-        "Gökkuzgunugiller",
-        "Köstebekgiller",
-        "Zeytingiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q25237",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q25237",
-    "tr": {
-      "text": "bezelye hangi familyaya aittir?",
-      "choices": [
-        "Kızılcıkgiller",
-        "Gadidae",
-        "Baklagiller",
-        "Ötleğengiller"
       ]
     },
     "en": {
@@ -608,63 +228,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q171497",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q171497",
-    "tr": {
-      "text": "ayçiçeği hangi familyaya aittir?",
-      "choices": [
-        "Papatyagiller",
-        "kangurugiller",
-        "Nilüfergiller",
-        "Santalaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q43084",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q43084",
-    "tr": {
-      "text": "karabiber hangi familyaya aittir?",
-      "choices": [
-        "Eschrichtiidae",
-        "Kökboyasıgiller",
-        "Onagraceae",
-        "Karabibergiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q13188",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q13188",
-    "tr": {
-      "text": "Nar hangi familyaya aittir?",
-      "choices": [
-        "Pythonidae",
-        "Keseli sıçangiller",
-        "Lythraceae",
-        "Aquifoliaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q36341",
     "category": "animals",
     "correct": 1,
@@ -673,7 +236,7 @@
       "text": "Boz ayı hangi familyaya aittir?",
       "choices": [
         "Proteidae",
-        "ayıgiller",
+        "Ayıgiller",
         "Çınargiller",
         "Lucanidae"
       ]
@@ -703,25 +266,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q37383",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q37383",
-    "tr": {
-      "text": "yer fıstığı hangi familyaya aittir?",
-      "choices": [
-        "Cisticolidae",
-        "Coryphaenidae",
-        "Kertenkele",
-        "Baklagiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q25307",
     "category": "animals",
     "correct": 2,
@@ -733,25 +277,6 @@
         "Latidae",
         "Kargagiller",
         "Morchellaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q7224565",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q7224565",
-    "tr": {
-      "text": "Turp hangi familyaya aittir?",
-      "choices": [
-        "Phylloxeridae",
-        "Turpgiller",
-        "Denizaslanıgiller",
-        "Bacillaceae"
       ]
     },
     "en": {
@@ -787,8 +312,8 @@
       "text": "Kar parsı hangi familyaya aittir?",
       "choices": [
         "Palmiye",
-        "domuzgiller",
-        "ayıgiller",
+        "Domuzgiller",
+        "Ayıgiller",
         "Kedigiller"
       ]
     },
@@ -803,7 +328,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q35694",
     "tr": {
-      "text": "jaguar hangi familyaya aittir?",
+      "text": "Jaguar hangi familyaya aittir?",
       "choices": [
         "Boynuzlugiller",
         "Ördekgiller",
@@ -836,25 +361,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q26736",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q26736",
-    "tr": {
-      "text": "Karanfil hangi familyaya aittir?",
-      "choices": [
-        "Mersingiller",
-        "Doğangiller",
-        "Baykuşgiller",
-        "Ciconia"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q35517",
     "category": "animals",
     "correct": 3,
@@ -865,26 +371,7 @@
         "Fundagiller",
         "Yalıçapkınıgiller",
         "Batağan",
-        "geyik"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q41611",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q41611",
-    "tr": {
-      "text": "kişniş hangi familyaya aittir?",
-      "choices": [
-        "Kuyruksürengiller",
-        "Kendirgiller",
-        "maydanozgiller",
-        "Keseli sansargiller"
+        "Geyik"
       ]
     },
     "en": {
@@ -917,7 +404,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q36101",
     "tr": {
-      "text": "koala hangi familyaya aittir?",
+      "text": "Koala hangi familyaya aittir?",
       "choices": [
         "Phascolarctidae",
         "Timsahgiller",
@@ -931,112 +418,17 @@
     }
   },
   {
-    "id": "tr-wd-animals-q25292",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q25292",
-    "tr": {
-      "text": "hurma ağacı hangi familyaya aittir?",
-      "choices": [
-        "Alabalıkgiller",
-        "su karatavuğugiller",
-        "Çobanaldatangiller",
-        "Palmiye"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q42562",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q42562",
-    "tr": {
-      "text": "Zerdeçal hangi familyaya aittir?",
-      "choices": [
-        "Uskumrugiller",
-        "Regulidae",
-        "Zencefilgiller",
-        "Cheloniidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q2763698",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q2763698",
-    "tr": {
-      "text": "susam hangi familyaya aittir?",
-      "choices": [
-        "Semendergiller",
-        "Pedaliaceae",
-        "Kara kurbağasıgiller",
-        "Kırlangıçkuyruklular"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q83193",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q83193",
-    "tr": {
-      "text": "Marul hangi familyaya aittir?",
-      "choices": [
-        "Papatyagiller",
-        "Boidae",
-        "Örümcek kuşugiller",
-        "Saccharomycetaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q35255",
     "category": "animals",
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q35255",
     "tr": {
-      "text": "puma hangi familyaya aittir?",
+      "text": "Puma hangi familyaya aittir?",
       "choices": [
         "Nyctaginaceae",
         "Vespidae",
         "Osphronemidae",
         "Kedigiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q43511",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q43511",
-    "tr": {
-      "text": "Rezene hangi familyaya aittir?",
-      "choices": [
-        "Thymelaeaceae",
-        "Nergisgiller",
-        "maydanozgiller",
-        "Staphylococcaceae"
       ]
     },
     "en": {
@@ -1102,25 +494,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q38859",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q38859",
-    "tr": {
-      "text": "Fesleğen hangi familyaya aittir?",
-      "choices": [
-        "Alismataceae",
-        "Nalburunlu yarasa",
-        "Ballıbabagiller",
-        "Yaz kenesigiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q39624",
     "category": "animals",
     "correct": 1,
@@ -1129,7 +502,7 @@
       "text": "Ren geyiği hangi familyaya aittir?",
       "choices": [
         "Gagalı balinagiller",
-        "geyik",
+        "Geyik",
         "Cettiidae",
         "Rhabditidae"
       ]
@@ -1167,7 +540,7 @@
       "text": "Susamuru hangi familyaya aittir?",
       "choices": [
         "Rutaceae",
-        "köpekgiller",
+        "Köpekgiller",
         "Patlıcangiller",
         "Sansargiller"
       ]
@@ -1187,27 +560,8 @@
       "choices": [
         "Papatyagiller",
         "Serçe",
-        "büyük insansı maymunlar",
+        "Büyük insansı maymunlar",
         "Karabibergiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q25284",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q25284",
-    "tr": {
-      "text": "maydanoz hangi familyaya aittir?",
-      "choices": [
-        "Sinekkapangiller",
-        "maydanozgiller",
-        "büyük insansı maymunlar",
-        "Sıçangiller"
       ]
     },
     "en": {
@@ -1221,7 +575,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q83310",
     "tr": {
-      "text": "ev faresi hangi familyaya aittir?",
+      "text": "Ev faresi hangi familyaya aittir?",
       "choices": [
         "Sıçangiller",
         "Atgiller",
@@ -1240,7 +594,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q18845",
     "tr": {
-      "text": "bayağı guguk hangi familyaya aittir?",
+      "text": "Bayağı guguk hangi familyaya aittir?",
       "choices": [
         "Peçeli baykuşgiller",
         "Apidae",
@@ -1273,101 +627,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q45757",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q45757",
-    "tr": {
-      "text": "Artocarpus heterophyllus hangi familyaya aittir?",
-      "choices": [
-        "Boletaceae",
-        "Moraceae",
-        "Çullukgiller",
-        "Cimicidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q80235",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q80235",
-    "tr": {
-      "text": "Demirhindi hangi familyaya aittir?",
-      "choices": [
-        "Baklagiller",
-        "Laridae",
-        "Yayın balığı",
-        "Yeni Dünya akbabaları"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q81375",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q81375",
-    "tr": {
-      "text": "nohut hangi familyaya aittir?",
-      "choices": [
-        "Sittidae",
-        "Gavialidae",
-        "Poeciliidae",
-        "Baklagiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q81602",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q81602",
-    "tr": {
-      "text": "Kavun hangi familyaya aittir?",
-      "choices": [
-        "Asıl sırtlanlar",
-        "Uzunkuyrukgiller",
-        "Kabakgiller",
-        "Kocagözgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q42339",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q42339",
-    "tr": {
-      "text": "Phaseolus vulgaris hangi familyaya aittir?",
-      "choices": [
-        "Mugilidae",
-        "Baklagiller",
-        "Dağ bülbülügiller",
-        "Fokgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q42326",
     "category": "animals",
     "correct": 0,
@@ -1379,44 +638,6 @@
         "Madagaskar etçilleri",
         "Clupeidae",
         "Sümsük kuşugiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q102240169",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q102240169",
-    "tr": {
-      "text": "Biberiye hangi familyaya aittir?",
-      "choices": [
-        "Kadıntuzluğugiller",
-        "Bixaceae",
-        "Süsengiller",
-        "Ballıbabagiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q146212",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q146212",
-    "tr": {
-      "text": "Brassica oleracea hangi familyaya aittir?",
-      "choices": [
-        "Zambakgiller",
-        "Karıncayiyengiller",
-        "Turpgiller",
-        "Meliaceae"
       ]
     },
     "en": {
@@ -1463,25 +684,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q25469",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q25469",
-    "tr": {
-      "text": "sığırcık hangi familyaya aittir?",
-      "choices": [
-        "Bağırtlakgiller",
-        "Cardinalidae",
-        "Lecythidaceae",
-        "Sığırcık"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q43375",
     "category": "animals",
     "correct": 2,
@@ -1501,25 +703,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q45108",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q45108",
-    "tr": {
-      "text": "Keten hangi familyaya aittir?",
-      "choices": [
-        "Polyporaceae",
-        "Ketengiller",
-        "Kara kaplumbağası",
-        "Çiklitgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q25273",
     "category": "animals",
     "correct": 0,
@@ -1530,7 +713,7 @@
         "Balıkçılgiller",
         "Su örümcekleri",
         "Entamoebidae",
-        "loğusa otugiller"
+        "Loğusa otugiller"
       ]
     },
     "en": {
@@ -1558,25 +741,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q26686",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q26686",
-    "tr": {
-      "text": "Dereotu hangi familyaya aittir?",
-      "choices": [
-        "Baklagiller",
-        "Kahkahaçiçeğigiller",
-        "maydanozgiller",
-        "Su aygırıgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q41960",
     "category": "animals",
     "correct": 1,
@@ -1588,25 +752,6 @@
         "Ailuridae",
         "Phascolarctidae",
         "Pedaliaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q125337",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q125337",
-    "tr": {
-      "text": "mandalina hangi familyaya aittir?",
-      "choices": [
-        "Rutaceae",
-        "Kuyruksallayangiller",
-        "Ailuridae",
-        "Baştankaragiller"
       ]
     },
     "en": {
@@ -1639,31 +784,12 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q25485",
     "tr": {
-      "text": "büyük baştankara hangi familyaya aittir?",
+      "text": "Büyük baştankara hangi familyaya aittir?",
       "choices": [
         "Muscidae",
         "Fil",
         "Baştankaragiller",
         "Casuariidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q227997",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q227997",
-    "tr": {
-      "text": "Gölevez hangi familyaya aittir?",
-      "choices": [
-        "Arı kuşugiller",
-        "Yılanyastığıgiller",
-        "Amanitaceae",
-        "Çamgiller"
       ]
     },
     "en": {
@@ -1696,7 +822,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q121439",
     "tr": {
-      "text": "rakun hangi familyaya aittir?",
+      "text": "Rakun hangi familyaya aittir?",
       "choices": [
         "Ambystomatidae",
         "Passifloraceae",
@@ -1715,7 +841,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q41692",
     "tr": {
-      "text": "katır hangi familyaya aittir?",
+      "text": "Katır hangi familyaya aittir?",
       "choices": [
         "Gökkuzgunugiller",
         "Percidae",
@@ -1776,7 +902,7 @@
       "choices": [
         "Nilüfergiller",
         "Mantidae",
-        "kangurugiller",
+        "Kangurugiller",
         "Sazangiller"
       ]
     },
@@ -1829,7 +955,7 @@
     "correct": 0,
     "source_url": "https://www.wikidata.org/wiki/Q41181",
     "tr": {
-      "text": "kaya kartalı hangi familyaya aittir?",
+      "text": "Kaya kartalı hangi familyaya aittir?",
       "choices": [
         "Atmacagiller",
         "Gentianaceae",
@@ -1853,26 +979,7 @@
         "Misk geyiğigiller",
         "Manolyagiller",
         "Vespertilionidae",
-        "geyik"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q80024",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q80024",
-    "tr": {
-      "text": "Pomelo hangi familyaya aittir?",
-      "choices": [
-        "Coryphaenidae",
-        "Mitsukurinidae",
-        "Rutaceae",
-        "Kertenkele"
+        "Geyik"
       ]
     },
     "en": {
@@ -1945,67 +1052,10 @@
     "tr": {
       "text": "Altıngöz hangi familyaya aittir?",
       "choices": [
-        "domuzgiller",
+        "Domuzgiller",
         "Caricaceae",
         "Ördekgiller",
-        "ayıgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q111346",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q111346",
-    "tr": {
-      "text": "Tarla sarmaşığı hangi familyaya aittir?",
-      "choices": [
-        "Turpgiller",
-        "Kahkahaçiçeğigiller",
-        "Ördekgiller",
-        "Boynuzlugiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q155825",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q155825",
-    "tr": {
-      "text": "Sinekkapan bitkisi hangi familyaya aittir?",
-      "choices": [
-        "Droseraceae",
-        "Güvercingiller",
-        "Sarıasmagiller",
-        "Yunusgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q158722",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q158722",
-    "tr": {
-      "text": "Kafur ağacı hangi familyaya aittir?",
-      "choices": [
-        "Baykuşgiller",
-        "Karabatakgiller",
-        "Doğangiller",
-        "Defnegiller"
+        "Ayıgiller"
       ]
     },
     "en": {
@@ -2082,25 +1132,6 @@
         "Xiphiidae",
         "Timsahgiller",
         "Atgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q182448",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q182448",
-    "tr": {
-      "text": "Kına hangi familyaya aittir?",
-      "choices": [
-        "su karatavuğugiller",
-        "Toygiller",
-        "Lythraceae",
-        "Çobanaldatangiller"
       ]
     },
     "en": {
@@ -2325,8 +1356,8 @@
     "tr": {
       "text": "Bayağı Fok hangi familyaya aittir?",
       "choices": [
-        "köpekgiller",
-        "buğdaygiller",
+        "Köpekgiller",
+        "Buğdaygiller",
         "Fokgiller",
         "Patlıcangiller"
       ]
@@ -2366,26 +1397,7 @@
         "Gergedan",
         "Ballıbabagiller",
         "Sinekkapangiller",
-        "büyük insansı maymunlar"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q3071706",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q3071706",
-    "tr": {
-      "text": "Ficus religiosa hangi familyaya aittir?",
-      "choices": [
-        "Oluklu balinagiller",
-        "Rakungiller",
-        "Atgiller",
-        "Moraceae"
+        "Büyük insansı maymunlar"
       ]
     },
     "en": {
@@ -2399,7 +1411,7 @@
     "correct": 2,
     "source_url": "https://www.wikidata.org/wiki/Q514809",
     "tr": {
-      "text": "sultan papağanı hangi familyaya aittir?",
+      "text": "Sultan papağanı hangi familyaya aittir?",
       "choices": [
         "Apidae",
         "İspinozgiller",
@@ -2439,7 +1451,7 @@
     "tr": {
       "text": "Gözlüklü ayı hangi familyaya aittir?",
       "choices": [
-        "ayıgiller",
+        "Ayıgiller",
         "Papağangiller",
         "Boletaceae",
         "Çullukgiller"
@@ -2461,45 +1473,7 @@
         "Yayın balığı",
         "Kunduzgiller",
         "Laridae",
-        "ayıgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q146269",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q146269",
-    "tr": {
-      "text": "Ak kavak hangi familyaya aittir?",
-      "choices": [
-        "Gavialidae",
-        "Ebenaceae",
-        "Söğütgiller",
-        "Poeciliidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q147064",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q147064",
-    "tr": {
-      "text": "Kara kavak hangi familyaya aittir?",
-      "choices": [
-        "Köpeksi maymunlar",
-        "Söğütgiller",
-        "Uzunkuyrukgiller",
-        "Asıl sırtlanlar"
+        "Ayıgiller"
       ]
     },
     "en": {
@@ -2519,63 +1493,6 @@
         "Droseraceae",
         "Mugilidae",
         "Dağ bülbülügiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q156895",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q156895",
-    "tr": {
-      "text": "Adi huş hangi familyaya aittir?",
-      "choices": [
-        "Clupeidae",
-        "Papirüsgiller",
-        "Madagaskar etçilleri",
-        "Betulaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q157307",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q157307",
-    "tr": {
-      "text": "Ak dut hangi familyaya aittir?",
-      "choices": [
-        "Bixaceae",
-        "Kaktüsgiller",
-        "Moraceae",
-        "Süsengiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q158608",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q158608",
-    "tr": {
-      "text": "Sapsız meşe hangi familyaya aittir?",
-      "choices": [
-        "Aligatorgiller",
-        "Fagaceae",
-        "Karıncayiyengiller",
-        "Zambakgiller"
       ]
     },
     "en": {
@@ -2744,7 +1661,7 @@
       "text": "Lekeli semender hangi familyaya aittir?",
       "choices": [
         "Semendergiller",
-        "maydanozgiller",
+        "Maydanozgiller",
         "Karatavukgiller",
         "Phascolarctidae"
       ]
@@ -2812,25 +1729,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q3391243",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q3391243",
-    "tr": {
-      "text": "Saccharum officinarum hangi familyaya aittir?",
-      "choices": [
-        "buğdaygiller",
-        "Enterobacteriaceae",
-        "Arı kuşugiller",
-        "Amanitaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q12267692",
     "category": "animals",
     "correct": 3,
@@ -2861,25 +1759,6 @@
         "Hodangiller",
         "Kara kurbağasıgiller",
         "Penguen"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161040",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q161040",
-    "tr": {
-      "text": "Karadut hangi familyaya aittir?",
-      "choices": [
-        "Plantaginaceae",
-        "Moraceae",
-        "Percidae",
-        "Gökkuzgunugiller"
       ]
     },
     "en": {
@@ -2936,7 +1815,7 @@
         "Mantidae",
         "Violaceae",
         "Boynuzlugiller",
-        "kangurugiller"
+        "Kangurugiller"
       ]
     },
     "en": {
@@ -3021,25 +1900,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q218462",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q218462",
-    "tr": {
-      "text": "Frenk maydanozu hangi familyaya aittir?",
-      "choices": [
-        "Chanidae",
-        "maydanozgiller",
-        "Mitsukurinidae",
-        "Coryphaenidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q26607",
     "category": "animals",
     "correct": 0,
@@ -3097,25 +1957,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q61105",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q61105",
-    "tr": {
-      "text": "Lübnan sediri hangi familyaya aittir?",
-      "choices": [
-        "Zencefilgiller",
-        "Çamgiller",
-        "Caricaceae",
-        "domuzgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q105784",
     "category": "animals",
     "correct": 0,
@@ -3123,7 +1964,7 @@
     "tr": {
       "text": "Homo heidelbergensis hangi familyaya aittir?",
       "choices": [
-        "büyük insansı maymunlar",
+        "Büyük insansı maymunlar",
         "Kargagiller",
         "Turpgiller",
         "Ördekgiller"
@@ -3192,63 +2033,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q149851",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q149851",
-    "tr": {
-      "text": "Sequoiadendron giganteum hangi familyaya aittir?",
-      "choices": [
-        "Servigiller",
-        "Betulaceae",
-        "Urticaceae",
-        "Kendirgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q156928",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q156928",
-    "tr": {
-      "text": "Gilaburu hangi familyaya aittir?",
-      "choices": [
-        "Moringaceae",
-        "Beyaz balinagiller",
-        "Oxalidaceae",
-        "Adoxaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q157408",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q157408",
-    "tr": {
-      "text": "Dar yapraklı sinirli ot hangi familyaya aittir?",
-      "choices": [
-        "Xiphiidae",
-        "Kirpigiller",
-        "Plantaginaceae",
-        "Timsahgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q184518",
     "category": "animals",
     "correct": 1,
@@ -3259,26 +2043,7 @@
         "Hypericaceae",
         "Ağaçkakangiller",
         "Toygiller",
-        "su karatavuğugiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q186451",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q186451",
-    "tr": {
-      "text": "Kavak mantarı hangi familyaya aittir?",
-      "choices": [
-        "Pleurotaceae",
-        "Hydnaceae",
-        "Sarmaşıkgiller",
-        "Regulidae"
+        "Su karatavuğugiller"
       ]
     },
     "en": {
@@ -3344,25 +2109,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q193449",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q193449",
-    "tr": {
-      "text": "longan hangi familyaya aittir?",
-      "choices": [
-        "Sapindaceae",
-        "Korsanmartıgiller",
-        "Russulaceae",
-        "Nergisgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q204814",
     "category": "animals",
     "correct": 3,
@@ -3420,25 +2166,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q227690",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q227690",
-    "tr": {
-      "text": "Agaricus bisporus hangi familyaya aittir?",
-      "choices": [
-        "Agaricaceae",
-        "Dennstaedtiaceae",
-        "Sparidae",
-        "Nalburunlu yarasa"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q26574",
     "category": "animals",
     "correct": 3,
@@ -3486,8 +2213,8 @@
       "choices": [
         "Kedigiller",
         "Yağmurcungiller",
-        "buğdaygiller",
-        "köpekgiller"
+        "Buğdaygiller",
+        "Köpekgiller"
       ]
     },
     "en": {
@@ -3520,7 +2247,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q53745",
     "tr": {
-      "text": "harpia kartalı hangi familyaya aittir?",
+      "text": "Harpia kartalı hangi familyaya aittir?",
       "choices": [
         "Sinekkapangiller",
         "Sülüngiller",
@@ -3545,63 +2272,6 @@
         "Kırlangıç",
         "Kuyruksallayangiller",
         "Atgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q146935",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q146935",
-    "tr": {
-      "text": "Himalaya sediri hangi familyaya aittir?",
-      "choices": [
-        "Yelvegiller",
-        "Çamgiller",
-        "İspinozgiller",
-        "Apidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q158808",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q158808",
-    "tr": {
-      "text": "Cyperus papyrus hangi familyaya aittir?",
-      "choices": [
-        "Papirüsgiller",
-        "Gelincikgiller",
-        "Söğütgiller",
-        "Semizotugiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q159565",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q159565",
-    "tr": {
-      "text": "Keçi söğüdü hangi familyaya aittir?",
-      "choices": [
-        "Boletaceae",
-        "Rhamnaceae",
-        "Papağangiller",
-        "Söğütgiller"
       ]
     },
     "en": {
@@ -3636,8 +2306,8 @@
     "tr": {
       "text": "Karsak hangi familyaya aittir?",
       "choices": [
-        "düğün çiçeğigiller",
-        "köpekgiller",
+        "Düğün çiçeğigiller",
+        "Köpekgiller",
         "Ebenaceae",
         "Gavialidae"
       ]
@@ -3903,28 +2573,9 @@
       "text": "Berberi koyunu hangi familyaya aittir?",
       "choices": [
         "Karatavukgiller",
-        "geyik",
-        "maydanozgiller",
+        "Geyik",
+        "Maydanozgiller",
         "Boynuzlugiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q33943",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q33943",
-    "tr": {
-      "text": "Acai üzümü hangi familyaya aittir?",
-      "choices": [
-        "Balıkçılgiller",
-        "Ketengiller",
-        "Palmiye",
-        "Kuyruksallayangiller"
       ]
     },
     "en": {
@@ -3944,44 +2595,6 @@
         "Atmacagiller",
         "Caviidae",
         "Dikburungiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q379746",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q379746",
-    "tr": {
-      "text": "Argan hangi familyaya aittir?",
-      "choices": [
-        "Sapotaceae",
-        "Tavşan",
-        "Zürafagiller",
-        "Fil"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q389185",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q389185",
-    "tr": {
-      "text": "Broussonetia papyrifera hangi familyaya aittir?",
-      "choices": [
-        "Arı kuşugiller",
-        "Sağangiller",
-        "Enterobacteriaceae",
-        "Moraceae"
       ]
     },
     "en": {
@@ -4075,27 +2688,8 @@
       "choices": [
         "Yediuyuklayangiller",
         "Lepismatidae",
-        "geyik",
+        "Geyik",
         "Adoxaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q6122027",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q6122027",
-    "tr": {
-      "text": "Mersin hangi familyaya aittir?",
-      "choices": [
-        "Acrocephalidae",
-        "Mersingiller",
-        "Violaceae",
-        "Mantidae"
       ]
     },
     "en": {
@@ -4142,44 +2736,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q750467",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q750467",
-    "tr": {
-      "text": "Rami hangi familyaya aittir?",
-      "choices": [
-        "Sivrisinek",
-        "Belonidae",
-        "Urticaceae",
-        "Gentianaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q759876",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q759876",
-    "tr": {
-      "text": "Tagetes erecta hangi familyaya aittir?",
-      "choices": [
-        "Tropaeolaceae",
-        "Papatyagiller",
-        "Muzgiller",
-        "Manolyagiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q83774",
     "category": "animals",
     "correct": 0,
@@ -4204,7 +2760,7 @@
     "correct": 3,
     "source_url": "https://www.wikidata.org/wiki/Q104867606",
     "tr": {
-      "text": "çizgili öteğen hangi familyaya aittir?",
+      "text": "Çizgili öteğen hangi familyaya aittir?",
       "choices": [
         "Octopodidae",
         "Bathyergidae",
@@ -4227,7 +2783,7 @@
       "choices": [
         "Cetotheriidae",
         "Ispanakgiller",
-        "büyük insansı maymunlar",
+        "Büyük insansı maymunlar",
         "Agamidae"
       ]
     },
@@ -4248,215 +2804,6 @@
         "Atmacagiller",
         "Sciadopityaceae",
         "Lentibulariaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q146025",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q146025",
-    "tr": {
-      "text": "Mavi ladin hangi familyaya aittir?",
-      "choices": [
-        "Çamgiller",
-        "Kabakgiller",
-        "Zencefilgiller",
-        "Caricaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q156288",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q156288",
-    "tr": {
-      "text": "Latin çiçeği hangi familyaya aittir?",
-      "choices": [
-        "Turpgiller",
-        "Lythraceae",
-        "Kargagiller",
-        "Tropaeolaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q156687",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q156687",
-    "tr": {
-      "text": "Pseudotsuga menziesii hangi familyaya aittir?",
-      "choices": [
-        "Ornithorhynchidae",
-        "Gugukgiller",
-        "Çamgiller",
-        "Güvercingiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q157071",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q157071",
-    "tr": {
-      "text": "Fiğ hangi familyaya aittir?",
-      "choices": [
-        "Sazangiller",
-        "Baklagiller",
-        "Atmacagiller",
-        "Karabatakgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161097",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q161097",
-    "tr": {
-      "text": "Abaka hangi familyaya aittir?",
-      "choices": [
-        "Muzgiller",
-        "Turnagiller",
-        "Yağmurcungiller",
-        "Varanidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161116",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q161116",
-    "tr": {
-      "text": "Magnolia grandiflora hangi familyaya aittir?",
-      "choices": [
-        "Urticaceae",
-        "Çaygiller",
-        "Betulaceae",
-        "Manolyagiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161180",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q161180",
-    "tr": {
-      "text": "Helvacı kabağı hangi familyaya aittir?",
-      "choices": [
-        "Beyaz balinagiller",
-        "Clusiaceae",
-        "Kabakgiller",
-        "Oxalidaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161416",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q161416",
-    "tr": {
-      "text": "Cornus sanguinea hangi familyaya aittir?",
-      "choices": [
-        "Anonagiller",
-        "Kızılcıkgiller",
-        "Kirpigiller",
-        "Xiphiidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161421",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q161421",
-    "tr": {
-      "text": "Çiçekli dişbudak hangi familyaya aittir?",
-      "choices": [
-        "Zeytingiller",
-        "Hanımeligiller",
-        "Hypericaceae",
-        "Toygiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161704",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q161704",
-    "tr": {
-      "text": "Çit sarmaşığı hangi familyaya aittir?",
-      "choices": [
-        "Sarmaşıkgiller",
-        "Opisthocomidae",
-        "Hydnaceae",
-        "Kahkahaçiçeğigiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q165213",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q165213",
-    "tr": {
-      "text": "İndigo ağacı hangi familyaya aittir?",
-      "choices": [
-        "Nymphalidae",
-        "Kakadu",
-        "Baklagiller",
-        "Makigiller"
       ]
     },
     "en": {
@@ -4531,7 +2878,7 @@
       "choices": [
         "Rheidae",
         "Çulha kuşugiller",
-        "geyik",
+        "Geyik",
         "Lophiidae"
       ]
     },
@@ -4567,7 +2914,7 @@
     "tr": {
       "text": "Elaphurus davidianus hangi familyaya aittir?",
       "choices": [
-        "geyik",
+        "Geyik",
         "Mycobacteriaceae",
         "Rafflesiaceae",
         "Congridae"
@@ -4625,7 +2972,7 @@
       "text": "Afgan tilkisi hangi familyaya aittir?",
       "choices": [
         "Geraniaceae",
-        "köpekgiller",
+        "Köpekgiller",
         "Colchicaceae",
         "Streptococcaceae"
       ]
@@ -4646,7 +2993,7 @@
         "Örümcek kuşugiller",
         "Gryllotalpidae",
         "Kedigiller",
-        "buğdaygiller"
+        "Buğdaygiller"
       ]
     },
     "en": {
@@ -4666,25 +3013,6 @@
         "Struthionidae",
         "Defnegiller",
         "Kara kurbağasıgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q243381",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q243381",
-    "tr": {
-      "text": "Macrolepiota procera hangi familyaya aittir?",
-      "choices": [
-        "Sülüngiller",
-        "Sansargiller",
-        "Agaricaceae",
-        "Ballıbabagiller"
       ]
     },
     "en": {
@@ -4750,44 +3078,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q271582",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q271582",
-    "tr": {
-      "text": "Sahil çamı hangi familyaya aittir?",
-      "choices": [
-        "Rhamnaceae",
-        "Viperidae",
-        "Çamgiller",
-        "Papağangiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q271937",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q271937",
-    "tr": {
-      "text": "Peyote hangi familyaya aittir?",
-      "choices": [
-        "Aynakgiller",
-        "Kaktüsgiller",
-        "Kılıçgagagiller",
-        "Kunduzgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q272293",
     "category": "animals",
     "correct": 0,
@@ -4797,27 +3087,8 @@
       "choices": [
         "Boynuzlugiller",
         "Capparaceae",
-        "düğün çiçeğigiller",
+        "Düğün çiçeğigiller",
         "Ebenaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q275160",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q275160",
-    "tr": {
-      "text": "Ficus benjamina hangi familyaya aittir?",
-      "choices": [
-        "Köpeksi maymunlar",
-        "Bombycillidae",
-        "Dalıcımartıgiller",
-        "Moraceae"
       ]
     },
     "en": {
@@ -4835,7 +3106,7 @@
       "choices": [
         "Yabani kimyongiller",
         "Ötleğengiller",
-        "büyük insansı maymunlar",
+        "Büyük insansı maymunlar",
         "Droseraceae"
       ]
     },
@@ -4893,7 +3164,7 @@
         "Aligatorgiller",
         "Eschrichtiidae",
         "Ançous",
-        "köpekgiller"
+        "Köpekgiller"
       ]
     },
     "en": {
@@ -4997,25 +3268,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q623489",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q623489",
-    "tr": {
-      "text": "Cedrus atlantica hangi familyaya aittir?",
-      "choices": [
-        "Bacillaceae",
-        "Çamgiller",
-        "Oklu kirpigiller",
-        "Suillaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q726389",
     "category": "animals",
     "correct": 0,
@@ -5061,29 +3313,10 @@
     "tr": {
       "text": "Kızıl ibikli kız kuşu hangi familyaya aittir?",
       "choices": [
-        "geyik",
+        "Geyik",
         "Mersingiller",
         "Yağmurcungiller",
-        "maydanozgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q7535",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q7535",
-    "tr": {
-      "text": "Ravent hangi familyaya aittir?",
-      "choices": [
-        "Sığırcık",
-        "Kuzukulağıgiller",
-        "Ketengiller",
-        "Balıkçılgiller"
+        "Maydanozgiller"
       ]
     },
     "en": {
@@ -5111,63 +3344,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q81671",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q81671",
-    "tr": {
-      "text": "Brezilya fındığı hangi familyaya aittir?",
-      "choices": [
-        "Zürafagiller",
-        "Fundagiller",
-        "Tavşan",
-        "Lecythidaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q852660",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q852660",
-    "tr": {
-      "text": "Ashwagandha hangi familyaya aittir?",
-      "choices": [
-        "Sağangiller",
-        "Keseli sansargiller",
-        "Patlıcangiller",
-        "Enterobacteriaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q112917",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q112917",
-    "tr": {
-      "text": "Bistorta officinalis hangi familyaya aittir?",
-      "choices": [
-        "Vitaceae",
-        "Kuzukulağıgiller",
-        "Gergedan",
-        "Fagaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q128002",
     "category": "animals",
     "correct": 0,
@@ -5187,120 +3363,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q130971",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q130971",
-    "tr": {
-      "text": "Mycobacterium tuberculosis hangi familyaya aittir?",
-      "choices": [
-        "Plantaginaceae",
-        "Alabalıkgiller",
-        "Sapotaceae",
-        "Mycobacteriaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q148920",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q148920",
-    "tr": {
-      "text": "Doğu Karadeniz göknarı hangi familyaya aittir?",
-      "choices": [
-        "Gymnotidae",
-        "Cheloniidae",
-        "Çamgiller",
-        "Pieridae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q157618",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q157618",
-    "tr": {
-      "text": "Şahtere otu hangi familyaya aittir?",
-      "choices": [
-        "Kırlangıçkuyruklular",
-        "Gelincikgiller",
-        "Lepismatidae",
-        "Yediuyuklayangiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161232",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q161232",
-    "tr": {
-      "text": "Mentha aquatica hangi familyaya aittir?",
-      "choices": [
-        "Ballıbabagiller",
-        "Saccharomycetaceae",
-        "Acrocephalidae",
-        "Violaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q161888",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q161888",
-    "tr": {
-      "text": "Rafflesia arnoldii hangi familyaya aittir?",
-      "choices": [
-        "Simaroubaceae",
-        "Nyctaginaceae",
-        "Erythroxylaceae",
-        "Rafflesiaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q178547",
-    "category": "animals",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q178547",
-    "tr": {
-      "text": "Hindiba hangi familyaya aittir?",
-      "choices": [
-        "Helodermatidae",
-        "Staphylococcaceae",
-        "Papatyagiller",
-        "Musurgiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q205935",
     "category": "animals",
     "correct": 1,
@@ -5309,7 +3371,7 @@
       "text": "Falkland tilkisi hangi familyaya aittir?",
       "choices": [
         "Tukan",
-        "köpekgiller",
+        "Köpekgiller",
         "Belonidae",
         "Sivrisinek"
       ]
@@ -5396,25 +3458,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q220662",
-    "category": "animals",
-    "correct": 0,
-    "source_url": "https://www.wikidata.org/wiki/Q220662",
-    "tr": {
-      "text": "İmparator mantarı hangi familyaya aittir?",
-      "choices": [
-        "Amanitaceae",
-        "Arap bülbülügiller",
-        "Rhynochetidae",
-        "Sciadopityaceae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q245181",
     "category": "animals",
     "correct": 3,
@@ -5453,25 +3496,6 @@
     }
   },
   {
-    "id": "tr-wd-animals-q255375",
-    "category": "animals",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q255375",
-    "tr": {
-      "text": "Adi çitlembik hangi familyaya aittir?",
-      "choices": [
-        "Sıçangiller",
-        "Kendirgiller",
-        "Gugukgiller",
-        "Ornithorhynchidae"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-animals-q27098",
     "category": "animals",
     "correct": 0,
@@ -5483,25 +3507,6 @@
         "Sincap",
         "Sazangiller",
         "Atmacagiller"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-animals-q272945",
-    "category": "animals",
-    "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q272945",
-    "tr": {
-      "text": "Kargabüken hangi familyaya aittir?",
-      "choices": [
-        "Yağmurcungiller",
-        "Peçeli baykuşgiller",
-        "Turnagiller",
-        "Loganiaceae"
       ]
     },
     "en": {
@@ -5613,7 +3618,7 @@
       "text": "İrlanda geyiği hangi familyaya aittir?",
       "choices": [
         "Fokgiller",
-        "geyik",
+        "Geyik",
         "Kakadu",
         "Nymphalidae"
       ]
@@ -5631,7 +3636,7 @@
     "tr": {
       "text": "Yengeç yiyen tilki hangi familyaya aittir?",
       "choices": [
-        "köpekgiller",
+        "Köpekgiller",
         "Sümsük kuşugiller",
         "Drosophilidae",
         "Karanfilgiller"

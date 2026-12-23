@@ -2420,10 +2420,10 @@
     "tr": {
       "text": "Yarıçapı r olan çemberin çevresi nedir?",
       "choices": [
-        "2πr",
-        "πr²",
-        "πr",
-        "4r"
+        "2Πr",
+        "Πr²",
+        "Πr",
+        "4R"
       ]
     },
     "en": {
@@ -2496,10 +2496,10 @@
     "tr": {
       "text": "x² − 5x + 6 = 0 denkleminin kökleri nelerdir?",
       "choices": [
-        "2 ve 3",
-        "1 ve 6",
-        "−2 ve −3",
-        "5 ve 6"
+        "2 Ve 3",
+        "1 Ve 6",
+        "−2 Ve −3",
+        "5 Ve 6"
       ]
     },
     "en": {
@@ -2517,7 +2517,7 @@
       "choices": [
         "1",
         "0",
-        "tan x",
+        "Tan x",
         "2"
       ]
     },
@@ -2534,9 +2534,9 @@
     "tr": {
       "text": "f(x) = x² fonksiyonunun türevi nedir?",
       "choices": [
-        "2x",
-        "x",
-        "x³/3",
+        "2X",
+        "X",
+        "X³/3",
         "2"
       ]
     },
@@ -2553,10 +2553,10 @@
     "tr": {
       "text": "∫ 1/x dx integrali nedir?",
       "choices": [
-        "ln|x| + C",
-        "x² + C",
-        "1/x² + C",
-        "eˣ + C"
+        "Ln|x| + C",
+        "X² + C",
+        "1/X² + C",
+        "Eˣ + C"
       ]
     },
     "en": {
@@ -2631,8 +2631,8 @@
       "choices": [
         "0",
         "1",
-        "π",
-        "i"
+        "Π",
+        "İ"
       ]
     },
     "en": {
@@ -2707,7 +2707,7 @@
       "choices": [
         "Sıfır olmayan bir v için A·v = λ·v",
         "A·λ = v",
-        "det(A) = λ²",
+        "Det(A) = λ²",
         "A’nın izi her zaman λ’dır"
       ]
     },
@@ -2838,10 +2838,10 @@
     "tr": {
       "text": "eˣ fonksiyonunun türevi nedir?",
       "choices": [
-        "eˣ",
-        "x·eˣ⁻¹",
-        "ln x",
-        "1/x"
+        "Eˣ",
+        "X·eˣ⁻¹",
+        "Ln x",
+        "1/X"
       ]
     },
     "en": {
@@ -2857,10 +2857,10 @@
     "tr": {
       "text": "sin x fonksiyonunun türevi nedir?",
       "choices": [
-        "cos x",
-        "−cos x",
-        "−sin x",
-        "tan x"
+        "Cos x",
+        "−Cos x",
+        "−Sin x",
+        "Tan x"
       ]
     },
     "en": {
@@ -2895,10 +2895,10 @@
     "tr": {
       "text": "Zincir kuralına göre (x² + 1)³ fonksiyonunun türevi nedir?",
       "choices": [
-        "6x(x² + 1)²",
-        "3(x² + 1)²",
-        "2x(x² + 1)³",
-        "3x²"
+        "6X(x² + 1)²",
+        "3(X² + 1)²",
+        "2X(x² + 1)³",
+        "3X²"
       ]
     },
     "en": {
@@ -2934,9 +2934,9 @@
       "text": "∑ 1/n (harmonik seri) için hangisi doğrudur?",
       "choices": [
         "Iraksaktır (sonsuza gider)",
-        "2’ye yakınsar",
-        "1’e yakınsar",
-        "π’ye yakınsar"
+        "2’Ye yakınsar",
+        "1’E yakınsar",
+        "Π’ye yakınsar"
       ]
     },
     "en": {
@@ -3030,7 +3030,7 @@
       "choices": [
         "−1",
         "1",
-        "i",
+        "İ",
         "0"
       ]
     },
@@ -3047,7 +3047,7 @@
     "tr": {
       "text": "L’Hôpital kuralı ne zaman kullanılır?",
       "choices": [
-        "0/0 ya da ∞/∞ belirsizliğindeki limitlerde",
+        "0/0 Ya da ∞/∞ belirsizliğindeki limitlerde",
         "Her türev hesabında",
         "İntegral alırken",
         "Matris çarpımında"
@@ -3220,8 +3220,8 @@
       "choices": [
         "1",
         "0",
-        "a",
-        "p"
+        "A",
+        "P"
       ]
     },
     "en": {
@@ -3237,10 +3237,10 @@
     "tr": {
       "text": "Diferansiyel denklem dy/dx = y’nin genel çözümü nedir?",
       "choices": [
-        "y = C·eˣ",
-        "y = x + C",
-        "y = C·x²",
-        "y = sin x + C"
+        "Y = C·eˣ",
+        "Y = x + C",
+        "Y = C·x²",
+        "Y = sin x + C"
       ]
     },
     "en": {
@@ -3503,10 +3503,10 @@
     "tr": {
       "text": "Asitlerin pH değeri için hangisi doğrudur?",
       "choices": [
-        "7’den küçüktür",
-        "7’ye eşittir",
-        "7’den büyüktür",
-        "14’e eşittir"
+        "7’Den küçüktür",
+        "7’Ye eşittir",
+        "7’Den büyüktür",
+        "14’E eşittir"
       ]
     },
     "en": {
@@ -3560,10 +3560,10 @@
     "tr": {
       "text": "Işığın boşluktaki hızı yaklaşık kaçtır?",
       "choices": [
-        "300.000 km/s",
-        "150.000 km/s",
-        "30.000 km/s",
-        "3.000.000 km/s"
+        "300.000 Km/s",
+        "150.000 Km/s",
+        "30.000 Km/s",
+        "3.000.000 Km/s"
       ]
     },
     "en": {

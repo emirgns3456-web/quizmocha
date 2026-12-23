@@ -2,16 +2,16 @@
   {
     "id": "flag-TR",
     "category": "flags",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Turkey",
     "image": "flag:TR",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Türkiye",
-        "Almanya",
-        "Fransa",
-        "İtalya"
+        "Haiti",
+        "Honduras",
+        "Hırvatistan",
+        "Türkiye"
       ]
     },
     "en": {
@@ -33,10 +33,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Fransa",
+        "Nauru",
         "Almanya",
-        "İtalya",
-        "İspanya"
+        "Niue",
+        "Yeni Zelanda"
       ]
     },
     "en": {
@@ -52,16 +52,16 @@
   {
     "id": "flag-FR",
     "category": "flags",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_France",
     "image": "flag:FR",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "İtalya",
-        "İspanya",
+        "Ukrayna",
         "Fransa",
-        "Birleşik Krallık"
+        "Uganda",
+        "Amerika Birleşik Devletleri"
       ]
     },
     "en": {
@@ -77,16 +77,16 @@
   {
     "id": "flag-IT",
     "category": "flags",
-    "correct": 3,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Italy",
     "image": "flag:IT",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "İspanya",
-        "Birleşik Krallık",
-        "Amerika Birleşik Devletleri",
-        "İtalya"
+        "Yunanistan",
+        "Ekvator Ginesi",
+        "İtalya",
+        "Guatemala"
       ]
     },
     "en": {
@@ -102,16 +102,16 @@
   {
     "id": "flag-ES",
     "category": "flags",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Spain",
     "image": "flag:ES",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "İspanya",
-        "Birleşik Krallık",
-        "Amerika Birleşik Devletleri",
-        "Japonya"
+        "Kiribati",
+        "Kırgızistan",
+        "Kamboçya",
+        "İspanya"
       ]
     },
     "en": {
@@ -127,16 +127,16 @@
   {
     "id": "flag-GB",
     "category": "flags",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_the_United_Kingdom",
     "image": "flag:GB",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Amerika Birleşik Devletleri",
-        "Birleşik Krallık",
-        "Japonya",
-        "Çin"
+        "Benin",
+        "Bahreyn",
+        "Burundi",
+        "Birleşik Krallık"
       ]
     },
     "en": {
@@ -152,16 +152,16 @@
   {
     "id": "flag-US",
     "category": "flags",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
     "image": "flag:US",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Japonya",
-        "Çin",
         "Amerika Birleşik Devletleri",
-        "Rusya"
+        "Tanzanya",
+        "Ukrayna",
+        "Uganda"
       ]
     },
     "en": {
@@ -177,16 +177,16 @@
   {
     "id": "flag-JP",
     "category": "flags",
-    "correct": 3,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Japan",
     "image": "flag:JP",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Çin",
-        "Rusya",
-        "Brezilya",
-        "Japonya"
+        "Nikaragua",
+        "Nijerya",
+        "Japonya",
+        "Hollanda"
       ]
     },
     "en": {
@@ -202,16 +202,16 @@
   {
     "id": "flag-CN",
     "category": "flags",
-    "correct": 0,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_China",
     "image": "flag:CN",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "Bosna-Hersek",
         "Çin",
-        "Rusya",
-        "Brezilya",
-        "Kanada"
+        "Barbados",
+        "Bangladeş"
       ]
     },
     "en": {
@@ -227,16 +227,16 @@
   {
     "id": "flag-RU",
     "category": "flags",
-    "correct": 1,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Russia",
     "image": "flag:RU",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Brezilya",
         "Rusya",
-        "Kanada",
-        "Avustralya"
+        "Bahamalar",
+        "Butan",
+        "Botsvana"
       ]
     },
     "en": {
@@ -252,16 +252,16 @@
   {
     "id": "flag-BR",
     "category": "flags",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Brazil",
     "image": "flag:BR",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Kanada",
-        "Avustralya",
         "Brezilya",
-        "Mısır"
+        "Doğu Timor",
+        "Türkmenistan",
+        "Tunus"
       ]
     },
     "en": {
@@ -277,16 +277,16 @@
   {
     "id": "flag-CA",
     "category": "flags",
-    "correct": 3,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Canada",
     "image": "flag:CA",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Avustralya",
-        "Mısır",
-        "Hindistan",
-        "Kanada"
+        "Guam",
+        "Guatemala",
+        "Kanada",
+        "Gine-Bissau"
       ]
     },
     "en": {
@@ -302,16 +302,16 @@
   {
     "id": "flag-AU",
     "category": "flags",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Australia",
     "image": "flag:AU",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Avustralya",
-        "Mısır",
-        "Hindistan",
-        "Meksika"
+        "Polonya",
+        "Filipinler",
+        "Pakistan",
+        "Avustralya"
       ]
     },
     "en": {
@@ -333,10 +333,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Hindistan",
+        "Grenada",
         "Mısır",
-        "Meksika",
-        "Güney Kore"
+        "Gürcistan",
+        "Fransız Guyanası"
       ]
     },
     "en": {
@@ -358,10 +358,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Meksika",
-        "Güney Kore",
+        "Avusturya",
+        "Arjantin",
         "Hindistan",
-        "Hollanda"
+        "Avustralya"
       ]
     },
     "en": {
@@ -383,9 +383,9 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Güney Kore",
-        "Hollanda",
-        "İsveç",
+        "Fransız Polinezyası",
+        "Panama",
+        "Peru",
         "Meksika"
       ]
     },
@@ -402,16 +402,16 @@
   {
     "id": "flag-KR",
     "category": "flags",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_South_Korea",
     "image": "flag:KR",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "Faroe Adaları",
+        "Mikronezya",
         "Güney Kore",
-        "Hollanda",
-        "İsveç",
-        "Norveç"
+        "Fransa"
       ]
     },
     "en": {
@@ -427,16 +427,16 @@
   {
     "id": "flag-NL",
     "category": "flags",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_the_Netherlands",
     "image": "flag:NL",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "İsveç",
-        "Hollanda",
-        "Norveç",
-        "Yunanistan"
+        "Grönland",
+        "Gana",
+        "Cebelitarık",
+        "Hollanda"
       ]
     },
     "en": {
@@ -458,10 +458,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Norveç",
-        "Yunanistan",
+        "Mali",
+        "Kuzey Makedonya",
         "İsveç",
-        "Portekiz"
+        "Myanmar"
       ]
     },
     "en": {
@@ -477,16 +477,16 @@
   {
     "id": "flag-NO",
     "category": "flags",
-    "correct": 3,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Norway",
     "image": "flag:NO",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Yunanistan",
-        "Portekiz",
-        "Polonya",
-        "Norveç"
+        "İsrail",
+        "İrlanda",
+        "Norveç",
+        "Man Adası"
       ]
     },
     "en": {
@@ -509,9 +509,9 @@
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
         "Yunanistan",
-        "Portekiz",
-        "Polonya",
-        "Arjantin"
+        "Uruguay",
+        "Özbekistan",
+        "Vatikan"
       ]
     },
     "en": {
@@ -527,16 +527,16 @@
   {
     "id": "flag-PT",
     "category": "flags",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Portugal",
     "image": "flag:PT",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Polonya",
-        "Portekiz",
-        "Arjantin",
-        "Ukrayna"
+        "Marshall Adaları",
+        "Karadağ",
+        "Madagaskar",
+        "Portekiz"
       ]
     },
     "en": {
@@ -558,10 +558,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Arjantin",
-        "Ukrayna",
+        "Gine",
+        "Gambiya",
         "Polonya",
-        "İsviçre"
+        "Ekvator Ginesi"
       ]
     },
     "en": {
@@ -577,16 +577,16 @@
   {
     "id": "flag-AR",
     "category": "flags",
-    "correct": 3,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Argentina",
     "image": "flag:AR",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Ukrayna",
-        "İsviçre",
-        "Avusturya",
-        "Arjantin"
+        "Monako",
+        "Arjantin",
+        "Moldova",
+        "Karadağ"
       ]
     },
     "en": {
@@ -602,16 +602,16 @@
   {
     "id": "flag-UA",
     "category": "flags",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Ukraine",
     "image": "flag:UA",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "Rusya",
+        "Sırbistan",
         "Ukrayna",
-        "İsviçre",
-        "Avusturya",
-        "Belçika"
+        "Ruanda"
       ]
     },
     "en": {
@@ -627,16 +627,16 @@
   {
     "id": "flag-CH",
     "category": "flags",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Switzerland",
     "image": "flag:CH",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Avusturya",
+        "Norveç",
+        "Hollanda",
         "İsviçre",
-        "Belçika",
-        "İrlanda"
+        "Nepal"
       ]
     },
     "en": {
@@ -652,16 +652,16 @@
   {
     "id": "flag-AT",
     "category": "flags",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Austria",
     "image": "flag:AT",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Belçika",
-        "İrlanda",
         "Avusturya",
-        "Danimarka"
+        "Mozambik",
+        "Namibya",
+        "Yeni Kaledonya"
       ]
     },
     "en": {
@@ -677,16 +677,16 @@
   {
     "id": "flag-BE",
     "category": "flags",
-    "correct": 3,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Belgium",
     "image": "flag:BE",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "İrlanda",
-        "Danimarka",
-        "Finlandiya",
-        "Belçika"
+        "Kolombiya",
+        "Belçika",
+        "Kosta Rika",
+        "Küba"
       ]
     },
     "en": {
@@ -702,16 +702,16 @@
   {
     "id": "flag-IE",
     "category": "flags",
-    "correct": 0,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Ireland",
     "image": "flag:IE",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "İsveç",
         "İrlanda",
-        "Danimarka",
-        "Finlandiya",
-        "İzlanda"
+        "Singapur",
+        "Slovenya"
       ]
     },
     "en": {
@@ -727,16 +727,16 @@
   {
     "id": "flag-DK",
     "category": "flags",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Denmark",
     "image": "flag:DK",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Finlandiya",
-        "Danimarka",
-        "İzlanda",
-        "Yeni Zelanda"
+        "São Tomé ve Príncipe",
+        "Surinam",
+        "Güney Sudan",
+        "Danimarka"
       ]
     },
     "en": {
@@ -752,16 +752,16 @@
   {
     "id": "flag-FI",
     "category": "flags",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Finland",
     "image": "flag:FI",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "İzlanda",
-        "Yeni Zelanda",
+        "Mauritius",
         "Finlandiya",
-        "Endonezya"
+        "Maldivler",
+        "Malavi"
       ]
     },
     "en": {
@@ -783,9 +783,9 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Yeni Zelanda",
-        "Endonezya",
-        "Tayland",
+        "Fiji",
+        "Etiyopya",
+        "Finlandiya",
         "İzlanda"
       ]
     },
@@ -802,16 +802,16 @@
   {
     "id": "flag-NZ",
     "category": "flags",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_New_Zealand",
     "image": "flag:NZ",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "Filipinler",
+        "Papua Yeni Gine",
         "Yeni Zelanda",
-        "Endonezya",
-        "Tayland",
-        "Vietnam"
+        "Pakistan"
       ]
     },
     "en": {
@@ -827,16 +827,16 @@
   {
     "id": "flag-ID",
     "category": "flags",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Indonesia",
     "image": "flag:ID",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Tayland",
+        "Polonya",
+        "Pakistan",
         "Endonezya",
-        "Vietnam",
-        "Filipinler"
+        "Porto Riko"
       ]
     },
     "en": {
@@ -852,16 +852,16 @@
   {
     "id": "flag-TH",
     "category": "flags",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Thailand",
     "image": "flag:TH",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Vietnam",
-        "Filipinler",
+        "Trinidad ve Tobago",
         "Tayland",
-        "Malezya"
+        "Tuvalu",
+        "Tayvan"
       ]
     },
     "en": {
@@ -877,16 +877,16 @@
   {
     "id": "flag-VN",
     "category": "flags",
-    "correct": 3,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Vietnam",
     "image": "flag:VN",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Filipinler",
-        "Malezya",
-        "Singapur",
-        "Vietnam"
+        "Endonezya",
+        "Macaristan",
+        "Vietnam",
+        "İrlanda"
       ]
     },
     "en": {
@@ -909,9 +909,9 @@
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
         "Filipinler",
-        "Malezya",
-        "Singapur",
-        "Pakistan"
+        "Çin",
+        "Kolombiya",
+        "Kosta Rika"
       ]
     },
     "en": {
@@ -927,16 +927,16 @@
   {
     "id": "flag-MY",
     "category": "flags",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Malaysia",
     "image": "flag:MY",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Singapur",
+        "Suudi Arabistan",
+        "Ruanda",
         "Malezya",
-        "Pakistan",
-        "Suudi Arabistan"
+        "Solomon Adaları"
       ]
     },
     "en": {
@@ -952,16 +952,16 @@
   {
     "id": "flag-SG",
     "category": "flags",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Singapore",
     "image": "flag:SG",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Pakistan",
-        "Suudi Arabistan",
+        "Nikaragua",
         "Singapur",
-        "Birleşik Arap Emirlikleri"
+        "Hollanda",
+        "Norveç"
       ]
     },
     "en": {
@@ -983,9 +983,9 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Suudi Arabistan",
-        "Birleşik Arap Emirlikleri",
-        "İsrail",
+        "Etiyopya",
+        "Eritre",
+        "İspanya",
         "Pakistan"
       ]
     },
@@ -1002,16 +1002,16 @@
   {
     "id": "flag-SA",
     "category": "flags",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Saudi_Arabia",
     "image": "flag:SA",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "Fiji",
+        "Finlandiya",
         "Suudi Arabistan",
-        "Birleşik Arap Emirlikleri",
-        "İsrail",
-        "İran"
+        "Mikronezya"
       ]
     },
     "en": {
@@ -1027,16 +1027,16 @@
   {
     "id": "flag-AE",
     "category": "flags",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_the_United_Arab_Emirates",
     "image": "flag:AE",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "İsrail",
-        "Birleşik Arap Emirlikleri",
-        "İran",
-        "Nijerya"
+        "Brunei",
+        "Benin",
+        "Bermuda",
+        "Birleşik Arap Emirlikleri"
       ]
     },
     "en": {
@@ -1052,16 +1052,16 @@
   {
     "id": "flag-IL",
     "category": "flags",
-    "correct": 2,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Israel",
     "image": "flag:IL",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "İran",
-        "Nijerya",
         "İsrail",
-        "Güney Afrika"
+        "Tayland",
+        "Tacikistan",
+        "Doğu Timor"
       ]
     },
     "en": {
@@ -1077,16 +1077,16 @@
   {
     "id": "flag-IR",
     "category": "flags",
-    "correct": 3,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Iran",
     "image": "flag:IR",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Nijerya",
-        "Güney Afrika",
-        "Kenya",
-        "İran"
+        "İran",
+        "Kosta Rika",
+        "Küba",
+        "Yeşil Burun Adaları"
       ]
     },
     "en": {
@@ -1102,16 +1102,16 @@
   {
     "id": "flag-NG",
     "category": "flags",
-    "correct": 0,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Nigeria",
     "image": "flag:NG",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "Cook Adaları",
         "Nijerya",
-        "Güney Afrika",
-        "Kenya",
-        "Fas"
+        "Şili",
+        "Kamerun"
       ]
     },
     "en": {
@@ -1133,10 +1133,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Kenya",
+        "Suudi Arabistan",
         "Güney Afrika",
-        "Fas",
-        "Kolombiya"
+        "Solomon Adaları",
+        "Seyşeller"
       ]
     },
     "en": {
@@ -1152,16 +1152,16 @@
   {
     "id": "flag-KE",
     "category": "flags",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Kenya",
     "image": "flag:KE",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Fas",
-        "Kolombiya",
+        "Filistin",
         "Kenya",
-        "Şili"
+        "Portekiz",
+        "Palau"
       ]
     },
     "en": {
@@ -1183,9 +1183,9 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Kolombiya",
-        "Şili",
-        "Peru",
+        "Kırgızistan",
+        "Japonya",
+        "Kenya",
         "Fas"
       ]
     },
@@ -1209,9 +1209,9 @@
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
         "Kolombiya",
-        "Şili",
-        "Peru",
-        "Küba"
+        "Belize",
+        "Kanada",
+        "Kongo Demokratik Cumhuriyeti"
       ]
     },
     "en": {
@@ -1227,16 +1227,16 @@
   {
     "id": "flag-CL",
     "category": "flags",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Chile",
     "image": "flag:CL",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Peru",
-        "Şili",
-        "Küba",
-        "Çekya"
+        "Trinidad ve Tobago",
+        "Tonga",
+        "Türkiye",
+        "Şili"
       ]
     },
     "en": {
@@ -1252,16 +1252,16 @@
   {
     "id": "flag-PE",
     "category": "flags",
-    "correct": 2,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Peru",
     "image": "flag:PE",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Küba",
-        "Çekya",
-        "Peru",
-        "Macaristan"
+        "Saint Vincent ve Grenadinler",
+        "Özbekistan",
+        "Vatikan",
+        "Peru"
       ]
     },
     "en": {
@@ -1277,16 +1277,16 @@
   {
     "id": "flag-CU",
     "category": "flags",
-    "correct": 3,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Cuba",
     "image": "flag:CU",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Çekya",
-        "Macaristan",
-        "Romanya",
-        "Küba"
+        "Gabon",
+        "Fransa",
+        "Küba",
+        "Birleşik Krallık"
       ]
     },
     "en": {
@@ -1302,16 +1302,16 @@
   {
     "id": "flag-CZ",
     "category": "flags",
-    "correct": 0,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_the_Czech_Republic",
     "image": "flag:CZ",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "Moritanya",
+        "Makao",
         "Çekya",
-        "Macaristan",
-        "Romanya",
-        "Bulgaristan"
+        "Malta"
       ]
     },
     "en": {
@@ -1327,16 +1327,16 @@
   {
     "id": "flag-HU",
     "category": "flags",
-    "correct": 1,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Hungary",
     "image": "flag:HU",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Romanya",
-        "Macaristan",
-        "Bulgaristan",
-        "Hırvatistan"
+        "Nijer",
+        "Namibya",
+        "Yeni Kaledonya",
+        "Macaristan"
       ]
     },
     "en": {
@@ -1358,10 +1358,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Bulgaristan",
-        "Hırvatistan",
+        "Vietnam",
+        "Venezuela",
         "Romanya",
-        "Sırbistan"
+        "Vanuatu"
       ]
     },
     "en": {
@@ -1383,9 +1383,9 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Hırvatistan",
-        "Sırbistan",
-        "Azerbaycan",
+        "Yunanistan",
+        "Gine",
+        "Ekvator Ginesi",
         "Bulgaristan"
       ]
     },
@@ -1402,16 +1402,16 @@
   {
     "id": "flag-HR",
     "category": "flags",
-    "correct": 0,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Croatia",
     "image": "flag:HR",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
+        "Güney Kore",
         "Hırvatistan",
-        "Sırbistan",
-        "Azerbaycan",
-        "Gürcistan"
+        "Kuveyt",
+        "Cayman Adaları"
       ]
     },
     "en": {
@@ -1433,10 +1433,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Azerbaycan",
+        "Avusturya",
         "Sırbistan",
-        "Gürcistan",
-        "Kazakistan"
+        "Avustralya",
+        "Aruba"
       ]
     },
     "en": {
@@ -1452,16 +1452,16 @@
   {
     "id": "flag-AZ",
     "category": "flags",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Azerbaijan",
     "image": "flag:AZ",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Gürcistan",
-        "Kazakistan",
+        "Togo",
         "Azerbaycan",
-        "Katar"
+        "Tayland",
+        "Tacikistan"
       ]
     },
     "en": {
@@ -1477,16 +1477,16 @@
   {
     "id": "flag-GE",
     "category": "flags",
-    "correct": 3,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Georgia",
     "image": "flag:GE",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Kazakistan",
-        "Katar",
-        "Kuveyt",
-        "Gürcistan"
+        "Cezayir",
+        "Gürcistan",
+        "Ekvador",
+        "Estonya"
       ]
     },
     "en": {
@@ -1502,16 +1502,16 @@
   {
     "id": "flag-KZ",
     "category": "flags",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan",
     "image": "flag:KZ",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Kazakistan",
-        "Katar",
-        "Kuveyt",
-        "Tunus"
+        "Sri Lanka",
+        "Saint Lucia",
+        "Lihtenştayn",
+        "Kazakistan"
       ]
     },
     "en": {
@@ -1527,16 +1527,16 @@
   {
     "id": "flag-QA",
     "category": "flags",
-    "correct": 1,
+    "correct": 0,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Qatar",
     "image": "flag:QA",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Kuveyt",
         "Katar",
-        "Tunus",
-        "Cezayir"
+        "Singapur",
+        "Slovenya",
+        "Slovakya"
       ]
     },
     "en": {
@@ -1552,16 +1552,16 @@
   {
     "id": "flag-KW",
     "category": "flags",
-    "correct": 2,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Kuwait",
     "image": "flag:KW",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Tunus",
-        "Cezayir",
+        "Guam",
         "Kuveyt",
-        "Etiyopya"
+        "Gine-Bissau",
+        "Guyana"
       ]
     },
     "en": {
@@ -1577,16 +1577,16 @@
   {
     "id": "flag-TN",
     "category": "flags",
-    "correct": 3,
+    "correct": 1,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Tunisia",
     "image": "flag:TN",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Cezayir",
-        "Etiyopya",
-        "Gana",
-        "Tunus"
+        "Cibuti",
+        "Tunus",
+        "Danimarka",
+        "Dominika"
       ]
     },
     "en": {
@@ -1609,9 +1609,9 @@
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
         "Cezayir",
-        "Etiyopya",
-        "Gana",
-        "Ekvador"
+        "Belçika",
+        "Burkina Faso",
+        "Bulgaristan"
       ]
     },
     "en": {
@@ -1627,16 +1627,16 @@
   {
     "id": "flag-ET",
     "category": "flags",
-    "correct": 1,
+    "correct": 2,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Ethiopia",
     "image": "flag:ET",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Gana",
+        "Lüksemburg",
+        "Litvanya",
         "Etiyopya",
-        "Ekvador",
-        "Uruguay"
+        "Letonya"
       ]
     },
     "en": {
@@ -1658,10 +1658,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Ekvador",
-        "Uruguay",
+        "Saint Kitts ve Nevis",
+        "Komorlar",
         "Gana",
-        "Bolivya"
+        "Kuzey Kore"
       ]
     },
     "en": {
@@ -1683,9 +1683,9 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Uruguay",
-        "Bolivya",
-        "Türkiye",
+        "İsviçre",
+        "Orta Afrika Cumhuriyeti",
+        "Kongo Cumhuriyeti",
         "Ekvador"
       ]
     },
@@ -1702,16 +1702,16 @@
   {
     "id": "flag-UY",
     "category": "flags",
-    "correct": 0,
+    "correct": 3,
     "source_url": "https://en.wikipedia.org/wiki/Flag_of_Uruguay",
     "image": "flag:UY",
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Uruguay",
-        "Bolivya",
-        "Türkiye",
-        "Almanya"
+        "Afganistan",
+        "Andorra",
+        "Birleşik Arap Emirlikleri",
+        "Uruguay"
       ]
     },
     "en": {
@@ -1733,10 +1733,10 @@
     "tr": {
       "text": "Bu hangi ülkenin bayrağı?",
       "choices": [
-        "Türkiye",
+        "Slovenya",
         "Bolivya",
-        "Almanya",
-        "Fransa"
+        "Slovakya",
+        "Sierra Leone"
       ]
     },
     "en": {

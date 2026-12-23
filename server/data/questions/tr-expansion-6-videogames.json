@@ -1,102 +1,1502 @@
 [
-{"id":"tr-50-videogames-001","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Mojang_Studios","tr":{"text":"Minecraft oyununu geliştiren İsveçli stüdyo hangisidir?","choices":["Mojang","Valve","Rockstar Games","Bethesda"]}},
-{"id":"tr-50-videogames-002","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Mojang_Studios","tr":{"text":"Microsoft, Minecraft'ın sahibi Mojang'ı hangi yıl satın almıştır?","choices":["2014","2020","2010","2018"]}},
-{"id":"tr-50-videogames-003","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Creeper_(Minecraft)","tr":{"text":"Minecraft'ta oyuncuya yaklaşınca patlayan yeşil yaratık hangisidir?","choices":["Creeper","Enderman","Zombie","Skeleton"]}},
-{"id":"tr-50-videogames-004","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Minecraft","tr":{"text":"Minecraft'ta elektrik devreleri kurmak için kullanılan malzeme hangisidir?","choices":["Quartz","Lapis","Obsidian","Redstone"]}},
-{"id":"tr-50-videogames-005","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Luigi","tr":{"text":"Super Mario serisinde Mario'nun kardeşi hangisidir?","choices":["Luigi","Yoshi","Toad","Wario"]}},
-{"id":"tr-50-videogames-006","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Princess_Peach","tr":{"text":"Super Mario serisinde Bowser'ın kaçırdığı prenses hangisidir?","choices":["Peach","Rosalina","Zelda","Daisy"]}},
-{"id":"tr-50-videogames-007","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Bowser","tr":{"text":"Super Mario serisinin baş düşmanı hangisidir?","choices":["Bowser","Eggman","Sephiroth","Ganondorf"]}},
-{"id":"tr-50-videogames-008","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Super_Mushroom","tr":{"text":"Super Mario'da Mario'yu büyüten mantar hangisidir?","choices":["Poison Mushroom","Super Mushroom","Fire Flower","Star"]}},
-{"id":"tr-50-videogames-009","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)","tr":{"text":"The Legend of Zelda serisinin ana kahramanı hangisidir?","choices":["Navi","Link","Ganon","Zelda"]}},
-{"id":"tr-50-videogames-010","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Princess_Zelda","tr":{"text":"The Legend of Zelda serisine adını veren prenses hangisidir?","choices":["Daisy","Peach","Zelda","Rosalina"]}},
-{"id":"tr-50-videogames-011","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Ganon","tr":{"text":"The Legend of Zelda serisinin baş düşmanı hangisidir?","choices":["Ganon","Dracula","Bowser","Sephiroth"]}},
-{"id":"tr-50-videogames-012","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Shigeru_Miyamoto","tr":{"text":"The Legend of Zelda serisinin yaratıcılarından biri olan Nintendo tasarımcısı kimdir?","choices":["Hideo Kojima","Satoshi Tajiri","Toru Iwatani","Shigeru Miyamoto"]}},
-{"id":"tr-50-videogames-013","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Tetris","tr":{"text":"Tetris oyunu hangi ülkede geliştirilmiştir?","choices":["Japonya","Amerika Birleşik Devletleri","Almanya","Sovyetler Birliği"]}},
-{"id":"tr-50-videogames-014","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Alexey_Pajitnov","tr":{"text":"Tetris'i geliştiren yazılımcı kimdir?","choices":["Toru Iwatani","Satoshi Tajiri","Alexey Pajitnov","Aleksey Pajitnov"]}},
-{"id":"tr-50-videogames-015","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Tetris","tr":{"text":"Tetris ilk kez hangi yıl ortaya çıkmıştır?","choices":["1990","1978","1995","1984"]}},
-{"id":"tr-50-videogames-016","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Toru_Iwatani","tr":{"text":"Pac-Man karakterini tasarlayan kişi kimdir?","choices":["Satoshi Tajiri","Toru Iwatani","Shigeru Miyamoto","Hideo Kojima"]}},
-{"id":"tr-50-videogames-017","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Pac-Man","tr":{"text":"Pac-Man oyununu yayımlayan şirket hangisidir?","choices":["Namco","Nintendo","Atari","Sega"]}},
-{"id":"tr-50-videogames-018","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Space_Invaders","tr":{"text":"Space Invaders oyununu yayımlayan şirket hangisidir?","choices":["Atari","Namco","Konami","Taito"]}},
-{"id":"tr-50-videogames-019","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Space_Invaders","tr":{"text":"Space Invaders ilk kez hangi yıl yayımlanmıştır?","choices":["1972","1978","1991","1984"]}},
-{"id":"tr-50-videogames-020","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Pong","tr":{"text":"Pong oyununu piyasaya süren şirket hangisidir?","choices":["Sega","Nintendo","Namco","Atari"]}},
-{"id":"tr-50-videogames-021","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Nolan_Bushnell","tr":{"text":"Atari şirketinin kurucularından biri kimdir?","choices":["Sid Meier","Shigeru Miyamoto","Nolan Bushnell","Gabe Newell"]}},
-{"id":"tr-50-videogames-022","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Donkey_Kong","tr":{"text":"Donkey Kong oyunundaki dev maymun karakteri hangi türdendir?","choices":["Orangutan","Babun","Şempanze","Goril"]}},
-{"id":"tr-50-videogames-023","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Donkey_Kong","tr":{"text":"Donkey Kong oyunu ilk kez hangi yıl yayımlanmıştır?","choices":["1975","1987","1991","1981"]}},
-{"id":"tr-50-videogames-024","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Mario","tr":{"text":"Donkey Kong'da \"Jumpman\" adıyla tanıtılan karakter sonradan hangi ismi almıştır?","choices":["Luigi","Sonic","Link","Mario"]}},
-{"id":"tr-50-videogames-025","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Street_Fighter_II","tr":{"text":"Street Fighter II dövüş oyunu hangi yıl yayımlanmıştır?","choices":["1991","1985","1995","2000"]}},
-{"id":"tr-50-videogames-026","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Scorpion_(Mortal_Kombat)","tr":{"text":"Mortal Kombat serisinin ikonik sarı ninja karakteri hangisidir?","choices":["Reptile","Raiden","Scorpion","Sub-Zero"]}},
-{"id":"tr-50-videogames-027","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Mishima_clan","tr":{"text":"Tekken dövüş oyunu serisinde merkezde yer alan aile hangisidir?","choices":["Mishima","Kazama","Chang","Williams"]}},
-{"id":"tr-50-videogames-028","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Final_Fantasy","tr":{"text":"Final Fantasy oyun serisini yayımlayan şirket hangisidir?","choices":["Square Enix","Sega","Capcom","Konami"]}},
-{"id":"tr-50-videogames-029","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Cloud_Strife","tr":{"text":"Final Fantasy VII oyununun ana karakteri kimdir?","choices":["Cloud Strife","Squall Leonhart","Sephiroth","Tidus"]}},
-{"id":"tr-50-videogames-030","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Sephiroth","tr":{"text":"Final Fantasy VII oyununun baş düşmanı kimdir?","choices":["Kuja","Kefka","Sin","Sephiroth"]}},
-{"id":"tr-50-videogames-031","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Yuji_Horii","tr":{"text":"Dragon Quest oyun serisinin yaratıcısı kimdir?","choices":["Yuji Horii","Hironobu Sakaguchi","Shigeru Miyamoto","Hideo Kojima"]}},
-{"id":"tr-50-videogames-032","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Satoshi_Tajiri","tr":{"text":"Pokémon serisinin yaratıcısı kimdir?","choices":["Satoshi Tajiri","Hideo Kojima","Toru Iwatani","Shigeru Miyamoto"]}},
-{"id":"tr-50-videogames-033","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Pikachu","tr":{"text":"Pokémon serisinin sarı elektrikli ikonik karakteri hangisidir?","choices":["Squirtle","Pikachu","Bulbasaur","Charmander"]}},
-{"id":"tr-50-videogames-034","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Pikachu","tr":{"text":"Pikachu hangi Pokémon türüne aittir?","choices":["Çim","Ateş","Su","Elektrik"]}},
-{"id":"tr-50-videogames-035","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Pok%C3%A9_Ball","tr":{"text":"Pokémon yakalamak için kullanılan küre biçimli aletin adı nedir?","choices":["Poké Ball","Capture Sphere","Monster Orb","Poké Pod"]}},
-{"id":"tr-50-videogames-036","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Game_Boy","tr":{"text":"Game Boy taşınabilir oyun konsolunu üreten şirket hangisidir?","choices":["Sony","Nintendo","Atari","Sega"]}},
-{"id":"tr-50-videogames-037","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Nintendo","tr":{"text":"Nintendo şirketi hangi yılda kurulmuştur?","choices":["1972","1889","1990","1983"]}},
-{"id":"tr-50-videogames-038","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Nintendo","tr":{"text":"Nintendo kurulduğunda hangi ürünleri üretiyordu?","choices":["Hanafuda oyun kartları","Oyun konsolları","Cep telefonları","Elektrikli süpürgeler"]}},
-{"id":"tr-50-videogames-039","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Nintendo","tr":{"text":"Nintendo'nun merkezi hangi Japon şehrindedir?","choices":["Tokyo","Nagoya","Osaka","Kyoto"]}},
-{"id":"tr-50-videogames-040","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Wii","tr":{"text":"Nintendo Wii konsolunun temel özelliği nedir?","choices":["Hareket algılayan kumandası","4K çözünürlüğü","Dokunmatik ekranı","Sanal gerçeklik gözlüğü"]}},
-{"id":"tr-50-videogames-041","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Nintendo_Entertainment_System","tr":{"text":"NES konsolunun açılımı nedir?","choices":["Nintendo Extended System","New Entertainment System","Nintendo Electronic System","Nintendo Entertainment System"]}},
-{"id":"tr-50-videogames-042","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System","tr":{"text":"SNES konsolunun açılımı nedir?","choices":["Super Nintendo Entertainment System","Super New Entertainment System","Second Nintendo Entertainment System","Super Nintendo Electronic System"]}},
-{"id":"tr-50-videogames-043","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Sega_Mega_Drive","tr":{"text":"Sega'nın 16 bit dönemdeki popüler konsolu hangisidir?","choices":["Dreamcast","Saturn","Mega Drive","Game Gear"]}},
-{"id":"tr-50-videogames-044","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Tails_(Sonic_the_Hedgehog)","tr":{"text":"Sonic the Hedgehog'un iki kuyruklu tilki arkadaşı hangisidir?","choices":["Shadow","Knuckles","Amy Rose","Tails"]}},
-{"id":"tr-50-videogames-045","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Doctor_Eggman","tr":{"text":"Sonic serisinin baş düşmanı olan bilim insanı hangisidir?","choices":["Dr. Wily","Dr. Neo Cortex","Dr. Eggman","Dr. Nefarious"]}},
-{"id":"tr-50-videogames-046","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Dreamcast","tr":{"text":"Sega'nın son ev oyun konsolu hangisidir?","choices":["Saturn","Mega Drive","Dreamcast","Game Gear"]}},
-{"id":"tr-50-videogames-047","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Xbox","tr":{"text":"Xbox markasını bünyesinde bulunduran ABD'li teknoloji şirketi hangisidir?","choices":["Nintendo","Sony","Sega","Microsoft"]}},
-{"id":"tr-50-videogames-048","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Xbox_(console)","tr":{"text":"İlk Xbox konsolu hangi yıl piyasaya sürülmüştür?","choices":["1995","2001","2005","2013"]}},
-{"id":"tr-50-videogames-049","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Master_Chief","tr":{"text":"Halo oyun serisinin ana karakteri kimdir?","choices":["Master Chief","Doomguy","Commander Shepard","Marcus Fenix"]}},
-{"id":"tr-50-videogames-050","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Bungie","tr":{"text":"Halo serisinin ilk oyununu geliştiren stüdyo hangisidir?","choices":["Epic Games","Bungie","343 Industries","id Software"]}},
-{"id":"tr-50-videogames-051","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/PlayStation_(console)","tr":{"text":"İlk PlayStation konsolu Japonya'da hangi yıl çıkmıştır?","choices":["2001","1998","1989","1994"]}},
-{"id":"tr-50-videogames-052","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/PlayStation_2","tr":{"text":"Tüm zamanların en çok satan oyun konsolu hangisidir?","choices":["Nintendo Switch","Xbox 360","PlayStation 2","PlayStation 4"]}},
-{"id":"tr-50-videogames-053","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/PlayStation_5","tr":{"text":"PlayStation 5 konsolu hangi yıl piyasaya sürülmüştür?","choices":["2022","2016","2013","2020"]}},
-{"id":"tr-50-videogames-054","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Kratos","tr":{"text":"God of War serisinin ana karakteri kimdir?","choices":["Thor","Atreus","Zeus","Kratos"]}},
-{"id":"tr-50-videogames-055","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/The_Last_of_Us","tr":{"text":"The Last of Us oyununun iki ana karakteri kimlerdir?","choices":["Kratos ve Atreus","Master Chief ve Cortana","Nathan ve Elena","Joel ve Ellie"]}},
-{"id":"tr-50-videogames-056","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Naughty_Dog","tr":{"text":"The Last of Us oyununu geliştiren stüdyo hangisidir?","choices":["Naughty Dog","Santa Monica Studio","Insomniac Games","Guerrilla Games"]}},
-{"id":"tr-50-videogames-057","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Nathan_Drake","tr":{"text":"Uncharted serisinin ana karakteri kimdir?","choices":["Indiana Jones","Lara Croft","Nathan Drake","Joel"]}},
-{"id":"tr-50-videogames-058","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Crash_Bandicoot","tr":{"text":"Crash Bandicoot karakterini yaratan stüdyo hangisidir?","choices":["Rare","Naughty Dog","Sucker Punch","Insomniac Games"]}},
-{"id":"tr-50-videogames-059","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Arthur_Morgan","tr":{"text":"Red Dead Redemption 2 oyununun ana karakteri kimdir?","choices":["Dutch van der Linde","Arthur Morgan","Micah Bell","John Marston"]}},
-{"id":"tr-50-videogames-060","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Rockstar_Games","tr":{"text":"Red Dead Redemption 2 oyununu geliştiren stüdyo hangisidir?","choices":["Rockstar Games","Bethesda","Ubisoft","CD Projekt Red"]}},
-{"id":"tr-50-videogames-061","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Grand_Theft_Auto","tr":{"text":"Grand Theft Auto serisini geliştiren stüdyo hangisidir?","choices":["Epic Games","Valve","Rockstar Games","Activision"]}},
-{"id":"tr-50-videogames-062","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Los_Santos","tr":{"text":"Grand Theft Auto V oyununun geçtiği kurgusal şehir hangisidir?","choices":["Liberty City","Night City","Los Santos","Vice City"]}},
-{"id":"tr-50-videogames-063","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Grand_Theft_Auto_V","tr":{"text":"Grand Theft Auto V'te oynanabilen kaç ana karakter vardır?","choices":["2","3","1","4"]}},
-{"id":"tr-50-videogames-064","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)","tr":{"text":"Grand Theft Auto serisinin ilk oyunu hangi yıl yayımlanmıştır?","choices":["1991","2008","1997","2001"]}},
-{"id":"tr-50-videogames-065","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/The_Elder_Scrolls","tr":{"text":"The Elder Scrolls oyun serisini yayımlayan şirket hangisidir?","choices":["CD Projekt Red","Obsidian Entertainment","Bethesda Softworks","BioWare"]}},
-{"id":"tr-50-videogames-066","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim","tr":{"text":"The Elder Scrolls V: Skyrim'de oyuncunun unvanı nedir?","choices":["Vault Dweller","Dragonborn","Witcher","Chosen One"]}},
-{"id":"tr-50-videogames-067","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Vault_Boy","tr":{"text":"Fallout serisinin maskotu olan çizgi karakter hangisidir?","choices":["Vault Boy","Super Mutant","Deathclaw","Pip-Boy"]}},
-{"id":"tr-50-videogames-068","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Commander_Shepard","tr":{"text":"Mass Effect serisinin ana karakteri kimdir?","choices":["Kratos","Commander Shepard","Gordon Freeman","Master Chief"]}},
-{"id":"tr-50-videogames-069","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/BioWare","tr":{"text":"Mass Effect serisini geliştiren stüdyo hangisidir?","choices":["Riot Games","Bethesda","BioWare","Bungie"]}},
-{"id":"tr-50-videogames-070","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Baldur's_Gate_3","tr":{"text":"Baldur's Gate 3 oyununu geliştiren stüdyo hangisidir?","choices":["BioWare","Obsidian Entertainment","Larian Studios","CD Projekt Red"]}},
-{"id":"tr-50-videogames-071","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Cyberpunk_2077","tr":{"text":"Cyberpunk 2077 oyununu geliştiren stüdyo hangisidir?","choices":["CD Projekt Red","Rockstar Games","Epic Games","Bethesda"]}},
-{"id":"tr-50-videogames-072","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Night_City","tr":{"text":"Cyberpunk 2077 oyununun geçtiği kurgusal şehir hangisidir?","choices":["Night City","Liberty City","Los Santos","Neo Paris"]}},
-{"id":"tr-50-videogames-073","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/CD_Projekt_Red","tr":{"text":"The Witcher oyun üçlemesini geliştiren stüdyo hangisidir?","choices":["FromSoftware","CD Projekt Red","Bethesda","BioWare"]}},
-{"id":"tr-50-videogames-074","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Ciri","tr":{"text":"The Witcher serisinde Geralt'ın evlatlık kızı hangisidir?","choices":["Vesemir","Yennefer","Ciri","Triss"]}},
-{"id":"tr-50-videogames-075","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/FromSoftware","tr":{"text":"Dark Souls serisini geliştiren stüdyo hangisidir?","choices":["Capcom","Konami","Bandai Namco","FromSoftware"]}},
-{"id":"tr-50-videogames-076","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Hidetaka_Miyazaki","tr":{"text":"Dark Souls serisinin yaratıcısı olan yönetmen kimdir?","choices":["Shigeru Miyamoto","Hidetaka Miyazaki","Hideo Kojima","Yuji Horii"]}},
-{"id":"tr-50-videogames-077","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Elden_Ring","tr":{"text":"Elden Ring oyununun dünya tasarımına katkıda bulunan yazar kimdir?","choices":["George R. R. Martin","Andrzej Sapkowski","Stephen King","J. R. R. Tolkien"]}},
-{"id":"tr-50-videogames-078","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Overwatch","tr":{"text":"Overwatch oyununu geliştiren şirket hangisidir?","choices":["Blizzard Entertainment","Epic Games","Riot Games","Valve"]}},
-{"id":"tr-50-videogames-079","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/World_of_Warcraft","tr":{"text":"World of Warcraft oyununu geliştiren şirket hangisidir?","choices":["NCSoft","Square Enix","Blizzard Entertainment","Riot Games"]}},
-{"id":"tr-50-videogames-080","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/StarCraft","tr":{"text":"StarCraft oyununu geliştiren şirket hangisidir?","choices":["Blizzard Entertainment","Activision","Epic Games","Valve"]}},
-{"id":"tr-50-videogames-081","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/League_of_Legends","tr":{"text":"League of Legends oyununu geliştiren şirket hangisidir?","choices":["Valve","Blizzard Entertainment","Epic Games","Riot Games"]}},
-{"id":"tr-50-videogames-082","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Dota_2","tr":{"text":"Dota 2 oyununu geliştiren şirket hangisidir?","choices":["Valve","Riot Games","IceFrog","Blizzard Entertainment"]}},
-{"id":"tr-50-videogames-083","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Counter-Strike","tr":{"text":"Counter-Strike oyun serisini geliştiren şirket hangisidir?","choices":["Riot Games","Electronic Arts","Valve","Activision"]}},
-{"id":"tr-50-videogames-084","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Gordon_Freeman","tr":{"text":"Half-Life serisinin ana karakteri kimdir?","choices":["Chell","Alyx Vance","Barney Calhoun","Gordon Freeman"]}},
-{"id":"tr-50-videogames-085","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Steam_(service)","tr":{"text":"Steam dijital oyun platformunun sahibi hangi şirkettir?","choices":["Epic Games","Valve","Sony","Electronic Arts"]}},
-{"id":"tr-50-videogames-086","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Gabe_Newell","tr":{"text":"Valve şirketinin kurucularından biri kimdir?","choices":["Nolan Bushnell","Hideo Kojima","Gabe Newell","Satoshi Tajiri"]}},
-{"id":"tr-50-videogames-087","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Among_Us","tr":{"text":"Among Us oyununu geliştiren stüdyo hangisidir?","choices":["Rovio","Supercell","Mediatonic","InnerSloth"]}},
-{"id":"tr-50-videogames-088","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Among_Us","tr":{"text":"Among Us'ta oyuncuları öldüren gizli rol hangisidir?","choices":["Impostor","Jester","Sheriff","Crewmate"]}},
-{"id":"tr-50-videogames-089","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Fortnite","tr":{"text":"Fortnite oyununu geliştiren şirket hangisidir?","choices":["Activision","Epic Games","Valve","Riot Games"]}},
-{"id":"tr-50-videogames-090","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Unreal_Engine","tr":{"text":"Unreal Engine oyun motorunu geliştiren şirket hangisidir?","choices":["Epic Games","Valve","Crytek","Unity Technologies"]}},
-{"id":"tr-50-videogames-091","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Roblox","tr":{"text":"Roblox oyun platformunu geliştiren şirket hangisidir?","choices":["Mojang","Valve","Roblox Corporation","Epic Games"]}},
-{"id":"tr-50-videogames-092","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/PUBG:_Battlegrounds","tr":{"text":"PUBG: Battlegrounds oyununu geliştiren şirket hangisidir?","choices":["Valve","Activision","Krafton","Epic Games"]}},
-{"id":"tr-50-videogames-093","category":"videogames","correct":1,"source_url":"https://en.wikipedia.org/wiki/Resident_Evil","tr":{"text":"Resident Evil oyun serisini geliştiren şirket hangisidir?","choices":["Sega","Capcom","Konami","Square Enix"]}},
-{"id":"tr-50-videogames-094","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Monster_Hunter","tr":{"text":"Monster Hunter oyun serisini geliştiren şirket hangisidir?","choices":["Capcom","Bandai Namco","Square Enix","Konami"]}},
-{"id":"tr-50-videogames-095","category":"videogames","correct":3,"source_url":"https://en.wikipedia.org/wiki/Hideo_Kojima","tr":{"text":"Metal Gear Solid serisinin yönetmeni kimdir?","choices":["Yuji Horii","Hidetaka Miyazaki","Shigeru Miyamoto","Hideo Kojima"]}},
-{"id":"tr-50-videogames-096","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Silent_Hill","tr":{"text":"Silent Hill oyun serisini yayımlayan şirket hangisidir?","choices":["Konami","Sega","Square Enix","Capcom"]}},
-{"id":"tr-50-videogames-097","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/EA_Sports_FC","tr":{"text":"FIFA oyun serisini uzun yıllar geliştiren şirket hangisidir?","choices":["Electronic Arts","Activision","Konami","Ubisoft"]}},
-{"id":"tr-50-videogames-098","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/The_Sims","tr":{"text":"The Sims oyun serisini geliştiren şirket hangisidir?","choices":["Maxis","Rockstar Games","Bethesda","Valve"]}},
-{"id":"tr-50-videogames-099","category":"videogames","correct":2,"source_url":"https://en.wikipedia.org/wiki/Call_of_Duty","tr":{"text":"Call of Duty oyun serisini yayımlayan şirket hangisidir?","choices":["Electronic Arts","Epic Games","Activision","Ubisoft"]}},
-{"id":"tr-50-videogames-100","category":"videogames","correct":0,"source_url":"https://en.wikipedia.org/wiki/Angry_Birds","tr":{"text":"Angry Birds oyununu geliştiren Finlandiyalı şirket hangisidir?","choices":["Rovio","Remedy","Supercell","Nokia"]}}
+  {
+    "id": "tr-50-videogames-001",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Mojang_Studios",
+    "tr": {
+      "text": "Minecraft oyununu geliştiren İsveçli stüdyo hangisidir?",
+      "choices": [
+        "Mojang",
+        "Valve",
+        "Rockstar Games",
+        "Bethesda"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-002",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Mojang_Studios",
+    "tr": {
+      "text": "Microsoft, Minecraft'ın sahibi Mojang'ı hangi yıl satın almıştır?",
+      "choices": [
+        "2014",
+        "2020",
+        "2010",
+        "2018"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-003",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Creeper_(Minecraft)",
+    "tr": {
+      "text": "Minecraft'ta oyuncuya yaklaşınca patlayan yeşil yaratık hangisidir?",
+      "choices": [
+        "Creeper",
+        "Enderman",
+        "Zombie",
+        "Skeleton"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-004",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Minecraft",
+    "tr": {
+      "text": "Minecraft'ta elektrik devreleri kurmak için kullanılan malzeme hangisidir?",
+      "choices": [
+        "Quartz",
+        "Lapis",
+        "Obsidian",
+        "Redstone"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-005",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Luigi",
+    "tr": {
+      "text": "Super Mario serisinde Mario'nun kardeşi hangisidir?",
+      "choices": [
+        "Luigi",
+        "Yoshi",
+        "Toad",
+        "Wario"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-006",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Princess_Peach",
+    "tr": {
+      "text": "Super Mario serisinde Bowser'ın kaçırdığı prenses hangisidir?",
+      "choices": [
+        "Peach",
+        "Rosalina",
+        "Zelda",
+        "Daisy"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-007",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Bowser",
+    "tr": {
+      "text": "Super Mario serisinin baş düşmanı hangisidir?",
+      "choices": [
+        "Bowser",
+        "Eggman",
+        "Sephiroth",
+        "Ganondorf"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-008",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Super_Mushroom",
+    "tr": {
+      "text": "Super Mario'da Mario'yu büyüten mantar hangisidir?",
+      "choices": [
+        "Poison Mushroom",
+        "Super Mushroom",
+        "Fire Flower",
+        "Star"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-009",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)",
+    "tr": {
+      "text": "The Legend of Zelda serisinin ana kahramanı hangisidir?",
+      "choices": [
+        "Navi",
+        "Link",
+        "Ganon",
+        "Zelda"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-010",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Princess_Zelda",
+    "tr": {
+      "text": "The Legend of Zelda serisine adını veren prenses hangisidir?",
+      "choices": [
+        "Daisy",
+        "Peach",
+        "Zelda",
+        "Rosalina"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-011",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Ganon",
+    "tr": {
+      "text": "The Legend of Zelda serisinin baş düşmanı hangisidir?",
+      "choices": [
+        "Ganon",
+        "Dracula",
+        "Bowser",
+        "Sephiroth"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-012",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+    "tr": {
+      "text": "The Legend of Zelda serisinin yaratıcılarından biri olan Nintendo tasarımcısı kimdir?",
+      "choices": [
+        "Hideo Kojima",
+        "Satoshi Tajiri",
+        "Toru Iwatani",
+        "Shigeru Miyamoto"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-013",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Tetris",
+    "tr": {
+      "text": "Tetris oyunu hangi ülkede geliştirilmiştir?",
+      "choices": [
+        "Japonya",
+        "Amerika Birleşik Devletleri",
+        "Almanya",
+        "Sovyetler Birliği"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-014",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Alexey_Pajitnov",
+    "tr": {
+      "text": "Tetris'i geliştiren yazılımcı kimdir?",
+      "choices": [
+        "Toru Iwatani",
+        "Satoshi Tajiri",
+        "Alexey Pajitnov",
+        "Aleksey Pajitnov"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-015",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Tetris",
+    "tr": {
+      "text": "Tetris ilk kez hangi yıl ortaya çıkmıştır?",
+      "choices": [
+        "1990",
+        "1978",
+        "1995",
+        "1984"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-016",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Toru_Iwatani",
+    "tr": {
+      "text": "Pac-Man karakterini tasarlayan kişi kimdir?",
+      "choices": [
+        "Satoshi Tajiri",
+        "Toru Iwatani",
+        "Shigeru Miyamoto",
+        "Hideo Kojima"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-017",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Pac-Man",
+    "tr": {
+      "text": "Pac-Man oyununu yayımlayan şirket hangisidir?",
+      "choices": [
+        "Namco",
+        "Nintendo",
+        "Atari",
+        "Sega"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-018",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Space_Invaders",
+    "tr": {
+      "text": "Space Invaders oyununu yayımlayan şirket hangisidir?",
+      "choices": [
+        "Atari",
+        "Namco",
+        "Konami",
+        "Taito"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-019",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Space_Invaders",
+    "tr": {
+      "text": "Space Invaders ilk kez hangi yıl yayımlanmıştır?",
+      "choices": [
+        "1972",
+        "1978",
+        "1991",
+        "1984"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-020",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Pong",
+    "tr": {
+      "text": "Pong oyununu piyasaya süren şirket hangisidir?",
+      "choices": [
+        "Sega",
+        "Nintendo",
+        "Namco",
+        "Atari"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-021",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Nolan_Bushnell",
+    "tr": {
+      "text": "Atari şirketinin kurucularından biri kimdir?",
+      "choices": [
+        "Sid Meier",
+        "Shigeru Miyamoto",
+        "Nolan Bushnell",
+        "Gabe Newell"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-022",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Donkey_Kong",
+    "tr": {
+      "text": "Donkey Kong oyunundaki dev maymun karakteri hangi türdendir?",
+      "choices": [
+        "Orangutan",
+        "Babun",
+        "Şempanze",
+        "Goril"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-023",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Donkey_Kong",
+    "tr": {
+      "text": "Donkey Kong oyunu ilk kez hangi yıl yayımlanmıştır?",
+      "choices": [
+        "1975",
+        "1987",
+        "1991",
+        "1981"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-024",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Mario",
+    "tr": {
+      "text": "Donkey Kong'da \"Jumpman\" adıyla tanıtılan karakter sonradan hangi ismi almıştır?",
+      "choices": [
+        "Luigi",
+        "Sonic",
+        "Link",
+        "Mario"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-025",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+    "tr": {
+      "text": "Street Fighter II dövüş oyunu hangi yıl yayımlanmıştır?",
+      "choices": [
+        "1991",
+        "1985",
+        "1995",
+        "2000"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-026",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Scorpion_(Mortal_Kombat)",
+    "tr": {
+      "text": "Mortal Kombat serisinin ikonik sarı ninja karakteri hangisidir?",
+      "choices": [
+        "Reptile",
+        "Raiden",
+        "Scorpion",
+        "Sub-Zero"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-027",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Mishima_clan",
+    "tr": {
+      "text": "Tekken dövüş oyunu serisinde merkezde yer alan aile hangisidir?",
+      "choices": [
+        "Mishima",
+        "Kazama",
+        "Chang",
+        "Williams"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-028",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Final_Fantasy",
+    "tr": {
+      "text": "Final Fantasy oyun serisini yayımlayan şirket hangisidir?",
+      "choices": [
+        "Square Enix",
+        "Sega",
+        "Capcom",
+        "Konami"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-029",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Cloud_Strife",
+    "tr": {
+      "text": "Final Fantasy VII oyununun ana karakteri kimdir?",
+      "choices": [
+        "Cloud Strife",
+        "Squall Leonhart",
+        "Sephiroth",
+        "Tidus"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-030",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Sephiroth",
+    "tr": {
+      "text": "Final Fantasy VII oyununun baş düşmanı kimdir?",
+      "choices": [
+        "Kuja",
+        "Kefka",
+        "Sin",
+        "Sephiroth"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-031",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Yuji_Horii",
+    "tr": {
+      "text": "Dragon Quest oyun serisinin yaratıcısı kimdir?",
+      "choices": [
+        "Yuji Horii",
+        "Hironobu Sakaguchi",
+        "Shigeru Miyamoto",
+        "Hideo Kojima"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-032",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Satoshi_Tajiri",
+    "tr": {
+      "text": "Pokémon serisinin yaratıcısı kimdir?",
+      "choices": [
+        "Satoshi Tajiri",
+        "Hideo Kojima",
+        "Toru Iwatani",
+        "Shigeru Miyamoto"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-033",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Pikachu",
+    "tr": {
+      "text": "Pokémon serisinin sarı elektrikli ikonik karakteri hangisidir?",
+      "choices": [
+        "Squirtle",
+        "Pikachu",
+        "Bulbasaur",
+        "Charmander"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-034",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Pikachu",
+    "tr": {
+      "text": "Pikachu hangi Pokémon türüne aittir?",
+      "choices": [
+        "Çim",
+        "Ateş",
+        "Su",
+        "Elektrik"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-035",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Pok%C3%A9_Ball",
+    "tr": {
+      "text": "Pokémon yakalamak için kullanılan küre biçimli aletin adı nedir?",
+      "choices": [
+        "Poké Ball",
+        "Capture Sphere",
+        "Monster Orb",
+        "Poké Pod"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-036",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Game_Boy",
+    "tr": {
+      "text": "Game Boy taşınabilir oyun konsolunu üreten şirket hangisidir?",
+      "choices": [
+        "Sony",
+        "Nintendo",
+        "Atari",
+        "Sega"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-037",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Nintendo",
+    "tr": {
+      "text": "Nintendo şirketi hangi yılda kurulmuştur?",
+      "choices": [
+        "1972",
+        "1889",
+        "1990",
+        "1983"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-038",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Nintendo",
+    "tr": {
+      "text": "Nintendo kurulduğunda hangi ürünleri üretiyordu?",
+      "choices": [
+        "Hanafuda oyun kartları",
+        "Oyun konsolları",
+        "Cep telefonları",
+        "Elektrikli süpürgeler"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-039",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Nintendo",
+    "tr": {
+      "text": "Nintendo'nun merkezi hangi Japon şehrindedir?",
+      "choices": [
+        "Tokyo",
+        "Nagoya",
+        "Osaka",
+        "Kyoto"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-040",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Wii",
+    "tr": {
+      "text": "Nintendo Wii konsolunun temel özelliği nedir?",
+      "choices": [
+        "Hareket algılayan kumandası",
+        "4K çözünürlüğü",
+        "Dokunmatik ekranı",
+        "Sanal gerçeklik gözlüğü"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-041",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+    "tr": {
+      "text": "NES konsolunun açılımı nedir?",
+      "choices": [
+        "Nintendo Extended System",
+        "New Entertainment System",
+        "Nintendo Electronic System",
+        "Nintendo Entertainment System"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-042",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+    "tr": {
+      "text": "SNES konsolunun açılımı nedir?",
+      "choices": [
+        "Super Nintendo Entertainment System",
+        "Super New Entertainment System",
+        "Second Nintendo Entertainment System",
+        "Super Nintendo Electronic System"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-043",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Sega_Mega_Drive",
+    "tr": {
+      "text": "Sega'nın 16 bit dönemdeki popüler konsolu hangisidir?",
+      "choices": [
+        "Dreamcast",
+        "Saturn",
+        "Mega Drive",
+        "Game Gear"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-044",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Tails_(Sonic_the_Hedgehog)",
+    "tr": {
+      "text": "Sonic the Hedgehog'un iki kuyruklu tilki arkadaşı hangisidir?",
+      "choices": [
+        "Shadow",
+        "Knuckles",
+        "Amy Rose",
+        "Tails"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-045",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Doctor_Eggman",
+    "tr": {
+      "text": "Sonic serisinin baş düşmanı olan bilim insanı hangisidir?",
+      "choices": [
+        "Dr. Wily",
+        "Dr. Neo Cortex",
+        "Dr. Eggman",
+        "Dr. Nefarious"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-046",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Dreamcast",
+    "tr": {
+      "text": "Sega'nın son ev oyun konsolu hangisidir?",
+      "choices": [
+        "Saturn",
+        "Mega Drive",
+        "Dreamcast",
+        "Game Gear"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-047",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Xbox",
+    "tr": {
+      "text": "Xbox markasını bünyesinde bulunduran ABD'li teknoloji şirketi hangisidir?",
+      "choices": [
+        "Nintendo",
+        "Sony",
+        "Sega",
+        "Microsoft"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-048",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Xbox_(console)",
+    "tr": {
+      "text": "İlk Xbox konsolu hangi yıl piyasaya sürülmüştür?",
+      "choices": [
+        "1995",
+        "2001",
+        "2005",
+        "2013"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-049",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Master_Chief",
+    "tr": {
+      "text": "Halo oyun serisinin ana karakteri kimdir?",
+      "choices": [
+        "Master Chief",
+        "Doomguy",
+        "Commander Shepard",
+        "Marcus Fenix"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-050",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Bungie",
+    "tr": {
+      "text": "Halo serisinin ilk oyununu geliştiren stüdyo hangisidir?",
+      "choices": [
+        "Epic Games",
+        "Bungie",
+        "343 Industries",
+        "İd Software"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-051",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+    "tr": {
+      "text": "İlk PlayStation konsolu Japonya'da hangi yıl çıkmıştır?",
+      "choices": [
+        "2001",
+        "1998",
+        "1989",
+        "1994"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-052",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/PlayStation_2",
+    "tr": {
+      "text": "Tüm zamanların en çok satan oyun konsolu hangisidir?",
+      "choices": [
+        "Nintendo Switch",
+        "Xbox 360",
+        "PlayStation 2",
+        "PlayStation 4"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-053",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/PlayStation_5",
+    "tr": {
+      "text": "PlayStation 5 konsolu hangi yıl piyasaya sürülmüştür?",
+      "choices": [
+        "2022",
+        "2016",
+        "2013",
+        "2020"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-054",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Kratos",
+    "tr": {
+      "text": "God of War serisinin ana karakteri kimdir?",
+      "choices": [
+        "Thor",
+        "Atreus",
+        "Zeus",
+        "Kratos"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-055",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/The_Last_of_Us",
+    "tr": {
+      "text": "The Last of Us oyununun iki ana karakteri kimlerdir?",
+      "choices": [
+        "Kratos ve Atreus",
+        "Master Chief ve Cortana",
+        "Nathan ve Elena",
+        "Joel ve Ellie"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-056",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Naughty_Dog",
+    "tr": {
+      "text": "The Last of Us oyununu geliştiren stüdyo hangisidir?",
+      "choices": [
+        "Naughty Dog",
+        "Santa Monica Studio",
+        "Insomniac Games",
+        "Guerrilla Games"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-057",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Nathan_Drake",
+    "tr": {
+      "text": "Uncharted serisinin ana karakteri kimdir?",
+      "choices": [
+        "Indiana Jones",
+        "Lara Croft",
+        "Nathan Drake",
+        "Joel"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-058",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Crash_Bandicoot",
+    "tr": {
+      "text": "Crash Bandicoot karakterini yaratan stüdyo hangisidir?",
+      "choices": [
+        "Rare",
+        "Naughty Dog",
+        "Sucker Punch",
+        "Insomniac Games"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-059",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Arthur_Morgan",
+    "tr": {
+      "text": "Red Dead Redemption 2 oyununun ana karakteri kimdir?",
+      "choices": [
+        "Dutch van der Linde",
+        "Arthur Morgan",
+        "Micah Bell",
+        "John Marston"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-060",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Rockstar_Games",
+    "tr": {
+      "text": "Red Dead Redemption 2 oyununu geliştiren stüdyo hangisidir?",
+      "choices": [
+        "Rockstar Games",
+        "Bethesda",
+        "Ubisoft",
+        "CD Projekt Red"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-061",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+    "tr": {
+      "text": "Grand Theft Auto serisini geliştiren stüdyo hangisidir?",
+      "choices": [
+        "Epic Games",
+        "Valve",
+        "Rockstar Games",
+        "Activision"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-062",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Los_Santos",
+    "tr": {
+      "text": "Grand Theft Auto V oyununun geçtiği kurgusal şehir hangisidir?",
+      "choices": [
+        "Liberty City",
+        "Night City",
+        "Los Santos",
+        "Vice City"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-063",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+    "tr": {
+      "text": "Grand Theft Auto V'te oynanabilen kaç ana karakter vardır?",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-064",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)",
+    "tr": {
+      "text": "Grand Theft Auto serisinin ilk oyunu hangi yıl yayımlanmıştır?",
+      "choices": [
+        "1991",
+        "2008",
+        "1997",
+        "2001"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-065",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls",
+    "tr": {
+      "text": "The Elder Scrolls oyun serisini yayımlayan şirket hangisidir?",
+      "choices": [
+        "CD Projekt Red",
+        "Obsidian Entertainment",
+        "Bethesda Softworks",
+        "BioWare"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-066",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim",
+    "tr": {
+      "text": "The Elder Scrolls V: Skyrim'de oyuncunun unvanı nedir?",
+      "choices": [
+        "Vault Dweller",
+        "Dragonborn",
+        "Witcher",
+        "Chosen One"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-067",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Vault_Boy",
+    "tr": {
+      "text": "Fallout serisinin maskotu olan çizgi karakter hangisidir?",
+      "choices": [
+        "Vault Boy",
+        "Super Mutant",
+        "Deathclaw",
+        "Pip-Boy"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-068",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Commander_Shepard",
+    "tr": {
+      "text": "Mass Effect serisinin ana karakteri kimdir?",
+      "choices": [
+        "Kratos",
+        "Commander Shepard",
+        "Gordon Freeman",
+        "Master Chief"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-069",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/BioWare",
+    "tr": {
+      "text": "Mass Effect serisini geliştiren stüdyo hangisidir?",
+      "choices": [
+        "Riot Games",
+        "Bethesda",
+        "BioWare",
+        "Bungie"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-070",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Baldur's_Gate_3",
+    "tr": {
+      "text": "Baldur's Gate 3 oyununu geliştiren stüdyo hangisidir?",
+      "choices": [
+        "BioWare",
+        "Obsidian Entertainment",
+        "Larian Studios",
+        "CD Projekt Red"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-071",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+    "tr": {
+      "text": "Cyberpunk 2077 oyununu geliştiren stüdyo hangisidir?",
+      "choices": [
+        "CD Projekt Red",
+        "Rockstar Games",
+        "Epic Games",
+        "Bethesda"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-072",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Night_City",
+    "tr": {
+      "text": "Cyberpunk 2077 oyununun geçtiği kurgusal şehir hangisidir?",
+      "choices": [
+        "Night City",
+        "Liberty City",
+        "Los Santos",
+        "Neo Paris"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-073",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/CD_Projekt_Red",
+    "tr": {
+      "text": "The Witcher oyun üçlemesini geliştiren stüdyo hangisidir?",
+      "choices": [
+        "FromSoftware",
+        "CD Projekt Red",
+        "Bethesda",
+        "BioWare"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-074",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Ciri",
+    "tr": {
+      "text": "The Witcher serisinde Geralt'ın evlatlık kızı hangisidir?",
+      "choices": [
+        "Vesemir",
+        "Yennefer",
+        "Ciri",
+        "Triss"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-075",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/FromSoftware",
+    "tr": {
+      "text": "Dark Souls serisini geliştiren stüdyo hangisidir?",
+      "choices": [
+        "Capcom",
+        "Konami",
+        "Bandai Namco",
+        "FromSoftware"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-076",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Hidetaka_Miyazaki",
+    "tr": {
+      "text": "Dark Souls serisinin yaratıcısı olan yönetmen kimdir?",
+      "choices": [
+        "Shigeru Miyamoto",
+        "Hidetaka Miyazaki",
+        "Hideo Kojima",
+        "Yuji Horii"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-077",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Elden_Ring",
+    "tr": {
+      "text": "Elden Ring oyununun dünya tasarımına katkıda bulunan yazar kimdir?",
+      "choices": [
+        "George R. R. Martin",
+        "Andrzej Sapkowski",
+        "Stephen King",
+        "J. R. R. Tolkien"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-078",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Overwatch",
+    "tr": {
+      "text": "Overwatch oyununu geliştiren şirket hangisidir?",
+      "choices": [
+        "Blizzard Entertainment",
+        "Epic Games",
+        "Riot Games",
+        "Valve"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-079",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/World_of_Warcraft",
+    "tr": {
+      "text": "World of Warcraft oyununu geliştiren şirket hangisidir?",
+      "choices": [
+        "NCSoft",
+        "Square Enix",
+        "Blizzard Entertainment",
+        "Riot Games"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-080",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/StarCraft",
+    "tr": {
+      "text": "StarCraft oyununu geliştiren şirket hangisidir?",
+      "choices": [
+        "Blizzard Entertainment",
+        "Activision",
+        "Epic Games",
+        "Valve"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-081",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/League_of_Legends",
+    "tr": {
+      "text": "League of Legends oyununu geliştiren şirket hangisidir?",
+      "choices": [
+        "Valve",
+        "Blizzard Entertainment",
+        "Epic Games",
+        "Riot Games"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-082",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Dota_2",
+    "tr": {
+      "text": "Dota 2 oyununu geliştiren şirket hangisidir?",
+      "choices": [
+        "Valve",
+        "Riot Games",
+        "IceFrog",
+        "Blizzard Entertainment"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-083",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Counter-Strike",
+    "tr": {
+      "text": "Counter-Strike oyun serisini geliştiren şirket hangisidir?",
+      "choices": [
+        "Riot Games",
+        "Electronic Arts",
+        "Valve",
+        "Activision"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-084",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Gordon_Freeman",
+    "tr": {
+      "text": "Half-Life serisinin ana karakteri kimdir?",
+      "choices": [
+        "Chell",
+        "Alyx Vance",
+        "Barney Calhoun",
+        "Gordon Freeman"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-085",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Steam_(service)",
+    "tr": {
+      "text": "Steam dijital oyun platformunun sahibi hangi şirkettir?",
+      "choices": [
+        "Epic Games",
+        "Valve",
+        "Sony",
+        "Electronic Arts"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-086",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Gabe_Newell",
+    "tr": {
+      "text": "Valve şirketinin kurucularından biri kimdir?",
+      "choices": [
+        "Nolan Bushnell",
+        "Hideo Kojima",
+        "Gabe Newell",
+        "Satoshi Tajiri"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-087",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Among_Us",
+    "tr": {
+      "text": "Among Us oyununu geliştiren stüdyo hangisidir?",
+      "choices": [
+        "Rovio",
+        "Supercell",
+        "Mediatonic",
+        "InnerSloth"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-088",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Among_Us",
+    "tr": {
+      "text": "Among Us'ta oyuncuları öldüren gizli rol hangisidir?",
+      "choices": [
+        "Impostor",
+        "Jester",
+        "Sheriff",
+        "Crewmate"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-089",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Fortnite",
+    "tr": {
+      "text": "Fortnite oyununu geliştiren şirket hangisidir?",
+      "choices": [
+        "Activision",
+        "Epic Games",
+        "Valve",
+        "Riot Games"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-090",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Unreal_Engine",
+    "tr": {
+      "text": "Unreal Engine oyun motorunu geliştiren şirket hangisidir?",
+      "choices": [
+        "Epic Games",
+        "Valve",
+        "Crytek",
+        "Unity Technologies"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-091",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Roblox",
+    "tr": {
+      "text": "Roblox oyun platformunu geliştiren şirket hangisidir?",
+      "choices": [
+        "Mojang",
+        "Valve",
+        "Roblox Corporation",
+        "Epic Games"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-092",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/PUBG:_Battlegrounds",
+    "tr": {
+      "text": "PUBG: Battlegrounds oyununu geliştiren şirket hangisidir?",
+      "choices": [
+        "Valve",
+        "Activision",
+        "Krafton",
+        "Epic Games"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-093",
+    "category": "videogames",
+    "correct": 1,
+    "source_url": "https://en.wikipedia.org/wiki/Resident_Evil",
+    "tr": {
+      "text": "Resident Evil oyun serisini geliştiren şirket hangisidir?",
+      "choices": [
+        "Sega",
+        "Capcom",
+        "Konami",
+        "Square Enix"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-094",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Monster_Hunter",
+    "tr": {
+      "text": "Monster Hunter oyun serisini geliştiren şirket hangisidir?",
+      "choices": [
+        "Capcom",
+        "Bandai Namco",
+        "Square Enix",
+        "Konami"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-095",
+    "category": "videogames",
+    "correct": 3,
+    "source_url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+    "tr": {
+      "text": "Metal Gear Solid serisinin yönetmeni kimdir?",
+      "choices": [
+        "Yuji Horii",
+        "Hidetaka Miyazaki",
+        "Shigeru Miyamoto",
+        "Hideo Kojima"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-096",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Silent_Hill",
+    "tr": {
+      "text": "Silent Hill oyun serisini yayımlayan şirket hangisidir?",
+      "choices": [
+        "Konami",
+        "Sega",
+        "Square Enix",
+        "Capcom"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-097",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/EA_Sports_FC",
+    "tr": {
+      "text": "FIFA oyun serisini uzun yıllar geliştiren şirket hangisidir?",
+      "choices": [
+        "Electronic Arts",
+        "Activision",
+        "Konami",
+        "Ubisoft"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-098",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/The_Sims",
+    "tr": {
+      "text": "The Sims oyun serisini geliştiren şirket hangisidir?",
+      "choices": [
+        "Maxis",
+        "Rockstar Games",
+        "Bethesda",
+        "Valve"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-099",
+    "category": "videogames",
+    "correct": 2,
+    "source_url": "https://en.wikipedia.org/wiki/Call_of_Duty",
+    "tr": {
+      "text": "Call of Duty oyun serisini yayımlayan şirket hangisidir?",
+      "choices": [
+        "Electronic Arts",
+        "Epic Games",
+        "Activision",
+        "Ubisoft"
+      ]
+    }
+  },
+  {
+    "id": "tr-50-videogames-100",
+    "category": "videogames",
+    "correct": 0,
+    "source_url": "https://en.wikipedia.org/wiki/Angry_Birds",
+    "tr": {
+      "text": "Angry Birds oyununu geliştiren Finlandiyalı şirket hangisidir?",
+      "choices": [
+        "Rovio",
+        "Remedy",
+        "Supercell",
+        "Nokia"
+      ]
+    }
+  }
 ]

@@ -445,7 +445,7 @@
       "text": "Bilim insanı Frédéric Joliot-Curie nerede doğmuştur?",
       "choices": [
         "Montbazon",
-        "16. arrondissement",
+        "16. Arrondissement",
         "Castroreale",
         "Voronej"
       ]
@@ -1470,7 +1470,7 @@
     "tr": {
       "text": "Bilim insanı Marie Stopes nerede doğmuştur?",
       "choices": [
-        "kontluk",
+        "Kontluk",
         "Uberaba",
         "Hilla",
         "Edinburgh"
@@ -2059,7 +2059,7 @@
     "tr": {
       "text": "Bilim insanı Yakup Mahmudov nerede doğmuştur?",
       "choices": [
-        "ekber",
+        "Ekber",
         "Brunswick",
         "Tülkibas",
         "Carpentras"
@@ -2212,7 +2212,7 @@
       "text": "Bilim insanı Akdes Nimet Kurat nerede doğmuştur?",
       "choices": [
         "Kazan",
-        "18. arrondissement",
+        "18. Arrondissement",
         "Kastamonu",
         "Aker"
       ]
@@ -2555,7 +2555,7 @@
       "choices": [
         "Culfa Rayonu",
         "Malatya",
-        "13. arrondissement",
+        "13. Arrondissement",
         "Ağcabedi Rayonu"
       ]
     },
@@ -2612,7 +2612,7 @@
       "choices": [
         "Savur",
         "Corteno Golgi",
-        "16. arrondissement",
+        "16. Arrondissement",
         "Konstantinopolis"
       ]
     },
@@ -3657,7 +3657,7 @@
       "choices": [
         "Bakü",
         "Versailles",
-        "eski 10. arrondissement (Paris)",
+        "Eski 10. arrondissement (Paris)",
         "Cleveland"
       ]
     },
@@ -3826,7 +3826,7 @@
     "tr": {
       "text": "Bilim insanı Nazim İmanov nerede doğmuştur?",
       "choices": [
-        "ekber",
+        "Ekber",
         "Luçon",
         "Novruzlu, Ağdam",
         "Bakü"
@@ -4055,7 +4055,7 @@
       "text": "Bilim insanı Jeff S. Shamma nerede doğmuştur?",
       "choices": [
         "Bácsalmás",
-        "kontluk",
+        "Kontluk",
         "Bingley",
         "New York"
       ]
@@ -4703,7 +4703,7 @@
         "Le Mans",
         "Bakü",
         "Cambrai",
-        "13. arrondissement"
+        "13. Arrondissement"
       ]
     },
     "en": {
@@ -5118,7 +5118,7 @@
     "tr": {
       "text": "Bilim insanı Antonio de Scaramelli nerede doğmuştur?",
       "choices": [
-        "14. arrondissement",
+        "14. Arrondissement",
         "Grenoble",
         "Bünyan",
         "Venedik"

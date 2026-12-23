@@ -7,9 +7,9 @@
     "tr": {
       "text": "Pelé hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "atletizm",
-        "artistik jimnastik",
+        "Futbol",
+        "Atletizm",
+        "Artistik jimnastik",
         "Senkronize yüzme"
       ]
     },
@@ -28,8 +28,8 @@
       "choices": [
         "Kızak",
         "Alp disiplini",
-        "ritmik jimnastik",
-        "tenis"
+        "Ritmik jimnastik",
+        "Tenis"
       ]
     },
     "en": {
@@ -45,10 +45,10 @@
     "tr": {
       "text": "Garri Kasparov hangi spor dalında yarışmıştır?",
       "choices": [
-        "bisiklet sporu",
+        "Bisiklet sporu",
         "Rock and Roll dansı",
-        "satranç",
-        "ragbi birliği"
+        "Satranç",
+        "Ragbi birliği"
       ]
     },
     "en": {
@@ -65,7 +65,7 @@
       "text": "Ronaldinho hangi spor dalında yarışmıştır?",
       "choices": [
         "Para atletizm",
-        "futbol",
+        "Futbol",
         "Dart",
         "Ralli"
       ]
@@ -83,9 +83,9 @@
     "tr": {
       "text": "Andre Agassi hangi spor dalında yarışmıştır?",
       "choices": [
-        "tenis",
+        "Tenis",
         "Para masa tenisi",
-        "triatlon",
+        "Triatlon",
         "Goalball"
       ]
     },
@@ -102,10 +102,10 @@
     "tr": {
       "text": "Martina Navrátilová hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Tekerlekli sandalye ragbisi",
         "Kaya tırmanışı",
-        "tenis"
+        "Tenis"
       ]
     },
     "en": {
@@ -121,10 +121,10 @@
     "tr": {
       "text": "Jesse Owens hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayakla atlama",
-        "yol bisikleti yarışı",
-        "atletizm",
-        "artistik buz pateni"
+        "Kayakla atlama",
+        "Yol bisikleti yarışı",
+        "Atletizm",
+        "Artistik buz pateni"
       ]
     },
     "en": {
@@ -140,10 +140,10 @@
     "tr": {
       "text": "Steffi Graf hangi spor dalında yarışmıştır?",
       "choices": [
-        "profesyonel güreş",
-        "tenis",
+        "Profesyonel güreş",
+        "Tenis",
         "Pist bisikleti yarışı",
-        "durgun su sürat yarışı"
+        "Durgun su sürat yarışı"
       ]
     },
     "en": {
@@ -159,10 +159,10 @@
     "tr": {
       "text": "Eusébio hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Bobsled",
-        "sutopu",
-        "bilek güreşi"
+        "Sutopu",
+        "Bilek güreşi"
       ]
     },
     "en": {
@@ -178,10 +178,10 @@
     "tr": {
       "text": "Nadia Comăneci hangi spor dalında yarışmıştır?",
       "choices": [
-        "taekwondo",
+        "Taekwondo",
         "Engelli koşuları",
-        "sürat pateni",
-        "artistik jimnastik"
+        "Sürat pateni",
+        "Artistik jimnastik"
       ]
     },
     "en": {
@@ -198,9 +198,9 @@
       "text": "Christine Lagarde hangi spor dalında yarışmıştır?",
       "choices": [
         "Üç-Bant Bilardo",
-        "snowboarding",
+        "Snowboarding",
         "Senkronize yüzme",
-        "karate"
+        "Karate"
       ]
     },
     "en": {
@@ -216,10 +216,10 @@
     "tr": {
       "text": "Anatoli Karpov hangi spor dalında yarışmıştır?",
       "choices": [
-        "alpinizm",
-        "satranç",
+        "Alpinizm",
+        "Satranç",
         "Snooker",
-        "yüzme"
+        "Yüzme"
       ]
     },
     "en": {
@@ -235,10 +235,10 @@
     "tr": {
       "text": "Lukas Podolski hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Beyzbol",
-        "sörf",
-        "buz hokeyi"
+        "Sörf",
+        "Buz hokeyi"
       ]
     },
     "en": {
@@ -254,10 +254,10 @@
     "tr": {
       "text": "Franck Ribéry hangi spor dalında yarışmıştır?",
       "choices": [
-        "modern pentatlon",
-        "masa tenisi",
-        "güç sporu",
-        "futbol"
+        "Modern pentatlon",
+        "Masa tenisi",
+        "Güç sporu",
+        "Futbol"
       ]
     },
     "en": {
@@ -274,9 +274,9 @@
       "text": "George Best hangi spor dalında yarışmıştır?",
       "choices": [
         "Motosiklet sporu",
-        "yelken",
-        "futbol",
-        "badminton"
+        "Yelken",
+        "Futbol",
+        "Badminton"
       ]
     },
     "en": {
@@ -293,9 +293,9 @@
       "text": "Philipp Lahm hangi spor dalında yarışmıştır?",
       "choices": [
         "Spor tırmanışı",
-        "futbol",
-        "rüzgâr sörfü",
-        "kayak"
+        "Futbol",
+        "Rüzgâr sörfü",
+        "Kayak"
       ]
     },
     "en": {
@@ -311,10 +311,10 @@
     "tr": {
       "text": "Alessandro Del Piero hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Senkronize yüzme",
         "Vücut geliştirme",
-        "atıcılık sporları"
+        "Atıcılık sporları"
       ]
     },
     "en": {
@@ -330,10 +330,10 @@
     "tr": {
       "text": "Anna Kournikova hangi spor dalında yarışmıştır?",
       "choices": [
-        "judo",
+        "Judo",
         "Kızak",
-        "kriket",
-        "tenis"
+        "Kriket",
+        "Tenis"
       ]
     },
     "en": {
@@ -350,9 +350,9 @@
       "text": "Dikran Bedrosyan hangi spor dalında yarışmıştır?",
       "choices": [
         "Grekoromen güreş",
-        "ragbi birliği",
-        "satranç",
-        "dağ bisikleti"
+        "Ragbi birliği",
+        "Satranç",
+        "Dağ bisikleti"
       ]
     },
     "en": {
@@ -369,8 +369,8 @@
       "text": "Billie Jean King hangi spor dalında yarışmıştır?",
       "choices": [
         "Ralli",
-        "tenis",
-        "voleybol",
+        "Tenis",
+        "Voleybol",
         "Halat çekme"
       ]
     },
@@ -387,7 +387,7 @@
     "tr": {
       "text": "Simone Biles hangi spor dalında yarışmıştır?",
       "choices": [
-        "artistik jimnastik",
+        "Artistik jimnastik",
         "Goalball",
         "Para atıcılık",
         "Dama"
@@ -406,10 +406,10 @@
     "tr": {
       "text": "Angelique Kerber hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
-        "futbol",
-        "satranç",
-        "tenis"
+        "Atletizm",
+        "Futbol",
+        "Satranç",
+        "Tenis"
       ]
     },
     "en": {
@@ -426,9 +426,9 @@
       "text": "Paavo Nurmi hangi spor dalında yarışmıştır?",
       "choices": [
         "Biatlon",
-        "artistik buz pateni",
-        "atletizm",
-        "golf"
+        "Artistik buz pateni",
+        "Atletizm",
+        "Golf"
       ]
     },
     "en": {
@@ -444,10 +444,10 @@
     "tr": {
       "text": "Oscar Pistorius hangi spor dalında yarışmıştır?",
       "choices": [
-        "durgun su sürat yarışı",
-        "atletizm",
-        "güreş",
-        "hentbol"
+        "Durgun su sürat yarışı",
+        "Atletizm",
+        "Güreş",
+        "Hentbol"
       ]
     },
     "en": {
@@ -463,10 +463,10 @@
     "tr": {
       "text": "Simona Halep hangi spor dalında yarışmıştır?",
       "choices": [
-        "tenis",
-        "bilek güreşi",
+        "Tenis",
+        "Bilek güreşi",
         "Oryantiring",
-        "serbest güreş"
+        "Serbest güreş"
       ]
     },
     "en": {
@@ -483,9 +483,9 @@
       "text": "Marat Safin hangi spor dalında yarışmıştır?",
       "choices": [
         "Jai alai",
-        "taekwondo",
+        "Taekwondo",
         "Speedway",
-        "tenis"
+        "Tenis"
       ]
     },
     "en": {
@@ -502,7 +502,7 @@
       "text": "Jack LaLanne hangi spor dalında yarışmıştır?",
       "choices": [
         "Körling",
-        "karate",
+        "Karate",
         "Vücut geliştirme",
         "Powerlifting"
       ]
@@ -520,10 +520,10 @@
     "tr": {
       "text": "Jackie Stewart hangi spor dalında yarışmıştır?",
       "choices": [
-        "yüzme",
-        "atıcılık sporları",
+        "Yüzme",
+        "Atıcılık sporları",
         "Amerikan futbolu",
-        "otomobil yarışı"
+        "Otomobil yarışı"
       ]
     },
     "en": {
@@ -539,10 +539,10 @@
     "tr": {
       "text": "Rafael van der Vaart hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "buz hokeyi",
-        "halter",
-        "karma dövüş sanatları"
+        "Futbol",
+        "Buz hokeyi",
+        "Halter",
+        "Karma dövüş sanatları"
       ]
     },
     "en": {
@@ -558,10 +558,10 @@
     "tr": {
       "text": "Jens Lehmann hangi spor dalında yarışmıştır?",
       "choices": [
-        "atlama",
-        "modern pentatlon",
-        "çim hokeyi",
-        "futbol"
+        "Atlama",
+        "Modern pentatlon",
+        "Çim hokeyi",
+        "Futbol"
       ]
     },
     "en": {
@@ -577,9 +577,9 @@
     "tr": {
       "text": "Hviça Kvaratshelia hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayaklı koşu",
-        "badminton",
-        "futbol",
+        "Kayaklı koşu",
+        "Badminton",
+        "Futbol",
         "Boccia"
       ]
     },
@@ -596,8 +596,8 @@
     "tr": {
       "text": "Karl-Heinz Rummenigge hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayak",
-        "futbol",
+        "Kayak",
+        "Futbol",
         "Bocce",
         "Kuzey kombine"
       ]
@@ -615,9 +615,9 @@
     "tr": {
       "text": "Pavel Nedvěd hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "atıcılık sporları",
-        "boks",
+        "Futbol",
+        "Atıcılık sporları",
+        "Boks",
         "Aerobik jimnastik"
       ]
     },
@@ -634,10 +634,10 @@
     "tr": {
       "text": "Bebeto hangi spor dalında yarışmıştır?",
       "choices": [
-        "basketbol",
-        "judo",
+        "Basketbol",
+        "Judo",
         "Eskrim",
-        "futbol"
+        "Futbol"
       ]
     },
     "en": {
@@ -653,10 +653,10 @@
     "tr": {
       "text": "Joe Louis hangi spor dalında yarışmıştır?",
       "choices": [
-        "okçuluk",
-        "dağ bisikleti",
-        "boks",
-        "kürek"
+        "Okçuluk",
+        "Dağ bisikleti",
+        "Boks",
+        "Kürek"
       ]
     },
     "en": {
@@ -673,8 +673,8 @@
       "text": "Emil Zátopek hangi spor dalında yarışmıştır?",
       "choices": [
         "Halat çekme",
-        "atletizm",
-        "buz dansı",
+        "Atletizm",
+        "Buz dansı",
         "Cyclo-cross"
       ]
     },
@@ -691,10 +691,10 @@
     "tr": {
       "text": "Abebe Bikila hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
+        "Atletizm",
         "Dama",
-        "jimnastik",
-        "bilardo"
+        "Jimnastik",
+        "Bilardo"
       ]
     },
     "en": {
@@ -710,9 +710,9 @@
     "tr": {
       "text": "Magnús Scheving hangi spor dalında yarışmıştır?",
       "choices": [
-        "artistik jimnastik",
-        "satranç",
-        "atletizm",
+        "Artistik jimnastik",
+        "Satranç",
+        "Atletizm",
         "Aerobik jimnastik"
       ]
     },
@@ -730,9 +730,9 @@
       "text": "Nona Gaprindaşvili hangi spor dalında yarışmıştır?",
       "choices": [
         "Alp disiplini",
-        "golf",
-        "satranç",
-        "ritmik jimnastik"
+        "Golf",
+        "Satranç",
+        "Ritmik jimnastik"
       ]
     },
     "en": {
@@ -748,10 +748,10 @@
     "tr": {
       "text": "Rudi Völler hangi spor dalında yarışmıştır?",
       "choices": [
-        "hentbol",
-        "futbol",
+        "Hentbol",
+        "Futbol",
         "Rock and Roll dansı",
-        "bisiklet sporu"
+        "Bisiklet sporu"
       ]
     },
     "en": {
@@ -767,8 +767,8 @@
     "tr": {
       "text": "Reinhold Messner hangi spor dalında yarışmıştır?",
       "choices": [
-        "alpinizm",
-        "serbest güreş",
+        "Alpinizm",
+        "Serbest güreş",
         "Para atletizm",
         "Dart"
       ]
@@ -786,7 +786,7 @@
     "tr": {
       "text": "Ronnie O'Sullivan hangi spor dalında yarışmıştır?",
       "choices": [
-        "triatlon",
+        "Triatlon",
         "Jai alai",
         "Para masa tenisi",
         "Snooker"
@@ -807,7 +807,7 @@
       "choices": [
         "Tekerlekli sandalye ragbisi",
         "Powerlifting",
-        "futbol",
+        "Futbol",
         "Kaya tırmanışı"
       ]
     },
@@ -824,10 +824,10 @@
     "tr": {
       "text": "Yan Nepomnyaşi hangi spor dalında yarışmıştır?",
       "choices": [
-        "otomobil yarışı",
-        "satranç",
-        "yol bisikleti yarışı",
-        "kayakla atlama"
+        "Otomobil yarışı",
+        "Satranç",
+        "Yol bisikleti yarışı",
+        "Kayakla atlama"
       ]
     },
     "en": {
@@ -843,9 +843,9 @@
     "tr": {
       "text": "Fritz Walter hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "karma dövüş sanatları",
-        "profesyonel güreş",
+        "Futbol",
+        "Karma dövüş sanatları",
+        "Profesyonel güreş",
         "Pist bisikleti yarışı"
       ]
     },
@@ -862,10 +862,10 @@
     "tr": {
       "text": "Florence Griffith-Joyner hangi spor dalında yarışmıştır?",
       "choices": [
-        "sutopu",
-        "atlama",
+        "Sutopu",
+        "Atlama",
         "Bobsled",
-        "atletizm"
+        "Atletizm"
       ]
     },
     "en": {
@@ -883,8 +883,8 @@
       "choices": [
         "Engelli koşuları",
         "Boccia",
-        "futbol",
-        "sürat pateni"
+        "Futbol",
+        "Sürat pateni"
       ]
     },
     "en": {
@@ -901,8 +901,8 @@
       "text": "Ian Thorpe hangi spor dalında yarışmıştır?",
       "choices": [
         "Kuzey kombine",
-        "yüzme",
-        "snowboarding",
+        "Yüzme",
+        "Snowboarding",
         "Üç-Bant Bilardo"
       ]
     },
@@ -919,9 +919,9 @@
     "tr": {
       "text": "Vladimir Kliçko hangi spor dalında yarışmıştır?",
       "choices": [
-        "boks",
+        "Boks",
         "Aerobik jimnastik",
-        "alpinizm",
+        "Alpinizm",
         "Snooker"
       ]
     },
@@ -938,10 +938,10 @@
     "tr": {
       "text": "Eliud Kipchoge hangi spor dalında yarışmıştır?",
       "choices": [
-        "sörf",
-        "basketbol",
+        "Sörf",
+        "Basketbol",
         "Beyzbol",
-        "atletizm"
+        "Atletizm"
       ]
     },
     "en": {
@@ -957,10 +957,10 @@
     "tr": {
       "text": "Lleyton Hewitt hangi spor dalında yarışmıştır?",
       "choices": [
-        "masa tenisi",
-        "kürek",
-        "tenis",
-        "güç sporu"
+        "Masa tenisi",
+        "Kürek",
+        "Tenis",
+        "Güç sporu"
       ]
     },
     "en": {
@@ -978,7 +978,7 @@
       "choices": [
         "Cyclo-cross",
         "Amerikan futbolu",
-        "yelken",
+        "Yelken",
         "Motosiklet sporu"
       ]
     },
@@ -995,10 +995,10 @@
     "tr": {
       "text": "Jim Clark hangi spor dalında yarışmıştır?",
       "choices": [
-        "otomobil yarışı",
-        "bilardo",
+        "Otomobil yarışı",
+        "Bilardo",
         "Spor tırmanışı",
-        "rüzgâr sörfü"
+        "Rüzgâr sörfü"
       ]
     },
     "en": {
@@ -1015,9 +1015,9 @@
       "text": "Kelvin Kiptum hangi spor dalında yarışmıştır?",
       "choices": [
         "Vücut geliştirme",
-        "artistik jimnastik",
+        "Artistik jimnastik",
         "Senkronize yüzme",
-        "atletizm"
+        "Atletizm"
       ]
     },
     "en": {
@@ -1034,9 +1034,9 @@
       "text": "Jacques Anquetil hangi spor dalında yarışmıştır?",
       "choices": [
         "Kızak",
-        "ritmik jimnastik",
-        "yol bisikleti yarışı",
-        "kriket"
+        "Ritmik jimnastik",
+        "Yol bisikleti yarışı",
+        "Kriket"
       ]
     },
     "en": {
@@ -1052,9 +1052,9 @@
     "tr": {
       "text": "Sepp Maier hangi spor dalında yarışmıştır?",
       "choices": [
-        "bisiklet sporu",
-        "futbol",
-        "ragbi birliği",
+        "Bisiklet sporu",
+        "Futbol",
+        "Ragbi birliği",
         "Grekoromen güreş"
       ]
     },
@@ -1071,10 +1071,10 @@
     "tr": {
       "text": "Gunnar Nordahl hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Dart",
         "Ralli",
-        "voleybol"
+        "Voleybol"
       ]
     },
     "en": {
@@ -1091,9 +1091,9 @@
       "text": "Matti Nykänen hangi spor dalında yarışmıştır?",
       "choices": [
         "Para atıcılık",
-        "triatlon",
+        "Triatlon",
         "Goalball",
-        "kayakla atlama"
+        "Kayakla atlama"
       ]
     },
     "en": {
@@ -1109,10 +1109,10 @@
     "tr": {
       "text": "Stefka Kostadinova hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Kaya tırmanışı",
-        "atletizm",
-        "tenis"
+        "Atletizm",
+        "Tenis"
       ]
     },
     "en": {
@@ -1128,9 +1128,9 @@
     "tr": {
       "text": "Maia Çiburdanidze hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayakla atlama",
-        "satranç",
-        "artistik buz pateni",
+        "Kayakla atlama",
+        "Satranç",
+        "Artistik buz pateni",
         "Biatlon"
       ]
     },
@@ -1147,10 +1147,10 @@
     "tr": {
       "text": "Sándor Kocsis hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Pist bisikleti yarışı",
-        "durgun su sürat yarışı",
-        "güreş"
+        "Durgun su sürat yarışı",
+        "Güreş"
       ]
     },
     "en": {
@@ -1167,9 +1167,9 @@
       "text": "Roger Bannister hangi spor dalında yarışmıştır?",
       "choices": [
         "Oryantiring",
-        "sutopu",
-        "bilek güreşi",
-        "atletizm"
+        "Sutopu",
+        "Bilek güreşi",
+        "Atletizm"
       ]
     },
     "en": {
@@ -1185,9 +1185,9 @@
     "tr": {
       "text": "Dante Bonfim Costa Santos hangi spor dalında yarışmıştır?",
       "choices": [
-        "taekwondo",
-        "sürat pateni",
-        "futbol",
+        "Taekwondo",
+        "Sürat pateni",
+        "Futbol",
         "Speedway"
       ]
     },
@@ -1205,8 +1205,8 @@
       "text": "Felix Magath hangi spor dalında yarışmıştır?",
       "choices": [
         "Üç-Bant Bilardo",
-        "futbol",
-        "karate",
+        "Futbol",
+        "Karate",
         "Körling"
       ]
     },
@@ -1223,9 +1223,9 @@
     "tr": {
       "text": "Jo-Wilfried Tsonga hangi spor dalında yarışmıştır?",
       "choices": [
-        "tenis",
+        "Tenis",
         "Snooker",
-        "yüzme",
+        "Yüzme",
         "Amerikan futbolu"
       ]
     },
@@ -1242,10 +1242,10 @@
     "tr": {
       "text": "Armand Duplantis hangi spor dalında yarışmıştır?",
       "choices": [
-        "halter",
-        "sörf",
-        "buz hokeyi",
-        "atletizm"
+        "Halter",
+        "Sörf",
+        "Buz hokeyi",
+        "Atletizm"
       ]
     },
     "en": {
@@ -1261,10 +1261,10 @@
     "tr": {
       "text": "Aaron Nimzoviç hangi spor dalında yarışmıştır?",
       "choices": [
-        "modern pentatlon",
-        "güç sporu",
-        "satranç",
-        "çim hokeyi"
+        "Modern pentatlon",
+        "Güç sporu",
+        "Satranç",
+        "Çim hokeyi"
       ]
     },
     "en": {
@@ -1281,9 +1281,9 @@
       "text": "Gino Bartali hangi spor dalında yarışmıştır?",
       "choices": [
         "Motosiklet sporu",
-        "yol bisikleti yarışı",
-        "badminton",
-        "kayaklı koşu"
+        "Yol bisikleti yarışı",
+        "Badminton",
+        "Kayaklı koşu"
       ]
     },
     "en": {
@@ -1299,9 +1299,9 @@
     "tr": {
       "text": "Kaha Kaladze hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "rüzgâr sörfü",
-        "kayak",
+        "Futbol",
+        "Rüzgâr sörfü",
+        "Kayak",
         "Bocce"
       ]
     },
@@ -1318,10 +1318,10 @@
     "tr": {
       "text": "Tara Lipinski hangi spor dalında yarışmıştır?",
       "choices": [
-        "boks",
+        "Boks",
         "Vücut geliştirme",
-        "atıcılık sporları",
-        "artistik buz pateni"
+        "Atıcılık sporları",
+        "Artistik buz pateni"
       ]
     },
     "en": {
@@ -1337,9 +1337,9 @@
     "tr": {
       "text": "Ben Johnson hangi spor dalında yarışmıştır?",
       "choices": [
-        "judo",
-        "kriket",
-        "atletizm",
+        "Judo",
+        "Kriket",
+        "Atletizm",
         "Eskrim"
       ]
     },
@@ -1357,9 +1357,9 @@
       "text": "Sifan Hassan hangi spor dalında yarışmıştır?",
       "choices": [
         "Grekoromen güreş",
-        "atletizm",
-        "dağ bisikleti",
-        "okçuluk"
+        "Atletizm",
+        "Dağ bisikleti",
+        "Okçuluk"
       ]
     },
     "en": {
@@ -1375,10 +1375,10 @@
     "tr": {
       "text": "Raymond Domenech hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "voleybol",
+        "Futbol",
+        "Voleybol",
         "Halat çekme",
-        "buz dansı"
+        "Buz dansı"
       ]
     },
     "en": {
@@ -1394,10 +1394,10 @@
     "tr": {
       "text": "Věra Čáslavská hangi spor dalında yarışmıştır?",
       "choices": [
-        "jimnastik",
+        "Jimnastik",
         "Para atıcılık",
         "Dama",
-        "artistik jimnastik"
+        "Artistik jimnastik"
       ]
     },
     "en": {
@@ -1413,10 +1413,10 @@
     "tr": {
       "text": "Gaetano Scirea hangi spor dalında yarışmıştır?",
       "choices": [
-        "satranç",
-        "tenis",
-        "futbol",
-        "atletizm"
+        "Satranç",
+        "Tenis",
+        "Futbol",
+        "Atletizm"
       ]
     },
     "en": {
@@ -1432,10 +1432,10 @@
     "tr": {
       "text": "Laura Dahlmeier hangi spor dalında yarışmıştır?",
       "choices": [
-        "golf",
+        "Golf",
         "Biatlon",
         "Alp disiplini",
-        "ritmik jimnastik"
+        "Ritmik jimnastik"
       ]
     },
     "en": {
@@ -1451,9 +1451,9 @@
     "tr": {
       "text": "Jimmy Floyd Hasselbaink hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "güreş",
-        "hentbol",
+        "Futbol",
+        "Güreş",
+        "Hentbol",
         "Rock and Roll dansı"
       ]
     },
@@ -1472,8 +1472,8 @@
       "choices": [
         "Para atletizm",
         "Oryantiring",
-        "serbest güreş",
-        "futbol"
+        "Serbest güreş",
+        "Futbol"
       ]
     },
     "en": {
@@ -1491,7 +1491,7 @@
       "choices": [
         "Jai alai",
         "Speedway",
-        "boks",
+        "Boks",
         "Para masa tenisi"
       ]
     },
@@ -1509,7 +1509,7 @@
       "text": "Bernard Hinault hangi spor dalında yarışmıştır?",
       "choices": [
         "Körling",
-        "yol bisikleti yarışı",
+        "Yol bisikleti yarışı",
         "Powerlifting",
         "Tekerlekli sandalye ragbisi"
       ]
@@ -1527,10 +1527,10 @@
     "tr": {
       "text": "Hans Krankl hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Amerikan futbolu",
-        "otomobil yarışı",
-        "yol bisikleti yarışı"
+        "Otomobil yarışı",
+        "Yol bisikleti yarışı"
       ]
     },
     "en": {
@@ -1546,10 +1546,10 @@
     "tr": {
       "text": "Andreas Köpke hangi spor dalında yarışmıştır?",
       "choices": [
-        "profesyonel güreş",
-        "halter",
-        "karma dövüş sanatları",
-        "futbol"
+        "Profesyonel güreş",
+        "Halter",
+        "Karma dövüş sanatları",
+        "Futbol"
       ]
     },
     "en": {
@@ -1565,9 +1565,9 @@
     "tr": {
       "text": "Arnold Palmer hangi spor dalında yarışmıştır?",
       "choices": [
-        "atlama",
-        "çim hokeyi",
-        "golf",
+        "Atlama",
+        "Çim hokeyi",
+        "Golf",
         "Bobsled"
       ]
     },
@@ -1584,7 +1584,7 @@
     "tr": {
       "text": "Anja Pärson hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayaklı koşu",
+        "Kayaklı koşu",
         "Alp disiplini",
         "Boccia",
         "Engelli koşuları"
@@ -1603,10 +1603,10 @@
     "tr": {
       "text": "Fanny Blankers-Koen hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
+        "Atletizm",
         "Bocce",
         "Kuzey kombine",
-        "snowboarding"
+        "Snowboarding"
       ]
     },
     "en": {
@@ -1622,10 +1622,10 @@
     "tr": {
       "text": "Eline Kabayeva hangi spor dalında yarışmıştır?",
       "choices": [
-        "alpinizm",
-        "boks",
+        "Alpinizm",
+        "Boks",
         "Aerobik jimnastik",
-        "ritmik jimnastik"
+        "Ritmik jimnastik"
       ]
     },
     "en": {
@@ -1641,9 +1641,9 @@
     "tr": {
       "text": "Evander Holyfield hangi spor dalında yarışmıştır?",
       "choices": [
-        "basketbol",
+        "Basketbol",
         "Eskrim",
-        "boks",
+        "Boks",
         "Beyzbol"
       ]
     },
@@ -1660,10 +1660,10 @@
     "tr": {
       "text": "Thomas Kretschmann hangi spor dalında yarışmıştır?",
       "choices": [
-        "okçuluk",
-        "yüzme",
-        "kürek",
-        "masa tenisi"
+        "Okçuluk",
+        "Yüzme",
+        "Kürek",
+        "Masa tenisi"
       ]
     },
     "en": {
@@ -1680,9 +1680,9 @@
       "text": "Magdalena Neuner hangi spor dalında yarışmıştır?",
       "choices": [
         "Biatlon",
-        "buz dansı",
+        "Buz dansı",
         "Cyclo-cross",
-        "yelken"
+        "Yelken"
       ]
     },
     "en": {
@@ -1699,9 +1699,9 @@
       "text": "Michael Johnson hangi spor dalında yarışmıştır?",
       "choices": [
         "Spor tırmanışı",
-        "jimnastik",
-        "bilardo",
-        "atletizm"
+        "Jimnastik",
+        "Bilardo",
+        "Atletizm"
       ]
     },
     "en": {
@@ -1717,9 +1717,9 @@
     "tr": {
       "text": "Lennox Lewis hangi spor dalında yarışmıştır?",
       "choices": [
-        "artistik jimnastik",
-        "atletizm",
-        "boks",
+        "Artistik jimnastik",
+        "Atletizm",
+        "Boks",
         "Senkronize yüzme"
       ]
     },
@@ -1737,8 +1737,8 @@
       "text": "Dick Fosbury hangi spor dalında yarışmıştır?",
       "choices": [
         "Alp disiplini",
-        "atletizm",
-        "ritmik jimnastik",
+        "Atletizm",
+        "Ritmik jimnastik",
         "Kızak"
       ]
     },
@@ -1755,10 +1755,10 @@
     "tr": {
       "text": "Samuel Reshevsky hangi spor dalında yarışmıştır?",
       "choices": [
-        "satranç",
+        "Satranç",
         "Rock and Roll dansı",
-        "bisiklet sporu",
-        "ragbi birliği"
+        "Bisiklet sporu",
+        "Ragbi birliği"
       ]
     },
     "en": {
@@ -1777,7 +1777,7 @@
         "Ralli",
         "Para atletizm",
         "Dart",
-        "futbol"
+        "Futbol"
       ]
     },
     "en": {
@@ -1793,9 +1793,9 @@
     "tr": {
       "text": "Jack Dempsey hangi spor dalında yarışmıştır?",
       "choices": [
-        "triatlon",
+        "Triatlon",
         "Para masa tenisi",
-        "boks",
+        "Boks",
         "Goalball"
       ]
     },
@@ -1813,9 +1813,9 @@
       "text": "Pavel Horváth hangi spor dalında yarışmıştır?",
       "choices": [
         "Tekerlekli sandalye ragbisi",
-        "futbol",
+        "Futbol",
         "Kaya tırmanışı",
-        "tenis"
+        "Tenis"
       ]
     },
     "en": {
@@ -1831,10 +1831,10 @@
     "tr": {
       "text": "Max Schmeling hangi spor dalında yarışmıştır?",
       "choices": [
-        "boks",
-        "yol bisikleti yarışı",
-        "kayakla atlama",
-        "artistik buz pateni"
+        "Boks",
+        "Yol bisikleti yarışı",
+        "Kayakla atlama",
+        "Artistik buz pateni"
       ]
     },
     "en": {
@@ -1850,10 +1850,10 @@
     "tr": {
       "text": "Gerhard Berger hangi spor dalında yarışmıştır?",
       "choices": [
-        "durgun su sürat yarışı",
-        "profesyonel güreş",
+        "Durgun su sürat yarışı",
+        "Profesyonel güreş",
         "Pist bisikleti yarışı",
-        "otomobil yarışı"
+        "Otomobil yarışı"
       ]
     },
     "en": {
@@ -1869,10 +1869,10 @@
     "tr": {
       "text": "Birgit Prinz hangi spor dalında yarışmıştır?",
       "choices": [
-        "sutopu",
+        "Sutopu",
         "Bobsled",
-        "futbol",
-        "bilek güreşi"
+        "Futbol",
+        "Bilek güreşi"
       ]
     },
     "en": {
@@ -1889,9 +1889,9 @@
       "text": "Joan Gamper hangi spor dalında yarışmıştır?",
       "choices": [
         "Engelli koşuları",
-        "futbol",
-        "sürat pateni",
-        "taekwondo"
+        "Futbol",
+        "Sürat pateni",
+        "Taekwondo"
       ]
     },
     "en": {
@@ -1907,10 +1907,10 @@
     "tr": {
       "text": "Kōji Gushiken hangi spor dalında yarışmıştır?",
       "choices": [
-        "artistik jimnastik",
-        "snowboarding",
+        "Artistik jimnastik",
+        "Snowboarding",
         "Üç-Bant Bilardo",
-        "karate"
+        "Karate"
       ]
     },
     "en": {
@@ -1926,10 +1926,10 @@
     "tr": {
       "text": "Ethan Carter III hangi spor dalında yarışmıştır?",
       "choices": [
-        "yüzme",
-        "alpinizm",
+        "Yüzme",
+        "Alpinizm",
         "Snooker",
-        "profesyonel güreş"
+        "Profesyonel güreş"
       ]
     },
     "en": {
@@ -1945,10 +1945,10 @@
     "tr": {
       "text": "Şota Çoçişvili hangi spor dalında yarışmıştır?",
       "choices": [
-        "sörf",
+        "Sörf",
         "Beyzbol",
-        "judo",
-        "buz hokeyi"
+        "Judo",
+        "Buz hokeyi"
       ]
     },
     "en": {
@@ -1964,10 +1964,10 @@
     "tr": {
       "text": "Sergo Kotrikadze hangi spor dalında yarışmıştır?",
       "choices": [
-        "masa tenisi",
-        "futbol",
-        "güç sporu",
-        "modern pentatlon"
+        "Masa tenisi",
+        "Futbol",
+        "Güç sporu",
+        "Modern pentatlon"
       ]
     },
     "en": {
@@ -1983,10 +1983,10 @@
     "tr": {
       "text": "Gretel Bergman hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
-        "yelken",
+        "Atletizm",
+        "Yelken",
         "Motosiklet sporu",
-        "badminton"
+        "Badminton"
       ]
     },
     "en": {
@@ -2002,10 +2002,10 @@
     "tr": {
       "text": "Aleksey Alipov hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayak",
+        "Kayak",
         "Spor tırmanışı",
-        "rüzgâr sörfü",
-        "atıcılık sporları"
+        "Rüzgâr sörfü",
+        "Atıcılık sporları"
       ]
     },
     "en": {
@@ -2023,8 +2023,8 @@
       "choices": [
         "Vücut geliştirme",
         "Senkronize yüzme",
-        "futbol",
-        "atıcılık sporları"
+        "Futbol",
+        "Atıcılık sporları"
       ]
     },
     "en": {
@@ -2041,9 +2041,9 @@
       "text": "Magdalena Aicega hangi spor dalında yarışmıştır?",
       "choices": [
         "Kızak",
-        "çim hokeyi",
-        "kriket",
-        "judo"
+        "Çim hokeyi",
+        "Kriket",
+        "Judo"
       ]
     },
     "en": {
@@ -2059,10 +2059,10 @@
     "tr": {
       "text": "Karel Mejta hangi spor dalında yarışmıştır?",
       "choices": [
-        "kürek",
-        "ragbi birliği",
+        "Kürek",
+        "Ragbi birliği",
         "Grekoromen güreş",
-        "dağ bisikleti"
+        "Dağ bisikleti"
       ]
     },
     "en": {
@@ -2080,8 +2080,8 @@
       "choices": [
         "Halat çekme",
         "Ralli",
-        "voleybol",
-        "kürek"
+        "Voleybol",
+        "Kürek"
       ]
     },
     "en": {
@@ -2099,7 +2099,7 @@
       "choices": [
         "Para atıcılık",
         "Goalball",
-        "golf",
+        "Golf",
         "Dama"
       ]
     },
@@ -2116,10 +2116,10 @@
     "tr": {
       "text": "Marjorie Gestring hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "atlama",
-        "tenis",
-        "satranç"
+        "Futbol",
+        "Atlama",
+        "Tenis",
+        "Satranç"
       ]
     },
     "en": {
@@ -2135,10 +2135,10 @@
     "tr": {
       "text": "Friedel Rausch hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "artistik buz pateni",
+        "Futbol",
+        "Artistik buz pateni",
         "Biatlon",
-        "golf"
+        "Golf"
       ]
     },
     "en": {
@@ -2154,10 +2154,10 @@
     "tr": {
       "text": "Rudolf Ismayr hangi spor dalında yarışmıştır?",
       "choices": [
-        "hentbol",
-        "durgun su sürat yarışı",
-        "güreş",
-        "halter"
+        "Hentbol",
+        "Durgun su sürat yarışı",
+        "Güreş",
+        "Halter"
       ]
     },
     "en": {
@@ -2174,9 +2174,9 @@
       "text": "Klaus-Michael Bonsack hangi spor dalında yarışmıştır?",
       "choices": [
         "Oryantiring",
-        "bilek güreşi",
+        "Bilek güreşi",
         "Kızak",
-        "serbest güreş"
+        "Serbest güreş"
       ]
     },
     "en": {
@@ -2192,8 +2192,8 @@
     "tr": {
       "text": "Jürgen Heinsch hangi spor dalında yarışmıştır?",
       "choices": [
-        "taekwondo",
-        "futbol",
+        "Taekwondo",
+        "Futbol",
         "Speedway",
         "Jai alai"
       ]
@@ -2211,8 +2211,8 @@
     "tr": {
       "text": "Silke Spiegelburg hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
-        "karate",
+        "Atletizm",
+        "Karate",
         "Körling",
         "Powerlifting"
       ]
@@ -2230,8 +2230,8 @@
     "tr": {
       "text": "Richard Adjei hangi spor dalında yarışmıştır?",
       "choices": [
-        "otomobil yarışı",
-        "yüzme",
+        "Otomobil yarışı",
+        "Yüzme",
         "Amerikan futbolu",
         "Bobsled"
       ]
@@ -2249,10 +2249,10 @@
     "tr": {
       "text": "Bernd Stange hangi spor dalında yarışmıştır?",
       "choices": [
-        "halter",
-        "buz hokeyi",
-        "futbol",
-        "karma dövüş sanatları"
+        "Halter",
+        "Buz hokeyi",
+        "Futbol",
+        "Karma dövüş sanatları"
       ]
     },
     "en": {
@@ -2268,10 +2268,10 @@
     "tr": {
       "text": "Julio Morales hangi spor dalında yarışmıştır?",
       "choices": [
-        "modern pentatlon",
-        "futbol",
-        "çim hokeyi",
-        "atlama"
+        "Modern pentatlon",
+        "Futbol",
+        "Çim hokeyi",
+        "Atlama"
       ]
     },
     "en": {
@@ -2287,9 +2287,9 @@
     "tr": {
       "text": "Jean Bouin hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
-        "badminton",
-        "kayaklı koşu",
+        "Atletizm",
+        "Badminton",
+        "Kayaklı koşu",
         "Boccia"
       ]
     },
@@ -2307,7 +2307,7 @@
       "text": "Verena Bentele hangi spor dalında yarışmıştır?",
       "choices": [
         "Kuzey kombine",
-        "kayak",
+        "Kayak",
         "Bocce",
         "Biatlon"
       ]
@@ -2325,9 +2325,9 @@
     "tr": {
       "text": "Karel Rada hangi spor dalında yarışmıştır?",
       "choices": [
-        "boks",
-        "atıcılık sporları",
-        "futbol",
+        "Boks",
+        "Atıcılık sporları",
+        "Futbol",
         "Aerobik jimnastik"
       ]
     },
@@ -2344,10 +2344,10 @@
     "tr": {
       "text": "Carlos Girón hangi spor dalında yarışmıştır?",
       "choices": [
-        "judo",
-        "atlama",
+        "Judo",
+        "Atlama",
         "Eskrim",
-        "basketbol"
+        "Basketbol"
       ]
     },
     "en": {
@@ -2363,10 +2363,10 @@
     "tr": {
       "text": "Mihály Mayer hangi spor dalında yarışmıştır?",
       "choices": [
-        "sutopu",
-        "dağ bisikleti",
-        "okçuluk",
-        "kürek"
+        "Sutopu",
+        "Dağ bisikleti",
+        "Okçuluk",
+        "Kürek"
       ]
     },
     "en": {
@@ -2384,8 +2384,8 @@
       "choices": [
         "Cyclo-cross",
         "Halat çekme",
-        "buz dansı",
-        "futbol"
+        "Buz dansı",
+        "Futbol"
       ]
     },
     "en": {
@@ -2401,10 +2401,10 @@
     "tr": {
       "text": "Yan Bingtao hangi spor dalında yarışmıştır?",
       "choices": [
-        "jimnastik",
+        "Jimnastik",
         "Dama",
         "Snooker",
-        "bilardo"
+        "Bilardo"
       ]
     },
     "en": {
@@ -2420,10 +2420,10 @@
     "tr": {
       "text": "Károly Levitzky hangi spor dalında yarışmıştır?",
       "choices": [
-        "satranç",
-        "kürek",
-        "atletizm",
-        "artistik jimnastik"
+        "Satranç",
+        "Kürek",
+        "Atletizm",
+        "Artistik jimnastik"
       ]
     },
     "en": {
@@ -2439,10 +2439,10 @@
     "tr": {
       "text": "Marc Raquil hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
-        "golf",
+        "Atletizm",
+        "Golf",
         "Alp disiplini",
-        "ritmik jimnastik"
+        "Ritmik jimnastik"
       ]
     },
     "en": {
@@ -2458,10 +2458,10 @@
     "tr": {
       "text": "Giovanni De Prà hangi spor dalında yarışmıştır?",
       "choices": [
-        "bisiklet sporu",
-        "hentbol",
+        "Bisiklet sporu",
+        "Hentbol",
         "Rock and Roll dansı",
-        "futbol"
+        "Futbol"
       ]
     },
     "en": {
@@ -2478,8 +2478,8 @@
       "text": "Devon Larratt hangi spor dalında yarışmıştır?",
       "choices": [
         "Para atletizm",
-        "serbest güreş",
-        "bilek güreşi",
+        "Serbest güreş",
+        "Bilek güreşi",
         "Dart"
       ]
     },
@@ -2497,9 +2497,9 @@
       "text": "Jiří Havlis hangi spor dalında yarışmıştır?",
       "choices": [
         "Jai alai",
-        "kürek",
+        "Kürek",
         "Para masa tenisi",
-        "triatlon"
+        "Triatlon"
       ]
     },
     "en": {
@@ -2534,9 +2534,9 @@
     "tr": {
       "text": "Simone Niggli-Luder hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayakla atlama",
-        "otomobil yarışı",
-        "yol bisikleti yarışı",
+        "Kayakla atlama",
+        "Otomobil yarışı",
+        "Yol bisikleti yarışı",
         "Oryantiring"
       ]
     },
@@ -2553,9 +2553,9 @@
     "tr": {
       "text": "Ingrid Wendl hangi spor dalında yarışmıştır?",
       "choices": [
-        "profesyonel güreş",
-        "karma dövüş sanatları",
-        "artistik buz pateni",
+        "Profesyonel güreş",
+        "Karma dövüş sanatları",
+        "Artistik buz pateni",
         "Pist bisikleti yarışı"
       ]
     },
@@ -2572,10 +2572,10 @@
     "tr": {
       "text": "Josef Uridil hangi spor dalında yarışmıştır?",
       "choices": [
-        "atlama",
-        "futbol",
+        "Atlama",
+        "Futbol",
         "Bobsled",
-        "sutopu"
+        "Sutopu"
       ]
     },
     "en": {
@@ -2594,7 +2594,7 @@
         "Alp disiplini",
         "Boccia",
         "Engelli koşuları",
-        "sürat pateni"
+        "Sürat pateni"
       ]
     },
     "en": {
@@ -2612,8 +2612,8 @@
       "choices": [
         "Üç-Bant Bilardo",
         "Kuzey kombine",
-        "snowboarding",
-        "futbol"
+        "Snowboarding",
+        "Futbol"
       ]
     },
     "en": {
@@ -2629,9 +2629,9 @@
     "tr": {
       "text": "Kurt Bendlin hangi spor dalında yarışmıştır?",
       "choices": [
-        "alpinizm",
+        "Alpinizm",
         "Aerobik jimnastik",
-        "atletizm",
+        "Atletizm",
         "Snooker"
       ]
     },
@@ -2648,10 +2648,10 @@
     "tr": {
       "text": "Yuliya Zıkova hangi spor dalında yarışmıştır?",
       "choices": [
-        "basketbol",
-        "atıcılık sporları",
+        "Basketbol",
+        "Atıcılık sporları",
         "Beyzbol",
-        "sörf"
+        "Sörf"
       ]
     },
     "en": {
@@ -2668,9 +2668,9 @@
       "text": "Walihan Sailike hangi spor dalında yarışmıştır?",
       "choices": [
         "Grekoromen güreş",
-        "kürek",
-        "masa tenisi",
-        "güç sporu"
+        "Kürek",
+        "Masa tenisi",
+        "Güç sporu"
       ]
     },
     "en": {
@@ -2688,8 +2688,8 @@
       "choices": [
         "Motosiklet sporu",
         "Cyclo-cross",
-        "yelken",
-        "atletizm"
+        "Yelken",
+        "Atletizm"
       ]
     },
     "en": {
@@ -2706,9 +2706,9 @@
       "text": "Zita-Eva Funkenhauser hangi spor dalında yarışmıştır?",
       "choices": [
         "Spor tırmanışı",
-        "bilardo",
+        "Bilardo",
         "Eskrim",
-        "rüzgâr sörfü"
+        "Rüzgâr sörfü"
       ]
     },
     "en": {
@@ -2724,8 +2724,8 @@
     "tr": {
       "text": "Jürgen Nöldner hangi spor dalında yarışmıştır?",
       "choices": [
-        "artistik jimnastik",
-        "futbol",
+        "Artistik jimnastik",
+        "Futbol",
         "Senkronize yüzme",
         "Vücut geliştirme"
       ]
@@ -2743,10 +2743,10 @@
     "tr": {
       "text": "Dato Marsagişvili hangi spor dalında yarışmıştır?",
       "choices": [
-        "serbest güreş",
-        "ritmik jimnastik",
+        "Serbest güreş",
+        "Ritmik jimnastik",
         "Kızak",
-        "kriket"
+        "Kriket"
       ]
     },
     "en": {
@@ -2763,8 +2763,8 @@
       "text": "Heidi Schmid hangi spor dalında yarışmıştır?",
       "choices": [
         "Grekoromen güreş",
-        "bisiklet sporu",
-        "ragbi birliği",
+        "Bisiklet sporu",
+        "Ragbi birliği",
         "Eskrim"
       ]
     },
@@ -2783,8 +2783,8 @@
       "choices": [
         "Ralli",
         "Dart",
-        "tenis",
-        "voleybol"
+        "Tenis",
+        "Voleybol"
       ]
     },
     "en": {
@@ -2800,8 +2800,8 @@
     "tr": {
       "text": "Erwin Helmchen hangi spor dalında yarışmıştır?",
       "choices": [
-        "triatlon",
-        "futbol",
+        "Triatlon",
+        "Futbol",
         "Goalball",
         "Para atıcılık"
       ]
@@ -2821,8 +2821,8 @@
       "choices": [
         "Grekoromen güreş",
         "Kaya tırmanışı",
-        "futbol",
-        "tenis"
+        "Futbol",
+        "Tenis"
       ]
     },
     "en": {
@@ -2839,9 +2839,9 @@
       "text": "Irakli Turmanidze hangi spor dalında yarışmıştır?",
       "choices": [
         "Biatlon",
-        "kayakla atlama",
-        "artistik buz pateni",
-        "halter"
+        "Kayakla atlama",
+        "Artistik buz pateni",
+        "Halter"
       ]
     },
     "en": {
@@ -2857,10 +2857,10 @@
     "tr": {
       "text": "Marcel Bernard hangi spor dalında yarışmıştır?",
       "choices": [
-        "durgun su sürat yarışı",
+        "Durgun su sürat yarışı",
         "Pist bisikleti yarışı",
-        "tenis",
-        "güreş"
+        "Tenis",
+        "Güreş"
       ]
     },
     "en": {
@@ -2876,9 +2876,9 @@
     "tr": {
       "text": "Vahtang Blagidze hangi spor dalında yarışmıştır?",
       "choices": [
-        "sutopu",
+        "Sutopu",
         "Grekoromen güreş",
-        "bilek güreşi",
+        "Bilek güreşi",
         "Oryantiring"
       ]
     },
@@ -2895,9 +2895,9 @@
     "tr": {
       "text": "Giorgi Arabidze hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "sürat pateni",
-        "taekwondo",
+        "Futbol",
+        "Sürat pateni",
+        "Taekwondo",
         "Speedway"
       ]
     },
@@ -2916,7 +2916,7 @@
       "choices": [
         "Körling",
         "Üç-Bant Bilardo",
-        "karate",
+        "Karate",
         "Eskrim"
       ]
     },
@@ -2933,9 +2933,9 @@
     "tr": {
       "text": "Co Prins hangi spor dalında yarışmıştır?",
       "choices": [
-        "yüzme",
+        "Yüzme",
         "Snooker",
-        "futbol",
+        "Futbol",
         "Amerikan futbolu"
       ]
     },
@@ -2952,10 +2952,10 @@
     "tr": {
       "text": "Alexander Cartwright hangi spor dalında yarışmıştır?",
       "choices": [
-        "sörf",
+        "Sörf",
         "Beyzbol",
-        "buz hokeyi",
-        "halter"
+        "Buz hokeyi",
+        "Halter"
       ]
     },
     "en": {
@@ -2971,10 +2971,10 @@
     "tr": {
       "text": "Abdelaziz Ben Tifour hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "güç sporu",
-        "modern pentatlon",
-        "çim hokeyi"
+        "Futbol",
+        "Güç sporu",
+        "Modern pentatlon",
+        "Çim hokeyi"
       ]
     },
     "en": {
@@ -2990,10 +2990,10 @@
     "tr": {
       "text": "Bohumil Kudrna hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayaklı koşu",
+        "Kayaklı koşu",
         "Motosiklet sporu",
-        "badminton",
-        "durgun su sürat yarışı"
+        "Badminton",
+        "Durgun su sürat yarışı"
       ]
     },
     "en": {
@@ -3009,9 +3009,9 @@
     "tr": {
       "text": "Miroslav Koranda hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayak",
-        "rüzgâr sörfü",
-        "kürek",
+        "Kayak",
+        "Rüzgâr sörfü",
+        "Kürek",
         "Bocce"
       ]
     },
@@ -3029,9 +3029,9 @@
       "text": "Stanislav Lusk hangi spor dalında yarışmıştır?",
       "choices": [
         "Vücut geliştirme",
-        "kürek",
-        "atıcılık sporları",
-        "boks"
+        "Kürek",
+        "Atıcılık sporları",
+        "Boks"
       ]
     },
     "en": {
@@ -3047,9 +3047,9 @@
     "tr": {
       "text": "Viktor Kurentsov hangi spor dalında yarışmıştır?",
       "choices": [
-        "halter",
-        "kriket",
-        "judo",
+        "Halter",
+        "Kriket",
+        "Judo",
         "Eskrim"
       ]
     },
@@ -3066,10 +3066,10 @@
     "tr": {
       "text": "Sheila Lerwill hangi spor dalında yarışmıştır?",
       "choices": [
-        "okçuluk",
+        "Okçuluk",
         "Grekoromen güreş",
-        "dağ bisikleti",
-        "atletizm"
+        "Dağ bisikleti",
+        "Atletizm"
       ]
     },
     "en": {
@@ -3086,9 +3086,9 @@
       "text": "Taisiya Çençik hangi spor dalında yarışmıştır?",
       "choices": [
         "Halat çekme",
-        "voleybol",
-        "atletizm",
-        "buz dansı"
+        "Voleybol",
+        "Atletizm",
+        "Buz dansı"
       ]
     },
     "en": {
@@ -3107,7 +3107,7 @@
         "Para atıcılık",
         "Para atletizm",
         "Dama",
-        "jimnastik"
+        "Jimnastik"
       ]
     },
     "en": {
@@ -3123,10 +3123,10 @@
     "tr": {
       "text": "Joop van Nellen hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "tenis",
-        "satranç",
-        "atletizm"
+        "Futbol",
+        "Tenis",
+        "Satranç",
+        "Atletizm"
       ]
     },
     "en": {
@@ -3144,7 +3144,7 @@
       "choices": [
         "Alp disiplini",
         "Biatlon",
-        "golf",
+        "Golf",
         "Bobsled"
       ]
     },
@@ -3161,9 +3161,9 @@
     "tr": {
       "text": "Arçil Arveladze hangi spor dalında yarışmıştır?",
       "choices": [
-        "hentbol",
-        "güreş",
-        "futbol",
+        "Hentbol",
+        "Güreş",
+        "Futbol",
         "Rock and Roll dansı"
       ]
     },
@@ -3182,7 +3182,7 @@
       "choices": [
         "Oryantiring",
         "Bobsled",
-        "serbest güreş",
+        "Serbest güreş",
         "Para atletizm"
       ]
     },
@@ -3221,7 +3221,7 @@
         "Tekerlekli sandalye ragbisi",
         "Körling",
         "Powerlifting",
-        "futbol"
+        "Futbol"
       ]
     },
     "en": {
@@ -3237,10 +3237,10 @@
     "tr": {
       "text": "Grigoris Lambrakis hangi spor dalında yarışmıştır?",
       "choices": [
-        "otomobil yarışı",
+        "Otomobil yarışı",
         "Amerikan futbolu",
-        "atletizm",
-        "yol bisikleti yarışı"
+        "Atletizm",
+        "Yol bisikleti yarışı"
       ]
     },
     "en": {
@@ -3256,10 +3256,10 @@
     "tr": {
       "text": "Pepi Bader hangi spor dalında yarışmıştır?",
       "choices": [
-        "halter",
+        "Halter",
         "Bobsled",
-        "karma dövüş sanatları",
-        "profesyonel güreş"
+        "Karma dövüş sanatları",
+        "Profesyonel güreş"
       ]
     },
     "en": {
@@ -3276,8 +3276,8 @@
       "text": "Josef Feistmantl hangi spor dalında yarışmıştır?",
       "choices": [
         "Kızak",
-        "çim hokeyi",
-        "atlama",
+        "Çim hokeyi",
+        "Atlama",
         "Bobsled"
       ]
     },
@@ -3295,7 +3295,7 @@
       "text": "Camille Jenatzy hangi spor dalında yarışmıştır?",
       "choices": [
         "Engelli koşuları",
-        "kayaklı koşu",
+        "Kayaklı koşu",
         "Boccia",
         "Ralli"
       ]
@@ -3315,8 +3315,8 @@
       "choices": [
         "Kuzey kombine",
         "Bocce",
-        "atıcılık sporları",
-        "snowboarding"
+        "Atıcılık sporları",
+        "Snowboarding"
       ]
     },
     "en": {
@@ -3332,10 +3332,10 @@
     "tr": {
       "text": "Miklós Sárkány hangi spor dalında yarışmıştır?",
       "choices": [
-        "boks",
-        "sutopu",
+        "Boks",
+        "Sutopu",
         "Aerobik jimnastik",
-        "alpinizm"
+        "Alpinizm"
       ]
     },
     "en": {
@@ -3351,9 +3351,9 @@
     "tr": {
       "text": "Dorin Rotariu hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Eskrim",
-        "basketbol",
+        "Basketbol",
         "Beyzbol"
       ]
     },
@@ -3370,10 +3370,10 @@
     "tr": {
       "text": "Mario Lanzi hangi spor dalında yarışmıştır?",
       "choices": [
-        "masa tenisi",
-        "okçuluk",
-        "kürek",
-        "atletizm"
+        "Masa tenisi",
+        "Okçuluk",
+        "Kürek",
+        "Atletizm"
       ]
     },
     "en": {
@@ -3390,9 +3390,9 @@
       "text": "Václav Chalupa hangi spor dalında yarışmıştır?",
       "choices": [
         "Cyclo-cross",
-        "buz dansı",
-        "kürek",
-        "yelken"
+        "Buz dansı",
+        "Kürek",
+        "Yelken"
       ]
     },
     "en": {
@@ -3408,9 +3408,9 @@
     "tr": {
       "text": "Maxie Rosenbloom hangi spor dalında yarışmıştır?",
       "choices": [
-        "jimnastik",
-        "boks",
-        "bilardo",
+        "Jimnastik",
+        "Boks",
+        "Bilardo",
         "Spor tırmanışı"
       ]
     },
@@ -3427,9 +3427,9 @@
     "tr": {
       "text": "Roberto Fleitas hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "atletizm",
-        "artistik jimnastik",
+        "Futbol",
+        "Atletizm",
+        "Artistik jimnastik",
         "Senkronize yüzme"
       ]
     },
@@ -3448,8 +3448,8 @@
       "choices": [
         "Kızak",
         "Alp disiplini",
-        "ritmik jimnastik",
-        "artistik jimnastik"
+        "Ritmik jimnastik",
+        "Artistik jimnastik"
       ]
     },
     "en": {
@@ -3465,10 +3465,10 @@
     "tr": {
       "text": "Şota Habareli hangi spor dalında yarışmıştır?",
       "choices": [
-        "bisiklet sporu",
+        "Bisiklet sporu",
         "Rock and Roll dansı",
-        "judo",
-        "ragbi birliği"
+        "Judo",
+        "Ragbi birliği"
       ]
     },
     "en": {
@@ -3485,7 +3485,7 @@
       "text": "Nodar Akhalkatsi hangi spor dalında yarışmıştır?",
       "choices": [
         "Para atletizm",
-        "futbol",
+        "Futbol",
         "Dart",
         "Ralli"
       ]
@@ -3503,9 +3503,9 @@
     "tr": {
       "text": "Dieter Freise hangi spor dalında yarışmıştır?",
       "choices": [
-        "çim hokeyi",
+        "Çim hokeyi",
         "Para masa tenisi",
-        "triatlon",
+        "Triatlon",
         "Goalball"
       ]
     },
@@ -3522,7 +3522,7 @@
     "tr": {
       "text": "Mike Henry hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Tekerlekli sandalye ragbisi",
         "Kaya tırmanışı",
         "Amerikan futbolu"
@@ -3541,10 +3541,10 @@
     "tr": {
       "text": "Gilbert Colgate hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayakla atlama",
-        "yol bisikleti yarışı",
+        "Kayakla atlama",
+        "Yol bisikleti yarışı",
         "Bobsled",
-        "artistik buz pateni"
+        "Artistik buz pateni"
       ]
     },
     "en": {
@@ -3560,10 +3560,10 @@
     "tr": {
       "text": "Vahram Papazyan hangi spor dalında yarışmıştır?",
       "choices": [
-        "profesyonel güreş",
-        "atletizm",
+        "Profesyonel güreş",
+        "Atletizm",
         "Pist bisikleti yarışı",
-        "durgun su sürat yarışı"
+        "Durgun su sürat yarışı"
       ]
     },
     "en": {
@@ -3581,8 +3581,8 @@
       "choices": [
         "Biatlon",
         "Bobsled",
-        "sutopu",
-        "bilek güreşi"
+        "Sutopu",
+        "Bilek güreşi"
       ]
     },
     "en": {
@@ -3598,10 +3598,10 @@
     "tr": {
       "text": "Adéla Bruns hangi spor dalında yarışmıştır?",
       "choices": [
-        "taekwondo",
+        "Taekwondo",
         "Engelli koşuları",
-        "sürat pateni",
-        "atıcılık sporları"
+        "Sürat pateni",
+        "Atıcılık sporları"
       ]
     },
     "en": {
@@ -3618,9 +3618,9 @@
       "text": "Barbara Göbel hangi spor dalında yarışmıştır?",
       "choices": [
         "Üç-Bant Bilardo",
-        "snowboarding",
-        "yüzme",
-        "karate"
+        "Snowboarding",
+        "Yüzme",
+        "Karate"
       ]
     },
     "en": {
@@ -3636,10 +3636,10 @@
     "tr": {
       "text": "Werner Otto hangi spor dalında yarışmıştır?",
       "choices": [
-        "alpinizm",
+        "Alpinizm",
         "Pist bisikleti yarışı",
         "Snooker",
-        "yüzme"
+        "Yüzme"
       ]
     },
     "en": {
@@ -3655,10 +3655,10 @@
     "tr": {
       "text": "Jessi Combs hangi spor dalında yarışmıştır?",
       "choices": [
-        "otomobil yarışı",
+        "Otomobil yarışı",
         "Beyzbol",
-        "sörf",
-        "buz hokeyi"
+        "Sörf",
+        "Buz hokeyi"
       ]
     },
     "en": {
@@ -3674,10 +3674,10 @@
     "tr": {
       "text": "René Müller hangi spor dalında yarışmıştır?",
       "choices": [
-        "modern pentatlon",
-        "masa tenisi",
-        "güç sporu",
-        "futbol"
+        "Modern pentatlon",
+        "Masa tenisi",
+        "Güç sporu",
+        "Futbol"
       ]
     },
     "en": {
@@ -3694,9 +3694,9 @@
       "text": "Heinz Krügel hangi spor dalında yarışmıştır?",
       "choices": [
         "Motosiklet sporu",
-        "yelken",
-        "futbol",
-        "badminton"
+        "Yelken",
+        "Futbol",
+        "Badminton"
       ]
     },
     "en": {
@@ -3713,9 +3713,9 @@
       "text": "Ramazan Palyani hangi spor dalında yarışmıştır?",
       "choices": [
         "Spor tırmanışı",
-        "boks",
-        "rüzgâr sörfü",
-        "kayak"
+        "Boks",
+        "Rüzgâr sörfü",
+        "Kayak"
       ]
     },
     "en": {
@@ -3731,10 +3731,10 @@
     "tr": {
       "text": "Václav Kozák hangi spor dalında yarışmıştır?",
       "choices": [
-        "kürek",
+        "Kürek",
         "Senkronize yüzme",
         "Vücut geliştirme",
-        "atıcılık sporları"
+        "Atıcılık sporları"
       ]
     },
     "en": {
@@ -3750,10 +3750,10 @@
     "tr": {
       "text": "Roland Baar hangi spor dalında yarışmıştır?",
       "choices": [
-        "judo",
+        "Judo",
         "Kızak",
-        "kriket",
-        "kürek"
+        "Kriket",
+        "Kürek"
       ]
     },
     "en": {
@@ -3770,9 +3770,9 @@
       "text": "Naohiro Ikeda hangi spor dalında yarışmıştır?",
       "choices": [
         "Grekoromen güreş",
-        "ragbi birliği",
-        "voleybol",
-        "dağ bisikleti"
+        "Ragbi birliği",
+        "Voleybol",
+        "Dağ bisikleti"
       ]
     },
     "en": {
@@ -3789,8 +3789,8 @@
       "text": "Weeraphon Wichuma hangi spor dalında yarışmıştır?",
       "choices": [
         "Ralli",
-        "halter",
-        "voleybol",
+        "Halter",
+        "Voleybol",
         "Halat çekme"
       ]
     },
@@ -3807,7 +3807,7 @@
     "tr": {
       "text": "Holly Mills hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
+        "Atletizm",
         "Goalball",
         "Para atıcılık",
         "Dama"
@@ -3826,10 +3826,10 @@
     "tr": {
       "text": "Raúl Lozano hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
-        "tenis",
-        "satranç",
-        "futbol"
+        "Atletizm",
+        "Tenis",
+        "Satranç",
+        "Futbol"
       ]
     },
     "en": {
@@ -3846,9 +3846,9 @@
       "text": "Lenka Ledvinová hangi spor dalında yarışmıştır?",
       "choices": [
         "Biatlon",
-        "artistik buz pateni",
-        "atletizm",
-        "golf"
+        "Artistik buz pateni",
+        "Atletizm",
+        "Golf"
       ]
     },
     "en": {
@@ -3864,10 +3864,10 @@
     "tr": {
       "text": "Derya Çalışkan hangi spor dalında yarışmıştır?",
       "choices": [
-        "durgun su sürat yarışı",
-        "judo",
-        "güreş",
-        "hentbol"
+        "Durgun su sürat yarışı",
+        "Judo",
+        "Güreş",
+        "Hentbol"
       ]
     },
     "en": {
@@ -3883,10 +3883,10 @@
     "tr": {
       "text": "Birger Schmidt hangi spor dalında yarışmıştır?",
       "choices": [
-        "kürek",
-        "bilek güreşi",
+        "Kürek",
+        "Bilek güreşi",
         "Oryantiring",
-        "serbest güreş"
+        "Serbest güreş"
       ]
     },
     "en": {
@@ -3903,9 +3903,9 @@
       "text": "Ernst Soudek hangi spor dalında yarışmıştır?",
       "choices": [
         "Jai alai",
-        "taekwondo",
+        "Taekwondo",
         "Speedway",
-        "atletizm"
+        "Atletizm"
       ]
     },
     "en": {
@@ -3922,8 +3922,8 @@
       "text": "Bertha von Hillern hangi spor dalında yarışmıştır?",
       "choices": [
         "Körling",
-        "karate",
-        "atletizm",
+        "Karate",
+        "Atletizm",
         "Powerlifting"
       ]
     },
@@ -3940,10 +3940,10 @@
     "tr": {
       "text": "Brad Kearns hangi spor dalında yarışmıştır?",
       "choices": [
-        "yüzme",
-        "triatlon",
+        "Yüzme",
+        "Triatlon",
         "Amerikan futbolu",
-        "otomobil yarışı"
+        "Otomobil yarışı"
       ]
     },
     "en": {
@@ -3959,10 +3959,10 @@
     "tr": {
       "text": "Bünyamin Sudaş hangi spor dalında yarışmıştır?",
       "choices": [
-        "halter",
-        "buz hokeyi",
-        "karma dövüş sanatları",
-        "profesyonel güreş"
+        "Halter",
+        "Buz hokeyi",
+        "Karma dövüş sanatları",
+        "Profesyonel güreş"
       ]
     },
     "en": {
@@ -3978,10 +3978,10 @@
     "tr": {
       "text": "Móric Sándor hangi spor dalında yarışmıştır?",
       "choices": [
-        "atlama",
-        "modern pentatlon",
-        "çim hokeyi",
-        "yüzme"
+        "Atlama",
+        "Modern pentatlon",
+        "Çim hokeyi",
+        "Yüzme"
       ]
     },
     "en": {
@@ -3997,8 +3997,8 @@
     "tr": {
       "text": "John Franklin-Myers hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayaklı koşu",
-        "badminton",
+        "Kayaklı koşu",
+        "Badminton",
         "Amerikan futbolu",
         "Boccia"
       ]
@@ -4016,8 +4016,8 @@
     "tr": {
       "text": "Dursun Sevinç hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayak",
-        "halter",
+        "Kayak",
+        "Halter",
         "Bocce",
         "Kuzey kombine"
       ]
@@ -4035,9 +4035,9 @@
     "tr": {
       "text": "Haldun Efemgil hangi spor dalında yarışmıştır?",
       "choices": [
-        "judo",
-        "atıcılık sporları",
-        "boks",
+        "Judo",
+        "Atıcılık sporları",
+        "Boks",
         "Aerobik jimnastik"
       ]
     },
@@ -4056,8 +4056,8 @@
       "choices": [
         "Beyzbol",
         "Eskrim",
-        "basketbol",
-        "judo"
+        "Basketbol",
+        "Judo"
       ]
     },
     "en": {
@@ -4073,10 +4073,10 @@
     "tr": {
       "text": "İlknur Kobaş hangi spor dalında yarışmıştır?",
       "choices": [
-        "okçuluk",
-        "dağ bisikleti",
-        "judo",
-        "kürek"
+        "Okçuluk",
+        "Dağ bisikleti",
+        "Judo",
+        "Kürek"
       ]
     },
     "en": {
@@ -4093,8 +4093,8 @@
       "text": "Herman Løvenskiold hangi spor dalında yarışmıştır?",
       "choices": [
         "Halat çekme",
-        "yelken",
-        "buz dansı",
+        "Yelken",
+        "Buz dansı",
         "Cyclo-cross"
       ]
     },
@@ -4111,10 +4111,10 @@
     "tr": {
       "text": "Rhamat Alhassan hangi spor dalında yarışmıştır?",
       "choices": [
-        "voleybol",
+        "Voleybol",
         "Dama",
-        "jimnastik",
-        "bilardo"
+        "Jimnastik",
+        "Bilardo"
       ]
     },
     "en": {
@@ -4130,10 +4130,10 @@
     "tr": {
       "text": "Josep Ferré hangi spor dalında yarışmıştır?",
       "choices": [
-        "artistik jimnastik",
-        "satranç",
-        "atletizm",
-        "futbol"
+        "Artistik jimnastik",
+        "Satranç",
+        "Atletizm",
+        "Futbol"
       ]
     },
     "en": {
@@ -4150,9 +4150,9 @@
       "text": "Johan von Koskull hangi spor dalında yarışmıştır?",
       "choices": [
         "Alp disiplini",
-        "golf",
-        "yelken",
-        "ritmik jimnastik"
+        "Golf",
+        "Yelken",
+        "Ritmik jimnastik"
       ]
     },
     "en": {
@@ -4168,10 +4168,10 @@
     "tr": {
       "text": "Hüseyin Alkan hangi spor dalında yarışmıştır?",
       "choices": [
-        "hentbol",
+        "Hentbol",
         "Goalball",
         "Rock and Roll dansı",
-        "bisiklet sporu"
+        "Bisiklet sporu"
       ]
     },
     "en": {
@@ -4187,8 +4187,8 @@
     "tr": {
       "text": "Jan Małkowiak hangi spor dalında yarışmıştır?",
       "choices": [
-        "çim hokeyi",
-        "serbest güreş",
+        "Çim hokeyi",
+        "Serbest güreş",
         "Para atletizm",
         "Dart"
       ]
@@ -4206,10 +4206,10 @@
     "tr": {
       "text": "Jerzy Kaczkowski hangi spor dalında yarışmıştır?",
       "choices": [
-        "triatlon",
+        "Triatlon",
         "Jai alai",
         "Para masa tenisi",
-        "halter"
+        "Halter"
       ]
     },
     "en": {
@@ -4227,7 +4227,7 @@
       "choices": [
         "Tekerlekli sandalye ragbisi",
         "Powerlifting",
-        "güreş",
+        "Güreş",
         "Kaya tırmanışı"
       ]
     },
@@ -4244,10 +4244,10 @@
     "tr": {
       "text": "Bilal Tabur hangi spor dalında yarışmıştır?",
       "choices": [
-        "otomobil yarışı",
-        "güreş",
-        "yol bisikleti yarışı",
-        "kayakla atlama"
+        "Otomobil yarışı",
+        "Güreş",
+        "Yol bisikleti yarışı",
+        "Kayakla atlama"
       ]
     },
     "en": {
@@ -4263,9 +4263,9 @@
     "tr": {
       "text": "Ștefan Ionescu hangi spor dalında yarışmıştır?",
       "choices": [
-        "buz hokeyi",
-        "karma dövüş sanatları",
-        "profesyonel güreş",
+        "Buz hokeyi",
+        "Karma dövüş sanatları",
+        "Profesyonel güreş",
         "Pist bisikleti yarışı"
       ]
     },
@@ -4282,8 +4282,8 @@
     "tr": {
       "text": "Muharrem Korhan Yamaç hangi spor dalında yarışmıştır?",
       "choices": [
-        "sutopu",
-        "atlama",
+        "Sutopu",
+        "Atlama",
         "Bobsled",
         "Para atıcılık"
       ]
@@ -4303,8 +4303,8 @@
       "choices": [
         "Engelli koşuları",
         "Boccia",
-        "sürat pateni",
-        "taekwondo"
+        "Sürat pateni",
+        "Taekwondo"
       ]
     },
     "en": {
@@ -4321,8 +4321,8 @@
       "text": "Sarah Outen hangi spor dalında yarışmıştır?",
       "choices": [
         "Kuzey kombine",
-        "kürek",
-        "snowboarding",
+        "Kürek",
+        "Snowboarding",
         "Üç-Bant Bilardo"
       ]
     },
@@ -4339,9 +4339,9 @@
     "tr": {
       "text": "Penèlope di Lella hangi spor dalında yarışmıştır?",
       "choices": [
-        "sürat pateni",
+        "Sürat pateni",
         "Aerobik jimnastik",
-        "alpinizm",
+        "Alpinizm",
         "Snooker"
       ]
     },
@@ -4358,10 +4358,10 @@
     "tr": {
       "text": "Valentino Fattore Scotta hangi spor dalında yarışmıştır?",
       "choices": [
-        "sörf",
-        "basketbol",
+        "Sörf",
+        "Basketbol",
         "Beyzbol",
-        "futbol"
+        "Futbol"
       ]
     },
     "en": {
@@ -4377,10 +4377,10 @@
     "tr": {
       "text": "Sadık Pekünlü hangi spor dalında yarışmıştır?",
       "choices": [
-        "masa tenisi",
-        "kürek",
-        "halter",
-        "güç sporu"
+        "Masa tenisi",
+        "Kürek",
+        "Halter",
+        "Güç sporu"
       ]
     },
     "en": {
@@ -4397,8 +4397,8 @@
       "text": "Antoni Tołkaczewski hangi spor dalında yarışmıştır?",
       "choices": [
         "Cyclo-cross",
-        "yüzme",
-        "yelken",
+        "Yüzme",
+        "Yelken",
         "Motosiklet sporu"
       ]
     },
@@ -4415,10 +4415,10 @@
     "tr": {
       "text": "Helena Gąsienica Daniel-Lewandowska hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayaklı koşu",
-        "bilardo",
+        "Kayaklı koşu",
+        "Bilardo",
         "Spor tırmanışı",
-        "rüzgâr sörfü"
+        "Rüzgâr sörfü"
       ]
     },
     "en": {
@@ -4435,7 +4435,7 @@
       "text": "Robert Karśnicki hangi spor dalında yarışmıştır?",
       "choices": [
         "Vücut geliştirme",
-        "artistik jimnastik",
+        "Artistik jimnastik",
         "Senkronize yüzme",
         "Pist bisikleti yarışı"
       ]
@@ -4454,9 +4454,9 @@
       "text": "Roman Micał hangi spor dalında yarışmıştır?",
       "choices": [
         "Kızak",
-        "ritmik jimnastik",
-        "çim hokeyi",
-        "kriket"
+        "Ritmik jimnastik",
+        "Çim hokeyi",
+        "Kriket"
       ]
     },
     "en": {
@@ -4472,9 +4472,9 @@
     "tr": {
       "text": "Stanisław Kasprzyk hangi spor dalında yarışmıştır?",
       "choices": [
-        "bisiklet sporu",
-        "çim hokeyi",
-        "ragbi birliği",
+        "Bisiklet sporu",
+        "Çim hokeyi",
+        "Ragbi birliği",
         "Grekoromen güreş"
       ]
     },
@@ -4491,10 +4491,10 @@
     "tr": {
       "text": "Stanisław Skupień hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayaklı koşu",
+        "Kayaklı koşu",
         "Dart",
         "Ralli",
-        "voleybol"
+        "Voleybol"
       ]
     },
     "en": {
@@ -4511,9 +4511,9 @@
       "text": "Steve Heffernan hangi spor dalında yarışmıştır?",
       "choices": [
         "Para atıcılık",
-        "triatlon",
+        "Triatlon",
         "Goalball",
-        "bisiklet sporu"
+        "Bisiklet sporu"
       ]
     },
     "en": {
@@ -4529,10 +4529,10 @@
     "tr": {
       "text": "Włodzimierz Matuszyński hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
+        "Futbol",
         "Kaya tırmanışı",
-        "çim hokeyi",
-        "tenis"
+        "Çim hokeyi",
+        "Tenis"
       ]
     },
     "en": {
@@ -4548,9 +4548,9 @@
     "tr": {
       "text": "Zdzisław Starzyński hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayakla atlama",
-        "çim hokeyi",
-        "artistik buz pateni",
+        "Kayakla atlama",
+        "Çim hokeyi",
+        "Artistik buz pateni",
         "Biatlon"
       ]
     },
@@ -4569,8 +4569,8 @@
       "choices": [
         "Kızak",
         "Pist bisikleti yarışı",
-        "durgun su sürat yarışı",
-        "güreş"
+        "Durgun su sürat yarışı",
+        "Güreş"
       ]
     },
     "en": {
@@ -4586,10 +4586,10 @@
     "tr": {
       "text": "Yevgeniya Golovina hangi spor dalında yarışmıştır?",
       "choices": [
-        "serbest güreş",
-        "bilek güreşi",
+        "Serbest güreş",
+        "Bilek güreşi",
         "Oryantiring",
-        "sutopu"
+        "Sutopu"
       ]
     },
     "en": {
@@ -4605,9 +4605,9 @@
     "tr": {
       "text": "Seira Fuwa hangi spor dalında yarışmıştır?",
       "choices": [
-        "taekwondo",
-        "sürat pateni",
-        "atletizm",
+        "Taekwondo",
+        "Sürat pateni",
+        "Atletizm",
         "Speedway"
       ]
     },
@@ -4625,8 +4625,8 @@
       "text": "Kazys Merkis hangi spor dalında yarışmıştır?",
       "choices": [
         "Üç-Bant Bilardo",
-        "boks",
-        "karate",
+        "Boks",
+        "Karate",
         "Körling"
       ]
     },
@@ -4643,9 +4643,9 @@
     "tr": {
       "text": "Mikuni Yada hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
+        "Atletizm",
         "Snooker",
-        "yüzme",
+        "Yüzme",
         "Amerikan futbolu"
       ]
     },
@@ -4662,10 +4662,10 @@
     "tr": {
       "text": "Hideharu Hara hangi spor dalında yarışmıştır?",
       "choices": [
-        "halter",
-        "sörf",
-        "buz hokeyi",
-        "voleybol"
+        "Halter",
+        "Sörf",
+        "Buz hokeyi",
+        "Voleybol"
       ]
     },
     "en": {
@@ -4681,10 +4681,10 @@
     "tr": {
       "text": "Eiko Kakehata hangi spor dalında yarışmıştır?",
       "choices": [
-        "modern pentatlon",
-        "güç sporu",
+        "Modern pentatlon",
+        "Güç sporu",
         "Goalball",
-        "çim hokeyi"
+        "Çim hokeyi"
       ]
     },
     "en": {
@@ -4701,9 +4701,9 @@
       "text": "Yūgō Shinohara hangi spor dalında yarışmıştır?",
       "choices": [
         "Motosiklet sporu",
-        "sürat pateni",
-        "badminton",
-        "kayaklı koşu"
+        "Sürat pateni",
+        "Badminton",
+        "Kayaklı koşu"
       ]
     },
     "en": {
@@ -4719,9 +4719,9 @@
     "tr": {
       "text": "Anna Gray hangi spor dalında yarışmıştır?",
       "choices": [
-        "voleybol",
-        "rüzgâr sörfü",
-        "kayak",
+        "Voleybol",
+        "Rüzgâr sörfü",
+        "Kayak",
         "Bocce"
       ]
     },
@@ -4738,10 +4738,10 @@
     "tr": {
       "text": "Czesław Kubiak hangi spor dalında yarışmıştır?",
       "choices": [
-        "boks",
+        "Boks",
         "Vücut geliştirme",
-        "atıcılık sporları",
-        "çim hokeyi"
+        "Atıcılık sporları",
+        "Çim hokeyi"
       ]
     },
     "en": {
@@ -4757,9 +4757,9 @@
     "tr": {
       "text": "Dorota Chylak hangi spor dalında yarışmıştır?",
       "choices": [
-        "judo",
-        "kriket",
-        "yüzme",
+        "Judo",
+        "Kriket",
+        "Yüzme",
         "Eskrim"
       ]
     },
@@ -4777,9 +4777,9 @@
       "text": "Jan Łostowski hangi spor dalında yarışmıştır?",
       "choices": [
         "Grekoromen güreş",
-        "halter",
-        "dağ bisikleti",
-        "okçuluk"
+        "Halter",
+        "Dağ bisikleti",
+        "Okçuluk"
       ]
     },
     "en": {
@@ -4795,10 +4795,10 @@
     "tr": {
       "text": "Janusz Kalbarczyk hangi spor dalında yarışmıştır?",
       "choices": [
-        "sürat pateni",
-        "voleybol",
+        "Sürat pateni",
+        "Voleybol",
         "Halat çekme",
-        "buz dansı"
+        "Buz dansı"
       ]
     },
     "en": {
@@ -4814,10 +4814,10 @@
     "tr": {
       "text": "Jerzy Czajka hangi spor dalında yarışmıştır?",
       "choices": [
-        "jimnastik",
+        "Jimnastik",
         "Para atıcılık",
         "Dama",
-        "çim hokeyi"
+        "Çim hokeyi"
       ]
     },
     "en": {
@@ -4833,10 +4833,10 @@
     "tr": {
       "text": "Józef Gut Misiaga hangi spor dalında yarışmıştır?",
       "choices": [
-        "satranç",
-        "tenis",
-        "kayaklı koşu",
-        "atletizm"
+        "Satranç",
+        "Tenis",
+        "Kayaklı koşu",
+        "Atletizm"
       ]
     },
     "en": {
@@ -4853,8 +4853,8 @@
       "text": "Leon Wróbel hangi spor dalında yarışmıştır?",
       "choices": [
         "Biatlon",
-        "yelken",
-        "golf",
+        "Yelken",
+        "Golf",
         "Alp disiplini"
       ]
     },
@@ -4871,9 +4871,9 @@
     "tr": {
       "text": "Leszek Andrzejczak hangi spor dalında yarışmıştır?",
       "choices": [
-        "çim hokeyi",
-        "güreş",
-        "hentbol",
+        "Çim hokeyi",
+        "Güreş",
+        "Hentbol",
         "Rock and Roll dansı"
       ]
     },
@@ -4892,8 +4892,8 @@
       "choices": [
         "Para atletizm",
         "Oryantiring",
-        "serbest güreş",
-        "güç sporu"
+        "Serbest güreş",
+        "Güç sporu"
       ]
     },
     "en": {
@@ -4929,7 +4929,7 @@
       "text": "Metin Salihoğlu hangi spor dalında yarışmıştır?",
       "choices": [
         "Körling",
-        "atıcılık sporları",
+        "Atıcılık sporları",
         "Powerlifting",
         "Tekerlekli sandalye ragbisi"
       ]
@@ -4949,8 +4949,8 @@
       "choices": [
         "Speedway",
         "Amerikan futbolu",
-        "otomobil yarışı",
-        "yol bisikleti yarışı"
+        "Otomobil yarışı",
+        "Yol bisikleti yarışı"
       ]
     },
     "en": {
@@ -4967,9 +4967,9 @@
       "text": "Paweł Rabczewski hangi spor dalında yarışmıştır?",
       "choices": [
         "Pist bisikleti yarışı",
-        "karma dövüş sanatları",
-        "profesyonel güreş",
-        "halter"
+        "Karma dövüş sanatları",
+        "Profesyonel güreş",
+        "Halter"
       ]
     },
     "en": {
@@ -4985,9 +4985,9 @@
     "tr": {
       "text": "Philip Serjeant hangi spor dalında yarışmıştır?",
       "choices": [
-        "atlama",
-        "çim hokeyi",
-        "atıcılık sporları",
+        "Atlama",
+        "Çim hokeyi",
+        "Atıcılık sporları",
         "Bobsled"
       ]
     },
@@ -5004,8 +5004,8 @@
     "tr": {
       "text": "Rachael Marshall hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayaklı koşu",
-        "bisiklet sporu",
+        "Kayaklı koşu",
+        "Bisiklet sporu",
         "Boccia",
         "Engelli koşuları"
       ]
@@ -5023,10 +5023,10 @@
     "tr": {
       "text": "Boglárka Neszmély hangi spor dalında yarışmıştır?",
       "choices": [
-        "sutopu",
+        "Sutopu",
         "Bocce",
         "Kuzey kombine",
-        "snowboarding"
+        "Snowboarding"
       ]
     },
     "en": {
@@ -5042,10 +5042,10 @@
     "tr": {
       "text": "Viktoriya Safonova hangi spor dalında yarışmıştır?",
       "choices": [
-        "alpinizm",
-        "boks",
+        "Alpinizm",
+        "Boks",
         "Aerobik jimnastik",
-        "masa tenisi"
+        "Masa tenisi"
       ]
     },
     "en": {
@@ -5061,9 +5061,9 @@
     "tr": {
       "text": "Milad Valizadeh hangi spor dalında yarışmıştır?",
       "choices": [
-        "basketbol",
+        "Basketbol",
         "Eskrim",
-        "güreş",
+        "Güreş",
         "Beyzbol"
       ]
     },
@@ -5080,10 +5080,10 @@
     "tr": {
       "text": "Marco Brouwers hangi spor dalında yarışmıştır?",
       "choices": [
-        "okçuluk",
-        "voleybol",
-        "kürek",
-        "masa tenisi"
+        "Okçuluk",
+        "Voleybol",
+        "Kürek",
+        "Masa tenisi"
       ]
     },
     "en": {
@@ -5100,9 +5100,9 @@
       "text": "Emese Takács hangi spor dalında yarışmıştır?",
       "choices": [
         "Eskrim",
-        "buz dansı",
+        "Buz dansı",
         "Cyclo-cross",
-        "yelken"
+        "Yelken"
       ]
     },
     "en": {
@@ -5119,9 +5119,9 @@
       "text": "Emmanuelle Rol hangi spor dalında yarışmıştır?",
       "choices": [
         "Spor tırmanışı",
-        "jimnastik",
-        "bilardo",
-        "yelken"
+        "Jimnastik",
+        "Bilardo",
+        "Yelken"
       ]
     },
     "en": {
@@ -5137,8 +5137,8 @@
     "tr": {
       "text": "Rubén Álvarez Serrano hangi spor dalında yarışmıştır?",
       "choices": [
-        "artistik jimnastik",
-        "atletizm",
+        "Artistik jimnastik",
+        "Atletizm",
         "Para atletizm",
         "Senkronize yüzme"
       ]
@@ -5157,8 +5157,8 @@
       "text": "Branko Ziherl hangi spor dalında yarışmıştır?",
       "choices": [
         "Alp disiplini",
-        "atlama",
-        "ritmik jimnastik",
+        "Atlama",
+        "Ritmik jimnastik",
         "Kızak"
       ]
     },
@@ -5175,10 +5175,10 @@
     "tr": {
       "text": "Iván Ruttkai hangi spor dalında yarışmıştır?",
       "choices": [
-        "sürat pateni",
+        "Sürat pateni",
         "Rock and Roll dansı",
-        "bisiklet sporu",
-        "ragbi birliği"
+        "Bisiklet sporu",
+        "Ragbi birliği"
       ]
     },
     "en": {
@@ -5213,7 +5213,7 @@
     "tr": {
       "text": "Laima Adlytė hangi spor dalında yarışmıştır?",
       "choices": [
-        "triatlon",
+        "Triatlon",
         "Para masa tenisi",
         "Dama",
         "Goalball"
@@ -5233,9 +5233,9 @@
       "text": "Rusudan Siharulidze hangi spor dalında yarışmıştır?",
       "choices": [
         "Tekerlekli sandalye ragbisi",
-        "artistik jimnastik",
+        "Artistik jimnastik",
         "Kaya tırmanışı",
-        "futbol"
+        "Futbol"
       ]
     },
     "en": {
@@ -5252,9 +5252,9 @@
       "text": "Yusuf Uçar hangi spor dalında yarışmıştır?",
       "choices": [
         "Goalball",
-        "yol bisikleti yarışı",
-        "kayakla atlama",
-        "artistik buz pateni"
+        "Yol bisikleti yarışı",
+        "Kayakla atlama",
+        "Artistik buz pateni"
       ]
     },
     "en": {
@@ -5270,10 +5270,10 @@
     "tr": {
       "text": "Rimantas Plungė hangi spor dalında yarışmıştır?",
       "choices": [
-        "durgun su sürat yarışı",
-        "profesyonel güreş",
+        "Durgun su sürat yarışı",
+        "Profesyonel güreş",
         "Pist bisikleti yarışı",
-        "atletizm"
+        "Atletizm"
       ]
     },
     "en": {
@@ -5289,10 +5289,10 @@
     "tr": {
       "text": "Manami Kojima hangi spor dalında yarışmıştır?",
       "choices": [
-        "sutopu",
+        "Sutopu",
         "Bobsled",
-        "voleybol",
-        "bilek güreşi"
+        "Voleybol",
+        "Bilek güreşi"
       ]
     },
     "en": {
@@ -5309,9 +5309,9 @@
       "text": "Wilhelm Pfänder hangi spor dalında yarışmıştır?",
       "choices": [
         "Engelli koşuları",
-        "jimnastik",
-        "sürat pateni",
-        "taekwondo"
+        "Jimnastik",
+        "Sürat pateni",
+        "Taekwondo"
       ]
     },
     "en": {
@@ -5327,10 +5327,10 @@
     "tr": {
       "text": "Birgir Guðlaugsson hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayaklı koşu",
-        "snowboarding",
+        "Kayaklı koşu",
+        "Snowboarding",
         "Üç-Bant Bilardo",
-        "karate"
+        "Karate"
       ]
     },
     "en": {
@@ -5346,10 +5346,10 @@
     "tr": {
       "text": "Silvia Mas hangi spor dalında yarışmıştır?",
       "choices": [
-        "yüzme",
-        "alpinizm",
+        "Yüzme",
+        "Alpinizm",
         "Snooker",
-        "yelken"
+        "Yelken"
       ]
     },
     "en": {
@@ -5365,10 +5365,10 @@
     "tr": {
       "text": "Sakura Doi hangi spor dalında yarışmıştır?",
       "choices": [
-        "sörf",
+        "Sörf",
         "Beyzbol",
-        "voleybol",
-        "buz hokeyi"
+        "Voleybol",
+        "Buz hokeyi"
       ]
     },
     "en": {
@@ -5384,10 +5384,10 @@
     "tr": {
       "text": "Marcella Jeandeau hangi spor dalında yarışmıştır?",
       "choices": [
-        "masa tenisi",
-        "atletizm",
-        "güç sporu",
-        "modern pentatlon"
+        "Masa tenisi",
+        "Atletizm",
+        "Güç sporu",
+        "Modern pentatlon"
       ]
     },
     "en": {
@@ -5403,10 +5403,10 @@
     "tr": {
       "text": "Max Leuthe hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "yelken",
+        "Futbol",
+        "Yelken",
         "Motosiklet sporu",
-        "badminton"
+        "Badminton"
       ]
     },
     "en": {
@@ -5422,10 +5422,10 @@
     "tr": {
       "text": "Michael Wittwer hangi spor dalında yarışmıştır?",
       "choices": [
-        "kayak",
+        "Kayak",
         "Spor tırmanışı",
-        "rüzgâr sörfü",
-        "futbol"
+        "Rüzgâr sörfü",
+        "Futbol"
       ]
     },
     "en": {
@@ -5443,8 +5443,8 @@
       "choices": [
         "Vücut geliştirme",
         "Senkronize yüzme",
-        "güreş",
-        "atıcılık sporları"
+        "Güreş",
+        "Atıcılık sporları"
       ]
     },
     "en": {
@@ -5462,8 +5462,8 @@
       "choices": [
         "Kızak",
         "Eskrim",
-        "kriket",
-        "judo"
+        "Kriket",
+        "Judo"
       ]
     },
     "en": {
@@ -5479,10 +5479,10 @@
     "tr": {
       "text": "Demet Parlak hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
-        "ragbi birliği",
+        "Atletizm",
+        "Ragbi birliği",
         "Grekoromen güreş",
-        "dağ bisikleti"
+        "Dağ bisikleti"
       ]
     },
     "en": {
@@ -5500,8 +5500,8 @@
       "choices": [
         "Halat çekme",
         "Ralli",
-        "voleybol",
-        "atletizm"
+        "Voleybol",
+        "Atletizm"
       ]
     },
     "en": {
@@ -5519,7 +5519,7 @@
       "choices": [
         "Para atıcılık",
         "Goalball",
-        "atletizm",
+        "Atletizm",
         "Dama"
       ]
     },
@@ -5536,10 +5536,10 @@
     "tr": {
       "text": "Pavel Florián hangi spor dalında yarışmıştır?",
       "choices": [
-        "futbol",
-        "badminton",
-        "tenis",
-        "satranç"
+        "Futbol",
+        "Badminton",
+        "Tenis",
+        "Satranç"
       ]
     },
     "en": {
@@ -5555,10 +5555,10 @@
     "tr": {
       "text": "Cheick Seynou hangi spor dalında yarışmıştır?",
       "choices": [
-        "atletizm",
-        "artistik buz pateni",
+        "Atletizm",
+        "Artistik buz pateni",
         "Biatlon",
-        "golf"
+        "Golf"
       ]
     },
     "en": {
@@ -5574,10 +5574,10 @@
     "tr": {
       "text": "Türker Özenbaş hangi spor dalında yarışmıştır?",
       "choices": [
-        "hentbol",
-        "durgun su sürat yarışı",
-        "güreş",
-        "atıcılık sporları"
+        "Hentbol",
+        "Durgun su sürat yarışı",
+        "Güreş",
+        "Atıcılık sporları"
       ]
     },
     "en": {
@@ -5594,9 +5594,9 @@
       "text": "Dumitru Gheorghe hangi spor dalında yarışmıştır?",
       "choices": [
         "Oryantiring",
-        "bilek güreşi",
-        "güreş",
-        "serbest güreş"
+        "Bilek güreşi",
+        "Güreş",
+        "Serbest güreş"
       ]
     },
     "en": {
@@ -5612,8 +5612,8 @@
     "tr": {
       "text": "Miklós Gór-Nagy hangi spor dalında yarışmıştır?",
       "choices": [
-        "taekwondo",
-        "sutopu",
+        "Taekwondo",
+        "Sutopu",
         "Speedway",
         "Jai alai"
       ]
@@ -5631,8 +5631,8 @@
     "tr": {
       "text": "Jay Holt hangi spor dalında yarışmıştır?",
       "choices": [
-        "güreş",
-        "karate",
+        "Güreş",
+        "Karate",
         "Körling",
         "Powerlifting"
       ]
@@ -5650,8 +5650,8 @@
     "tr": {
       "text": "Hans Hohenester hangi spor dalında yarışmıştır?",
       "choices": [
-        "otomobil yarışı",
-        "yüzme",
+        "Otomobil yarışı",
+        "Yüzme",
         "Amerikan futbolu",
         "Bobsled"
       ]
@@ -5669,10 +5669,10 @@
     "tr": {
       "text": "Niko Kappel hangi spor dalında yarışmıştır?",
       "choices": [
-        "halter",
-        "buz hokeyi",
-        "atletizm",
-        "karma dövüş sanatları"
+        "Halter",
+        "Buz hokeyi",
+        "Atletizm",
+        "Karma dövüş sanatları"
       ]
     },
     "en": {
@@ -5688,10 +5688,10 @@
     "tr": {
       "text": "Yasin Arslan hangi spor dalında yarışmıştır?",
       "choices": [
-        "modern pentatlon",
-        "halter",
-        "çim hokeyi",
-        "atlama"
+        "Modern pentatlon",
+        "Halter",
+        "Çim hokeyi",
+        "Atlama"
       ]
     },
     "en": {

@@ -114,25 +114,6 @@
     }
   },
   {
-    "id": "tr-wd-geography-q60",
-    "category": "geography",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q60",
-    "tr": {
-      "text": "New York hangi ülkede yer alır?",
-      "choices": [
-        "Zimbabve",
-        "Senegal",
-        "Amerika Birleşik Devletleri",
-        "Laos"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-geography-q2807",
     "category": "geography",
     "correct": 1,
@@ -293,7 +274,7 @@
       "text": "Avrupa Birliği hangi ülkede yer alır?",
       "choices": [
         "Kıbrıs",
-        "uluslararası",
+        "Uluslararası",
         "Kuzey Kore",
         "Gana"
       ]
@@ -2565,25 +2546,6 @@
     }
   },
   {
-    "id": "tr-wd-geography-q24879",
-    "category": "geography",
-    "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q24879",
-    "tr": {
-      "text": "Bremen hangi ülkede yer alır?",
-      "choices": [
-        "Bosna Hersek",
-        "Almanya",
-        "Kazakistan",
-        "Peru"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
     "id": "tr-wd-geography-q35581",
     "category": "geography",
     "correct": 0,
@@ -4134,25 +4096,6 @@
         "Umman",
         "Orta Afrika Cumhuriyeti",
         "Arnavutluk"
-      ]
-    },
-    "en": {
-      "text": "",
-      "choices": null
-    }
-  },
-  {
-    "id": "tr-wd-geography-q175",
-    "category": "geography",
-    "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q175",
-    "tr": {
-      "text": "São Paulo hangi ülkede yer alır?",
-      "choices": [
-        "Güney Sudan",
-        "Lesotho",
-        "Brezilya",
-        "Dominik Cumhuriyeti"
       ]
     },
     "en": {
