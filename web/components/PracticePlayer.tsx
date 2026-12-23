@@ -124,8 +124,6 @@ export function PracticePlayer({ id }: { id: string }) {
           n: issue.index + 1,
           letter: LETTERS[issue.choice] ?? "A",
         });
-      case "image":
-        return fill(t("editorErrorImage"), { n: issue.index + 1 });
     }
   }
 

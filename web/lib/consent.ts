@@ -2,11 +2,11 @@
  * Local advertising/advertising-cookie consent preference.
  *
  * This stores the visitor's choice in their own browser and announces it on
- * `window`. AdSlot reads this preference before rendering or loading any ad
- * script: without an explicit "granted" choice (and a valid AdSense client/slot
- * configuration) nothing ad-related is requested. Vercel Analytics, the only
- * measurement tool, is cookieless and aggregate, so it does not depend on this
- * choice. Visitors who have not chosen keep the default "denied" state.
+ * `window` so a future ad integration can honour it. No ad script is loaded
+ * anywhere in the app today. The only measurement tool, Vercel Analytics, is
+ * cookieless and aggregate, so it does not depend on this choice. If AdSense
+ * is added later, read this preference before loading optional scripts and
+ * keep the default "denied" state for visitors who have not made a choice.
  */
 
 export type AdConsent = "granted" | "denied";

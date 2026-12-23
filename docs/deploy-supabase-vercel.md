@@ -1,18 +1,18 @@
-# QuizMocha'yı yayına alma: Supabase + Render + Vercel + quizmocha.com.tr
+# QuizMocha'yı yayına alma: Supabase + Vercel + Fly.io + quizmocha.com.tr
 
 Bu kılavuz, projeyi üç parçaya bölerek kurar:
 
 ```
 quizmocha.com.tr        → Vercel        (Next.js arayüzü + üyelik ekranları)
-Go API service URL      → Render        (Go oyun sunucusu, WebSocket, oda durumu)
-Supabase                → Üyelik, profil, quiz kütüphanesi ve oyun geçmişi
+api.quizmocha.com.tr    → Fly.io        (Go oyun sunucusu, WebSocket, oda durumu)
+Supabase             → Üyelik, profil ve oyun geçmişi (PostgreSQL)
 ```
 
 Neden iki ayrı sunucu? Oyun sunucusu (Go) odaları bellekte tutar ve uzun ömürlü
 WebSocket bağlantılarına ihtiyaç duyar; Vercel'in sunucusuz fonksiyonları buna
-uygun değildir. Bu yüzden arayüz Vercel'de, Go sunucusu Render Web Service'te
-durur. Supabase ise üyelik, quiz kütüphanesi ve kayıtlı ilerleme verilerini
-tutar.
+uygun değildir. Bu yüzden arayüz Vercel'de, Go sunucusu Fly.io'da (Render,
+Railway gibi kalıcı bir serviste de olur) durur. Supabase ise üyelik ve
+veritabanı görevini üstlenir.
 
 Hesap açmak isteğe bağlıdır: Supabase anahtarları boş bırakılırsa oyun misafir
 olarak eskisi gibi çalışmaya devam eder.
@@ -51,12 +51,6 @@ olarak eskisi gibi çalışmaya devam eder.
    puanına göre yapar (eşitlikte en yüksek tek oyun puanı belirleyicidir; yalnızca
    kullanıcı adı, avatar, puanlar, soru sayısı ve tarih görünür, e-posta veya
    kullanıcı kimliği görünmez).
-   Son olarak
-   [`0006_public_quiz_library_and_solo.sql`](../supabase/migrations/0006_public_quiz_library_and_solo.sql)
-   dosyasını çalıştırın. Bu ek migration herkese açık quizleri, moderasyon
-   durumunu, beğeni ve oynanma sayılarını, tek kişilik oyun sonuçlarını ve
-   haftalık/aylık liderlik görünümlerini ekler. Migration tekrar çalıştırılabilir;
-   mevcut quizleri veya oyun kayıtlarını silmez.
 3. **Project Settings → API** (veya **Connect**):
    - `Project URL` → `NEXT_PUBLIC_SUPABASE_URL`
    - `anon` / `public` anahtarı → `NEXT_PUBLIC_SUPABASE_ANON_KEY`
@@ -135,33 +129,43 @@ olarak eskisi gibi çalışmaya devam eder.
 
 ---
 
-## 2) Go oyun sunucusunu Render'da çalıştırma
+## 2) Go oyun sunucusunu Fly.io'ya koyma
 
-`server/Dockerfile` Render Web Service için hazırdır. Bu depo zaten bağlı bir
-Render servisi kullanıyorsa yeni servis oluşturmayın; mevcut servisin Git
-bağlantısını ve ayarlarını koruyun.
+`server/Dockerfile` ve `server/fly.toml` hazır.
 
-1. Render Dashboard'da servisin GitHub deposunu ve deploy dalını (`main`)
-   doğrulayın. Monorepo servisi için **Root Directory** `server`, runtime
-   **Docker**, **Dockerfile Path** `Dockerfile` olmalı.
-2. Servisin **Auto-Deploy** ayarını `On Commit` yapın. Render, bağlı dala gelen
-   commit'leri otomatik deploy eder. Web Service WebSocket bağlantılarını
-   destekler; Go sunucusu Render'ın `PORT` değişkenini dinler.
-3. Render Dashboard'daki servisin verdiği `https://<servis-adı>.onrender.com`
-   adresini not edin ve kök yanıtını kontrol edin:
+1. [fly.io](https://fly.io) hesabı açıp `flyctl` kurun (`flyctl auth login`).
+2. `server/fly.toml` içindeki uygulama adını değiştirin:
+
+   ```toml
+   app = "quizmocha-api"
+   ```
+
+   Bu ad globalde benzersiz olmalı; alınmışsa `quizmocha-api-<bir-sey>` yapın.
+3. Yayına alın:
 
    ```powershell
-   Invoke-WebRequest https://<servis-adı>.onrender.com/
+   cd server
+   flyctl deploy
+   ```
+
+4. Çalıştığını doğrulayın:
+
+   ```powershell
+   Invoke-WebRequest https://quizmocha-api.fly.dev/
    # Çıktı: QuizMocha API
    ```
 
-4. İsterseniz Render servis ayarlarından özel API alan adı ekleyin. DNS hedefini
-   Render Dashboard'ın gösterdiği değerden alın; `api.quizmocha.com.tr` gibi
-   bir adresi Vercel'de `NEXT_PUBLIC_API_BASE` olarak kullanabilirsiniz.
+   WebSocket'ler Fly üzerinden çalışır. Ücretsiz/uyku modunda ilk bağlantı
+   1–2 saniye gecikebilir; `fly.toml` içinde `min_machines_running = 1`
+   yaparsanız makine hiç uyumaz (ücretlendirmeyi kontrol edin).
+5. Özel alan adı için:
 
-Render'ın ücretsiz Web Service planı 15 dakika etkinlik olmayınca uykuya geçer.
-Oda durumu sunucu belleğinde yaşadığı için canlı oyunlarda hizmet planının uyku
-ve yeniden başlatma davranışını kontrol edin.
+   ```powershell
+   flyctl certs add api.quizmocha.com.tr
+   ```
+
+   Ardından DNS'te `api` için CNAME kaydını `quizmocha-api.fly.dev` adresine
+   yönlendirin (aşağıda).
 
 Not: Sunucudaki CORS ayarı (`Access-Control-Allow-Origin: *`) hem yerelden hem
 `https://www.quizmocha.com.tr` üzerinden çağrıya izin verir; ek ayar gerekmez.
@@ -180,7 +184,7 @@ Not: Sunucudaki CORS ayarı (`Access-Control-Allow-Origin: *`) hem yerelden hem
    | Değişken | Değer |
    | --- | --- |
    | `NEXT_PUBLIC_SITE_URL` | `https://www.quizmocha.com.tr` |
-   | `NEXT_PUBLIC_API_BASE` | Render Dashboard'daki servis URL'si; ör. `https://<servis-adı>.onrender.com` |
+   | `NEXT_PUBLIC_API_BASE` | `https://api.quizmocha.com.tr` |
    | `NEXT_PUBLIC_SUPABASE_URL` | `https://<proje-ref>.supabase.co` |
    | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase `anon` anahtarı |
    | `NEXT_PUBLIC_SUPPORT_EMAIL` | İsteğe bağlı: `/report` sayfasında görünen adres (boşsa `destek@quizmocha.com.tr`) |
@@ -224,12 +228,12 @@ Kayıt firmanızın DNS panelinde şu kayıtları oluşturun:
 | --- | --- | --- |
 | A | `@` (kök alan adı) | `76.76.21.21` |
 | CNAME | `www` | `cname.vercel-dns.com` |
+| CNAME | `api` | `quizmocha-api.fly.dev` (Fly'daki uygulama adı) |
 
 Vercel panelindeki **Domains** ekranı, kök alan adı için güncel A kaydı
-değerini gösterir. API özel alan adını Render Dashboard'da ekleyip orada
-gösterilen DNS kayıtlarını kullanın; özel alan adı kullanmıyorsanız Render'ın
-`onrender.com` servis URL'si yeterlidir. DNS yayılımı ve TLS durumunu ilgili
-panellerden doğrulayın.
+değerini gösterir; Fly tarafında da `flyctl certs add api.quizmocha.com.tr`
+komutunun istediği kayıt bu CNAME'dir. Yayılma birkaç dakika sürebilir;
+Vercel ve Fly panelleri sertifikayı kendisi yeniler.
 
 ### Son adımlar
 1. Supabase → **Authentication → URL Configuration**:
@@ -237,8 +241,8 @@ panellerden doğrulayın.
    - Redirect URLs: `https://www.quizmocha.com.tr/auth/callback`,
      `https://www.quizmocha.com.tr/auth/callback`.
 2. Vercel'deki `NEXT_PUBLIC_SITE_URL` değeri `https://www.quizmocha.com.tr`,
-   `NEXT_PUBLIC_API_BASE` değeri Render servis URL'si olmalı → yeniden deploy
-   edin.
+   `NEXT_PUBLIC_API_BASE` değeri `https://api.quizmocha.com.tr` olmalı → yeniden
+   deploy edin.
 3. Vercel → Domains ekranında her iki alan adının da "Valid Configuration"
    ve SSL'in etkin olduğunu doğrulayın.
 
@@ -247,7 +251,7 @@ panellerden doğrulayın.
 ## 5) Yayın sonrası kontrol listesi
 
 - [ ] `https://www.quizmocha.com.tr` açılıyor, ana sayfa ve oda oluşturma çalışıyor.
-- [ ] Vercel'deki `NEXT_PUBLIC_API_BASE` kök adresi `QuizMocha API` döndürüyor.
+- [ ] `https://api.quizmocha.com.tr/` cevabı `QuizMocha API`.
 - [ ] Misafir olarak oda kur, iki cihazdan katıl, oyunu başlat, bir tur oyna.
 - [ ] Süre dolunca önce doğru/yanlış şık renkleniyor, ardından puan durumu
       geliyor.
@@ -265,11 +269,6 @@ panellerden doğrulayın.
 - [ ] `/top100` sayfası oyuncuları kayıtlı oyunlardaki toplam puana göre
       sıralıyor (Supabase'de `0003`, `0004` ve `0005` SQL dosyaları çalıştırıldı);
       giriş yapmadan da açılıyor.
-- [ ] `/quizzes` ve kategori sayfaları yerleşik quizleri gösteriyor; `0006`
-      migration uygulandıktan sonra herkese açık topluluk quizleri listeleniyor,
-      sahipleri Test Atölyesi'nden bulut kayıtlarını düzenleyebiliyor.
-- [ ] Bir topluluk quizi `/play/{id}` sayfasından başlatılıp tamamlanabiliyor;
-      profil ve dönemsel liderlik verileri `0006` tablolarından okunuyor.
 - [ ] Kayıt formu Kullanım Şartları + Veri Politikası onayı olmadan gönderilmiyor;
       girişte "Beni hatırla" açıkken oturum tarayıcı yeniden açılınca korunuyor,
       kapalıyken yalnızca o sekmede kalıyor.
@@ -292,10 +291,9 @@ panellerden doğrulayın.
 | Kayıt olunuyor ama profil boş / "Profil bilgisi yüklenemedi" | SQL migration çalıştırılmadı ya da tetikleyici oluşmadı; SQL Editor'de `0001_profiles_and_results.sql` dosyasını çalıştırın. |
 | "Hesabımı sil" hata veriyor | `0002_delete_own_account.sql` dosyası çalıştırılmamış olabilir; SQL Editor'de bir kez çalıştırın. |
 | `/top100` "yüklenemedi" diyor veya liste boş kalıyor | `0003`–`0005` SQL dosyaları çalıştırılmamış ya da henüz kayıtlı (girişliyken bitirilmiş) bir oyun yok. SQL'i çalıştırıp bir oyunu hesap açıkken bitirin; Supabase'de RLS'in `top_scores` görünümüne izin verdiğinden emin olun. Sıralama hâlâ tek oyun puanına göre çıkıyorsa `0005_top100_total_points_ranking.sql` dosyasını çalıştırın. |
-| Topluluk quizleri görünmüyor veya bulut kayıt hatası alıyorum | `0006_public_quiz_library_and_solo.sql` dosyasını Supabase SQL Editor'de çalıştırın. Quizler herkese açılmadan önce moderasyon onayı bekler; sahibinin kendi quizini onaylaması mümkün değildir. |
 | Hata Bildir e-postası kimseye ulaşmıyor | `destek@quizmocha.com.tr` adresi için gerçek bir gelen kutusu/yönlendirme kurun veya Vercel'de `NEXT_PUBLIC_SUPPORT_EMAIL` değişkenini kullandığınız adresle değiştirip yeniden deploy edin. |
 | Doğrulama e-postası gelmiyor | Supabase'in varsayılan e-posta servisi sınırlı; Authentication → SMTP ile kendi servisinizi bağlayın veya test için Confirm email'i kapatın. |
 | E-posta bağlantısı `localhost`'a gidiyor | Supabase Site URL / Redirect URLs hâlâ yerel adresi gösteriyor. Canlı adresleri ekleyin. |
 | Vercel'de değişken değişti ama site eski | `NEXT_PUBLIC_*` değerleri build anında gömülür; yeniden deploy edin. |
-| Oda oluşturma/katılmada bağlantı hatası | `NEXT_PUBLIC_API_BASE` yanlış, Render servisi uyuyor veya TLS/DNS henüz hazır değil. Render URL'sinin kökünü test edin; `http://` yerine `https://` kullanın, istemci WebSocket adresini `wss://`'ye çevirir. |
-| WebSocket hemen kopuyor | Render servisi yeniden başlatılmış/uyumuş olabilir. Render olay ve loglarını, servis planını, deploy durumunu ve WebSocket endpoint'ini kontrol edin; oda durumu sunucu belleğinde tutulur. |
+| Oda oluşturma/katılmada bağlantı hatası | `NEXT_PUBLIC_API_BASE` yanlış, Go sunucusu uyuyor ya da `api.quizmocha.com.tr` sertifikası henüz hazır değil. `https://api.quizmocha.com.tr/` adresini tarayıcıda test edin. `http://` yerine `https://` kullanın; istemci `wss://` adresine kendisi çevirir. |
+| WebSocket hemen kopuyor | Fly makinesi uykuya alınmış olabilir; `flyctl logs` ve `fly.toml` içindeki `min_machines_running` ayarına bakın. |

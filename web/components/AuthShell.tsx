@@ -4,7 +4,6 @@ import Link from "next/link";
 import { BrandMark } from "./BrandMark";
 import { Hills } from "./Hills";
 import { SiteFooter } from "./SiteFooter";
-import { SiteNav } from "./SiteNav";
 import { ArrowLeftIcon, SettingsIcon } from "./icons";
 import { useLocale } from "@/lib/i18n";
 
@@ -71,7 +70,6 @@ export function AuthShell({
             </Link>
           </div>
         </header>
-        <SiteNav />
 
         <section className="card rise-in px-5 pb-7 pt-7 sm:px-8 sm:pb-8 sm:pt-8">
           <div className="auth-heading">

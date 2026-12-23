@@ -33,31 +33,6 @@ type customQuestionInput struct {
 	Choices     []string `json:"choices"`
 	Correct     int      `json:"correct"`
 	Explanation string   `json:"explanation,omitempty"`
-	Image       string   `json:"image,omitempty"`
-}
-
-// validCustomImage accepts only bundled flag hints and clean https URLs, the
-// same rule the Studio applies before sending a custom quiz to a live room.
-func validCustomImage(raw string) (string, bool) {
-	value := strings.TrimSpace(raw)
-	if value == "" {
-		return "", true
-	}
-	if len(value) > 500 {
-		return "", false
-	}
-	if len(value) == 7 && strings.HasPrefix(value, "flag:") {
-		for _, r := range value[5:] {
-			if r < 'A' || r > 'Z' {
-				return "", false
-			}
-		}
-		return value, true
-	}
-	if strings.HasPrefix(strings.ToLower(value), "https://") && !strings.ContainsAny(value, " \t\r\n<>\"'`") {
-		return value, true
-	}
-	return "", false
 }
 
 // decodeCustomQuestions reads an optional custom-quiz body from a room
@@ -112,15 +87,10 @@ func decodeCustomQuestions(w http.ResponseWriter, r *http.Request) ([]game.Quest
 		if utf8.RuneCountInString(explanation) > maxCustomExplLen {
 			return nil, false, fmt.Errorf("question %d: explanation is too long", i+1)
 		}
-		image, ok := validCustomImage(item.Image)
-		if !ok {
-			return nil, false, fmt.Errorf("question %d: image must be a flag:XX hint or an https URL", i+1)
-		}
 		out = append(out, game.Question{
 			ID:          fmt.Sprintf("custom-%d", i+1),
 			Category:    "custom",
 			Text:        text,
-			Image:       image,
 			Choices:     choices,
 			Correct:     item.Correct,
 			Explanation: explanation,

@@ -7,7 +7,6 @@ import (
 	"net/http"
 	"sort"
 	"strings"
-	"sync"
 	"time"
 
 	gorilla "github.com/gorilla/websocket"
@@ -30,16 +29,6 @@ type Server struct {
 	defaultRevealDelay time.Duration
 
 	roomLimiter *rateLimiter
-
-	// Solo/offline play sessions and the public quiz library. Solo rounds are
-	// server-authoritative: the answer key never leaves the server before an
-	// answer is accepted.
-	soloMu       sync.Mutex
-	soloSessions map[string]*soloSession
-	soloLimiter  *rateLimiter
-
-	libraryMu    sync.Mutex
-	libraryPlays map[string]int64
 }
 
 // defaultLang is used when a client doesn't ask for a specific language.
@@ -47,7 +36,7 @@ const defaultLang = "tr"
 
 // NewServer creates a Server backed by h.
 func NewServer(h *Hub) *Server {
-	s := &Server{
+	return &Server{
 		hub: h,
 		upgrader: gorilla.Upgrader{
 			// No cookie-based auth is involved; identity comes from the
@@ -60,8 +49,6 @@ func NewServer(h *Hub) *Server {
 		// for that while still stopping a scripted flood.
 		roomLimiter: newRateLimiter(10, time.Minute),
 	}
-	s.initSoloState()
-	return s
 }
 
 // SetDefaultQuestions configures a fixed question set used verbatim (no

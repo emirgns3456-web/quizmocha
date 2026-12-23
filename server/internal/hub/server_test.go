@@ -81,12 +81,6 @@ func TestServer_TwoPlayersPlayFullRoundOverRealWebSockets(t *testing.T) {
 	_ = aliceID
 	_ = bobID
 
-	// The server sends a room_state only after subscribing the socket to the
-	// room actor. Wait for both snapshots before starting so this test doesn't
-	// race the WebSocket handshake and miss the first question event.
-	readServerMessageOfType(t, aliceConn, "room_state")
-	readServerMessageOfType(t, bobConn, "room_state")
-
 	actor.Start()
 
 	readServerMessageOfType(t, aliceConn, "question_started")
@@ -100,11 +94,12 @@ func TestServer_TwoPlayersPlayFullRoundOverRealWebSockets(t *testing.T) {
 	if err := json.Unmarshal(revealed.Payload, &payload); err != nil {
 		t.Fatalf("unmarshal reveal payload: %v", err)
 	}
-	// This exercises the real WebSocket path. Scheduler and socket latency can
-	// vary across machines, so assert the base score and maximum rather than a
-	// narrow speed-bonus band; deterministic scoring is covered by game tests.
-	if payload.Scores[aliceID] < 100 || payload.Scores[aliceID] > 150 {
-		t.Errorf("alice score = %d, want in [100, 150]", payload.Scores[aliceID])
+	// A real (if localhost-fast) network round trip takes a few
+	// milliseconds, so the speed bonus lands just under its theoretical max
+	// rather than exactly at it — assert a realistic band instead of an
+	// exact value.
+	if payload.Scores[aliceID] < 145 || payload.Scores[aliceID] > 150 {
+		t.Errorf("alice score = %d, want in [145, 150]", payload.Scores[aliceID])
 	}
 	if payload.Scores[bobID] != 0 {
 		t.Errorf("bob score = %d, want 0", payload.Scores[bobID])
