@@ -1,0 +1,5702 @@
+[
+  {
+    "id": "tr-wd-geography-q90",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q90",
+    "tr": {
+      "text": "Paris hangi ülkede yer alır?",
+      "choices": [
+        "Fransa",
+        "Rusya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q84",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q84",
+    "tr": {
+      "text": "Londra hangi ülkede yer alır?",
+      "choices": [
+        "Şili",
+        "Ukrayna",
+        "Arjantin",
+        "Birleşik Krallık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q220",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q220",
+    "tr": {
+      "text": "Roma hangi ülkede yer alır?",
+      "choices": [
+        "İrlanda",
+        "Belçika",
+        "İtalya",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q649",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q649",
+    "tr": {
+      "text": "Moskova hangi ülkede yer alır?",
+      "choices": [
+        "Bosna Hersek",
+        "Rusya",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q64",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q64",
+    "tr": {
+      "text": "Berlin hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q21",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q21",
+    "tr": {
+      "text": "İngiltere hangi ülkede yer alır?",
+      "choices": [
+        "Katar",
+        "Fas",
+        "Türkmenistan",
+        "Birleşik Krallık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q60",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q60",
+    "tr": {
+      "text": "New York hangi ülkede yer alır?",
+      "choices": [
+        "Zimbabve",
+        "Senegal",
+        "Amerika Birleşik Devletleri",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2807",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2807",
+    "tr": {
+      "text": "Madrid hangi ülkede yer alır?",
+      "choices": [
+        "Gambiya",
+        "İspanya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q956",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q956",
+    "tr": {
+      "text": "Pekin hangi ülkede yer alır?",
+      "choices": [
+        "Çin Halk Cumhuriyeti",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1490",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1490",
+    "tr": {
+      "text": "Tokyo hangi ülkede yer alır?",
+      "choices": [
+        "Dominik Cumhuriyeti",
+        "Lesotho",
+        "Güney Sudan",
+        "Japonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q8646",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q8646",
+    "tr": {
+      "text": "Hong Kong hangi ülkede yer alır?",
+      "choices": [
+        "Doğu Almanya",
+        "Trinidad ve Tobago",
+        "Çin Halk Cumhuriyeti",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q8678",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q8678",
+    "tr": {
+      "text": "Rio de Janeiro hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Brezilya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q61",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q61",
+    "tr": {
+      "text": "Washington hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Ukrayna",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1741",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1741",
+    "tr": {
+      "text": "Viyana hangi ülkede yer alır?",
+      "choices": [
+        "Kenya",
+        "Belçika",
+        "İrlanda",
+        "Avusturya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1757",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1757",
+    "tr": {
+      "text": "Helsinki hangi ülkede yer alır?",
+      "choices": [
+        "Kazakistan",
+        "Bosna Hersek",
+        "Finlandiya",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q458",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q458",
+    "tr": {
+      "text": "Avrupa Birliği hangi ülkede yer alır?",
+      "choices": [
+        "Kıbrıs",
+        "uluslararası",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q406",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q406",
+    "tr": {
+      "text": "İstanbul hangi ülkede yer alır?",
+      "choices": [
+        "Türkiye",
+        "Fas",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q99",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q99",
+    "tr": {
+      "text": "Kaliforniya hangi ülkede yer alır?",
+      "choices": [
+        "Laos",
+        "Senegal",
+        "Zimbabve",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1524",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1524",
+    "tr": {
+      "text": "Atina hangi ülkede yer alır?",
+      "choices": [
+        "Togo",
+        "Gambiya",
+        "Yunanistan",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q270",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q270",
+    "tr": {
+      "text": "Varşova hangi ülkede yer alır?",
+      "choices": [
+        "Umman",
+        "Polonya",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q727",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q727",
+    "tr": {
+      "text": "Amsterdam hangi ülkede yer alır?",
+      "choices": [
+        "Hollanda",
+        "Lesotho",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2841",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2841",
+    "tr": {
+      "text": "Bogotá hangi ülkede yer alır?",
+      "choices": [
+        "Vanuatu",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Kolombiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q43387",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q43387",
+    "tr": {
+      "text": "Edirne hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Rusya",
+        "Türkiye",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1297",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1297",
+    "tr": {
+      "text": "Şikago hangi ülkede yer alır?",
+      "choices": [
+        "Ukrayna",
+        "Amerika Birleşik Devletleri",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q19689",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q19689",
+    "tr": {
+      "text": "Tiran hangi ülkede yer alır?",
+      "choices": [
+        "Arnavutluk",
+        "Belçika",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q22",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q22",
+    "tr": {
+      "text": "İskoçya hangi ülkede yer alır?",
+      "choices": [
+        "Peru",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Birleşik Krallık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q65",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q65",
+    "tr": {
+      "text": "Los Angeles hangi ülkede yer alır?",
+      "choices": [
+        "Kuzey Kore",
+        "Kıbrıs",
+        "Amerika Birleşik Devletleri",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1754",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1754",
+    "tr": {
+      "text": "Stockholm hangi ülkede yer alır?",
+      "choices": [
+        "Fas",
+        "İsveç",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1899",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1899",
+    "tr": {
+      "text": "Kiev hangi ülkede yer alır?",
+      "choices": [
+        "Ukrayna",
+        "Senegal",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1486",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1486",
+    "tr": {
+      "text": "Buenos Aires hangi ülkede yer alır?",
+      "choices": [
+        "Ruanda",
+        "Gambiya",
+        "Togo",
+        "Arjantin"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2887",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q2887",
+    "tr": {
+      "text": "Santiago hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Umman",
+        "Şili",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q656",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q656",
+    "tr": {
+      "text": "Sankt-Peterburg hangi ülkede yer alır?",
+      "choices": [
+        "Lesotho",
+        "Rusya",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1085",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1085",
+    "tr": {
+      "text": "Prag hangi ülkede yer alır?",
+      "choices": [
+        "Çekya",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q782",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q782",
+    "tr": {
+      "text": "Hawaii hangi ülkede yer alır?",
+      "choices": [
+        "İspanya",
+        "Rusya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3130",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3130",
+    "tr": {
+      "text": "Sidney hangi ülkede yer alır?",
+      "choices": [
+        "Arjantin",
+        "Ukrayna",
+        "Avustralya",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q597",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q597",
+    "tr": {
+      "text": "Lizbon hangi ülkede yer alır?",
+      "choices": [
+        "Belçika",
+        "Portekiz",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q797",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q797",
+    "tr": {
+      "text": "Alaska hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q25",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q25",
+    "tr": {
+      "text": "Galler hangi ülkede yer alır?",
+      "choices": [
+        "Gana",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Birleşik Krallık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q812",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q812",
+    "tr": {
+      "text": "Florida hangi ülkede yer alır?",
+      "choices": [
+        "Türkmenistan",
+        "Fas",
+        "Amerika Birleşik Devletleri",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1439",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1439",
+    "tr": {
+      "text": "Teksas hangi ülkede yer alır?",
+      "choices": [
+        "Senegal",
+        "Amerika Birleşik Devletleri",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q85",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q85",
+    "tr": {
+      "text": "Kahire hangi ülkede yer alır?",
+      "choices": [
+        "Mısır",
+        "Gambiya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q223",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q223",
+    "tr": {
+      "text": "Grönland hangi ülkede yer alır?",
+      "choices": [
+        "Bolivya",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Danimarka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1489",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1489",
+    "tr": {
+      "text": "Meksiko hangi ülkede yer alır?",
+      "choices": [
+        "Güney Sudan",
+        "Lesotho",
+        "Meksika",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1781",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1781",
+    "tr": {
+      "text": "Budapeşte hangi ülkede yer alır?",
+      "choices": [
+        "Trinidad ve Tobago",
+        "Macaristan",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34600",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34600",
+    "tr": {
+      "text": "Kyoto hangi ülkede yer alır?",
+      "choices": [
+        "Japonya",
+        "Rusya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q8684",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q8684",
+    "tr": {
+      "text": "Seul hangi ülkede yer alır?",
+      "choices": [
+        "Şili",
+        "Ukrayna",
+        "Arjantin",
+        "Güney Kore"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q4361",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q4361",
+    "tr": {
+      "text": "Curitiba hangi ülkede yer alır?",
+      "choices": [
+        "İrlanda",
+        "Belçika",
+        "Brezilya",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1854",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1854",
+    "tr": {
+      "text": "Ho Chi Minh Kenti hangi ülkede yer alır?",
+      "choices": [
+        "Bosna Hersek",
+        "Vietnam",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q174",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q174",
+    "tr": {
+      "text": "São Paulo hangi ülkede yer alır?",
+      "choices": [
+        "Brezilya",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1530",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1530",
+    "tr": {
+      "text": "Bağdat hangi ülkede yer alır?",
+      "choices": [
+        "Katar",
+        "Fas",
+        "Türkmenistan",
+        "Irak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3630",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3630",
+    "tr": {
+      "text": "Cakarta hangi ülkede yer alır?",
+      "choices": [
+        "Zimbabve",
+        "Senegal",
+        "Endonezya",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q8686",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q8686",
+    "tr": {
+      "text": "Şanghay hangi ülkede yer alır?",
+      "choices": [
+        "Gambiya",
+        "Çin Halk Cumhuriyeti",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q9248",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q9248",
+    "tr": {
+      "text": "Bakü hangi ülkede yer alır?",
+      "choices": [
+        "Azerbaycan",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1384",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1384",
+    "tr": {
+      "text": "New York hangi ülkede yer alır?",
+      "choices": [
+        "Dominik Cumhuriyeti",
+        "Lesotho",
+        "Güney Sudan",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1492",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1492",
+    "tr": {
+      "text": "Barselona hangi ülkede yer alır?",
+      "choices": [
+        "Doğu Almanya",
+        "Trinidad ve Tobago",
+        "İspanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1748",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1748",
+    "tr": {
+      "text": "Kopenhag hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Danimarka",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3640",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3640",
+    "tr": {
+      "text": "Ankara hangi ülkede yer alır?",
+      "choices": [
+        "Türkiye",
+        "Ukrayna",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q173",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q173",
+    "tr": {
+      "text": "Alabama hangi ülkede yer alır?",
+      "choices": [
+        "Kenya",
+        "Belçika",
+        "İrlanda",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3766",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3766",
+    "tr": {
+      "text": "Şam hangi ülkede yer alır?",
+      "choices": [
+        "Kazakistan",
+        "Bosna Hersek",
+        "Suriye",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3616",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3616",
+    "tr": {
+      "text": "Tahran hangi ülkede yer alır?",
+      "choices": [
+        "Kıbrıs",
+        "İran",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1726",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1726",
+    "tr": {
+      "text": "Münih hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Fas",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q239",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q239",
+    "tr": {
+      "text": "Brüksel Şehri hangi ülkede yer alır?",
+      "choices": [
+        "Laos",
+        "Senegal",
+        "Zimbabve",
+        "Belçika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q33986",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q33986",
+    "tr": {
+      "text": "Valparaíso hangi ülkede yer alır?",
+      "choices": [
+        "Togo",
+        "Gambiya",
+        "Şili",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q62",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q62",
+    "tr": {
+      "text": "San Francisco hangi ülkede yer alır?",
+      "choices": [
+        "Umman",
+        "Amerika Birleşik Devletleri",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1761",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1761",
+    "tr": {
+      "text": "Dublin hangi ülkede yer alır?",
+      "choices": [
+        "İrlanda",
+        "Lesotho",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3870",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3870",
+    "tr": {
+      "text": "Nairobi hangi ülkede yer alır?",
+      "choices": [
+        "Vanuatu",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1204",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1204",
+    "tr": {
+      "text": "Illinois hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Rusya",
+        "Amerika Birleşik Devletleri",
+        "İspanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q19660",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q19660",
+    "tr": {
+      "text": "Bükreş hangi ülkede yer alır?",
+      "choices": [
+        "Ukrayna",
+        "Romanya",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2316",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2316",
+    "tr": {
+      "text": "Kurów hangi ülkede yer alır?",
+      "choices": [
+        "Polonya",
+        "Belçika",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1397",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1397",
+    "tr": {
+      "text": "Ohio hangi ülkede yer alır?",
+      "choices": [
+        "Peru",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1400",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1400",
+    "tr": {
+      "text": "Pensilvanya hangi ülkede yer alır?",
+      "choices": [
+        "Kuzey Kore",
+        "Kıbrıs",
+        "Amerika Birleşik Devletleri",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1370",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1370",
+    "tr": {
+      "text": "Virginia hangi ülkede yer alır?",
+      "choices": [
+        "Fas",
+        "Amerika Birleşik Devletleri",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1930",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1930",
+    "tr": {
+      "text": "Ottawa hangi ülkede yer alır?",
+      "choices": [
+        "Kanada",
+        "Senegal",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1428",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1428",
+    "tr": {
+      "text": "Georgia hangi ülkede yer alır?",
+      "choices": [
+        "Ruanda",
+        "Gambiya",
+        "Togo",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5806",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q5806",
+    "tr": {
+      "text": "Mekke hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Umman",
+        "Suudi Arabistan",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1156",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1156",
+    "tr": {
+      "text": "Mumbai hangi ülkede yer alır?",
+      "choices": [
+        "Lesotho",
+        "Hindistan",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1227",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1227",
+    "tr": {
+      "text": "Nevada hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1261",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1261",
+    "tr": {
+      "text": "Colorado hangi ülkede yer alır?",
+      "choices": [
+        "İspanya",
+        "Rusya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1408",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1408",
+    "tr": {
+      "text": "New Jersey hangi ülkede yer alır?",
+      "choices": [
+        "Arjantin",
+        "Ukrayna",
+        "Amerika Birleşik Devletleri",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2280",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2280",
+    "tr": {
+      "text": "Minsk hangi ülkede yer alır?",
+      "choices": [
+        "Belçika",
+        "Belarus",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q26",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q26",
+    "tr": {
+      "text": "Kuzey İrlanda hangi ülkede yer alır?",
+      "choices": [
+        "Birleşik Krallık",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q641",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q641",
+    "tr": {
+      "text": "Venedik hangi ülkede yer alır?",
+      "choices": [
+        "Gana",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1391",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1391",
+    "tr": {
+      "text": "Maryland hangi ülkede yer alır?",
+      "choices": [
+        "Türkmenistan",
+        "Fas",
+        "Amerika Birleşik Devletleri",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1770",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1770",
+    "tr": {
+      "text": "Tallinn hangi ülkede yer alır?",
+      "choices": [
+        "Senegal",
+        "Estonya",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q771",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q771",
+    "tr": {
+      "text": "Massachusetts hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Gambiya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1877",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1877",
+    "tr": {
+      "text": "Đồng Hới hangi ülkede yer alır?",
+      "choices": [
+        "Bolivya",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Vietnam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q216",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q216",
+    "tr": {
+      "text": "Vilnius hangi ülkede yer alır?",
+      "choices": [
+        "Güney Sudan",
+        "Lesotho",
+        "Litvanya",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3711",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3711",
+    "tr": {
+      "text": "Belgrad hangi ülkede yer alır?",
+      "choices": [
+        "Trinidad ve Tobago",
+        "Sırbistan",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1055",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1055",
+    "tr": {
+      "text": "Hamburg hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Rusya",
+        "Amerika Birleşik Devletleri",
+        "İspanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q829",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q829",
+    "tr": {
+      "text": "Utah hangi ülkede yer alır?",
+      "choices": [
+        "Şili",
+        "Ukrayna",
+        "Arjantin",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q994",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q994",
+    "tr": {
+      "text": "Tiflis hangi ülkede yer alır?",
+      "choices": [
+        "İrlanda",
+        "Belçika",
+        "Gürcistan",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1415",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1415",
+    "tr": {
+      "text": "Indiana hangi ülkede yer alır?",
+      "choices": [
+        "Bosna Hersek",
+        "Amerika Birleşik Devletleri",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1509",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1509",
+    "tr": {
+      "text": "Tennessee hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1880",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1880",
+    "tr": {
+      "text": "Concepcion hangi ülkede yer alır?",
+      "choices": [
+        "Katar",
+        "Fas",
+        "Türkmenistan",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q472",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q472",
+    "tr": {
+      "text": "Sofya hangi ülkede yer alır?",
+      "choices": [
+        "Zimbabve",
+        "Senegal",
+        "Bulgaristan",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q824",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q824",
+    "tr": {
+      "text": "Oregon hangi ülkede yer alır?",
+      "choices": [
+        "Gambiya",
+        "Amerika Birleşik Devletleri",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1166",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1166",
+    "tr": {
+      "text": "Michigan hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1537",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1537",
+    "tr": {
+      "text": "Wisconsin hangi ülkede yer alır?",
+      "choices": [
+        "Dominik Cumhuriyeti",
+        "Lesotho",
+        "Güney Sudan",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1558",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1558",
+    "tr": {
+      "text": "Kansas hangi ülkede yer alır?",
+      "choices": [
+        "Doğu Almanya",
+        "Trinidad ve Tobago",
+        "Amerika Birleşik Devletleri",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5838",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q5838",
+    "tr": {
+      "text": "Kabil hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Afganistan",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q25228",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q25228",
+    "tr": {
+      "text": "Anguilla hangi ülkede yer alır?",
+      "choices": [
+        "Birleşik Krallık",
+        "Ukrayna",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34370",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q34370",
+    "tr": {
+      "text": "Rotterdam hangi ülkede yer alır?",
+      "choices": [
+        "Kenya",
+        "Belçika",
+        "İrlanda",
+        "Hollanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q36074",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q36074",
+    "tr": {
+      "text": "Queensland hangi ülkede yer alır?",
+      "choices": [
+        "Kazakistan",
+        "Bosna Hersek",
+        "Avustralya",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3739",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3739",
+    "tr": {
+      "text": "Bissau hangi ülkede yer alır?",
+      "choices": [
+        "Kıbrıs",
+        "Gine-Bissau",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q38283",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q38283",
+    "tr": {
+      "text": "Yokohama hangi ülkede yer alır?",
+      "choices": [
+        "Japonya",
+        "Fas",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3882",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3882",
+    "tr": {
+      "text": "Mename hangi ülkede yer alır?",
+      "choices": [
+        "Laos",
+        "Senegal",
+        "Zimbabve",
+        "Bahreyn"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q8818",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q8818",
+    "tr": {
+      "text": "Valensiya hangi ülkede yer alır?",
+      "choices": [
+        "Togo",
+        "Gambiya",
+        "İspanya",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q9270",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q9270",
+    "tr": {
+      "text": "Thimphu hangi ülkede yer alır?",
+      "choices": [
+        "Umman",
+        "Butan",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1205",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1205",
+    "tr": {
+      "text": "Türingiya hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Lesotho",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2079",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2079",
+    "tr": {
+      "text": "Leipzig hangi ülkede yer alır?",
+      "choices": [
+        "Vanuatu",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Almanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34366",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q34366",
+    "tr": {
+      "text": "Tasmanya hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Rusya",
+        "Avustralya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1200",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1200",
+    "tr": {
+      "text": "Renanya-Palatina hangi ülkede yer alır?",
+      "choices": [
+        "Ukrayna",
+        "Almanya",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1201",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1201",
+    "tr": {
+      "text": "Saarland hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Belçika",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34932",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q34932",
+    "tr": {
+      "text": "Brisbane hangi ülkede yer alır?",
+      "choices": [
+        "Peru",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Avustralya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5202",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q5202",
+    "tr": {
+      "text": "Almazán hangi ülkede yer alır?",
+      "choices": [
+        "Kuzey Kore",
+        "Kıbrıs",
+        "İspanya",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5413",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q5413",
+    "tr": {
+      "text": "Yangtze hangi ülkede yer alır?",
+      "choices": [
+        "Fas",
+        "Çin Halk Cumhuriyeti",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q7768",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q7768",
+    "tr": {
+      "text": "Güneydoğu Asya Uluslar Birliği hangi ülkede yer alır?",
+      "choices": [
+        "Endonezya",
+        "Senegal",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q907112",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q907112",
+    "tr": {
+      "text": "Transdinyester hangi ülkede yer alır?",
+      "choices": [
+        "Ruanda",
+        "Gambiya",
+        "Togo",
+        "Moldova"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1197",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1197",
+    "tr": {
+      "text": "Aşağı Saksonya hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Umman",
+        "Almanya",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1273",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1273",
+    "tr": {
+      "text": "Toskana hangi ülkede yer alır?",
+      "choices": [
+        "Lesotho",
+        "İtalya",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1355",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1355",
+    "tr": {
+      "text": "Bangalore hangi ülkede yer alır?",
+      "choices": [
+        "Hindistan",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3642",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3642",
+    "tr": {
+      "text": "Asmara hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Rusya",
+        "Almanya",
+        "Eritre"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3908",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3908",
+    "tr": {
+      "text": "Galiçya hangi ülkede yer alır?",
+      "choices": [
+        "Arjantin",
+        "Ukrayna",
+        "İspanya",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1194",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1194",
+    "tr": {
+      "text": "Schleswig-Holstein hangi ülkede yer alır?",
+      "choices": [
+        "Belçika",
+        "Almanya",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1196",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1196",
+    "tr": {
+      "text": "Mecklenburg-Vorpommern hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q12892",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q12892",
+    "tr": {
+      "text": "Anvers hangi ülkede yer alır?",
+      "choices": [
+        "Gana",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Belçika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q17063",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q17063",
+    "tr": {
+      "text": "Mayotte hangi ülkede yer alır?",
+      "choices": [
+        "Türkmenistan",
+        "Fas",
+        "Fransa",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3659",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3659",
+    "tr": {
+      "text": "Encemine hangi ülkede yer alır?",
+      "choices": [
+        "Senegal",
+        "Çad",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3808",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3808",
+    "tr": {
+      "text": "Yaunde hangi ülkede yer alır?",
+      "choices": [
+        "Kamerun",
+        "Gambiya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3881",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3881",
+    "tr": {
+      "text": "Lusaka hangi ülkede yer alır?",
+      "choices": [
+        "Bolivya",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Zambiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3889",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3889",
+    "tr": {
+      "text": "Maputo hangi ülkede yer alır?",
+      "choices": [
+        "Güney Sudan",
+        "Lesotho",
+        "Mozambik",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5118",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q5118",
+    "tr": {
+      "text": "Dağıstan hangi ülkede yer alır?",
+      "choices": [
+        "Trinidad ve Tobago",
+        "Rusya",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5765",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q5765",
+    "tr": {
+      "text": "Balear Adaları hangi ülkede yer alır?",
+      "choices": [
+        "İspanya",
+        "Rusya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5776",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q5776",
+    "tr": {
+      "text": "Beytüllahim hangi ülkede yer alır?",
+      "choices": [
+        "Şili",
+        "Ukrayna",
+        "Arjantin",
+        "Filistin"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q6346",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q6346",
+    "tr": {
+      "text": "Indianapolis hangi ülkede yer alır?",
+      "choices": [
+        "İrlanda",
+        "Belçika",
+        "Amerika Birleşik Devletleri",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q24879",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q24879",
+    "tr": {
+      "text": "Bremen hangi ülkede yer alır?",
+      "choices": [
+        "Bosna Hersek",
+        "Almanya",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q35581",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q35581",
+    "tr": {
+      "text": "Hokkaidō hangi ülkede yer alır?",
+      "choices": [
+        "Japonya",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q35997",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q35997",
+    "tr": {
+      "text": "İzmir hangi ülkede yer alır?",
+      "choices": [
+        "Katar",
+        "Fas",
+        "Türkmenistan",
+        "Türkiye"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3726",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3726",
+    "tr": {
+      "text": "Banjul hangi ülkede yer alır?",
+      "choices": [
+        "Zimbabve",
+        "Senegal",
+        "Gambiya",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3792",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3792",
+    "tr": {
+      "text": "Lomé hangi ülkede yer alır?",
+      "choices": [
+        "Gambiya",
+        "Togo",
+        "Ruanda",
+        "Madagaskar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3859",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3859",
+    "tr": {
+      "text": "Kigali hangi ülkede yer alır?",
+      "choices": [
+        "Ruanda",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3915",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3915",
+    "tr": {
+      "text": "Antananarivo hangi ülkede yer alır?",
+      "choices": [
+        "Dominik Cumhuriyeti",
+        "Lesotho",
+        "Güney Sudan",
+        "Madagaskar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5481",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q5481",
+    "tr": {
+      "text": "Tataristan hangi ülkede yer alır?",
+      "choices": [
+        "Doğu Almanya",
+        "Trinidad ve Tobago",
+        "Rusya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q9279",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q9279",
+    "tr": {
+      "text": "Bandar Seri Begavan hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Brunei",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q10686",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q10686",
+    "tr": {
+      "text": "Belfast hangi ülkede yer alır?",
+      "choices": [
+        "Birleşik Krallık",
+        "Ukrayna",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q14452",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q14452",
+    "tr": {
+      "text": "Paskalya Adası hangi ülkede yer alır?",
+      "choices": [
+        "Kenya",
+        "Belçika",
+        "İrlanda",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q16552",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q16552",
+    "tr": {
+      "text": "San Diego hangi ülkede yer alır?",
+      "choices": [
+        "Kazakistan",
+        "Bosna Hersek",
+        "Amerika Birleşik Devletleri",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q16644",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q16644",
+    "tr": {
+      "text": "Kuzey Mariana Adaları hangi ülkede yer alır?",
+      "choices": [
+        "Kıbrıs",
+        "Amerika Birleşik Devletleri",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2256",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2256",
+    "tr": {
+      "text": "Birmingham hangi ülkede yer alır?",
+      "choices": [
+        "Birleşik Krallık",
+        "Fas",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q35484",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q35484",
+    "tr": {
+      "text": "Medine hangi ülkede yer alır?",
+      "choices": [
+        "Laos",
+        "Senegal",
+        "Zimbabve",
+        "Suudi Arabistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3674",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3674",
+    "tr": {
+      "text": "Niamey hangi ülkede yer alır?",
+      "choices": [
+        "Togo",
+        "Gambiya",
+        "Nijer",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3733",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3733",
+    "tr": {
+      "text": "Konakri hangi ülkede yer alır?",
+      "choices": [
+        "Umman",
+        "Gine",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q374365",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q374365",
+    "tr": {
+      "text": "Cidde hangi ülkede yer alır?",
+      "choices": [
+        "Suudi Arabistan",
+        "Lesotho",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3748",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3748",
+    "tr": {
+      "text": "Monrovia hangi ülkede yer alır?",
+      "choices": [
+        "Vanuatu",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Liberya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3919",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3919",
+    "tr": {
+      "text": "Gaborone hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Rusya",
+        "Botsvana",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q900",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q900",
+    "tr": {
+      "text": "Kazan hangi ülkede yer alır?",
+      "choices": [
+        "Ukrayna",
+        "Rusya",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1352",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1352",
+    "tr": {
+      "text": "Çennay hangi ülkede yer alır?",
+      "choices": [
+        "Hindistan",
+        "Belçika",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q19491",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q19491",
+    "tr": {
+      "text": "Nha Trang hangi ülkede yer alır?",
+      "choices": [
+        "Peru",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Vietnam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34800",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q34800",
+    "tr": {
+      "text": "Sincan hangi ülkede yer alır?",
+      "choices": [
+        "Kuzey Kore",
+        "Kıbrıs",
+        "Çin Halk Cumhuriyeti",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q37100",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q37100",
+    "tr": {
+      "text": "Auckland hangi ülkede yer alır?",
+      "choices": [
+        "Fas",
+        "Yeni Zelanda",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q37951",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q37951",
+    "tr": {
+      "text": "Sapporo hangi ülkede yer alır?",
+      "choices": [
+        "Japonya",
+        "Senegal",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q586",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q586",
+    "tr": {
+      "text": "Bonn hangi ülkede yer alır?",
+      "choices": [
+        "Ruanda",
+        "Gambiya",
+        "Togo",
+        "Almanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q588",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q588",
+    "tr": {
+      "text": "Katowice hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Umman",
+        "Polonya",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q7350",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q7350",
+    "tr": {
+      "text": "Panama Kanalı hangi ülkede yer alır?",
+      "choices": [
+        "Lesotho",
+        "Panama",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q11751",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11751",
+    "tr": {
+      "text": "Nagoya hangi ülkede yer alır?",
+      "choices": [
+        "Japonya",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1210",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1210",
+    "tr": {
+      "text": "Lombardiya hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Rusya",
+        "Almanya",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1721",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1721",
+    "tr": {
+      "text": "Wiesbaden hangi ülkede yer alır?",
+      "choices": [
+        "Arjantin",
+        "Ukrayna",
+        "Almanya",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q25287",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q25287",
+    "tr": {
+      "text": "Göteborg hangi ülkede yer alır?",
+      "choices": [
+        "Belçika",
+        "İsveç",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3825",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3825",
+    "tr": {
+      "text": "Libreville hangi ülkede yer alır?",
+      "choices": [
+        "Gabon",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5689",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q5689",
+    "tr": {
+      "text": "Åland hangi ülkede yer alır?",
+      "choices": [
+        "Gana",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Finlandiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q648",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q648",
+    "tr": {
+      "text": "Lille hangi ülkede yer alır?",
+      "choices": [
+        "Türkmenistan",
+        "Fas",
+        "Fransa",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q959",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q959",
+    "tr": {
+      "text": "Vladivostok hangi ülkede yer alır?",
+      "choices": [
+        "Senegal",
+        "Rusya",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1206",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1206",
+    "tr": {
+      "text": "Saksonya-Anhalt hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Gambiya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q16567",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q16567",
+    "tr": {
+      "text": "Columbus hangi ülkede yer alır?",
+      "choices": [
+        "Bolivya",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1891",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1891",
+    "tr": {
+      "text": "Bologna hangi ülkede yer alır?",
+      "choices": [
+        "Güney Sudan",
+        "Lesotho",
+        "İtalya",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3001",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3001",
+    "tr": {
+      "text": "Paramaribo hangi ülkede yer alır?",
+      "choices": [
+        "Trinidad ve Tobago",
+        "Surinam",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34713",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34713",
+    "tr": {
+      "text": "Salzburg hangi ülkede yer alır?",
+      "choices": [
+        "Avusturya",
+        "Rusya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3492",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3492",
+    "tr": {
+      "text": "Sumatra hangi ülkede yer alır?",
+      "choices": [
+        "Şili",
+        "Ukrayna",
+        "Arjantin",
+        "Endonezya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5112",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q5112",
+    "tr": {
+      "text": "Adelaide hangi ülkede yer alır?",
+      "choices": [
+        "İrlanda",
+        "Belçika",
+        "Avustralya",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1186",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1186",
+    "tr": {
+      "text": "Kerala hangi ülkede yer alır?",
+      "choices": [
+        "Bosna Hersek",
+        "Hindistan",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1445",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1445",
+    "tr": {
+      "text": "Tamil Nadu hangi ülkede yer alır?",
+      "choices": [
+        "Hindistan",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q17151",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q17151",
+    "tr": {
+      "text": "Selanik hangi ülkede yer alır?",
+      "choices": [
+        "Katar",
+        "Fas",
+        "Türkmenistan",
+        "Yunanistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1829",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1829",
+    "tr": {
+      "text": "Kaliningrad hangi ülkede yer alır?",
+      "choices": [
+        "Zimbabve",
+        "Senegal",
+        "Rusya",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q23337",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q23337",
+    "tr": {
+      "text": "Salt Lake City hangi ülkede yer alır?",
+      "choices": [
+        "Gambiya",
+        "Amerika Birleşik Devletleri",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34692",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34692",
+    "tr": {
+      "text": "Kingston hangi ülkede yer alır?",
+      "choices": [
+        "Jamaika",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3799",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3799",
+    "tr": {
+      "text": "Porto-Novo hangi ülkede yer alır?",
+      "choices": [
+        "Dominik Cumhuriyeti",
+        "Lesotho",
+        "Güney Sudan",
+        "Benin"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5823",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q5823",
+    "tr": {
+      "text": "Sebte hangi ülkede yer alır?",
+      "choices": [
+        "Doğu Almanya",
+        "Trinidad ve Tobago",
+        "İspanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q9310",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q9310",
+    "tr": {
+      "text": "Dili hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Doğu Timor",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1191",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1191",
+    "tr": {
+      "text": "Maharaştra hangi ülkede yer alır?",
+      "choices": [
+        "Hindistan",
+        "Ukrayna",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1799",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1799",
+    "tr": {
+      "text": "Wrocław hangi ülkede yer alır?",
+      "choices": [
+        "Kenya",
+        "Belçika",
+        "İrlanda",
+        "Polonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1948",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1948",
+    "tr": {
+      "text": "Manitoba hangi ülkede yer alır?",
+      "choices": [
+        "Kazakistan",
+        "Bosna Hersek",
+        "Kanada",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q25270",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q25270",
+    "tr": {
+      "text": "Priştine hangi ülkede yer alır?",
+      "choices": [
+        "Kıbrıs",
+        "Kosova",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q25305",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q25305",
+    "tr": {
+      "text": "Britanya Virjin Adaları hangi ülkede yer alır?",
+      "choices": [
+        "Birleşik Krallık",
+        "Fas",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3238",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3238",
+    "tr": {
+      "text": "Tegucigalpa hangi ülkede yer alır?",
+      "choices": [
+        "Laos",
+        "Senegal",
+        "Zimbabve",
+        "Honduras"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34664",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q34664",
+    "tr": {
+      "text": "Hiroşima hangi ülkede yer alır?",
+      "choices": [
+        "Togo",
+        "Gambiya",
+        "Japonya",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3826",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3826",
+    "tr": {
+      "text": "Maskat hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Umman",
+        "Bolivya",
+        "Fildişi Sahili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3832",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3832",
+    "tr": {
+      "text": "Bangui hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Lesotho",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3866",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3866",
+    "tr": {
+      "text": "Dodoma hangi ülkede yer alır?",
+      "choices": [
+        "Vanuatu",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Tanzanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5092",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q5092",
+    "tr": {
+      "text": "Baltimore hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Rusya",
+        "Amerika Birleşik Devletleri",
+        "İspanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q656699",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q656699",
+    "tr": {
+      "text": "Montsoreau hangi ülkede yer alır?",
+      "choices": [
+        "Ukrayna",
+        "Fransa",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5971",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q5971",
+    "tr": {
+      "text": "Altay Cumhuriyeti hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Belçika",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q6809",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q6809",
+    "tr": {
+      "text": "Buryatya hangi ülkede yer alır?",
+      "choices": [
+        "Peru",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Rusya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q960",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q960",
+    "tr": {
+      "text": "Tuva hangi ülkede yer alır?",
+      "choices": [
+        "Kuzey Kore",
+        "Kıbrıs",
+        "Rusya",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q9903",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q9903",
+    "tr": {
+      "text": "Ming Hanedanı hangi ülkede yer alır?",
+      "choices": [
+        "Fas",
+        "Çin Halk Cumhuriyeti",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1193",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1193",
+    "tr": {
+      "text": "Manipur hangi ülkede yer alır?",
+      "choices": [
+        "Hindistan",
+        "Senegal",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1280",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1280",
+    "tr": {
+      "text": "Umbria hangi ülkede yer alır?",
+      "choices": [
+        "Ruanda",
+        "Gambiya",
+        "Togo",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2096",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q2096",
+    "tr": {
+      "text": "Edmonton hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Umman",
+        "Kanada",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q25263",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q25263",
+    "tr": {
+      "text": "Azorlar hangi ülkede yer alır?",
+      "choices": [
+        "Lesotho",
+        "Portekiz",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q28515",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q28515",
+    "tr": {
+      "text": "Springfield hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q34804",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q34804",
+    "tr": {
+      "text": "Albuquerque hangi ülkede yer alır?",
+      "choices": [
+        "İspanya",
+        "Rusya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q36947",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q36947",
+    "tr": {
+      "text": "Salvador hangi ülkede yer alır?",
+      "choices": [
+        "Arjantin",
+        "Ukrayna",
+        "Brezilya",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q40738",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q40738",
+    "tr": {
+      "text": "Bursa hangi ülkede yer alır?",
+      "choices": [
+        "Belçika",
+        "Türkiye",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q42800",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q42800",
+    "tr": {
+      "text": "Belo Horizonte hangi ülkede yer alır?",
+      "choices": [
+        "Brezilya",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q546",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q546",
+    "tr": {
+      "text": "Trieste hangi ülkede yer alır?",
+      "choices": [
+        "Gana",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5466",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q5466",
+    "tr": {
+      "text": "Çuvaşistan hangi ülkede yer alır?",
+      "choices": [
+        "Türkmenistan",
+        "Fas",
+        "Rusya",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q898",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q898",
+    "tr": {
+      "text": "Omsk hangi ülkede yer alır?",
+      "choices": [
+        "Senegal",
+        "Rusya",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1168",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1168",
+    "tr": {
+      "text": "Chhattisgarh hangi ülkede yer alır?",
+      "choices": [
+        "Hindistan",
+        "Gambiya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q159610",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q159610",
+    "tr": {
+      "text": "Avlonya hangi ülkede yer alır?",
+      "choices": [
+        "Bolivya",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Arnavutluk"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q175",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q175",
+    "tr": {
+      "text": "São Paulo hangi ülkede yer alır?",
+      "choices": [
+        "Güney Sudan",
+        "Lesotho",
+        "Brezilya",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q28198",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q28198",
+    "tr": {
+      "text": "Jackson hangi ülkede yer alır?",
+      "choices": [
+        "Trinidad ve Tobago",
+        "Amerika Birleşik Devletleri",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q28848",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q28848",
+    "tr": {
+      "text": "St. Paul hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Rusya",
+        "Almanya",
+        "İspanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q35086",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q35086",
+    "tr": {
+      "text": "Güney Georgia ve Güney Sandwich Adaları hangi ülkede yer alır?",
+      "choices": [
+        "Şili",
+        "Ukrayna",
+        "Arjantin",
+        "Birleşik Krallık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q37806",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q37806",
+    "tr": {
+      "text": "Port Vila hangi ülkede yer alır?",
+      "choices": [
+        "İrlanda",
+        "Belçika",
+        "Vanuatu",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q39671",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q39671",
+    "tr": {
+      "text": "Stonehenge hangi ülkede yer alır?",
+      "choices": [
+        "Bosna Hersek",
+        "Birleşik Krallık",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q41087",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q41087",
+    "tr": {
+      "text": "Raleigh hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5468",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q5468",
+    "tr": {
+      "text": "Durban hangi ülkede yer alır?",
+      "choices": [
+        "Katar",
+        "Fas",
+        "Türkmenistan",
+        "Güney Afrika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q803",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q803",
+    "tr": {
+      "text": "Utrecht hangi ülkede yer alır?",
+      "choices": [
+        "Zimbabve",
+        "Senegal",
+        "Hollanda",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q894",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q894",
+    "tr": {
+      "text": "Samara hangi ülkede yer alır?",
+      "choices": [
+        "Gambiya",
+        "Rusya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1142",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1142",
+    "tr": {
+      "text": "Alsas hangi ülkede yer alır?",
+      "choices": [
+        "Fransa",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1499",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1499",
+    "tr": {
+      "text": "Uttarakhand hangi ülkede yer alır?",
+      "choices": [
+        "Dominik Cumhuriyeti",
+        "Lesotho",
+        "Güney Sudan",
+        "Hindistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2066",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q2066",
+    "tr": {
+      "text": "Essen hangi ülkede yer alır?",
+      "choices": [
+        "Doğu Almanya",
+        "Trinidad ve Tobago",
+        "Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q24861",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q24861",
+    "tr": {
+      "text": "Albany hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Amerika Birleşik Devletleri",
+        "Almanya",
+        "İspanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2843",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2843",
+    "tr": {
+      "text": "Lübeck hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Ukrayna",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q39121",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q39121",
+    "tr": {
+      "text": "Leeds hangi ülkede yer alır?",
+      "choices": [
+        "Kenya",
+        "Belçika",
+        "İrlanda",
+        "Birleşik Krallık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q40191",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q40191",
+    "tr": {
+      "text": "Hobart hangi ülkede yer alır?",
+      "choices": [
+        "Kazakistan",
+        "Bosna Hersek",
+        "Avustralya",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q41057",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q41057",
+    "tr": {
+      "text": "Topeka hangi ülkede yer alır?",
+      "choices": [
+        "Kıbrıs",
+        "Amerika Birleşik Devletleri",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q43196",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q43196",
+    "tr": {
+      "text": "Cincinnati hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Fas",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q524",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q524",
+    "tr": {
+      "text": "Vezüv Yanardağı hangi ülkede yer alır?",
+      "choices": [
+        "Laos",
+        "Senegal",
+        "Zimbabve",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5422",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q5422",
+    "tr": {
+      "text": "Udmurtya hangi ülkede yer alır?",
+      "choices": [
+        "Togo",
+        "Gambiya",
+        "Rusya",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5869",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q5869",
+    "tr": {
+      "text": "Lhasa, Tibet hangi ülkede yer alır?",
+      "choices": [
+        "Umman",
+        "Çin Halk Cumhuriyeti",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q6487",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q6487",
+    "tr": {
+      "text": "Antalya hangi ülkede yer alır?",
+      "choices": [
+        "Türkiye",
+        "Lesotho",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q7003",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q7003",
+    "tr": {
+      "text": "Dijon hangi ülkede yer alır?",
+      "choices": [
+        "Vanuatu",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Fransa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q915",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q915",
+    "tr": {
+      "text": "Perm hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Almanya",
+        "Rusya",
+        "İspanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q11568",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11568",
+    "tr": {
+      "text": "Darwin hangi ülkede yer alır?",
+      "choices": [
+        "Ukrayna",
+        "Avustralya",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1237",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1237",
+    "tr": {
+      "text": "Trentino-Alto Adige hangi ülkede yer alır?",
+      "choices": [
+        "İtalya",
+        "Belçika",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1279",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1279",
+    "tr": {
+      "text": "Marche hangi ülkede yer alır?",
+      "choices": [
+        "Peru",
+        "Bosna Hersek",
+        "Kazakistan",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1363",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1363",
+    "tr": {
+      "text": "Tripura hangi ülkede yer alır?",
+      "choices": [
+        "Kuzey Kore",
+        "Kıbrıs",
+        "Hindistan",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q18383",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q18383",
+    "tr": {
+      "text": "Providence hangi ülkede yer alır?",
+      "choices": [
+        "Fas",
+        "Amerika Birleşik Devletleri",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q29466",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q29466",
+    "tr": {
+      "text": "Kabe hangi ülkede yer alır?",
+      "choices": [
+        "Suudi Arabistan",
+        "Senegal",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q30002",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q30002",
+    "tr": {
+      "text": "Çengdu hangi ülkede yer alır?",
+      "choices": [
+        "Ruanda",
+        "Gambiya",
+        "Togo",
+        "Çin Halk Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q36004",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q36004",
+    "tr": {
+      "text": "Cocos Adaları hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Umman",
+        "Avustralya",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q37776",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q37776",
+    "tr": {
+      "text": "Besançon hangi ülkede yer alır?",
+      "choices": [
+        "Lesotho",
+        "Fransa",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q41621",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q41621",
+    "tr": {
+      "text": "Hayfa hangi ülkede yer alır?",
+      "choices": [
+        "İsrail",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q41705",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q41705",
+    "tr": {
+      "text": "Fujian hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Rusya",
+        "Almanya",
+        "Çin Halk Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q430776",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q430776",
+    "tr": {
+      "text": "Nasıra hangi ülkede yer alır?",
+      "choices": [
+        "Arjantin",
+        "Ukrayna",
+        "İsrail",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q43421",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q43421",
+    "tr": {
+      "text": "Richmond hangi ülkede yer alır?",
+      "choices": [
+        "Belçika",
+        "Amerika Birleşik Devletleri",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q46862",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q46862",
+    "tr": {
+      "text": "Hubei hangi ülkede yer alır?",
+      "choices": [
+        "Çin Halk Cumhuriyeti",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q48320",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q48320",
+    "tr": {
+      "text": "Kobe hangi ülkede yer alır?",
+      "choices": [
+        "Gana",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Japonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q617",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q617",
+    "tr": {
+      "text": "Padova hangi ülkede yer alır?",
+      "choices": [
+        "Türkmenistan",
+        "Fas",
+        "İtalya",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q79980",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q79980",
+    "tr": {
+      "text": "Benares hangi ülkede yer alır?",
+      "choices": [
+        "Senegal",
+        "Hindistan",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q911",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q911",
+    "tr": {
+      "text": "Ufa hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Gambiya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1184",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1184",
+    "tr": {
+      "text": "Jharkhand hangi ülkede yer alır?",
+      "choices": [
+        "Bolivya",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Hindistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1724",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1724",
+    "tr": {
+      "text": "Saarbrücken hangi ülkede yer alır?",
+      "choices": [
+        "Güney Sudan",
+        "Lesotho",
+        "Almanya",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q25280",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q25280",
+    "tr": {
+      "text": "Harrisburg hangi ülkede yer alır?",
+      "choices": [
+        "Trinidad ve Tobago",
+        "Amerika Birleşik Devletleri",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q28218",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q28218",
+    "tr": {
+      "text": "Baton Rouge hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Rusya",
+        "Almanya",
+        "İspanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q36755",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q36755",
+    "tr": {
+      "text": "Sina Yarımadası hangi ülkede yer alır?",
+      "choices": [
+        "Şili",
+        "Ukrayna",
+        "Arjantin",
+        "Mısır"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q37133",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q37133",
+    "tr": {
+      "text": "Mariupol hangi ülkede yer alır?",
+      "choices": [
+        "İrlanda",
+        "Belçika",
+        "Ukrayna",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q38095",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q38095",
+    "tr": {
+      "text": "Galapagos Adaları hangi ülkede yer alır?",
+      "choices": [
+        "Bosna Hersek",
+        "Ekvador",
+        "Kazakistan",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q40956",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q40956",
+    "tr": {
+      "text": "Anhui hangi ülkede yer alır?",
+      "choices": [
+        "Çin Halk Cumhuriyeti",
+        "Kıbrıs",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q42956",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q42956",
+    "tr": {
+      "text": "Harbin hangi ülkede yer alır?",
+      "choices": [
+        "Katar",
+        "Fas",
+        "Türkmenistan",
+        "Çin Halk Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q7209",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q7209",
+    "tr": {
+      "text": "Han Hanedanı hangi ülkede yer alır?",
+      "choices": [
+        "Zimbabve",
+        "Senegal",
+        "Çin İmparatorluğu",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1040",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1040",
+    "tr": {
+      "text": "Karlsruhe hangi ülkede yer alır?",
+      "choices": [
+        "Gambiya",
+        "Almanya",
+        "Togo",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q11125",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11125",
+    "tr": {
+      "text": "Lugo hangi ülkede yer alır?",
+      "choices": [
+        "İspanya",
+        "Umman",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1250",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1250",
+    "tr": {
+      "text": "Friuli-Venezia Giulia hangi ülkede yer alır?",
+      "choices": [
+        "Dominik Cumhuriyeti",
+        "Lesotho",
+        "Güney Sudan",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q12512",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q12512",
+    "tr": {
+      "text": "San Pietro Bazilikası hangi ülkede yer alır?",
+      "choices": [
+        "Doğu Almanya",
+        "Trinidad ve Tobago",
+        "Vatikan",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q13972",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q13972",
+    "tr": {
+      "text": "Tartu hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Estonya",
+        "Almanya",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1443",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1443",
+    "tr": {
+      "text": "Molise hangi ülkede yer alır?",
+      "choices": [
+        "İtalya",
+        "Ukrayna",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q25227",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q25227",
+    "tr": {
+      "text": "Hollanda Antilleri hangi ülkede yer alır?",
+      "choices": [
+        "Kenya",
+        "Belçika",
+        "İrlanda",
+        "Hollanda Krallığı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q35958",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q35958",
+    "tr": {
+      "text": "İstanbul Boğazı hangi ülkede yer alır?",
+      "choices": [
+        "Kazakistan",
+        "Bosna Hersek",
+        "Türkiye",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q41699",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q41699",
+    "tr": {
+      "text": "Castries hangi ülkede yer alır?",
+      "choices": [
+        "Kıbrıs",
+        "Saint Lucia",
+        "Kuzey Kore",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q49233",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q49233",
+    "tr": {
+      "text": "Orlando hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Fas",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q5328",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q5328",
+    "tr": {
+      "text": "Karaçay-Çerkesya hangi ülkede yer alır?",
+      "choices": [
+        "Laos",
+        "Senegal",
+        "Zimbabve",
+        "Rusya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q6585",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q6585",
+    "tr": {
+      "text": "İrkutsk Oblastı hangi ülkede yer alır?",
+      "choices": [
+        "Togo",
+        "Gambiya",
+        "Rusya",
+        "Ruanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q6886",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q6886",
+    "tr": {
+      "text": "Amur Oblastı hangi ülkede yer alır?",
+      "choices": [
+        "Umman",
+        "Rusya",
+        "Orta Afrika Cumhuriyeti",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q80053",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q80053",
+    "tr": {
+      "text": "Tebriz hangi ülkede yer alır?",
+      "choices": [
+        "İran",
+        "Lesotho",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1209",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1209",
+    "tr": {
+      "text": "Bremen hangi ülkede yer alır?",
+      "choices": [
+        "Vanuatu",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Almanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q15104",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q15104",
+    "tr": {
+      "text": "Provence-Alpes-Côte d'Azur hangi ülkede yer alır?",
+      "choices": [
+        "Almanya",
+        "Rusya",
+        "Fransa",
+        "Amerika Birleşik Devletleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1599",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1599",
+    "tr": {
+      "text": "Nagaland hangi ülkede yer alır?",
+      "choices": [
+        "Ukrayna",
+        "Hindistan",
+        "Arjantin",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q16963",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q16963",
+    "tr": {
+      "text": "Jiangsu hangi ülkede yer alır?",
+      "choices": [
+        "Çin Halk Cumhuriyeti",
+        "Belçika",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q1697",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1697",
+    "tr": {
+      "text": "Moskova Oblastı hangi ülkede yer alır?",
+      "choices": [
+        "Peru",
+        "Bosna Hersek",
+        "Kazakistan",
+        "Rusya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q16994",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q16994",
+    "tr": {
+      "text": "Pays de la Loire hangi ülkede yer alır?",
+      "choices": [
+        "Kuzey Kore",
+        "Kıbrıs",
+        "Fransa",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2135",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2135",
+    "tr": {
+      "text": "Winnipeg hangi ülkede yer alır?",
+      "choices": [
+        "Fas",
+        "Kanada",
+        "Türkmenistan",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q2191",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2191",
+    "tr": {
+      "text": "Leningrad eyaleti hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Senegal",
+        "Zimbabve",
+        "Laos"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q240",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q240",
+    "tr": {
+      "text": "Brüksel Başkent Bölgesi hangi ülkede yer alır?",
+      "choices": [
+        "Ruanda",
+        "Gambiya",
+        "Togo",
+        "Belçika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q28603",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q28603",
+    "tr": {
+      "text": "Frankfort hangi ülkede yer alır?",
+      "choices": [
+        "Orta Afrika Cumhuriyeti",
+        "Umman",
+        "Amerika Birleşik Devletleri",
+        "Bolivya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q33518",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q33518",
+    "tr": {
+      "text": "Dover hangi ülkede yer alır?",
+      "choices": [
+        "Lesotho",
+        "Amerika Birleşik Devletleri",
+        "Güney Sudan",
+        "Dominik Cumhuriyeti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q3680",
+    "category": "geography",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3680",
+    "tr": {
+      "text": "Krasnodar Krayı hangi ülkede yer alır?",
+      "choices": [
+        "Rusya",
+        "Trinidad ve Tobago",
+        "Doğu Almanya",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q39984",
+    "category": "geography",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q39984",
+    "tr": {
+      "text": "Cannes hangi ülkede yer alır?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Rusya",
+        "Almanya",
+        "Fransa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q41079",
+    "category": "geography",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q41079",
+    "tr": {
+      "text": "İç Moğolistan hangi ülkede yer alır?",
+      "choices": [
+        "Arjantin",
+        "Ukrayna",
+        "Çin Halk Cumhuriyeti",
+        "Şili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-geography-q4970",
+    "category": "geography",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q4970",
+    "tr": {
+      "text": "Hangzhou hangi ülkede yer alır?",
+      "choices": [
+        "Belçika",
+        "Çin Halk Cumhuriyeti",
+        "İrlanda",
+        "Kenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  }
+]

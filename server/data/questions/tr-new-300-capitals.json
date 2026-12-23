@@ -1,0 +1,5702 @@
+[
+  {
+    "id": "tr-extra-capital-country-tr",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q43",
+    "tr": {
+      "text": "Türkiye ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Ankara",
+        "Moskova",
+        "Tokyo",
+        "Roma"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-fr",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q142",
+    "tr": {
+      "text": "Fransa ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Santiago",
+        "Bern",
+        "Brüksel Şehri",
+        "Paris"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-us",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q30",
+    "tr": {
+      "text": "Amerika Birleşik Devletleri ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Minsk",
+        "Sofya",
+        "Washington",
+        "Zagreb"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ru",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q159",
+    "tr": {
+      "text": "Rusya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Astana",
+        "Moskova",
+        "Dakka",
+        "Addis Ababa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-jp",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q17",
+    "tr": {
+      "text": "Japonya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Tokyo",
+        "Lüksemburg",
+        "Trablus",
+        "Andorra la Vella"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-it",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q38",
+    "tr": {
+      "text": "İtalya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Bişkek",
+        "Montevideo",
+        "Ulan Batur",
+        "Roma"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-de",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q183",
+    "tr": {
+      "text": "Almanya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Yaunde",
+        "Yamoussoukro",
+        "Berlin",
+        "Pyongyang"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-in",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q668",
+    "tr": {
+      "text": "Hindistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Thimphu",
+        "Yeni Delhi",
+        "Kuveyt",
+        "Gietaga"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cn",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q148",
+    "tr": {
+      "text": "Çin Halk Cumhuriyeti ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Pekin",
+        "Bandar Seri Begavan",
+        "Lilongwe",
+        "Maskat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-fi",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q33",
+    "tr": {
+      "text": "Finlandiya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Managua",
+        "Priştine",
+        "Moroni",
+        "Helsinki"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mx",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q96",
+    "tr": {
+      "text": "Meksika ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Apia",
+        "Nuku'alofa",
+        "Meksiko",
+        "Ngerulmud"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-au",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q408",
+    "tr": {
+      "text": "Avustralya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Philipsburg",
+        "Canberra",
+        "Amsterdam",
+        "Ankara"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ca",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q16",
+    "tr": {
+      "text": "Kanada ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Ottawa",
+        "Kahire",
+        "Varşova",
+        "Kiev"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gb",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q145",
+    "tr": {
+      "text": "Birleşik Krallık ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cakarta",
+        "Stockholm",
+        "Bogotá",
+        "Londra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-es",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q29",
+    "tr": {
+      "text": "İspanya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Belgrad",
+        "Vilnius",
+        "Madrid",
+        "Riyad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-eg",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q79",
+    "tr": {
+      "text": "Mısır ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Kinşasa",
+        "Kahire",
+        "Riga",
+        "Rabat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-pl",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q36",
+    "tr": {
+      "text": "Polonya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Varşova",
+        "Valletta",
+        "Luanda",
+        "Akra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ua",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q212",
+    "tr": {
+      "text": "Ukrayna ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Amman",
+        "Windhoek",
+        "Quito",
+        "Kiev"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-al",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q222",
+    "tr": {
+      "text": "Arnavutluk ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Porto-Novo",
+        "Lusaka",
+        "Tiran",
+        "Duşanbe"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-br",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q155",
+    "tr": {
+      "text": "Brezilya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Banjul",
+        "Brasília",
+        "Tegucigalpa",
+        "Brazzaville"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ch",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q39",
+    "tr": {
+      "text": "İsviçre ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Bern",
+        "San Salvador",
+        "Paramaribo",
+        "Georgetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-be",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q31",
+    "tr": {
+      "text": "Belçika ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Roseau",
+        "Victoria",
+        "São Tomé",
+        "Brüksel Şehri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cl",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q298",
+    "tr": {
+      "text": "Şili ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Oranjestad",
+        "Palikir",
+        "Santiago",
+        "Avarua"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-il",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q801",
+    "tr": {
+      "text": "İsrail ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Meksiko",
+        "Kudüs",
+        "Canberra",
+        "Ottawa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ir",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q794",
+    "tr": {
+      "text": "İran ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Tahran",
+        "Buenos Aires",
+        "Viyana",
+        "Lizbon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gr",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q41",
+    "tr": {
+      "text": "Yunanistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Prag",
+        "Seul",
+        "Bangkok",
+        "Atina"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-dz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q262",
+    "tr": {
+      "text": "Cezayir ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Saraybosna",
+        "Kuala Lumpur",
+        "Cezayir",
+        "Bratislava"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ar",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q414",
+    "tr": {
+      "text": "Arjantin ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Beyrut",
+        "Buenos Aires",
+        "Kişinev",
+        "Tunus"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-at",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q40",
+    "tr": {
+      "text": "Avusturya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Viyana",
+        "Harare",
+        "Abu Dabi",
+        "Encemine"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-pt",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q45",
+    "tr": {
+      "text": "Portekiz ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Taşkent",
+        "Kampala",
+        "Ouagadougou",
+        "Lizbon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-vn",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q881",
+    "tr": {
+      "text": "Vietnam ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Konakri",
+        "Bangui",
+        "Hanoi",
+        "Bissau"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-dk",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q35",
+    "tr": {
+      "text": "Danimarka ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Monrovia",
+        "Kopenhag",
+        "Dili",
+        "Doha"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-se",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34",
+    "tr": {
+      "text": "İsveç ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Stockholm",
+        "Belmopán",
+        "Santo Domingo",
+        "Suva"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-co",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q739",
+    "tr": {
+      "text": "Kolombiya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Majuro",
+        "Honiara",
+        "Basseterre",
+        "Bogotá"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-id",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q252",
+    "tr": {
+      "text": "Endonezya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Berlin",
+        "Roma",
+        "Cakarta",
+        "Yeni Delhi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-af",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q889",
+    "tr": {
+      "text": "Afganistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Santiago",
+        "Kabil",
+        "Kudüs",
+        "Tahran"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-az",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q227",
+    "tr": {
+      "text": "Azerbaycan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Bakü",
+        "Zagreb",
+        "Budapeşte",
+        "İslamabad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bg",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q219",
+    "tr": {
+      "text": "Bulgaristan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Karakas",
+        "Addis Ababa",
+        "Bükreş",
+        "Sofya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-by",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q184",
+    "tr": {
+      "text": "Belarus ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Phnom Penh",
+        "Andorra la Vella",
+        "Minsk",
+        "Lima"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-hr",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q224",
+    "tr": {
+      "text": "Hırvatistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Bişkek",
+        "Zagreb",
+        "Podgorica",
+        "Monako"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-hu",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q28",
+    "tr": {
+      "text": "Macaristan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Budapeşte",
+        "Pyongyang",
+        "San Marino",
+        "Havana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-pk",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q843",
+    "tr": {
+      "text": "Pakistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Panama",
+        "Gietaga",
+        "Maputo",
+        "İslamabad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-am",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q399",
+    "tr": {
+      "text": "Ermenistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Libreville",
+        "Maskat",
+        "Erivan",
+        "Praia"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-is",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q189",
+    "tr": {
+      "text": "İzlanda ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Managua",
+        "Reykjavík",
+        "Guatemala",
+        "Kingston"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-kr",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q884",
+    "tr": {
+      "text": "Güney Kore ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Seul",
+        "Ngerulmud",
+        "Funafuti",
+        "Saint George's"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-th",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q869",
+    "tr": {
+      "text": "Tayland ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Washington",
+        "Ankara",
+        "Paris",
+        "Bangkok"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q213",
+    "tr": {
+      "text": "Çekya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Tiran",
+        "Kiev",
+        "Prag",
+        "Brasília"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-nz",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q664",
+    "tr": {
+      "text": "Yeni Zelanda ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cakarta",
+        "Wellington",
+        "Kabil",
+        "Bakü"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ee",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q191",
+    "tr": {
+      "text": "Estonya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Tallinn",
+        "Riyad",
+        "Tiflis",
+        "Bağdat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-lt",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q37",
+    "tr": {
+      "text": "Litvanya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Hartum",
+        "Rabat",
+        "Manila",
+        "Vilnius"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-rs",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q403",
+    "tr": {
+      "text": "Sırbistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Mogadişu",
+        "Akra",
+        "Belgrad",
+        "Katmandu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sa",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q851",
+    "tr": {
+      "text": "Suudi Arabistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Amman",
+        "Riyad",
+        "Gaborone",
+        "Vaduz"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ge",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q230",
+    "tr": {
+      "text": "Gürcistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Tiflis",
+        "Duşanbe",
+        "Mename",
+        "Nuakşot"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-iq",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q796",
+    "tr": {
+      "text": "Irak ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Aşkabat",
+        "Brazzaville",
+        "Cibuti",
+        "Bağdat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-kz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q232",
+    "tr": {
+      "text": "Kazakistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Ciudad de la Paz",
+        "Georgetown",
+        "Astana",
+        "Port Louis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bd",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q902",
+    "tr": {
+      "text": "Bangladeş ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Roseau",
+        "Dakka",
+        "Yaren",
+        "Port Vila"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-et",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q115",
+    "tr": {
+      "text": "Etiyopya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Addis Ababa",
+        "Avarua",
+        "Alofi",
+        "Willemstad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ro",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q218",
+    "tr": {
+      "text": "Romanya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Madrid",
+        "Ottawa",
+        "Londra",
+        "Bükreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ve",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q717",
+    "tr": {
+      "text": "Venezuela ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Hanoi",
+        "Lizbon",
+        "Karakas",
+        "Kopenhag"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-va",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q237",
+    "tr": {
+      "text": "Vatikan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Prag",
+        "Vatikan",
+        "Wellington",
+        "Tallinn"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ie",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q27",
+    "tr": {
+      "text": "İrlanda ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Dublin",
+        "Bratislava",
+        "Nairobi",
+        "Şam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-my",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q833",
+    "tr": {
+      "text": "Malezya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Üsküp",
+        "Tunus",
+        "Lefkoşa",
+        "Kuala Lumpur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ba",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q225",
+    "tr": {
+      "text": "Bosna Hersek ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Vientiane",
+        "Encemine",
+        "Saraybosna",
+        "Naypyidaw"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sk",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q214",
+    "tr": {
+      "text": "Slovakya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Taşkent",
+        "Bratislava",
+        "Asmara",
+        "Dakar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ke",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q114",
+    "tr": {
+      "text": "Kenya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Nairobi",
+        "Bissau",
+        "Niamey",
+        "Lomé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sy",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q858",
+    "tr": {
+      "text": "Suriye ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Port Moresby",
+        "Doha",
+        "Malé",
+        "Şam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cd",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q974",
+    "tr": {
+      "text": "Kongo Demokratik Cumhuriyeti ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Nassau",
+        "Suva",
+        "Kinşasa",
+        "Bridgetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-lv",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q211",
+    "tr": {
+      "text": "Letonya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Majuro",
+        "Riga",
+        "Kingstown",
+        "Castries"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ma",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1028",
+    "tr": {
+      "text": "Fas ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Rabat",
+        "Yeni Delhi",
+        "Pekin",
+        "Helsinki"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ph",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q928",
+    "tr": {
+      "text": "Filipinler ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cezayir",
+        "Tahran",
+        "Atina",
+        "Manila"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sd",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1049",
+    "tr": {
+      "text": "Sudan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Erivan",
+        "İslamabad",
+        "Hartum",
+        "Reykjavík"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-lu",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q32",
+    "tr": {
+      "text": "Lüksemburg ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Karakas",
+        "Lüksemburg",
+        "Vatikan",
+        "Dublin"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ly",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1016",
+    "tr": {
+      "text": "Libya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Trablus",
+        "Lima",
+        "Singapur",
+        "Ljubljana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ad",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q228",
+    "tr": {
+      "text": "Andorra ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Dodoma",
+        "Monako",
+        "Antananarivo",
+        "Andorra la Vella"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-kh",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q424",
+    "tr": {
+      "text": "Kamboçya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Bamako",
+        "Havana",
+        "Phnom Penh",
+        "Asunción"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-pe",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q419",
+    "tr": {
+      "text": "Peru ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Panama",
+        "Lima",
+        "Kigali",
+        "San José"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sg",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q334",
+    "tr": {
+      "text": "Singapur ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Singapur",
+        "Praia",
+        "Port-au-Prince",
+        "Freetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-si",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q215",
+    "tr": {
+      "text": "Slovenya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cuba",
+        "Kingston",
+        "Maseru",
+        "Ljubljana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-lb",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q822",
+    "tr": {
+      "text": "Lübnan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Güney Tarava",
+        "Saint George's",
+        "Beyrut",
+        "Port of Spain"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-md",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q217",
+    "tr": {
+      "text": "Moldova ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Washington",
+        "Kişinev",
+        "Moskova",
+        "Tokyo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-tn",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q948",
+    "tr": {
+      "text": "Tunus ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Tunus",
+        "Brasília",
+        "Bern",
+        "Brüksel Şehri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cy",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q229",
+    "tr": {
+      "text": "Kıbrıs ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Minsk",
+        "Bakü",
+        "Sofya",
+        "Lefkoşa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mk",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q221",
+    "tr": {
+      "text": "Kuzey Makedonya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Astana",
+        "Bağdat",
+        "Üsküp",
+        "Dakka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mt",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q233",
+    "tr": {
+      "text": "Malta ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Hartum",
+        "Valletta",
+        "Lüksemburg",
+        "Trablus"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ao",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q916",
+    "tr": {
+      "text": "Angola ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Luanda",
+        "Katmandu",
+        "Montevideo",
+        "Ulan Batur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gh",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q117",
+    "tr": {
+      "text": "Gana ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Yaunde",
+        "Vaduz",
+        "Yamoussoukro",
+        "Akra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-so",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1045",
+    "tr": {
+      "text": "Somali ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Thimphu",
+        "Nuakşot",
+        "Mogadişu",
+        "Kuveyt"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-np",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q837",
+    "tr": {
+      "text": "Nepal ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Aşkabat",
+        "Katmandu",
+        "Bandar Seri Begavan",
+        "Lilongwe"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-uy",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q77",
+    "tr": {
+      "text": "Uruguay ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Montevideo",
+        "Port Louis",
+        "Priştine",
+        "Moroni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mn",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q711",
+    "tr": {
+      "text": "Moğolistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Apia",
+        "Port Vila",
+        "Nuku'alofa",
+        "Ulan Batur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-kg",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q813",
+    "tr": {
+      "text": "Kırgızistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Philipsburg",
+        "Willemstad",
+        "Bişkek",
+        "Amsterdam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-me",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q236",
+    "tr": {
+      "text": "Karadağ ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Madrid",
+        "Podgorica",
+        "Kahire",
+        "Varşova"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mc",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q235",
+    "tr": {
+      "text": "Monako ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Monako",
+        "Kopenhag",
+        "Stockholm",
+        "Bogotá"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mg",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1019",
+    "tr": {
+      "text": "Madagaskar ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Belgrad",
+        "Tallinn",
+        "Vilnius",
+        "Antananarivo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-tz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q924",
+    "tr": {
+      "text": "Tanzanya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Kinşasa",
+        "Şam",
+        "Dodoma",
+        "Riga"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-zw",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q954",
+    "tr": {
+      "text": "Zimbabve ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Üsküp",
+        "Harare",
+        "Valletta",
+        "Luanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ae",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q878",
+    "tr": {
+      "text": "Birleşik Arap Emirlikleri ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Abu Dabi",
+        "Naypyidaw",
+        "Windhoek",
+        "Quito"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-td",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q657",
+    "tr": {
+      "text": "Çad ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Porto-Novo",
+        "Dakar",
+        "Lusaka",
+        "Encemine"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-la",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q819",
+    "tr": {
+      "text": "Laos ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Banjul",
+        "Lomé",
+        "Vientiane",
+        "Tegucigalpa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mm",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q836",
+    "tr": {
+      "text": "Myanmar ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Port Moresby",
+        "Naypyidaw",
+        "San Salvador",
+        "Paramaribo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-na",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1030",
+    "tr": {
+      "text": "Namibya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Windhoek",
+        "Bridgetown",
+        "Victoria",
+        "São Tomé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ec",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q736",
+    "tr": {
+      "text": "Ekvador ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Oranjestad",
+        "Castries",
+        "Palikir",
+        "Quito"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-jo",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q810",
+    "tr": {
+      "text": "Ürdün ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Meksiko",
+        "Helsinki",
+        "Amman",
+        "Canberra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bw",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q963",
+    "tr": {
+      "text": "Botsvana ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cezayir",
+        "Gaborone",
+        "Buenos Aires",
+        "Viyana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-li",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q347",
+    "tr": {
+      "text": "Lihtenştayn ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Vaduz",
+        "Reykjavík",
+        "Seul",
+        "Bangkok"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ci",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1008",
+    "tr": {
+      "text": "Fildişi Sahili ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Saraybosna",
+        "Dublin",
+        "Kuala Lumpur",
+        "Yamoussoukro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cm",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1009",
+    "tr": {
+      "text": "Kamerun ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Beyrut",
+        "Ljubljana",
+        "Yaunde",
+        "Kişinev"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-kp",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q423",
+    "tr": {
+      "text": "Kuzey Kore ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Dodoma",
+        "Pyongyang",
+        "Harare",
+        "Abu Dabi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sm",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q238",
+    "tr": {
+      "text": "San Marino ülkesinin başkenti hangisidir?",
+      "choices": [
+        "San Marino",
+        "Asunción",
+        "Kampala",
+        "Ouagadougou"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cu",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q241",
+    "tr": {
+      "text": "Küba ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Konakri",
+        "San José",
+        "Bangui",
+        "Havana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ml",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q912",
+    "tr": {
+      "text": "Mali ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Monrovia",
+        "Freetown",
+        "Bamako",
+        "Dili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-py",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q733",
+    "tr": {
+      "text": "Paraguay ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cuba",
+        "Asunción",
+        "Belmopán",
+        "Santo Domingo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ug",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1036",
+    "tr": {
+      "text": "Uganda ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Kampala",
+        "Port of Spain",
+        "Honiara",
+        "Basseterre"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bf",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q965",
+    "tr": {
+      "text": "Burkina Faso ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Berlin",
+        "Tokyo",
+        "Roma",
+        "Ouagadougou"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-uz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q265",
+    "tr": {
+      "text": "Özbekistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Santiago",
+        "Brüksel Şehri",
+        "Taşkent",
+        "Kudüs"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-er",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q986",
+    "tr": {
+      "text": "Eritre ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Minsk",
+        "Asmara",
+        "Zagreb",
+        "Budapeşte"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sn",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1041",
+    "tr": {
+      "text": "Senegal ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Dakar",
+        "Dakka",
+        "Addis Ababa",
+        "Bükreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-zm",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q953",
+    "tr": {
+      "text": "Zambiya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Phnom Penh",
+        "Trablus",
+        "Andorra la Vella",
+        "Lusaka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bj",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q962",
+    "tr": {
+      "text": "Benin ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Bişkek",
+        "Ulan Batur",
+        "Porto-Novo",
+        "Podgorica"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-tj",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q863",
+    "tr": {
+      "text": "Tacikistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Yaunde",
+        "Duşanbe",
+        "Pyongyang",
+        "San Marino"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bh",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q398",
+    "tr": {
+      "text": "Bahreyn ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Mename",
+        "Kuveyt",
+        "Gietaga",
+        "Maputo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mr",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1025",
+    "tr": {
+      "text": "Moritanya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Libreville",
+        "Lilongwe",
+        "Maskat",
+        "Nuakşot"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bt",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q917",
+    "tr": {
+      "text": "Butan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Managua",
+        "Moroni",
+        "Thimphu",
+        "Guatemala"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-kw",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q817",
+    "tr": {
+      "text": "Kuveyt ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Apia",
+        "Kuveyt",
+        "Ngerulmud",
+        "Funafuti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bi",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q967",
+    "tr": {
+      "text": "Burundi ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Gietaga",
+        "Amsterdam",
+        "Ankara",
+        "Paris"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mz",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1029",
+    "tr": {
+      "text": "Mozambik ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Tiran",
+        "Varşova",
+        "Kiev",
+        "Maputo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-pa",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q804",
+    "tr": {
+      "text": "Panama ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cakarta",
+        "Bogotá",
+        "Panama",
+        "Kabil"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-rw",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1037",
+    "tr": {
+      "text": "Ruanda ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Belgrad",
+        "Kigali",
+        "Riyad",
+        "Tiflis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cr",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q800",
+    "tr": {
+      "text": "Kosta Rika ülkesinin başkenti hangisidir?",
+      "choices": [
+        "San José",
+        "Riga",
+        "Rabat",
+        "Manila"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cf",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q929",
+    "tr": {
+      "text": "Orta Afrika Cumhuriyeti ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Mogadişu",
+        "Luanda",
+        "Akra",
+        "Bangui"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gn",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1006",
+    "tr": {
+      "text": "Gine ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Amman",
+        "Quito",
+        "Konakri",
+        "Gaborone"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gw",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1007",
+    "tr": {
+      "text": "Gine-Bissau ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Porto-Novo",
+        "Bissau",
+        "Duşanbe",
+        "Mename"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ne",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1032",
+    "tr": {
+      "text": "Nijer ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Niamey",
+        "Tegucigalpa",
+        "Brazzaville",
+        "Cibuti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-tg",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q945",
+    "tr": {
+      "text": "Togo ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Ciudad de la Paz",
+        "Paramaribo",
+        "Georgetown",
+        "Lomé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gm",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1005",
+    "tr": {
+      "text": "Gambiya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Roseau",
+        "São Tomé",
+        "Banjul",
+        "Yaren"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-hn",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q783",
+    "tr": {
+      "text": "Honduras ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Oranjestad",
+        "Tegucigalpa",
+        "Avarua",
+        "Alofi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cg",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q971",
+    "tr": {
+      "text": "Kongo ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Brazzaville",
+        "Canberra",
+        "Ottawa",
+        "Londra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-dj",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q977",
+    "tr": {
+      "text": "Cibuti ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Hanoi",
+        "Viyana",
+        "Lizbon",
+        "Cibuti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-tm",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q874",
+    "tr": {
+      "text": "Türkmenistan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Prag",
+        "Bangkok",
+        "Aşkabat",
+        "Wellington"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bn",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q921",
+    "tr": {
+      "text": "Brunei ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Saraybosna",
+        "Bandar Seri Begavan",
+        "Bratislava",
+        "Nairobi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mw",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1020",
+    "tr": {
+      "text": "Malavi ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Lilongwe",
+        "Kişinev",
+        "Tunus",
+        "Lefkoşa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-om",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q842",
+    "tr": {
+      "text": "Umman ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Vientiane",
+        "Abu Dabi",
+        "Encemine",
+        "Maskat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ga",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1000",
+    "tr": {
+      "text": "Gabon ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Taşkent",
+        "Ouagadougou",
+        "Libreville",
+        "Asmara"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cv",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1011",
+    "tr": {
+      "text": "Cabo Verde ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Konakri",
+        "Praia",
+        "Bissau",
+        "Niamey"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ht",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q790",
+    "tr": {
+      "text": "Haiti ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Port-au-Prince",
+        "Dili",
+        "Doha",
+        "Malé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sl",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1044",
+    "tr": {
+      "text": "Sierra Leone ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Nassau",
+        "Santo Domingo",
+        "Suva",
+        "Freetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-lr",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1014",
+    "tr": {
+      "text": "Liberya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Majuro",
+        "Basseterre",
+        "Monrovia",
+        "Kingstown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-tl",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q574",
+    "tr": {
+      "text": "Doğu Timor ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Berlin",
+        "Dili",
+        "Yeni Delhi",
+        "Pekin"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-qa",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q846",
+    "tr": {
+      "text": "Katar ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Doha",
+        "Kudüs",
+        "Tahran",
+        "Atina"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mv",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q826",
+    "tr": {
+      "text": "Maldivler ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Erivan",
+        "Budapeşte",
+        "İslamabad",
+        "Malé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-pg",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q691",
+    "tr": {
+      "text": "Papua Yeni Gine ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Karakas",
+        "Bükreş",
+        "Port Moresby",
+        "Vatikan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sv",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q792",
+    "tr": {
+      "text": "El Salvador ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Phnom Penh",
+        "San Salvador",
+        "Lima",
+        "Singapur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sr",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q730",
+    "tr": {
+      "text": "Surinam ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Paramaribo",
+        "Podgorica",
+        "Monako",
+        "Antananarivo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gy",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q734",
+    "tr": {
+      "text": "Guyana ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Bamako",
+        "San Marino",
+        "Havana",
+        "Georgetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gq",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q983",
+    "tr": {
+      "text": "Ekvator Ginesi ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Panama",
+        "Maputo",
+        "Ciudad de la Paz",
+        "Kigali"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mu",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1027",
+    "tr": {
+      "text": "Mauritius ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Libreville",
+        "Port Louis",
+        "Praia",
+        "Port-au-Prince"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-xk",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1246",
+    "tr": {
+      "text": "Kosova ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Priştine",
+        "Guatemala",
+        "Kingston",
+        "Maseru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-km",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q970",
+    "tr": {
+      "text": "Komorlar ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Güney Tarava",
+        "Funafuti",
+        "Saint George's",
+        "Moroni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ni",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q811",
+    "tr": {
+      "text": "Nikaragua ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Washington",
+        "Paris",
+        "Managua",
+        "Moskova"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gt",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q774",
+    "tr": {
+      "text": "Guatemala ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Tiran",
+        "Guatemala",
+        "Brasília",
+        "Bern"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-jm",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q766",
+    "tr": {
+      "text": "Jamaika ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Kingston",
+        "Kabil",
+        "Bakü",
+        "Sofya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ls",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1013",
+    "tr": {
+      "text": "Lesotho ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Astana",
+        "Tiflis",
+        "Bağdat",
+        "Maseru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ss",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q958",
+    "tr": {
+      "text": "Güney Sudan ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Hartum",
+        "Manila",
+        "Cuba",
+        "Lüksemburg"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bz",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q242",
+    "tr": {
+      "text": "Belize ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Mogadişu",
+        "Belmopán",
+        "Katmandu",
+        "Montevideo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-do",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q786",
+    "tr": {
+      "text": "Dominik Cumhuriyeti ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Santo Domingo",
+        "Gaborone",
+        "Vaduz",
+        "Yamoussoukro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-fj",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q712",
+    "tr": {
+      "text": "Fiji ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Thimphu",
+        "Mename",
+        "Nuakşot",
+        "Suva"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bs",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q778",
+    "tr": {
+      "text": "Bahamalar ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Aşkabat",
+        "Cibuti",
+        "Nassau",
+        "Bandar Seri Begavan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-bb",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q244",
+    "tr": {
+      "text": "Barbados ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Ciudad de la Paz",
+        "Bridgetown",
+        "Port Louis",
+        "Priştine"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sc",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1042",
+    "tr": {
+      "text": "Seyşeller ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Victoria",
+        "Yaren",
+        "Port Vila",
+        "Nuku'alofa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-st",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1039",
+    "tr": {
+      "text": "São Tomé ve Príncipe ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Philipsburg",
+        "Alofi",
+        "Willemstad",
+        "São Tomé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-dm",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q784",
+    "tr": {
+      "text": "Dominika ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Madrid",
+        "Londra",
+        "Roseau",
+        "Kahire"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-nr",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q697",
+    "tr": {
+      "text": "Nauru ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Hanoi",
+        "Yaren",
+        "Kopenhag",
+        "Stockholm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-vu",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q686",
+    "tr": {
+      "text": "Vanuatu ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Port Vila",
+        "Wellington",
+        "Tallinn",
+        "Vilnius"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-to",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q678",
+    "tr": {
+      "text": "Tonga ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Kinşasa",
+        "Nairobi",
+        "Şam",
+        "Nuku'alofa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ws",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q683",
+    "tr": {
+      "text": "Samoa ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Üsküp",
+        "Lefkoşa",
+        "Apia",
+        "Valletta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-pw",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q695",
+    "tr": {
+      "text": "Palau ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Vientiane",
+        "Ngerulmud",
+        "Naypyidaw",
+        "Windhoek"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-tv",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q672",
+    "tr": {
+      "text": "Tuvalu ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Funafuti",
+        "Asmara",
+        "Dakar",
+        "Lusaka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-gd",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q769",
+    "tr": {
+      "text": "Grenada ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Banjul",
+        "Niamey",
+        "Lomé",
+        "Saint George's"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ki",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q710",
+    "tr": {
+      "text": "Kiribati ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Port Moresby",
+        "Malé",
+        "Güney Tarava",
+        "San Salvador"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-tt",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q754",
+    "tr": {
+      "text": "Trinidad ve Tobago ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Nassau",
+        "Port of Spain",
+        "Bridgetown",
+        "Victoria"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sb",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q685",
+    "tr": {
+      "text": "Solomon Adaları ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Honiara",
+        "Kingstown",
+        "Castries",
+        "Palikir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-kn",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q763",
+    "tr": {
+      "text": "Saint Kitts ve Nevis ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Meksiko",
+        "Pekin",
+        "Helsinki",
+        "Basseterre"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-mh",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q709",
+    "tr": {
+      "text": "Marshall Adaları ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cezayir",
+        "Atina",
+        "Majuro",
+        "Buenos Aires"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-vc",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q757",
+    "tr": {
+      "text": "Saint Vincent ve Grenadinler ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Erivan",
+        "Kingstown",
+        "Reykjavík",
+        "Seul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-lc",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q760",
+    "tr": {
+      "text": "Saint Lucia ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Castries",
+        "Vatikan",
+        "Dublin",
+        "Kuala Lumpur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-fm",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q702",
+    "tr": {
+      "text": "Mikronezya ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Beyrut",
+        "Singapur",
+        "Ljubljana",
+        "Palikir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-aw",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q21203",
+    "tr": {
+      "text": "Aruba ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Dodoma",
+        "Antananarivo",
+        "Oranjestad",
+        "Harare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-ck",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q26988",
+    "tr": {
+      "text": "Cook Adaları ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Bamako",
+        "Avarua",
+        "Asunción",
+        "Kampala"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-nu",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34020",
+    "tr": {
+      "text": "Niue ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Alofi",
+        "Kigali",
+        "San José",
+        "Bangui"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-cw",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q25279",
+    "tr": {
+      "text": "Curaçao ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Monrovia",
+        "Port-au-Prince",
+        "Freetown",
+        "Willemstad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-sx",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q26273",
+    "tr": {
+      "text": "Sint Maarten ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Cuba",
+        "Maseru",
+        "Philipsburg",
+        "Belmopán"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-country-nl",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q29999",
+    "tr": {
+      "text": "Hollanda Krallığı ülkesinin başkenti hangisidir?",
+      "choices": [
+        "Güney Tarava",
+        "Amsterdam",
+        "Port of Spain",
+        "Honiara"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-tr",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q43",
+    "tr": {
+      "text": "Ankara hangi ülkenin başkentidir?",
+      "choices": [
+        "Türkiye",
+        "Rusya",
+        "Japonya",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-fr",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q142",
+    "tr": {
+      "text": "Paris hangi ülkenin başkentidir?",
+      "choices": [
+        "Şili",
+        "İsviçre",
+        "Belçika",
+        "Fransa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-us",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q30",
+    "tr": {
+      "text": "Washington hangi ülkenin başkentidir?",
+      "choices": [
+        "Belarus",
+        "Bulgaristan",
+        "Amerika Birleşik Devletleri",
+        "Hırvatistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ru",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q159",
+    "tr": {
+      "text": "Moskova hangi ülkenin başkentidir?",
+      "choices": [
+        "Kazakistan",
+        "Rusya",
+        "Bangladeş",
+        "Etiyopya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-jp",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q17",
+    "tr": {
+      "text": "Tokyo hangi ülkenin başkentidir?",
+      "choices": [
+        "Japonya",
+        "Lüksemburg",
+        "Libya",
+        "Andorra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-it",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q38",
+    "tr": {
+      "text": "Roma hangi ülkenin başkentidir?",
+      "choices": [
+        "Kırgızistan",
+        "Uruguay",
+        "Moğolistan",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-de",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q183",
+    "tr": {
+      "text": "Berlin hangi ülkenin başkentidir?",
+      "choices": [
+        "Kamerun",
+        "Fildişi Sahili",
+        "Almanya",
+        "Kuzey Kore"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-in",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q668",
+    "tr": {
+      "text": "Yeni Delhi hangi ülkenin başkentidir?",
+      "choices": [
+        "Butan",
+        "Hindistan",
+        "Kuveyt",
+        "Burundi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-cn",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q148",
+    "tr": {
+      "text": "Pekin hangi ülkenin başkentidir?",
+      "choices": [
+        "Çin Halk Cumhuriyeti",
+        "Brunei",
+        "Malavi",
+        "Umman"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-fi",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q33",
+    "tr": {
+      "text": "Helsinki hangi ülkenin başkentidir?",
+      "choices": [
+        "Nikaragua",
+        "Kosova",
+        "Komorlar",
+        "Finlandiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-mx",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q96",
+    "tr": {
+      "text": "Meksiko hangi ülkenin başkentidir?",
+      "choices": [
+        "Samoa",
+        "Tonga",
+        "Meksika",
+        "Palau"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-au",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q408",
+    "tr": {
+      "text": "Canberra hangi ülkenin başkentidir?",
+      "choices": [
+        "Sint Maarten",
+        "Avustralya",
+        "Hollanda Krallığı",
+        "Türkiye"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ca",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q16",
+    "tr": {
+      "text": "Ottawa hangi ülkenin başkentidir?",
+      "choices": [
+        "Kanada",
+        "Mısır",
+        "Polonya",
+        "Ukrayna"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-gb",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q145",
+    "tr": {
+      "text": "Londra hangi ülkenin başkentidir?",
+      "choices": [
+        "Endonezya",
+        "İsveç",
+        "Kolombiya",
+        "Birleşik Krallık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-es",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q29",
+    "tr": {
+      "text": "Madrid hangi ülkenin başkentidir?",
+      "choices": [
+        "Sırbistan",
+        "Litvanya",
+        "İspanya",
+        "Suudi Arabistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-eg",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q79",
+    "tr": {
+      "text": "Kahire hangi ülkenin başkentidir?",
+      "choices": [
+        "Kongo Demokratik Cumhuriyeti",
+        "Mısır",
+        "Letonya",
+        "Fas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-pl",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q36",
+    "tr": {
+      "text": "Varşova hangi ülkenin başkentidir?",
+      "choices": [
+        "Polonya",
+        "Malta",
+        "Angola",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ua",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q212",
+    "tr": {
+      "text": "Kiev hangi ülkenin başkentidir?",
+      "choices": [
+        "Ürdün",
+        "Namibya",
+        "Ekvador",
+        "Ukrayna"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-al",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q222",
+    "tr": {
+      "text": "Tiran hangi ülkenin başkentidir?",
+      "choices": [
+        "Benin",
+        "Zambiya",
+        "Arnavutluk",
+        "Tacikistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-br",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q155",
+    "tr": {
+      "text": "Brasília hangi ülkenin başkentidir?",
+      "choices": [
+        "Gambiya",
+        "Brezilya",
+        "Honduras",
+        "Kongo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ch",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q39",
+    "tr": {
+      "text": "Bern hangi ülkenin başkentidir?",
+      "choices": [
+        "İsviçre",
+        "El Salvador",
+        "Surinam",
+        "Guyana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-be",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q31",
+    "tr": {
+      "text": "Brüksel Şehri hangi ülkenin başkentidir?",
+      "choices": [
+        "Dominika",
+        "Seyşeller",
+        "São Tomé ve Príncipe",
+        "Belçika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-cl",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q298",
+    "tr": {
+      "text": "Santiago hangi ülkenin başkentidir?",
+      "choices": [
+        "Aruba",
+        "Mikronezya",
+        "Şili",
+        "Cook Adaları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-il",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q801",
+    "tr": {
+      "text": "Kudüs hangi ülkenin başkentidir?",
+      "choices": [
+        "Meksika",
+        "İsrail",
+        "Avustralya",
+        "Kanada"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ir",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q794",
+    "tr": {
+      "text": "Tahran hangi ülkenin başkentidir?",
+      "choices": [
+        "İran",
+        "Arjantin",
+        "Avusturya",
+        "Portekiz"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-gr",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q41",
+    "tr": {
+      "text": "Atina hangi ülkenin başkentidir?",
+      "choices": [
+        "Çekya",
+        "Güney Kore",
+        "Tayland",
+        "Yunanistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-dz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q262",
+    "tr": {
+      "text": "Cezayir hangi ülkenin başkentidir?",
+      "choices": [
+        "Bosna Hersek",
+        "Malezya",
+        "Cezayir",
+        "Slovakya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ar",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q414",
+    "tr": {
+      "text": "Buenos Aires hangi ülkenin başkentidir?",
+      "choices": [
+        "Lübnan",
+        "Arjantin",
+        "Moldova",
+        "Tunus"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-at",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q40",
+    "tr": {
+      "text": "Viyana hangi ülkenin başkentidir?",
+      "choices": [
+        "Avusturya",
+        "Zimbabve",
+        "Birleşik Arap Emirlikleri",
+        "Çad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-pt",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q45",
+    "tr": {
+      "text": "Lizbon hangi ülkenin başkentidir?",
+      "choices": [
+        "Özbekistan",
+        "Uganda",
+        "Burkina Faso",
+        "Portekiz"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-vn",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q881",
+    "tr": {
+      "text": "Hanoi hangi ülkenin başkentidir?",
+      "choices": [
+        "Gine",
+        "Orta Afrika Cumhuriyeti",
+        "Vietnam",
+        "Gine-Bissau"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-dk",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q35",
+    "tr": {
+      "text": "Kopenhag hangi ülkenin başkentidir?",
+      "choices": [
+        "Liberya",
+        "Danimarka",
+        "Doğu Timor",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-se",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34",
+    "tr": {
+      "text": "Stockholm hangi ülkenin başkentidir?",
+      "choices": [
+        "İsveç",
+        "Belize",
+        "Dominik Cumhuriyeti",
+        "Fiji"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-co",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q739",
+    "tr": {
+      "text": "Bogotá hangi ülkenin başkentidir?",
+      "choices": [
+        "Marshall Adaları",
+        "Solomon Adaları",
+        "Saint Kitts ve Nevis",
+        "Kolombiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-id",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q252",
+    "tr": {
+      "text": "Cakarta hangi ülkenin başkentidir?",
+      "choices": [
+        "Almanya",
+        "İtalya",
+        "Endonezya",
+        "Hindistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-af",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q889",
+    "tr": {
+      "text": "Kabil hangi ülkenin başkentidir?",
+      "choices": [
+        "Şili",
+        "Afganistan",
+        "İsrail",
+        "İran"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-az",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q227",
+    "tr": {
+      "text": "Bakü hangi ülkenin başkentidir?",
+      "choices": [
+        "Azerbaycan",
+        "Hırvatistan",
+        "Macaristan",
+        "Pakistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-bg",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q219",
+    "tr": {
+      "text": "Sofya hangi ülkenin başkentidir?",
+      "choices": [
+        "Venezuela",
+        "Etiyopya",
+        "Romanya",
+        "Bulgaristan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-by",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q184",
+    "tr": {
+      "text": "Minsk hangi ülkenin başkentidir?",
+      "choices": [
+        "Kamboçya",
+        "Andorra",
+        "Belarus",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-hr",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q224",
+    "tr": {
+      "text": "Zagreb hangi ülkenin başkentidir?",
+      "choices": [
+        "Kırgızistan",
+        "Hırvatistan",
+        "Karadağ",
+        "Monako"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-hu",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q28",
+    "tr": {
+      "text": "Budapeşte hangi ülkenin başkentidir?",
+      "choices": [
+        "Macaristan",
+        "Kuzey Kore",
+        "San Marino",
+        "Küba"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-pk",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q843",
+    "tr": {
+      "text": "İslamabad hangi ülkenin başkentidir?",
+      "choices": [
+        "Panama",
+        "Burundi",
+        "Mozambik",
+        "Pakistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-am",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q399",
+    "tr": {
+      "text": "Erivan hangi ülkenin başkentidir?",
+      "choices": [
+        "Gabon",
+        "Umman",
+        "Ermenistan",
+        "Cabo Verde"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-is",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q189",
+    "tr": {
+      "text": "Reykjavík hangi ülkenin başkentidir?",
+      "choices": [
+        "Nikaragua",
+        "İzlanda",
+        "Guatemala",
+        "Jamaika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-kr",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q884",
+    "tr": {
+      "text": "Seul hangi ülkenin başkentidir?",
+      "choices": [
+        "Güney Kore",
+        "Palau",
+        "Tuvalu",
+        "Grenada"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-th",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q869",
+    "tr": {
+      "text": "Bangkok hangi ülkenin başkentidir?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Türkiye",
+        "Fransa",
+        "Tayland"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-cz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q213",
+    "tr": {
+      "text": "Prag hangi ülkenin başkentidir?",
+      "choices": [
+        "Arnavutluk",
+        "Ukrayna",
+        "Çekya",
+        "Brezilya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-nz",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q664",
+    "tr": {
+      "text": "Wellington hangi ülkenin başkentidir?",
+      "choices": [
+        "Endonezya",
+        "Yeni Zelanda",
+        "Afganistan",
+        "Azerbaycan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ee",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q191",
+    "tr": {
+      "text": "Tallinn hangi ülkenin başkentidir?",
+      "choices": [
+        "Estonya",
+        "Suudi Arabistan",
+        "Gürcistan",
+        "Irak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-lt",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q37",
+    "tr": {
+      "text": "Vilnius hangi ülkenin başkentidir?",
+      "choices": [
+        "Sudan",
+        "Fas",
+        "Filipinler",
+        "Litvanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-rs",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q403",
+    "tr": {
+      "text": "Belgrad hangi ülkenin başkentidir?",
+      "choices": [
+        "Somali",
+        "Gana",
+        "Sırbistan",
+        "Nepal"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-sa",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q851",
+    "tr": {
+      "text": "Riyad hangi ülkenin başkentidir?",
+      "choices": [
+        "Ürdün",
+        "Suudi Arabistan",
+        "Botsvana",
+        "Lihtenştayn"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ge",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q230",
+    "tr": {
+      "text": "Tiflis hangi ülkenin başkentidir?",
+      "choices": [
+        "Gürcistan",
+        "Tacikistan",
+        "Bahreyn",
+        "Moritanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-iq",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q796",
+    "tr": {
+      "text": "Bağdat hangi ülkenin başkentidir?",
+      "choices": [
+        "Türkmenistan",
+        "Kongo",
+        "Cibuti",
+        "Irak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-kz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q232",
+    "tr": {
+      "text": "Astana hangi ülkenin başkentidir?",
+      "choices": [
+        "Ekvator Ginesi",
+        "Guyana",
+        "Kazakistan",
+        "Mauritius"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-bd",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q902",
+    "tr": {
+      "text": "Dakka hangi ülkenin başkentidir?",
+      "choices": [
+        "Dominika",
+        "Bangladeş",
+        "Nauru",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-et",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q115",
+    "tr": {
+      "text": "Addis Ababa hangi ülkenin başkentidir?",
+      "choices": [
+        "Etiyopya",
+        "Cook Adaları",
+        "Niue",
+        "Curaçao"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ro",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q218",
+    "tr": {
+      "text": "Bükreş hangi ülkenin başkentidir?",
+      "choices": [
+        "İspanya",
+        "Kanada",
+        "Birleşik Krallık",
+        "Romanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ve",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q717",
+    "tr": {
+      "text": "Karakas hangi ülkenin başkentidir?",
+      "choices": [
+        "Vietnam",
+        "Portekiz",
+        "Venezuela",
+        "Danimarka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-va",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q237",
+    "tr": {
+      "text": "Vatikan hangi ülkenin başkentidir?",
+      "choices": [
+        "Çekya",
+        "Vatikan",
+        "Yeni Zelanda",
+        "Estonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ie",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q27",
+    "tr": {
+      "text": "Dublin hangi ülkenin başkentidir?",
+      "choices": [
+        "İrlanda",
+        "Slovakya",
+        "Kenya",
+        "Suriye"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-my",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q833",
+    "tr": {
+      "text": "Kuala Lumpur hangi ülkenin başkentidir?",
+      "choices": [
+        "Kuzey Makedonya",
+        "Tunus",
+        "Kıbrıs",
+        "Malezya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ba",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q225",
+    "tr": {
+      "text": "Saraybosna hangi ülkenin başkentidir?",
+      "choices": [
+        "Laos",
+        "Çad",
+        "Bosna Hersek",
+        "Myanmar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-sk",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q214",
+    "tr": {
+      "text": "Bratislava hangi ülkenin başkentidir?",
+      "choices": [
+        "Özbekistan",
+        "Slovakya",
+        "Eritre",
+        "Senegal"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ke",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q114",
+    "tr": {
+      "text": "Nairobi hangi ülkenin başkentidir?",
+      "choices": [
+        "Kenya",
+        "Gine-Bissau",
+        "Nijer",
+        "Togo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-sy",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q858",
+    "tr": {
+      "text": "Şam hangi ülkenin başkentidir?",
+      "choices": [
+        "Papua Yeni Gine",
+        "Katar",
+        "Maldivler",
+        "Suriye"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-cd",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q974",
+    "tr": {
+      "text": "Kinşasa hangi ülkenin başkentidir?",
+      "choices": [
+        "Bahamalar",
+        "Fiji",
+        "Kongo Demokratik Cumhuriyeti",
+        "Barbados"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-lv",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q211",
+    "tr": {
+      "text": "Riga hangi ülkenin başkentidir?",
+      "choices": [
+        "Marshall Adaları",
+        "Letonya",
+        "Saint Vincent ve Grenadinler",
+        "Saint Lucia"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ma",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1028",
+    "tr": {
+      "text": "Rabat hangi ülkenin başkentidir?",
+      "choices": [
+        "Fas",
+        "Hindistan",
+        "Çin Halk Cumhuriyeti",
+        "Finlandiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ph",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q928",
+    "tr": {
+      "text": "Manila hangi ülkenin başkentidir?",
+      "choices": [
+        "Cezayir",
+        "İran",
+        "Yunanistan",
+        "Filipinler"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-sd",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1049",
+    "tr": {
+      "text": "Hartum hangi ülkenin başkentidir?",
+      "choices": [
+        "Ermenistan",
+        "Pakistan",
+        "Sudan",
+        "İzlanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-lu",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q32",
+    "tr": {
+      "text": "Lüksemburg hangi ülkenin başkentidir?",
+      "choices": [
+        "Venezuela",
+        "Lüksemburg",
+        "Vatikan",
+        "İrlanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ly",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1016",
+    "tr": {
+      "text": "Trablus hangi ülkenin başkentidir?",
+      "choices": [
+        "Libya",
+        "Peru",
+        "Singapur",
+        "Slovenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ad",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q228",
+    "tr": {
+      "text": "Andorra la Vella hangi ülkenin başkentidir?",
+      "choices": [
+        "Tanzanya",
+        "Monako",
+        "Madagaskar",
+        "Andorra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-kh",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q424",
+    "tr": {
+      "text": "Phnom Penh hangi ülkenin başkentidir?",
+      "choices": [
+        "Mali",
+        "Küba",
+        "Kamboçya",
+        "Paraguay"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-pe",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q419",
+    "tr": {
+      "text": "Lima hangi ülkenin başkentidir?",
+      "choices": [
+        "Panama",
+        "Peru",
+        "Ruanda",
+        "Kosta Rika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-sg",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q334",
+    "tr": {
+      "text": "Singapur hangi ülkenin başkentidir?",
+      "choices": [
+        "Singapur",
+        "Cabo Verde",
+        "Haiti",
+        "Sierra Leone"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-si",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q215",
+    "tr": {
+      "text": "Ljubljana hangi ülkenin başkentidir?",
+      "choices": [
+        "Güney Sudan",
+        "Jamaika",
+        "Lesotho",
+        "Slovenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-lb",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q822",
+    "tr": {
+      "text": "Beyrut hangi ülkenin başkentidir?",
+      "choices": [
+        "Kiribati",
+        "Grenada",
+        "Lübnan",
+        "Trinidad ve Tobago"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-md",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q217",
+    "tr": {
+      "text": "Kişinev hangi ülkenin başkentidir?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Moldova",
+        "Rusya",
+        "Japonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-tn",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q948",
+    "tr": {
+      "text": "Tunus hangi ülkenin başkentidir?",
+      "choices": [
+        "Tunus",
+        "Brezilya",
+        "İsviçre",
+        "Belçika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-cy",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q229",
+    "tr": {
+      "text": "Lefkoşa hangi ülkenin başkentidir?",
+      "choices": [
+        "Belarus",
+        "Azerbaycan",
+        "Bulgaristan",
+        "Kıbrıs"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-mk",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q221",
+    "tr": {
+      "text": "Üsküp hangi ülkenin başkentidir?",
+      "choices": [
+        "Kazakistan",
+        "Irak",
+        "Kuzey Makedonya",
+        "Bangladeş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-mt",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q233",
+    "tr": {
+      "text": "Valletta hangi ülkenin başkentidir?",
+      "choices": [
+        "Sudan",
+        "Malta",
+        "Lüksemburg",
+        "Libya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ao",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q916",
+    "tr": {
+      "text": "Luanda hangi ülkenin başkentidir?",
+      "choices": [
+        "Angola",
+        "Nepal",
+        "Uruguay",
+        "Moğolistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-gh",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q117",
+    "tr": {
+      "text": "Akra hangi ülkenin başkentidir?",
+      "choices": [
+        "Kamerun",
+        "Lihtenştayn",
+        "Fildişi Sahili",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-so",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1045",
+    "tr": {
+      "text": "Mogadişu hangi ülkenin başkentidir?",
+      "choices": [
+        "Butan",
+        "Moritanya",
+        "Somali",
+        "Kuveyt"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-np",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q837",
+    "tr": {
+      "text": "Katmandu hangi ülkenin başkentidir?",
+      "choices": [
+        "Türkmenistan",
+        "Nepal",
+        "Brunei",
+        "Malavi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-uy",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q77",
+    "tr": {
+      "text": "Montevideo hangi ülkenin başkentidir?",
+      "choices": [
+        "Uruguay",
+        "Mauritius",
+        "Kosova",
+        "Komorlar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-mn",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q711",
+    "tr": {
+      "text": "Ulan Batur hangi ülkenin başkentidir?",
+      "choices": [
+        "Samoa",
+        "Vanuatu",
+        "Tonga",
+        "Moğolistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-kg",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q813",
+    "tr": {
+      "text": "Bişkek hangi ülkenin başkentidir?",
+      "choices": [
+        "Sint Maarten",
+        "Curaçao",
+        "Kırgızistan",
+        "Hollanda Krallığı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-me",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q236",
+    "tr": {
+      "text": "Podgorica hangi ülkenin başkentidir?",
+      "choices": [
+        "İspanya",
+        "Karadağ",
+        "Mısır",
+        "Polonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-mc",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q235",
+    "tr": {
+      "text": "Monako hangi ülkenin başkentidir?",
+      "choices": [
+        "Monako",
+        "Danimarka",
+        "İsveç",
+        "Kolombiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-mg",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1019",
+    "tr": {
+      "text": "Antananarivo hangi ülkenin başkentidir?",
+      "choices": [
+        "Sırbistan",
+        "Estonya",
+        "Litvanya",
+        "Madagaskar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-tz",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q924",
+    "tr": {
+      "text": "Dodoma hangi ülkenin başkentidir?",
+      "choices": [
+        "Kongo Demokratik Cumhuriyeti",
+        "Suriye",
+        "Tanzanya",
+        "Letonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-zw",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q954",
+    "tr": {
+      "text": "Harare hangi ülkenin başkentidir?",
+      "choices": [
+        "Kuzey Makedonya",
+        "Zimbabve",
+        "Malta",
+        "Angola"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ae",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q878",
+    "tr": {
+      "text": "Abu Dabi hangi ülkenin başkentidir?",
+      "choices": [
+        "Birleşik Arap Emirlikleri",
+        "Myanmar",
+        "Namibya",
+        "Ekvador"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-td",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q657",
+    "tr": {
+      "text": "Encemine hangi ülkenin başkentidir?",
+      "choices": [
+        "Benin",
+        "Senegal",
+        "Zambiya",
+        "Çad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-la",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q819",
+    "tr": {
+      "text": "Vientiane hangi ülkenin başkentidir?",
+      "choices": [
+        "Gambiya",
+        "Togo",
+        "Laos",
+        "Honduras"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-mm",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q836",
+    "tr": {
+      "text": "Naypyidaw hangi ülkenin başkentidir?",
+      "choices": [
+        "Papua Yeni Gine",
+        "Myanmar",
+        "El Salvador",
+        "Surinam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-na",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1030",
+    "tr": {
+      "text": "Windhoek hangi ülkenin başkentidir?",
+      "choices": [
+        "Namibya",
+        "Barbados",
+        "Seyşeller",
+        "São Tomé ve Príncipe"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ec",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q736",
+    "tr": {
+      "text": "Quito hangi ülkenin başkentidir?",
+      "choices": [
+        "Aruba",
+        "Saint Lucia",
+        "Mikronezya",
+        "Ekvador"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-jo",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q810",
+    "tr": {
+      "text": "Amman hangi ülkenin başkentidir?",
+      "choices": [
+        "Meksika",
+        "Finlandiya",
+        "Ürdün",
+        "Avustralya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-bw",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q963",
+    "tr": {
+      "text": "Gaborone hangi ülkenin başkentidir?",
+      "choices": [
+        "Cezayir",
+        "Botsvana",
+        "Arjantin",
+        "Avusturya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-li",
+    "category": "capitals",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q347",
+    "tr": {
+      "text": "Vaduz hangi ülkenin başkentidir?",
+      "choices": [
+        "Lihtenştayn",
+        "İzlanda",
+        "Güney Kore",
+        "Tayland"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-ci",
+    "category": "capitals",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1008",
+    "tr": {
+      "text": "Yamoussoukro hangi ülkenin başkentidir?",
+      "choices": [
+        "Bosna Hersek",
+        "İrlanda",
+        "Malezya",
+        "Fildişi Sahili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-cm",
+    "category": "capitals",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1009",
+    "tr": {
+      "text": "Yaunde hangi ülkenin başkentidir?",
+      "choices": [
+        "Lübnan",
+        "Slovenya",
+        "Kamerun",
+        "Moldova"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-capital-city-kp",
+    "category": "capitals",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q423",
+    "tr": {
+      "text": "Pyongyang hangi ülkenin başkentidir?",
+      "choices": [
+        "Tanzanya",
+        "Kuzey Kore",
+        "Zimbabve",
+        "Birleşik Arap Emirlikleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  }
+]

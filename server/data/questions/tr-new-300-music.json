@@ -1,0 +1,5702 @@
+[
+  {
+    "id": "tr-wd-music-q2599",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2599",
+    "tr": {
+      "text": "Paul McCartney hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "piccolo",
+        "ARP 2600",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q182665",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q182665",
+    "tr": {
+      "text": "Iggy Pop hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "FL Studio",
+        "piccolo",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q20145",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q20145",
+    "tr": {
+      "text": "IU hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "girift",
+        "Akustik gitar",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q130799",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q130799",
+    "tr": {
+      "text": "James Blunt hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Akustik gitar",
+        "nakkare",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q108560",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q108560",
+    "tr": {
+      "text": "A. R. Rahman hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Cura",
+        "Cubase",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q206112",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q206112",
+    "tr": {
+      "text": "Willie Nelson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "Ableton Live",
+        "cümbüş",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q14544318",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q14544318",
+    "tr": {
+      "text": "Martin Garrix hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "Bendir",
+        "FL Studio",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q229940",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q229940",
+    "tr": {
+      "text": "Lucy Hale hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "Akustik gitar",
+        "davul",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q157635",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q157635",
+    "tr": {
+      "text": "Zubin Mehta hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "DJ mikseri",
+        "Erhu",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q185928",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q185928",
+    "tr": {
+      "text": "Henry Mancini hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "ARP 2600",
+        "lavta",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q167850",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q167850",
+    "tr": {
+      "text": "Zaz hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "FL Studio",
+        "Akustik gitar",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q201204",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q201204",
+    "tr": {
+      "text": "Dana International hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q231259",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q231259",
+    "tr": {
+      "text": "Billy Ray Cyrus hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "nakkare",
+        "girift",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q26933",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q26933",
+    "tr": {
+      "text": "Pete Townshend hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "Cubase",
+        "tulum",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q194287",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q194287",
+    "tr": {
+      "text": "Joe Satriani hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "cümbüş",
+        "Akustik gitar",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q272203",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q272203",
+    "tr": {
+      "text": "Van Morrison hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "Akustik gitar",
+        "Ableton Live",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q107432",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q107432",
+    "tr": {
+      "text": "Charles Mingus hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "davul",
+        "Bendir",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q192958",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q192958",
+    "tr": {
+      "text": "Carlo Gesualdo hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Erhu",
+        "Logic Pro",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q508202",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q508202",
+    "tr": {
+      "text": "George Jones hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "lavta",
+        "Akustik gitar",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q160772",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q160772",
+    "tr": {
+      "text": "Viki Leandros hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "Akustik gitar",
+        "ARP 2600",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q215310",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q215310",
+    "tr": {
+      "text": "Anna Bergendahl hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "FL Studio",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q77034",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q77034",
+    "tr": {
+      "text": "Paul van Dyk hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "girift",
+        "kontrbas",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q238819",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q238819",
+    "tr": {
+      "text": "Jay Chou hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "tulum",
+        "Erhu",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q20029978",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q20029978",
+    "tr": {
+      "text": "Finneas O'Connell hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "Logic Pro",
+        "Cubase",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q207355",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q207355",
+    "tr": {
+      "text": "John Dowland hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "Ableton Live",
+        "cümbüş",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q215182",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q215182",
+    "tr": {
+      "text": "Michael Stipe hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Bendir",
+        "Mellotron",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q312559",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q312559",
+    "tr": {
+      "text": "Bill Wyman hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Logic Pro",
+        "kontrbas",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q213887",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q213887",
+    "tr": {
+      "text": "Pat Metheny hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "Akustik gitar",
+        "Erhu",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q236066",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q236066",
+    "tr": {
+      "text": "AJ Michalka hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "ARP 2600",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q313683",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q313683",
+    "tr": {
+      "text": "Jack Bruce hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "FL Studio",
+        "piccolo",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q230594",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q230594",
+    "tr": {
+      "text": "Mary Hopkin hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "kontrbas",
+        "Akustik gitar",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q314319",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q314319",
+    "tr": {
+      "text": "Cody Simpson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "Akustik gitar",
+        "girift",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q505493",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q505493",
+    "tr": {
+      "text": "Marco Hietala hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "Cubase",
+        "tulum",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q216986",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q216986",
+    "tr": {
+      "text": "Tony Levin hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "cümbüş",
+        "Cura",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q313217",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q313217",
+    "tr": {
+      "text": "Pyotr Naliç hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Mellotron",
+        "Akustik gitar",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q332035",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q332035",
+    "tr": {
+      "text": "Facundo Cabral hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Akustik gitar",
+        "Bendir",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q57213",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q57213",
+    "tr": {
+      "text": "James Last hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Erhu",
+        "Logic Pro",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q232235",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q232235",
+    "tr": {
+      "text": "Barbara Strozzi hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "DJ mikseri",
+        "Erhu",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q238705",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q238705",
+    "tr": {
+      "text": "Esperanza Spalding hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "piccolo",
+        "kontrbas",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q204092",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q204092",
+    "tr": {
+      "text": "Willie Dixon hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q256813",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q256813",
+    "tr": {
+      "text": "Lucinda Williams hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "girift",
+        "kontrbas",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q5386029",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q5386029",
+    "tr": {
+      "text": "Eric André hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "tulum",
+        "nakkare",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q232035",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q232035",
+    "tr": {
+      "text": "Francesca Caccini hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "Cura",
+        "lavta",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q256856",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q256856",
+    "tr": {
+      "text": "Elisabeth Andreassen hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "kontrbas",
+        "cümbüş",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q268615",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q268615",
+    "tr": {
+      "text": "Warda El-Djazairia hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "Bendir",
+        "Mellotron",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q353449",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q353449",
+    "tr": {
+      "text": "Serge Koussevitzky hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "Logic Pro",
+        "davul",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q380927",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q380927",
+    "tr": {
+      "text": "Alan Jackson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "DJ mikseri",
+        "Akustik gitar",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q697188",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q697188",
+    "tr": {
+      "text": "Gigi Proietti hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "kontrbas",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q323467",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q323467",
+    "tr": {
+      "text": "Marcus Miller hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "FL Studio",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q343394",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q343394",
+    "tr": {
+      "text": "İbrahim Tatlıses hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "kontrbas",
+        "Akustik gitar",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q434593",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q434593",
+    "tr": {
+      "text": "Ron Carter hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "nakkare",
+        "kontrbas",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q453583",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q453583",
+    "tr": {
+      "text": "Julian Bream hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "lavta",
+        "tulum",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q560746",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q560746",
+    "tr": {
+      "text": "Constantijn Huygens hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "cümbüş",
+        "Cura",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q365400",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q365400",
+    "tr": {
+      "text": "Arsenie Todiraş hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Mellotron",
+        "Ableton Live",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q436169",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q436169",
+    "tr": {
+      "text": "Narciso Yepes hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "davul",
+        "lavta",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2272870",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2272870",
+    "tr": {
+      "text": "Idir hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "Bendir",
+        "Logic Pro",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q24040310",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q24040310",
+    "tr": {
+      "text": "Marília Mendonça hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "lavta",
+        "DJ mikseri",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q42397176",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q42397176",
+    "tr": {
+      "text": "Pomme hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "piccolo",
+        "ARP 2600",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q24900882",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q24900882",
+    "tr": {
+      "text": "Jacob Collier hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "Akustik gitar",
+        "kontrbas",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q354101",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q354101",
+    "tr": {
+      "text": "Giovanni Bottesini hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "kontrbas",
+        "Akustik gitar",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q558162",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q558162",
+    "tr": {
+      "text": "Miroslav Vitouš hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "tulum",
+        "nakkare",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q28348",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q28348",
+    "tr": {
+      "text": "Nicky Hopkins hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Cura",
+        "Cubase",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q764843",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q764843",
+    "tr": {
+      "text": "Nathan East hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Ableton Live",
+        "kontrbas",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q382815",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q382815",
+    "tr": {
+      "text": "Gerardo Diego hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "piccolo",
+        "Mellotron",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q4038837",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q4038837",
+    "tr": {
+      "text": "Flume hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Logic Pro",
+        "davul",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q918484",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q918484",
+    "tr": {
+      "text": "Roy Wood hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "DJ mikseri",
+        "Erhu",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q271045",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q271045",
+    "tr": {
+      "text": "Jackie DeShannon hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "ARP 2600",
+        "Akustik gitar",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q504646",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q504646",
+    "tr": {
+      "text": "John Patitucci hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "kontrbas",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q53453",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q53453",
+    "tr": {
+      "text": "Alain Souchon hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q541659",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q541659",
+    "tr": {
+      "text": "Paul Chambers hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "nakkare",
+        "girift",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1802",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1802",
+    "tr": {
+      "text": "Daniel Balavoine hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Cubase",
+        "Akustik gitar",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q464833",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q464833",
+    "tr": {
+      "text": "Ian McDonald (müzisyen) hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Mellotron",
+        "Cura",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q788956",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q788956",
+    "tr": {
+      "text": "Bálint Bakfark hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "Mellotron",
+        "Ableton Live",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q921496",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q921496",
+    "tr": {
+      "text": "Sergey Shnurov hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "davul",
+        "Bendir",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q981283",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q981283",
+    "tr": {
+      "text": "Percy Heath hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "Erhu",
+        "kontrbas",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1382418",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1382418",
+    "tr": {
+      "text": "Orhan Gencebay hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "cümbüş",
+        "DJ mikseri",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q497183",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q497183",
+    "tr": {
+      "text": "Oscar Pettiford hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "piccolo",
+        "ARP 2600",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q580371",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q580371",
+    "tr": {
+      "text": "Robert de Visée hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "Akustik gitar",
+        "FL Studio",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q17254154",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q17254154",
+    "tr": {
+      "text": "Estas Tonne hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "girift",
+        "Akustik gitar",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q368393",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q368393",
+    "tr": {
+      "text": "Eberhard Weber hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "kontrbas",
+        "nakkare",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q447032",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q447032",
+    "tr": {
+      "text": "Nanci Griffith hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "Cura",
+        "Cubase",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q493733",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q493733",
+    "tr": {
+      "text": "Lasse Berghagen hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "Ableton Live",
+        "cümbüş",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q504490",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q504490",
+    "tr": {
+      "text": "Domenico Dragonetti hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "Bendir",
+        "kontrbas",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q76490",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q76490",
+    "tr": {
+      "text": "Helge Schneider hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "kontrbas",
+        "davul",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q943804",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q943804",
+    "tr": {
+      "text": "Jan Akkerman hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "DJ mikseri",
+        "Erhu",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q259405",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q259405",
+    "tr": {
+      "text": "Erkin Koray hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "ARP 2600",
+        "lavta",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q432302",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q432302",
+    "tr": {
+      "text": "George Winston hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "FL Studio",
+        "Akustik gitar",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q862055",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q862055",
+    "tr": {
+      "text": "Bill Daily hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q976575",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q976575",
+    "tr": {
+      "text": "Kyle Eastwood hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "nakkare",
+        "girift",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q347932",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q347932",
+    "tr": {
+      "text": "Red Mitchell hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "Cubase",
+        "tulum",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q445648",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q445648",
+    "tr": {
+      "text": "Kaki King hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "cümbüş",
+        "Akustik gitar",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q502307",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q502307",
+    "tr": {
+      "text": "Biréli Lagrène hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "Akustik gitar",
+        "Ableton Live",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q533128",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q533128",
+    "tr": {
+      "text": "Julie Felix hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "davul",
+        "Bendir",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q562148",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q562148",
+    "tr": {
+      "text": "Cachao hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Erhu",
+        "Logic Pro",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q930143",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q930143",
+    "tr": {
+      "text": "Susumu Hirasawa hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "lavta",
+        "Akustik gitar",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q21931273",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q21931273",
+    "tr": {
+      "text": "Johnny Orlando hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "Akustik gitar",
+        "ARP 2600",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2238008",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2238008",
+    "tr": {
+      "text": "Creed Bratton hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "FL Studio",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q320775",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q320775",
+    "tr": {
+      "text": "Billy Joe Shaver hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "girift",
+        "kontrbas",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q55128479",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q55128479",
+    "tr": {
+      "text": "Clara Luciani hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "tulum",
+        "Akustik gitar",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1196965",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1196965",
+    "tr": {
+      "text": "Rie fu hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "Akustik gitar",
+        "Cubase",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q887444",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q887444",
+    "tr": {
+      "text": "Bo Stief hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Ableton Live",
+        "cümbüş",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1077846",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1077846",
+    "tr": {
+      "text": "Chris White hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Bendir",
+        "Mellotron",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1210556",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1210556",
+    "tr": {
+      "text": "Didier Levallet hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Logic Pro",
+        "kontrbas",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1321507",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1321507",
+    "tr": {
+      "text": "Eivind Opsvik hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "kontrbas",
+        "Erhu",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1617274",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1617274",
+    "tr": {
+      "text": "Robert Ballard hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "ARP 2600",
+        "DJ mikseri",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q16194846",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q16194846",
+    "tr": {
+      "text": "Ugonna Okegwo hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "FL Studio",
+        "piccolo",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1684613",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1684613",
+    "tr": {
+      "text": "Jean-Baptiste Besard hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "lavta",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1818977",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1818977",
+    "tr": {
+      "text": "Leonard Gaskin hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "kontrbas",
+        "girift",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1974890",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1974890",
+    "tr": {
+      "text": "Neil Swainson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Cubase",
+        "tulum",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2129728",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2129728",
+    "tr": {
+      "text": "Ralph Peña hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "cümbüş",
+        "Cura",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2364370",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q2364370",
+    "tr": {
+      "text": "Jennifer Ayache hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Mellotron",
+        "Akustik gitar",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q254460",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q254460",
+    "tr": {
+      "text": "Aaron Bell hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "kontrbas",
+        "Bendir",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2787750",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2787750",
+    "tr": {
+      "text": "Emmanuel Adriaenssen hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "Erhu",
+        "Logic Pro",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2910026",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2910026",
+    "tr": {
+      "text": "Bones Hillman hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "lavta",
+        "DJ mikseri",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3086351",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3086351",
+    "tr": {
+      "text": "François du Fault hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "piccolo",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3158968",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3158968",
+    "tr": {
+      "text": "Jacques Gallot hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "lavta",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q326745",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q326745",
+    "tr": {
+      "text": "Jakub Polak hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "girift",
+        "kontrbas",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q360256",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q360256",
+    "tr": {
+      "text": "Kazuki Tomokawa hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "tulum",
+        "nakkare",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3638920",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3638920",
+    "tr": {
+      "text": "Berto Pisano hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "Cura",
+        "kontrbas",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q507903",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q507903",
+    "tr": {
+      "text": "Athol Guy hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "kontrbas",
+        "cümbüş",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q512768",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q512768",
+    "tr": {
+      "text": "Mats Eilertsen hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Bendir",
+        "Mellotron",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q516781",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q516781",
+    "tr": {
+      "text": "André Amellér hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "Logic Pro",
+        "davul",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q6046566",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q6046566",
+    "tr": {
+      "text": "Mehmed Cemaleddin Efendi hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "DJ mikseri",
+        "lavta",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q66937797",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q66937797",
+    "tr": {
+      "text": "Y2K (prodüktör) hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "Ableton Live",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q766914",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q766914",
+    "tr": {
+      "text": "Ron Mathewson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "FL Studio",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q7704919",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q7704919",
+    "tr": {
+      "text": "Terry Plumeri hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "Akustik gitar",
+        "FL Studio",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q874756",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q874756",
+    "tr": {
+      "text": "Karl Kohaut hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "nakkare",
+        "lavta",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q968555",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q968555",
+    "tr": {
+      "text": "Philippe Aerts hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "kontrbas",
+        "tulum",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q982807",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q982807",
+    "tr": {
+      "text": "Christian Kjellvander hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "cümbüş",
+        "Cura",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11715492",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11715492",
+    "tr": {
+      "text": "Jacek Ostaszewski hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Mellotron",
+        "Ableton Live",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q12045064",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q12045064",
+    "tr": {
+      "text": "Petr Ulrych hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "davul",
+        "kontrbas",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1237564",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1237564",
+    "tr": {
+      "text": "Dominic Duval hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "kontrbas",
+        "Logic Pro",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1239541",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1239541",
+    "tr": {
+      "text": "Don Thompson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "lavta",
+        "DJ mikseri",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1247311",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1247311",
+    "tr": {
+      "text": "Spike Heatley hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "piccolo",
+        "ARP 2600",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1355349",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1355349",
+    "tr": {
+      "text": "Konrad Ragossnig hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "Akustik gitar",
+        "lavta",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1414840",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1414840",
+    "tr": {
+      "text": "Reggie Johnson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "kontrbas",
+        "Akustik gitar",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q15546914",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q15546914",
+    "tr": {
+      "text": "Jarren Benton hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "tulum",
+        "nakkare",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1628257",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1628257",
+    "tr": {
+      "text": "Riccardo Del Fra hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Cura",
+        "Cubase",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1679584",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1679584",
+    "tr": {
+      "text": "Robert Hurst hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Ableton Live",
+        "kontrbas",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1681364",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1681364",
+    "tr": {
+      "text": "Jamey Aebersold hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "kontrbas",
+        "Mellotron",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1691539",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1691539",
+    "tr": {
+      "text": "Joe Mondragon hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Logic Pro",
+        "davul",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1738183",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1738183",
+    "tr": {
+      "text": "Paul Westwood hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "DJ mikseri",
+        "Erhu",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q17687371",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q17687371",
+    "tr": {
+      "text": "Sakura Fujiwara hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "ARP 2600",
+        "Akustik gitar",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1989590",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1989590",
+    "tr": {
+      "text": "Nigel North hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "lavta",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q20007864",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q20007864",
+    "tr": {
+      "text": "Caterina Palazzi hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Akustik gitar",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q21285432",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q21285432",
+    "tr": {
+      "text": "Giona Ostinelli hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "nakkare",
+        "girift",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2577014",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q2577014",
+    "tr": {
+      "text": "Yasunori Imamura hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Cubase",
+        "lavta",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2646741",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2646741",
+    "tr": {
+      "text": "Ali Ryerson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "piccolo",
+        "Cura",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2743406",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2743406",
+    "tr": {
+      "text": "Atalante Migliorotti hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "Mellotron",
+        "Ableton Live",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3024027",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3024027",
+    "tr": {
+      "text": "Deryl Dodd hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "davul",
+        "Bendir",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3028888",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3028888",
+    "tr": {
+      "text": "Patricia Day hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "Erhu",
+        "kontrbas",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q322222",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q322222",
+    "tr": {
+      "text": "François Rabbath hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "kontrbas",
+        "DJ mikseri",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q356775",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q356775",
+    "tr": {
+      "text": "Don Bagley hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "piccolo",
+        "ARP 2600",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3961247",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3961247",
+    "tr": {
+      "text": "Simone Molinaro hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "Akustik gitar",
+        "FL Studio",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q4088321",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q4088321",
+    "tr": {
+      "text": "Suzanne Bloch hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "girift",
+        "lavta",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q4711541",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q4711541",
+    "tr": {
+      "text": "Albert de Rippe hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "lavta",
+        "nakkare",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q513781",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q513781",
+    "tr": {
+      "text": "Frederick Zimmermann hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Cura",
+        "Cubase",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q6697277",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q6697277",
+    "tr": {
+      "text": "Lucille Dixon Robertson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "Ableton Live",
+        "cümbüş",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q6699550",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q6699550",
+    "tr": {
+      "text": "Luděk Hulan hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "Bendir",
+        "kontrbas",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q6757513",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q6757513",
+    "tr": {
+      "text": "Marco Dall'Aquila hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "lavta",
+        "davul",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q7085792",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q7085792",
+    "tr": {
+      "text": "Ole Amund Gjersvik hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "DJ mikseri",
+        "Erhu",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q8082495",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q8082495",
+    "tr": {
+      "text": "Şerif Muhiddin Targan hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "ARP 2600",
+        "DJ mikseri",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q887872",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q887872",
+    "tr": {
+      "text": "Bob Cuningham hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "FL Studio",
+        "kontrbas",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1039832",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1039832",
+    "tr": {
+      "text": "Carl Morten Iversen hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1063718",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1063718",
+    "tr": {
+      "text": "Charlie Biddle hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "nakkare",
+        "girift",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11836336",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11836336",
+    "tr": {
+      "text": "Dušan Vančura hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "Cubase",
+        "tulum",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1243700",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1243700",
+    "tr": {
+      "text": "Dorado Schmitt hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "cümbüş",
+        "Akustik gitar",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q126326",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q126326",
+    "tr": {
+      "text": "Mark Helias hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "kontrbas",
+        "Ableton Live",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1282491",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1282491",
+    "tr": {
+      "text": "Ed Schuller hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "davul",
+        "Bendir",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1282848",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1282848",
+    "tr": {
+      "text": "Eddie Jones hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Erhu",
+        "Logic Pro",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1351593",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1351593",
+    "tr": {
+      "text": "Eric Revis hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "lavta",
+        "kontrbas",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1444328",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1444328",
+    "tr": {
+      "text": "Frank Tusa hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "kontrbas",
+        "ARP 2600",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q15444371",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q15444371",
+    "tr": {
+      "text": "Joshua Abrams hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Akustik gitar",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q15487893",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q15487893",
+    "tr": {
+      "text": "Henry Franklin hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "girift",
+        "Akustik gitar",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1561194",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1561194",
+    "tr": {
+      "text": "Larry Gales hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "tulum",
+        "kontrbas",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q15733799",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q15733799",
+    "tr": {
+      "text": "Noriko Ueda hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "kontrbas",
+        "Cubase",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q16232450",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q16232450",
+    "tr": {
+      "text": "Christian Meaas Svendsen hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Ableton Live",
+        "cümbüş",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1642931",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1642931",
+    "tr": {
+      "text": "Hélène Labarrière hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Bendir",
+        "Mellotron",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1662741",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1662741",
+    "tr": {
+      "text": "Nobuyoshi Ino hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Logic Pro",
+        "kontrbas",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1677101",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1677101",
+    "tr": {
+      "text": "Jack Lesberg hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "kontrbas",
+        "Erhu",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1684832",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1684832",
+    "tr": {
+      "text": "Jean-François Jenny-Clark hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "ARP 2600",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1701758",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1701758",
+    "tr": {
+      "text": "John Simmons hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "FL Studio",
+        "piccolo",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1705009",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1705009",
+    "tr": {
+      "text": "Joseph Kohaut hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "lavta",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q17352868",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q17352868",
+    "tr": {
+      "text": "Kiyoshi Kitagawa hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "kontrbas",
+        "girift",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1752903",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1752903",
+    "tr": {
+      "text": "Michael Moore hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Cubase",
+        "tulum",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q185820",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q185820",
+    "tr": {
+      "text": "Bruno Tommaso hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "cümbüş",
+        "Cura",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q19663263",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q19663263",
+    "tr": {
+      "text": "Selcuk Sun hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Mellotron",
+        "kontrbas",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2164546",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2164546",
+    "tr": {
+      "text": "Roman Dyląg hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "kontrbas",
+        "Bendir",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2570121",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2570121",
+    "tr": {
+      "text": "Wilber Morris hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Erhu",
+        "Logic Pro",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2593183",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2593183",
+    "tr": {
+      "text": "Manke Nelis hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "lavta",
+        "DJ mikseri",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q284138",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q284138",
+    "tr": {
+      "text": "François de Chancy hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "piccolo",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q303375",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q303375",
+    "tr": {
+      "text": "Jay Leonhart hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3179509",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3179509",
+    "tr": {
+      "text": "Joachim Thibault de Courville hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "girift",
+        "kontrbas",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3360333",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3360333",
+    "tr": {
+      "text": "Paddy Bush hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "tulum",
+        "nakkare",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3981458",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3981458",
+    "tr": {
+      "text": "Tata Giacobetti hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "Cura",
+        "kontrbas",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q4121122",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q4121122",
+    "tr": {
+      "text": "David Pomeranz hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Akustik gitar",
+        "cümbüş",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q4348910",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q4348910",
+    "tr": {
+      "text": "John Addison hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Bendir",
+        "Mellotron",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q5077710",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q5077710",
+    "tr": {
+      "text": "Charles Fleury hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "Logic Pro",
+        "davul",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q523833",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q523833",
+    "tr": {
+      "text": "Saskia Laroo hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "DJ mikseri",
+        "kontrbas",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q5291282",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q5291282",
+    "tr": {
+      "text": "Domna Samiu hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "davul",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q7802873",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q7802873",
+    "tr": {
+      "text": "Tillman Franks hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "FL Studio",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q7808655",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q7808655",
+    "tr": {
+      "text": "Tiny Winters hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "Akustik gitar",
+        "FL Studio",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q791038",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q791038",
+    "tr": {
+      "text": "József Bartók hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "nakkare",
+        "kontrbas",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q813508",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q813508",
+    "tr": {
+      "text": "Beb Guérin hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "kontrbas",
+        "tulum",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q818067",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q818067",
+    "tr": {
+      "text": "Benny Moten hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "cümbüş",
+        "Cura",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q84043942",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q84043942",
+    "tr": {
+      "text": "Ca7riel hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Mellotron",
+        "Ableton Live",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q102435954",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q102435954",
+    "tr": {
+      "text": "Peter Cudek hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "davul",
+        "kontrbas",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11368349",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11368349",
+    "tr": {
+      "text": "Riko Marumoto hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "Akustik gitar",
+        "Logic Pro",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11405835",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11405835",
+    "tr": {
+      "text": "Hidenori Chiwata hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "lavta",
+        "DJ mikseri",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11464163",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11464163",
+    "tr": {
+      "text": "Mitsuru Ono hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "piccolo",
+        "ARP 2600",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q114895101",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q114895101",
+    "tr": {
+      "text": "DJ Scheme hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "Akustik gitar",
+        "Ableton Live",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11511305",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11511305",
+    "tr": {
+      "text": "Takeharu Hayakawa hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "kontrbas",
+        "Akustik gitar",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q115733314",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q115733314",
+    "tr": {
+      "text": "Joesef hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "tulum",
+        "nakkare",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11590938",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11590938",
+    "tr": {
+      "text": "Tōma Kanbe hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Cura",
+        "Cubase",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11723646",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q11723646",
+    "tr": {
+      "text": "Jean-Claude Gillier hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Ableton Live",
+        "kontrbas",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11725464",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11725464",
+    "tr": {
+      "text": "Jerzy Styczyński hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "Akustik gitar",
+        "Mellotron",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11767762",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11767762",
+    "tr": {
+      "text": "Marcin Pospieszalski hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Logic Pro",
+        "davul",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11926131",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11926131",
+    "tr": {
+      "text": "Vojtěch Kuchynka hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "DJ mikseri",
+        "Erhu",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q12037596",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q12037596",
+    "tr": {
+      "text": "Miloš Smatek hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "ARP 2600",
+        "kontrbas",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1417878",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1417878",
+    "tr": {
+      "text": "Alby Cullaz hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "kontrbas",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1443687",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1443687",
+    "tr": {
+      "text": "Frank Luther hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Akustik gitar",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1447870",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1447870",
+    "tr": {
+      "text": "François Méchali hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "nakkare",
+        "girift",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1451138",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1451138",
+    "tr": {
+      "text": "François Moutin hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Cubase",
+        "kontrbas",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1524064",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1524064",
+    "tr": {
+      "text": "Bibi Rovère hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "kontrbas",
+        "Cura",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1570828",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1570828",
+    "tr": {
+      "text": "Jean-Paul Celea hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Mellotron",
+        "Ableton Live",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q166286",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q166286",
+    "tr": {
+      "text": "Emmanuel Soudieux hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "davul",
+        "Bendir",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1691420",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1691420",
+    "tr": {
+      "text": "Joe Fonda hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "Erhu",
+        "kontrbas",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q17226185",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q17226185",
+    "tr": {
+      "text": "Chihiro Nakamura hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "Akustik gitar",
+        "DJ mikseri",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1740136",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1740136",
+    "tr": {
+      "text": "Kevin Ellington Mingus hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "piccolo",
+        "ARP 2600",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q1744014",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1744014",
+    "tr": {
+      "text": "Kiyoto Fujiwara hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "Akustik gitar",
+        "FL Studio",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2065107",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q2065107",
+    "tr": {
+      "text": "Pawel Jarzebski hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "girift",
+        "kontrbas",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q21033723",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q21033723",
+    "tr": {
+      "text": "Cyrus St. Clair hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "kontrbas",
+        "nakkare",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q21683978",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q21683978",
+    "tr": {
+      "text": "Al Smith hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Cura",
+        "Cubase",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q22248576",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q22248576",
+    "tr": {
+      "text": "Charles Hurel hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "Ableton Live",
+        "cümbüş",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q23884053",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q23884053",
+    "tr": {
+      "text": "Gerard Beljon hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "Bendir",
+        "lavta",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q23988290",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q23988290",
+    "tr": {
+      "text": "Johannes Hegner hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "kontrbas",
+        "davul",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q25267492",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q25267492",
+    "tr": {
+      "text": "Janusz Marynowski hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "DJ mikseri",
+        "Erhu",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q25982854",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q25982854",
+    "tr": {
+      "text": "Michael Morrow hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "ARP 2600",
+        "DJ mikseri",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q28105513",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q28105513",
+    "tr": {
+      "text": "Peter Slavov hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "FL Studio",
+        "kontrbas",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2958566",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2958566",
+    "tr": {
+      "text": "Charles Bocquet hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "lavta",
+        "Akustik gitar",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q2976999",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2976999",
+    "tr": {
+      "text": "Claude Besson hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "nakkare",
+        "girift",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3014015",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3014015",
+    "tr": {
+      "text": "Daniel Facérias hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "Cubase",
+        "tulum",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q30240457",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q30240457",
+    "tr": {
+      "text": "Kenny Napper hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "cümbüş",
+        "kontrbas",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3081412",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3081412",
+    "tr": {
+      "text": "Francis Décamps hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Mellotron",
+        "Akustik gitar",
+        "Ableton Live",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3085574",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3085574",
+    "tr": {
+      "text": "François Pinel hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "davul",
+        "Bendir",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3167777",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3167777",
+    "tr": {
+      "text": "Jean-Marie Poirier hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Erhu",
+        "Logic Pro",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3219568",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3219568",
+    "tr": {
+      "text": "Laurent Vernerey hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "lavta",
+        "kontrbas",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q32626",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q32626",
+    "tr": {
+      "text": "Daniel Yvinec hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "kontrbas",
+        "ARP 2600",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3262863",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3262863",
+    "tr": {
+      "text": "Louis Pernot hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "Akustik gitar",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3286681",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3286681",
+    "tr": {
+      "text": "Manu Galure hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "girift",
+        "Akustik gitar",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3351055",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3351055",
+    "tr": {
+      "text": "Olivier Gatto hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "tulum",
+        "kontrbas",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q3659318",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3659318",
+    "tr": {
+      "text": "Carlo Faiello hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cura",
+        "kontrbas",
+        "Cubase",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q37850001",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q37850001",
+    "tr": {
+      "text": "Masanaga Harada hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Ableton Live",
+        "cümbüş",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q42844799",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q42844799",
+    "tr": {
+      "text": "Kenneth Dahl Knudsen hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Bendir",
+        "Mellotron",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q4723295",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q4723295",
+    "tr": {
+      "text": "Alfred Planyavsky hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Logic Pro",
+        "kontrbas",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q511027",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q511027",
+    "tr": {
+      "text": "Jean-Luc Fillon hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "DJ mikseri",
+        "kontrbas",
+        "Erhu",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q5294977",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q5294977",
+    "tr": {
+      "text": "Donald Palma hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "ARP 2600",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q5752251",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q5752251",
+    "tr": {
+      "text": "Carlos del Puerto hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "FL Studio",
+        "piccolo",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q59638916",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q59638916",
+    "tr": {
+      "text": "Neal Miner hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "Akustik gitar",
+        "kontrbas",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q6015289",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q6015289",
+    "tr": {
+      "text": "Miguel Vilanova hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "nakkare",
+        "Akustik gitar",
+        "girift",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q60544294",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q60544294",
+    "tr": {
+      "text": "Jack de Vries hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Cubase",
+        "tulum",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q6084881",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q6084881",
+    "tr": {
+      "text": "Volkan Hürsever hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "cümbüş",
+        "Cura",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q6087711",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q6087711",
+    "tr": {
+      "text": "Behçet Gülas hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "Mellotron",
+        "tulum",
+        "cümbüş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q64759499",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q64759499",
+    "tr": {
+      "text": "Matthew and the Atlas hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "davul",
+        "Akustik gitar",
+        "Bendir",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q6524531",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q6524531",
+    "tr": {
+      "text": "Leon Bosch hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Erhu",
+        "Logic Pro",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q7116453",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q7116453",
+    "tr": {
+      "text": "Ozan Musluoğlu hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "lavta",
+        "DJ mikseri",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q7312954",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q7312954",
+    "tr": {
+      "text": "Rene Van Verseveld hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "piccolo",
+        "kontrbas",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q750715",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q750715",
+    "tr": {
+      "text": "Christophe Wallemme hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q7627060",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q7627060",
+    "tr": {
+      "text": "Stuart Sankey hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "girift",
+        "Akustik gitar",
+        "FL Studio"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q7830664",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q7830664",
+    "tr": {
+      "text": "Toyohiko Satoh hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "tulum",
+        "nakkare",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q8012260",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q8012260",
+    "tr": {
+      "text": "William Herbert York hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "Cura",
+        "kontrbas",
+        "tulum"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q8043231",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q8043231",
+    "tr": {
+      "text": "Xavier Diaz-Latorre hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Ableton Live",
+        "lavta",
+        "cümbüş",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q85958682",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q85958682",
+    "tr": {
+      "text": "Conor Chaplin hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "Bendir",
+        "Mellotron",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q91087174",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q91087174",
+    "tr": {
+      "text": "Silvia Bolognesi hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "Logic Pro",
+        "davul",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q9169195",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q9169195",
+    "tr": {
+      "text": "Bernard Chmielarz hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "DJ mikseri",
+        "kontrbas",
+        "Logic Pro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q927520",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q927520",
+    "tr": {
+      "text": "Bronisław Suchanek hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "ARP 2600",
+        "kontrbas",
+        "lavta",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q9281924",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q9281924",
+    "tr": {
+      "text": "Grzegorz Kupczyk hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "FL Studio",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q9310931",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q9310931",
+    "tr": {
+      "text": "Robert Kubiszyn hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "piccolo",
+        "Akustik gitar",
+        "FL Studio",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q99677385",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q99677385",
+    "tr": {
+      "text": "Hector Console hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "nakkare",
+        "kontrbas",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q99767741",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q99767741",
+    "tr": {
+      "text": "Bruno Rousselet hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Cubase",
+        "kontrbas",
+        "tulum",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q100687626",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q100687626",
+    "tr": {
+      "text": "Ace Tesone hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "cümbüş",
+        "Cura",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q104724730",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q104724730",
+    "tr": {
+      "text": "Mario Mas hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Mellotron",
+        "Ableton Live",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q105226768",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q105226768",
+    "tr": {
+      "text": "Blanche Baillargeon hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "davul",
+        "kontrbas",
+        "Mellotron"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q105572625",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q105572625",
+    "tr": {
+      "text": "Roberto Miranda hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Erhu",
+        "kontrbas",
+        "Logic Pro",
+        "davul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q105687625",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q105687625",
+    "tr": {
+      "text": "Mathæus Bech hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "lavta",
+        "DJ mikseri",
+        "Erhu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q106389193",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q106389193",
+    "tr": {
+      "text": "Keala Kaumeheiwa hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "piccolo",
+        "ARP 2600",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q106482712",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q106482712",
+    "tr": {
+      "text": "Andrew Downing hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "Akustik gitar",
+        "kontrbas",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q106603945",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q106603945",
+    "tr": {
+      "text": "Caterina Compagno hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "girift",
+        "piccolo",
+        "kontrbas",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q107510822",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q107510822",
+    "tr": {
+      "text": "Israel Pourel hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "tulum",
+        "nakkare",
+        "girift"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q110078366",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q110078366",
+    "tr": {
+      "text": "Yōsuke Inoue hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Cura",
+        "Cubase",
+        "kontrbas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q112078453",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q112078453",
+    "tr": {
+      "text": "Márton Soós hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Ableton Live",
+        "kontrbas",
+        "Cura"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11261318",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11261318",
+    "tr": {
+      "text": "Yūichi Ōhata hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Bendir",
+        "Akustik gitar",
+        "Mellotron",
+        "Ableton Live"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11356336",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11356336",
+    "tr": {
+      "text": "Hisashi Miura hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "Logic Pro",
+        "davul",
+        "Bendir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q113627163",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q113627163",
+    "tr": {
+      "text": "Gusta Goldschmidt hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Logic Pro",
+        "DJ mikseri",
+        "Erhu",
+        "lavta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11366569",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q11366569",
+    "tr": {
+      "text": "Nobuyoshi Nakazawa hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "lavta",
+        "ARP 2600",
+        "Akustik gitar",
+        "DJ mikseri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11376702",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11376702",
+    "tr": {
+      "text": "Yū Imai hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "FL Studio",
+        "kontrbas",
+        "piccolo",
+        "ARP 2600"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11376776",
+    "category": "music",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11376776",
+    "tr": {
+      "text": "Tsuyoshi Kon hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "Akustik gitar",
+        "kontrbas",
+        "FL Studio",
+        "piccolo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11385514",
+    "category": "music",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11385514",
+    "tr": {
+      "text": "Sarasa Ifu hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "kontrbas",
+        "nakkare",
+        "girift",
+        "Akustik gitar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11413447",
+    "category": "music",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q11413447",
+    "tr": {
+      "text": "Yōji Yoshizawa hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "tulum",
+        "Cubase",
+        "lavta",
+        "nakkare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-music-q11425108",
+    "category": "music",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11425108",
+    "tr": {
+      "text": "Kōnosuke Sakazaki hangi müzik aletini çalmasıyla bilinir?",
+      "choices": [
+        "cümbüş",
+        "Akustik gitar",
+        "Cura",
+        "Cubase"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  }
+]

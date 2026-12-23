@@ -1,0 +1,5702 @@
+[
+  {
+    "id": "tr-wd-sports-q12897",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q12897",
+    "tr": {
+      "text": "Pelé hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "atletizm",
+        "artistik jimnastik",
+        "Senkronize yüzme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11459",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11459",
+    "tr": {
+      "text": "Serena Williams hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kızak",
+        "Alp disiplini",
+        "ritmik jimnastik",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q28614",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q28614",
+    "tr": {
+      "text": "Garri Kasparov hangi spor dalında yarışmıştır?",
+      "choices": [
+        "bisiklet sporu",
+        "Rock and Roll dansı",
+        "satranç",
+        "ragbi birliği"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q39444",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q39444",
+    "tr": {
+      "text": "Ronaldinho hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atletizm",
+        "futbol",
+        "Dart",
+        "Ralli"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q7407",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q7407",
+    "tr": {
+      "text": "Andre Agassi hangi spor dalında yarışmıştır?",
+      "choices": [
+        "tenis",
+        "Para masa tenisi",
+        "triatlon",
+        "Goalball"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q54545",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q54545",
+    "tr": {
+      "text": "Martina Navrátilová hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Tekerlekli sandalye ragbisi",
+        "Kaya tırmanışı",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q52651",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q52651",
+    "tr": {
+      "text": "Jesse Owens hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayakla atlama",
+        "yol bisikleti yarışı",
+        "atletizm",
+        "artistik buz pateni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11662",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11662",
+    "tr": {
+      "text": "Steffi Graf hangi spor dalında yarışmıştır?",
+      "choices": [
+        "profesyonel güreş",
+        "tenis",
+        "Pist bisikleti yarışı",
+        "durgun su sürat yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q162043",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q162043",
+    "tr": {
+      "text": "Eusébio hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Bobsled",
+        "sutopu",
+        "bilek güreşi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q33228",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q33228",
+    "tr": {
+      "text": "Nadia Comăneci hangi spor dalında yarışmıştır?",
+      "choices": [
+        "taekwondo",
+        "Engelli koşuları",
+        "sürat pateni",
+        "artistik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q484605",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q484605",
+    "tr": {
+      "text": "Christine Lagarde hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Üç-Bant Bilardo",
+        "snowboarding",
+        "Senkronize yüzme",
+        "karate"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q131674",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q131674",
+    "tr": {
+      "text": "Anatoli Karpov hangi spor dalında yarışmıştır?",
+      "choices": [
+        "alpinizm",
+        "satranç",
+        "Snooker",
+        "yüzme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q134976",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q134976",
+    "tr": {
+      "text": "Lukas Podolski hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Beyzbol",
+        "sörf",
+        "buz hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1918",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1918",
+    "tr": {
+      "text": "Franck Ribéry hangi spor dalında yarışmıştır?",
+      "choices": [
+        "modern pentatlon",
+        "masa tenisi",
+        "güç sporu",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q164521",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q164521",
+    "tr": {
+      "text": "George Best hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Motosiklet sporu",
+        "yelken",
+        "futbol",
+        "badminton"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q43682",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q43682",
+    "tr": {
+      "text": "Philipp Lahm hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Spor tırmanışı",
+        "futbol",
+        "rüzgâr sörfü",
+        "kayak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q624",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q624",
+    "tr": {
+      "text": "Alessandro Del Piero hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Senkronize yüzme",
+        "Vücut geliştirme",
+        "atıcılık sporları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q131120",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q131120",
+    "tr": {
+      "text": "Anna Kournikova hangi spor dalında yarışmıştır?",
+      "choices": [
+        "judo",
+        "Kızak",
+        "kriket",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q180636",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q180636",
+    "tr": {
+      "text": "Dikran Bedrosyan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Grekoromen güreş",
+        "ragbi birliği",
+        "satranç",
+        "dağ bisikleti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q54527",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q54527",
+    "tr": {
+      "text": "Billie Jean King hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Ralli",
+        "tenis",
+        "voleybol",
+        "Halat çekme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q7520267",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q7520267",
+    "tr": {
+      "text": "Simone Biles hangi spor dalında yarışmıştır?",
+      "choices": [
+        "artistik jimnastik",
+        "Goalball",
+        "Para atıcılık",
+        "Dama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q77178",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q77178",
+    "tr": {
+      "text": "Angelique Kerber hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "futbol",
+        "satranç",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q101942",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q101942",
+    "tr": {
+      "text": "Paavo Nurmi hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Biatlon",
+        "artistik buz pateni",
+        "atletizm",
+        "golf"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q201377",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q201377",
+    "tr": {
+      "text": "Oscar Pistorius hangi spor dalında yarışmıştır?",
+      "choices": [
+        "durgun su sürat yarışı",
+        "atletizm",
+        "güreş",
+        "hentbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q230156",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q230156",
+    "tr": {
+      "text": "Simona Halep hangi spor dalında yarışmıştır?",
+      "choices": [
+        "tenis",
+        "bilek güreşi",
+        "Oryantiring",
+        "serbest güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q133318",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q133318",
+    "tr": {
+      "text": "Marat Safin hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Jai alai",
+        "taekwondo",
+        "Speedway",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1677099",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1677099",
+    "tr": {
+      "text": "Jack LaLanne hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Körling",
+        "karate",
+        "Vücut geliştirme",
+        "Powerlifting"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3188",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3188",
+    "tr": {
+      "text": "Jackie Stewart hangi spor dalında yarışmıştır?",
+      "choices": [
+        "yüzme",
+        "atıcılık sporları",
+        "Amerikan futbolu",
+        "otomobil yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q163974",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q163974",
+    "tr": {
+      "text": "Rafael van der Vaart hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "buz hokeyi",
+        "halter",
+        "karma dövüş sanatları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q57114",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q57114",
+    "tr": {
+      "text": "Jens Lehmann hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atlama",
+        "modern pentatlon",
+        "çim hokeyi",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q61780902",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q61780902",
+    "tr": {
+      "text": "Hviça Kvaratshelia hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayaklı koşu",
+        "badminton",
+        "futbol",
+        "Boccia"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q152871",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q152871",
+    "tr": {
+      "text": "Karl-Heinz Rummenigge hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayak",
+        "futbol",
+        "Bocce",
+        "Kuzey kombine"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q171295",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q171295",
+    "tr": {
+      "text": "Pavel Nedvěd hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "atıcılık sporları",
+        "boks",
+        "Aerobik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q204825",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q204825",
+    "tr": {
+      "text": "Bebeto hangi spor dalında yarışmıştır?",
+      "choices": [
+        "basketbol",
+        "judo",
+        "Eskrim",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q273206",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q273206",
+    "tr": {
+      "text": "Joe Louis hangi spor dalında yarışmıştır?",
+      "choices": [
+        "okçuluk",
+        "dağ bisikleti",
+        "boks",
+        "kürek"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q52589",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q52589",
+    "tr": {
+      "text": "Emil Zátopek hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Halat çekme",
+        "atletizm",
+        "buz dansı",
+        "Cyclo-cross"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q52596",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q52596",
+    "tr": {
+      "text": "Abebe Bikila hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "Dama",
+        "jimnastik",
+        "bilardo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q529925",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q529925",
+    "tr": {
+      "text": "Magnús Scheving hangi spor dalında yarışmıştır?",
+      "choices": [
+        "artistik jimnastik",
+        "satranç",
+        "atletizm",
+        "Aerobik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q231630",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q231630",
+    "tr": {
+      "text": "Nona Gaprindaşvili hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Alp disiplini",
+        "golf",
+        "satranç",
+        "ritmik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q44464",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q44464",
+    "tr": {
+      "text": "Rudi Völler hangi spor dalında yarışmıştır?",
+      "choices": [
+        "hentbol",
+        "futbol",
+        "Rock and Roll dansı",
+        "bisiklet sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q189307",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q189307",
+    "tr": {
+      "text": "Reinhold Messner hangi spor dalında yarışmıştır?",
+      "choices": [
+        "alpinizm",
+        "serbest güreş",
+        "Para atletizm",
+        "Dart"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q190782",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q190782",
+    "tr": {
+      "text": "Ronnie O'Sullivan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "triatlon",
+        "Jai alai",
+        "Para masa tenisi",
+        "Snooker"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q276026",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q276026",
+    "tr": {
+      "text": "Luigi Riva hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Tekerlekli sandalye ragbisi",
+        "Powerlifting",
+        "futbol",
+        "Kaya tırmanışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q521817",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q521817",
+    "tr": {
+      "text": "Yan Nepomnyaşi hangi spor dalında yarışmıştır?",
+      "choices": [
+        "otomobil yarışı",
+        "satranç",
+        "yol bisikleti yarışı",
+        "kayakla atlama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q22717",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q22717",
+    "tr": {
+      "text": "Fritz Walter hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "karma dövüş sanatları",
+        "profesyonel güreş",
+        "Pist bisikleti yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q31082",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q31082",
+    "tr": {
+      "text": "Florence Griffith-Joyner hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sutopu",
+        "atlama",
+        "Bobsled",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q485885",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q485885",
+    "tr": {
+      "text": "Pierluigi Collina hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Engelli koşuları",
+        "Boccia",
+        "futbol",
+        "sürat pateni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q185044",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q185044",
+    "tr": {
+      "text": "Ian Thorpe hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kuzey kombine",
+        "yüzme",
+        "snowboarding",
+        "Üç-Bant Bilardo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q18797",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q18797",
+    "tr": {
+      "text": "Vladimir Kliçko hangi spor dalında yarışmıştır?",
+      "choices": [
+        "boks",
+        "Aerobik jimnastik",
+        "alpinizm",
+        "Snooker"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9124",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q9124",
+    "tr": {
+      "text": "Eliud Kipchoge hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sörf",
+        "basketbol",
+        "Beyzbol",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q180104",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q180104",
+    "tr": {
+      "text": "Lleyton Hewitt hangi spor dalında yarışmıştır?",
+      "choices": [
+        "masa tenisi",
+        "kürek",
+        "tenis",
+        "güç sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q273233",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q273233",
+    "tr": {
+      "text": "Paul Robeson hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Cyclo-cross",
+        "Amerikan futbolu",
+        "yelken",
+        "Motosiklet sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3137",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3137",
+    "tr": {
+      "text": "Jim Clark hangi spor dalında yarışmıştır?",
+      "choices": [
+        "otomobil yarışı",
+        "bilardo",
+        "Spor tırmanışı",
+        "rüzgâr sörfü"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q115601844",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q115601844",
+    "tr": {
+      "text": "Kelvin Kiptum hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Vücut geliştirme",
+        "artistik jimnastik",
+        "Senkronize yüzme",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q221001",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q221001",
+    "tr": {
+      "text": "Jacques Anquetil hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kızak",
+        "ritmik jimnastik",
+        "yol bisikleti yarışı",
+        "kriket"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q44194",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q44194",
+    "tr": {
+      "text": "Sepp Maier hangi spor dalında yarışmıştır?",
+      "choices": [
+        "bisiklet sporu",
+        "futbol",
+        "ragbi birliği",
+        "Grekoromen güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q110111",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q110111",
+    "tr": {
+      "text": "Gunnar Nordahl hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Dart",
+        "Ralli",
+        "voleybol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q16849",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q16849",
+    "tr": {
+      "text": "Matti Nykänen hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atıcılık",
+        "triatlon",
+        "Goalball",
+        "kayakla atlama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q232008",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q232008",
+    "tr": {
+      "text": "Stefka Kostadinova hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Kaya tırmanışı",
+        "atletizm",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q232720",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q232720",
+    "tr": {
+      "text": "Maia Çiburdanidze hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayakla atlama",
+        "satranç",
+        "artistik buz pateni",
+        "Biatlon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q295265",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q295265",
+    "tr": {
+      "text": "Sándor Kocsis hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Pist bisikleti yarışı",
+        "durgun su sürat yarışı",
+        "güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q319351",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q319351",
+    "tr": {
+      "text": "Roger Bannister hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Oryantiring",
+        "sutopu",
+        "bilek güreşi",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q80761",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q80761",
+    "tr": {
+      "text": "Dante Bonfim Costa Santos hangi spor dalında yarışmıştır?",
+      "choices": [
+        "taekwondo",
+        "sürat pateni",
+        "futbol",
+        "Speedway"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q153293",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q153293",
+    "tr": {
+      "text": "Felix Magath hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Üç-Bant Bilardo",
+        "futbol",
+        "karate",
+        "Körling"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q192661",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q192661",
+    "tr": {
+      "text": "Jo-Wilfried Tsonga hangi spor dalında yarışmıştır?",
+      "choices": [
+        "tenis",
+        "Snooker",
+        "yüzme",
+        "Amerikan futbolu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q20740797",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q20740797",
+    "tr": {
+      "text": "Armand Duplantis hangi spor dalında yarışmıştır?",
+      "choices": [
+        "halter",
+        "sörf",
+        "buz hokeyi",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q295114",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q295114",
+    "tr": {
+      "text": "Aaron Nimzoviç hangi spor dalında yarışmıştır?",
+      "choices": [
+        "modern pentatlon",
+        "güç sporu",
+        "satranç",
+        "çim hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q155010",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q155010",
+    "tr": {
+      "text": "Gino Bartali hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Motosiklet sporu",
+        "yol bisikleti yarışı",
+        "badminton",
+        "kayaklı koşu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q192031",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q192031",
+    "tr": {
+      "text": "Kaha Kaladze hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "rüzgâr sörfü",
+        "kayak",
+        "Bocce"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q232999",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q232999",
+    "tr": {
+      "text": "Tara Lipinski hangi spor dalında yarışmıştır?",
+      "choices": [
+        "boks",
+        "Vücut geliştirme",
+        "atıcılık sporları",
+        "artistik buz pateni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q52614",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q52614",
+    "tr": {
+      "text": "Ben Johnson hangi spor dalında yarışmıştır?",
+      "choices": [
+        "judo",
+        "kriket",
+        "atletizm",
+        "Eskrim"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q14855644",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q14855644",
+    "tr": {
+      "text": "Sifan Hassan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Grekoromen güreş",
+        "atletizm",
+        "dağ bisikleti",
+        "okçuluk"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q192648",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q192648",
+    "tr": {
+      "text": "Raymond Domenech hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "voleybol",
+        "Halat çekme",
+        "buz dansı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q229503",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q229503",
+    "tr": {
+      "text": "Věra Čáslavská hangi spor dalında yarışmıştır?",
+      "choices": [
+        "jimnastik",
+        "Para atıcılık",
+        "Dama",
+        "artistik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q299608",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q299608",
+    "tr": {
+      "text": "Gaetano Scirea hangi spor dalında yarışmıştır?",
+      "choices": [
+        "satranç",
+        "tenis",
+        "futbol",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q4980869",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q4980869",
+    "tr": {
+      "text": "Laura Dahlmeier hangi spor dalında yarışmıştır?",
+      "choices": [
+        "golf",
+        "Biatlon",
+        "Alp disiplini",
+        "ritmik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q223176",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q223176",
+    "tr": {
+      "text": "Jimmy Floyd Hasselbaink hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "güreş",
+        "hentbol",
+        "Rock and Roll dansı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q224033",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q224033",
+    "tr": {
+      "text": "Karel Poborský hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atletizm",
+        "Oryantiring",
+        "serbest güreş",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1000592",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1000592",
+    "tr": {
+      "text": "Tyson Fury hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Jai alai",
+        "Speedway",
+        "boks",
+        "Para masa tenisi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q109255",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q109255",
+    "tr": {
+      "text": "Bernard Hinault hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Körling",
+        "yol bisikleti yarışı",
+        "Powerlifting",
+        "Tekerlekli sandalye ragbisi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q131529",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q131529",
+    "tr": {
+      "text": "Hans Krankl hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Amerikan futbolu",
+        "otomobil yarışı",
+        "yol bisikleti yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q154856",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q154856",
+    "tr": {
+      "text": "Andreas Köpke hangi spor dalında yarışmıştır?",
+      "choices": [
+        "profesyonel güreş",
+        "halter",
+        "karma dövüş sanatları",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9434",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q9434",
+    "tr": {
+      "text": "Arnold Palmer hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atlama",
+        "çim hokeyi",
+        "golf",
+        "Bobsled"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1933",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1933",
+    "tr": {
+      "text": "Anja Pärson hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayaklı koşu",
+        "Alp disiplini",
+        "Boccia",
+        "Engelli koşuları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q229046",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q229046",
+    "tr": {
+      "text": "Fanny Blankers-Koen hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "Bocce",
+        "Kuzey kombine",
+        "snowboarding"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q254220",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q254220",
+    "tr": {
+      "text": "Eline Kabayeva hangi spor dalında yarışmıştır?",
+      "choices": [
+        "alpinizm",
+        "boks",
+        "Aerobik jimnastik",
+        "ritmik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q313451",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q313451",
+    "tr": {
+      "text": "Evander Holyfield hangi spor dalında yarışmıştır?",
+      "choices": [
+        "basketbol",
+        "Eskrim",
+        "boks",
+        "Beyzbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q57614",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q57614",
+    "tr": {
+      "text": "Thomas Kretschmann hangi spor dalında yarışmıştır?",
+      "choices": [
+        "okçuluk",
+        "yüzme",
+        "kürek",
+        "masa tenisi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q76455",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q76455",
+    "tr": {
+      "text": "Magdalena Neuner hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Biatlon",
+        "buz dansı",
+        "Cyclo-cross",
+        "yelken"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q190924",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q190924",
+    "tr": {
+      "text": "Michael Johnson hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Spor tırmanışı",
+        "jimnastik",
+        "bilardo",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q295328",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q295328",
+    "tr": {
+      "text": "Lennox Lewis hangi spor dalında yarışmıştır?",
+      "choices": [
+        "artistik jimnastik",
+        "atletizm",
+        "boks",
+        "Senkronize yüzme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q310989",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q310989",
+    "tr": {
+      "text": "Dick Fosbury hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Alp disiplini",
+        "atletizm",
+        "ritmik jimnastik",
+        "Kızak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q311737",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q311737",
+    "tr": {
+      "text": "Samuel Reshevsky hangi spor dalında yarışmıştır?",
+      "choices": [
+        "satranç",
+        "Rock and Roll dansı",
+        "bisiklet sporu",
+        "ragbi birliği"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q312404",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q312404",
+    "tr": {
+      "text": "John Charles hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Ralli",
+        "Para atletizm",
+        "Dart",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q313686",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q313686",
+    "tr": {
+      "text": "Jack Dempsey hangi spor dalında yarışmıştır?",
+      "choices": [
+        "triatlon",
+        "Para masa tenisi",
+        "boks",
+        "Goalball"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q31377",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q31377",
+    "tr": {
+      "text": "Pavel Horváth hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Tekerlekli sandalye ragbisi",
+        "futbol",
+        "Kaya tırmanışı",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q77102",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q77102",
+    "tr": {
+      "text": "Max Schmeling hangi spor dalında yarışmıştır?",
+      "choices": [
+        "boks",
+        "yol bisikleti yarışı",
+        "kayakla atlama",
+        "artistik buz pateni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q78502",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q78502",
+    "tr": {
+      "text": "Gerhard Berger hangi spor dalında yarışmıştır?",
+      "choices": [
+        "durgun su sürat yarışı",
+        "profesyonel güreş",
+        "Pist bisikleti yarışı",
+        "otomobil yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q109868",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q109868",
+    "tr": {
+      "text": "Birgit Prinz hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sutopu",
+        "Bobsled",
+        "futbol",
+        "bilek güreşi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q115500",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q115500",
+    "tr": {
+      "text": "Joan Gamper hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Engelli koşuları",
+        "futbol",
+        "sürat pateni",
+        "taekwondo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1253343",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1253343",
+    "tr": {
+      "text": "Kōji Gushiken hangi spor dalında yarışmıştır?",
+      "choices": [
+        "artistik jimnastik",
+        "snowboarding",
+        "Üç-Bant Bilardo",
+        "karate"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1370964",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1370964",
+    "tr": {
+      "text": "Ethan Carter III hangi spor dalında yarışmıştır?",
+      "choices": [
+        "yüzme",
+        "alpinizm",
+        "Snooker",
+        "profesyonel güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1391609",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1391609",
+    "tr": {
+      "text": "Şota Çoçişvili hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sörf",
+        "Beyzbol",
+        "judo",
+        "buz hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2032196",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2032196",
+    "tr": {
+      "text": "Sergo Kotrikadze hangi spor dalında yarışmıştır?",
+      "choices": [
+        "masa tenisi",
+        "futbol",
+        "güç sporu",
+        "modern pentatlon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q214313",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q214313",
+    "tr": {
+      "text": "Gretel Bergman hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "yelken",
+        "Motosiklet sporu",
+        "badminton"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2595556",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2595556",
+    "tr": {
+      "text": "Aleksey Alipov hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayak",
+        "Spor tırmanışı",
+        "rüzgâr sörfü",
+        "atıcılık sporları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2635417",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q2635417",
+    "tr": {
+      "text": "Edmond Baraffe hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Vücut geliştirme",
+        "Senkronize yüzme",
+        "futbol",
+        "atıcılık sporları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3435327",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3435327",
+    "tr": {
+      "text": "Magdalena Aicega hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kızak",
+        "çim hokeyi",
+        "kriket",
+        "judo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3504148",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3504148",
+    "tr": {
+      "text": "Karel Mejta hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kürek",
+        "ragbi birliği",
+        "Grekoromen güreş",
+        "dağ bisikleti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3505616",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3505616",
+    "tr": {
+      "text": "Pavel Svojanovský hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Halat çekme",
+        "Ralli",
+        "voleybol",
+        "kürek"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q389438",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q389438",
+    "tr": {
+      "text": "John Daly (golfçü) hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atıcılık",
+        "Goalball",
+        "golf",
+        "Dama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q465787",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q465787",
+    "tr": {
+      "text": "Marjorie Gestring hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "atlama",
+        "tenis",
+        "satranç"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q533377",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q533377",
+    "tr": {
+      "text": "Friedel Rausch hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "artistik buz pateni",
+        "Biatlon",
+        "golf"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q568591",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q568591",
+    "tr": {
+      "text": "Rudolf Ismayr hangi spor dalında yarışmıştır?",
+      "choices": [
+        "hentbol",
+        "durgun su sürat yarışı",
+        "güreş",
+        "halter"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q568608",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q568608",
+    "tr": {
+      "text": "Klaus-Michael Bonsack hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Oryantiring",
+        "bilek güreşi",
+        "Kızak",
+        "serbest güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q586830",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q586830",
+    "tr": {
+      "text": "Jürgen Heinsch hangi spor dalında yarışmıştır?",
+      "choices": [
+        "taekwondo",
+        "futbol",
+        "Speedway",
+        "Jai alai"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q63123",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q63123",
+    "tr": {
+      "text": "Silke Spiegelburg hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "karate",
+        "Körling",
+        "Powerlifting"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q63595",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q63595",
+    "tr": {
+      "text": "Richard Adjei hangi spor dalında yarışmıştır?",
+      "choices": [
+        "otomobil yarışı",
+        "yüzme",
+        "Amerikan futbolu",
+        "Bobsled"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q661722",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q661722",
+    "tr": {
+      "text": "Bernd Stange hangi spor dalında yarışmıştır?",
+      "choices": [
+        "halter",
+        "buz hokeyi",
+        "futbol",
+        "karma dövüş sanatları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q684814",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q684814",
+    "tr": {
+      "text": "Julio Morales hangi spor dalında yarışmıştır?",
+      "choices": [
+        "modern pentatlon",
+        "futbol",
+        "çim hokeyi",
+        "atlama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q718290",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q718290",
+    "tr": {
+      "text": "Jean Bouin hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "badminton",
+        "kayaklı koşu",
+        "Boccia"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q73349",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q73349",
+    "tr": {
+      "text": "Verena Bentele hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kuzey kombine",
+        "kayak",
+        "Bocce",
+        "Biatlon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q950537",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q950537",
+    "tr": {
+      "text": "Karel Rada hangi spor dalında yarışmıştır?",
+      "choices": [
+        "boks",
+        "atıcılık sporları",
+        "futbol",
+        "Aerobik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1042947",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1042947",
+    "tr": {
+      "text": "Carlos Girón hangi spor dalında yarışmıştır?",
+      "choices": [
+        "judo",
+        "atlama",
+        "Eskrim",
+        "basketbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1073604",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1073604",
+    "tr": {
+      "text": "Mihály Mayer hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sutopu",
+        "dağ bisikleti",
+        "okçuluk",
+        "kürek"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q128419",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q128419",
+    "tr": {
+      "text": "Wolfgang de Beer hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Cyclo-cross",
+        "Halat çekme",
+        "buz dansı",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q20084185",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q20084185",
+    "tr": {
+      "text": "Yan Bingtao hangi spor dalında yarışmıştır?",
+      "choices": [
+        "jimnastik",
+        "Dama",
+        "Snooker",
+        "bilardo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2295437",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2295437",
+    "tr": {
+      "text": "Károly Levitzky hangi spor dalında yarışmıştır?",
+      "choices": [
+        "satranç",
+        "kürek",
+        "atletizm",
+        "artistik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q250282",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q250282",
+    "tr": {
+      "text": "Marc Raquil hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "golf",
+        "Alp disiplini",
+        "ritmik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2738936",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2738936",
+    "tr": {
+      "text": "Giovanni De Prà hangi spor dalında yarışmıştır?",
+      "choices": [
+        "bisiklet sporu",
+        "hentbol",
+        "Rock and Roll dansı",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q27656145",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q27656145",
+    "tr": {
+      "text": "Devon Larratt hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atletizm",
+        "serbest güreş",
+        "bilek güreşi",
+        "Dart"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3489145",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3489145",
+    "tr": {
+      "text": "Jiří Havlis hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Jai alai",
+        "kürek",
+        "Para masa tenisi",
+        "triatlon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3779848",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q3779848",
+    "tr": {
+      "text": "Guram Kostava hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Eskrim",
+        "Powerlifting",
+        "Tekerlekli sandalye ragbisi",
+        "Kaya tırmanışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q42920",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q42920",
+    "tr": {
+      "text": "Simone Niggli-Luder hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayakla atlama",
+        "otomobil yarışı",
+        "yol bisikleti yarışı",
+        "Oryantiring"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q438475",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q438475",
+    "tr": {
+      "text": "Ingrid Wendl hangi spor dalında yarışmıştır?",
+      "choices": [
+        "profesyonel güreş",
+        "karma dövüş sanatları",
+        "artistik buz pateni",
+        "Pist bisikleti yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q45149",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q45149",
+    "tr": {
+      "text": "Josef Uridil hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atlama",
+        "futbol",
+        "Bobsled",
+        "sutopu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q45230",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q45230",
+    "tr": {
+      "text": "Hansi Hinterseer hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Alp disiplini",
+        "Boccia",
+        "Engelli koşuları",
+        "sürat pateni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q480435",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q480435",
+    "tr": {
+      "text": "Attila Abonyi hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Üç-Bant Bilardo",
+        "Kuzey kombine",
+        "snowboarding",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q530411",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q530411",
+    "tr": {
+      "text": "Kurt Bendlin hangi spor dalında yarışmıştır?",
+      "choices": [
+        "alpinizm",
+        "Aerobik jimnastik",
+        "atletizm",
+        "Snooker"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q56544080",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q56544080",
+    "tr": {
+      "text": "Yuliya Zıkova hangi spor dalında yarışmıştır?",
+      "choices": [
+        "basketbol",
+        "atıcılık sporları",
+        "Beyzbol",
+        "sörf"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q57835242",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q57835242",
+    "tr": {
+      "text": "Walihan Sailike hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Grekoromen güreş",
+        "kürek",
+        "masa tenisi",
+        "güç sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q651020",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q651020",
+    "tr": {
+      "text": "Arthur Jonath hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Motosiklet sporu",
+        "Cyclo-cross",
+        "yelken",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q66510",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q66510",
+    "tr": {
+      "text": "Zita-Eva Funkenhauser hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Spor tırmanışı",
+        "bilardo",
+        "Eskrim",
+        "rüzgâr sörfü"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q73021",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q73021",
+    "tr": {
+      "text": "Jürgen Nöldner hangi spor dalında yarışmıştır?",
+      "choices": [
+        "artistik jimnastik",
+        "futbol",
+        "Senkronize yüzme",
+        "Vücut geliştirme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q760877",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q760877",
+    "tr": {
+      "text": "Dato Marsagişvili hangi spor dalında yarışmıştır?",
+      "choices": [
+        "serbest güreş",
+        "ritmik jimnastik",
+        "Kızak",
+        "kriket"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q95173",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q95173",
+    "tr": {
+      "text": "Heidi Schmid hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Grekoromen güreş",
+        "bisiklet sporu",
+        "ragbi birliği",
+        "Eskrim"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q13377560",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q13377560",
+    "tr": {
+      "text": "Tereza Smitková hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Ralli",
+        "Dart",
+        "tenis",
+        "voleybol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1363019",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1363019",
+    "tr": {
+      "text": "Erwin Helmchen hangi spor dalında yarışmıştır?",
+      "choices": [
+        "triatlon",
+        "futbol",
+        "Goalball",
+        "Para atıcılık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1371376",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1371376",
+    "tr": {
+      "text": "Givi Kartozia hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Grekoromen güreş",
+        "Kaya tırmanışı",
+        "futbol",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q13937021",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q13937021",
+    "tr": {
+      "text": "Irakli Turmanidze hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Biatlon",
+        "kayakla atlama",
+        "artistik buz pateni",
+        "halter"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1892978",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1892978",
+    "tr": {
+      "text": "Marcel Bernard hangi spor dalında yarışmıştır?",
+      "choices": [
+        "durgun su sürat yarışı",
+        "Pist bisikleti yarışı",
+        "tenis",
+        "güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2033417",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2033417",
+    "tr": {
+      "text": "Vahtang Blagidze hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sutopu",
+        "Grekoromen güreş",
+        "bilek güreşi",
+        "Oryantiring"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q21152803",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q21152803",
+    "tr": {
+      "text": "Giorgi Arabidze hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "sürat pateni",
+        "taekwondo",
+        "Speedway"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2357548",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2357548",
+    "tr": {
+      "text": "René Bondoux hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Körling",
+        "Üç-Bant Bilardo",
+        "karate",
+        "Eskrim"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q264715",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q264715",
+    "tr": {
+      "text": "Co Prins hangi spor dalında yarışmıştır?",
+      "choices": [
+        "yüzme",
+        "Snooker",
+        "futbol",
+        "Amerikan futbolu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q28976",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q28976",
+    "tr": {
+      "text": "Alexander Cartwright hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sörf",
+        "Beyzbol",
+        "buz hokeyi",
+        "halter"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q307851",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q307851",
+    "tr": {
+      "text": "Abdelaziz Ben Tifour hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "güç sporu",
+        "modern pentatlon",
+        "çim hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3352988",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3352988",
+    "tr": {
+      "text": "Bohumil Kudrna hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayaklı koşu",
+        "Motosiklet sporu",
+        "badminton",
+        "durgun su sürat yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3504448",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3504448",
+    "tr": {
+      "text": "Miroslav Koranda hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayak",
+        "rüzgâr sörfü",
+        "kürek",
+        "Bocce"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3507785",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q3507785",
+    "tr": {
+      "text": "Stanislav Lusk hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Vücut geliştirme",
+        "kürek",
+        "atıcılık sporları",
+        "boks"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q429597",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q429597",
+    "tr": {
+      "text": "Viktor Kurentsov hangi spor dalında yarışmıştır?",
+      "choices": [
+        "halter",
+        "kriket",
+        "judo",
+        "Eskrim"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q444708",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q444708",
+    "tr": {
+      "text": "Sheila Lerwill hangi spor dalında yarışmıştır?",
+      "choices": [
+        "okçuluk",
+        "Grekoromen güreş",
+        "dağ bisikleti",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q445647",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q445647",
+    "tr": {
+      "text": "Taisiya Çençik hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Halat çekme",
+        "voleybol",
+        "atletizm",
+        "buz dansı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q457113",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q457113",
+    "tr": {
+      "text": "Chantal Petitclerc hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atıcılık",
+        "Para atletizm",
+        "Dama",
+        "jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q528172",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q528172",
+    "tr": {
+      "text": "Joop van Nellen hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "tenis",
+        "satranç",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q551809",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q551809",
+    "tr": {
+      "text": "Peter Utzschneider hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Alp disiplini",
+        "Biatlon",
+        "golf",
+        "Bobsled"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q568042",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q568042",
+    "tr": {
+      "text": "Arçil Arveladze hangi spor dalında yarışmıştır?",
+      "choices": [
+        "hentbol",
+        "güreş",
+        "futbol",
+        "Rock and Roll dansı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q569479",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q569479",
+    "tr": {
+      "text": "Dietmar Schauerhammer hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Oryantiring",
+        "Bobsled",
+        "serbest güreş",
+        "Para atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q675591",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q675591",
+    "tr": {
+      "text": "Eric Bristow hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Dart",
+        "Speedway",
+        "Jai alai",
+        "Para masa tenisi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q690352",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q690352",
+    "tr": {
+      "text": "Arnaldo Cézar Coelho hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Tekerlekli sandalye ragbisi",
+        "Körling",
+        "Powerlifting",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q700611",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q700611",
+    "tr": {
+      "text": "Grigoris Lambrakis hangi spor dalında yarışmıştır?",
+      "choices": [
+        "otomobil yarışı",
+        "Amerikan futbolu",
+        "atletizm",
+        "yol bisikleti yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q73187",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q73187",
+    "tr": {
+      "text": "Pepi Bader hangi spor dalında yarışmıştır?",
+      "choices": [
+        "halter",
+        "Bobsled",
+        "karma dövüş sanatları",
+        "profesyonel güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q876090",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q876090",
+    "tr": {
+      "text": "Josef Feistmantl hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kızak",
+        "çim hokeyi",
+        "atlama",
+        "Bobsled"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q963863",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q963863",
+    "tr": {
+      "text": "Camille Jenatzy hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Engelli koşuları",
+        "kayaklı koşu",
+        "Boccia",
+        "Ralli"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1032870",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1032870",
+    "tr": {
+      "text": "Gyula Halasy hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kuzey kombine",
+        "Bocce",
+        "atıcılık sporları",
+        "snowboarding"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1047826",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1047826",
+    "tr": {
+      "text": "Miklós Sárkány hangi spor dalında yarışmıştır?",
+      "choices": [
+        "boks",
+        "sutopu",
+        "Aerobik jimnastik",
+        "alpinizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q10555294",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q10555294",
+    "tr": {
+      "text": "Dorin Rotariu hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Eskrim",
+        "basketbol",
+        "Beyzbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1116378",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1116378",
+    "tr": {
+      "text": "Mario Lanzi hangi spor dalında yarışmıştır?",
+      "choices": [
+        "masa tenisi",
+        "okçuluk",
+        "kürek",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1339220",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1339220",
+    "tr": {
+      "text": "Václav Chalupa hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Cyclo-cross",
+        "buz dansı",
+        "kürek",
+        "yelken"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1643853",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1643853",
+    "tr": {
+      "text": "Maxie Rosenbloom hangi spor dalında yarışmıştır?",
+      "choices": [
+        "jimnastik",
+        "boks",
+        "bilardo",
+        "Spor tırmanışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2093856",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q2093856",
+    "tr": {
+      "text": "Roberto Fleitas hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "atletizm",
+        "artistik jimnastik",
+        "Senkronize yüzme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2209724",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q2209724",
+    "tr": {
+      "text": "R. Tait McKenzie hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kızak",
+        "Alp disiplini",
+        "ritmik jimnastik",
+        "artistik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2511277",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q2511277",
+    "tr": {
+      "text": "Şota Habareli hangi spor dalında yarışmıştır?",
+      "choices": [
+        "bisiklet sporu",
+        "Rock and Roll dansı",
+        "judo",
+        "ragbi birliği"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2980095",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2980095",
+    "tr": {
+      "text": "Nodar Akhalkatsi hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atletizm",
+        "futbol",
+        "Dart",
+        "Ralli"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q324355",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q324355",
+    "tr": {
+      "text": "Dieter Freise hangi spor dalında yarışmıştır?",
+      "choices": [
+        "çim hokeyi",
+        "Para masa tenisi",
+        "triatlon",
+        "Goalball"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3313362",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q3313362",
+    "tr": {
+      "text": "Mike Henry hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Tekerlekli sandalye ragbisi",
+        "Kaya tırmanışı",
+        "Amerikan futbolu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q3437973",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q3437973",
+    "tr": {
+      "text": "Gilbert Colgate hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayakla atlama",
+        "yol bisikleti yarışı",
+        "Bobsled",
+        "artistik buz pateni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q4500313",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q4500313",
+    "tr": {
+      "text": "Vahram Papazyan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "profesyonel güreş",
+        "atletizm",
+        "Pist bisikleti yarışı",
+        "durgun su sürat yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q465928",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q465928",
+    "tr": {
+      "text": "Jens Steinigen hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Biatlon",
+        "Bobsled",
+        "sutopu",
+        "bilek güreşi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q513845",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q513845",
+    "tr": {
+      "text": "Adéla Bruns hangi spor dalında yarışmıştır?",
+      "choices": [
+        "taekwondo",
+        "Engelli koşuları",
+        "sürat pateni",
+        "atıcılık sporları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q537810",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q537810",
+    "tr": {
+      "text": "Barbara Göbel hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Üç-Bant Bilardo",
+        "snowboarding",
+        "yüzme",
+        "karate"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q558328",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q558328",
+    "tr": {
+      "text": "Werner Otto hangi spor dalında yarışmıştır?",
+      "choices": [
+        "alpinizm",
+        "Pist bisikleti yarışı",
+        "Snooker",
+        "yüzme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q6187039",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q6187039",
+    "tr": {
+      "text": "Jessi Combs hangi spor dalında yarışmıştır?",
+      "choices": [
+        "otomobil yarışı",
+        "Beyzbol",
+        "sörf",
+        "buz hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q642951",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q642951",
+    "tr": {
+      "text": "René Müller hangi spor dalında yarışmıştır?",
+      "choices": [
+        "modern pentatlon",
+        "masa tenisi",
+        "güç sporu",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q74961",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q74961",
+    "tr": {
+      "text": "Heinz Krügel hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Motosiklet sporu",
+        "yelken",
+        "futbol",
+        "badminton"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q898055",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q898055",
+    "tr": {
+      "text": "Ramazan Palyani hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Spor tırmanışı",
+        "boks",
+        "rüzgâr sörfü",
+        "kayak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q930268",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q930268",
+    "tr": {
+      "text": "Václav Kozák hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kürek",
+        "Senkronize yüzme",
+        "Vücut geliştirme",
+        "atıcılık sporları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q99417",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q99417",
+    "tr": {
+      "text": "Roland Baar hangi spor dalında yarışmıştır?",
+      "choices": [
+        "judo",
+        "Kızak",
+        "kriket",
+        "kürek"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1030721",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1030721",
+    "tr": {
+      "text": "Naohiro Ikeda hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Grekoromen güreş",
+        "ragbi birliği",
+        "voleybol",
+        "dağ bisikleti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q122417237",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q122417237",
+    "tr": {
+      "text": "Weeraphon Wichuma hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Ralli",
+        "halter",
+        "voleybol",
+        "Halat çekme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q33629620",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q33629620",
+    "tr": {
+      "text": "Holly Mills hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "Goalball",
+        "Para atıcılık",
+        "Dama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q37319201",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q37319201",
+    "tr": {
+      "text": "Raúl Lozano hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "tenis",
+        "satranç",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q375421",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q375421",
+    "tr": {
+      "text": "Lenka Ledvinová hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Biatlon",
+        "artistik buz pateni",
+        "atletizm",
+        "golf"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q43843690",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q43843690",
+    "tr": {
+      "text": "Derya Çalışkan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "durgun su sürat yarışı",
+        "judo",
+        "güreş",
+        "hentbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q45320601",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q45320601",
+    "tr": {
+      "text": "Birger Schmidt hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kürek",
+        "bilek güreşi",
+        "Oryantiring",
+        "serbest güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q47260007",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q47260007",
+    "tr": {
+      "text": "Ernst Soudek hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Jai alai",
+        "taekwondo",
+        "Speedway",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q4895531",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q4895531",
+    "tr": {
+      "text": "Bertha von Hillern hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Körling",
+        "karate",
+        "atletizm",
+        "Powerlifting"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q4954045",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q4954045",
+    "tr": {
+      "text": "Brad Kearns hangi spor dalında yarışmıştır?",
+      "choices": [
+        "yüzme",
+        "triatlon",
+        "Amerikan futbolu",
+        "otomobil yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q5005301",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q5005301",
+    "tr": {
+      "text": "Bünyamin Sudaş hangi spor dalında yarışmıştır?",
+      "choices": [
+        "halter",
+        "buz hokeyi",
+        "karma dövüş sanatları",
+        "profesyonel güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q519744",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q519744",
+    "tr": {
+      "text": "Móric Sándor hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atlama",
+        "modern pentatlon",
+        "çim hokeyi",
+        "yüzme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q52424085",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q52424085",
+    "tr": {
+      "text": "John Franklin-Myers hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayaklı koşu",
+        "badminton",
+        "Amerikan futbolu",
+        "Boccia"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q5316781",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q5316781",
+    "tr": {
+      "text": "Dursun Sevinç hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayak",
+        "halter",
+        "Bocce",
+        "Kuzey kombine"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q54097265",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q54097265",
+    "tr": {
+      "text": "Haldun Efemgil hangi spor dalında yarışmıştır?",
+      "choices": [
+        "judo",
+        "atıcılık sporları",
+        "boks",
+        "Aerobik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q54165715",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q54165715",
+    "tr": {
+      "text": "Yavuz Yolcu hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Beyzbol",
+        "Eskrim",
+        "basketbol",
+        "judo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q54862529",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q54862529",
+    "tr": {
+      "text": "İlknur Kobaş hangi spor dalında yarışmıştır?",
+      "choices": [
+        "okçuluk",
+        "dağ bisikleti",
+        "judo",
+        "kürek"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q5740001",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q5740001",
+    "tr": {
+      "text": "Herman Løvenskiold hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Halat çekme",
+        "yelken",
+        "buz dansı",
+        "Cyclo-cross"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q58885490",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q58885490",
+    "tr": {
+      "text": "Rhamat Alhassan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "voleybol",
+        "Dama",
+        "jimnastik",
+        "bilardo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q58972819",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q58972819",
+    "tr": {
+      "text": "Josep Ferré hangi spor dalında yarışmıştır?",
+      "choices": [
+        "artistik jimnastik",
+        "satranç",
+        "atletizm",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q59564075",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q59564075",
+    "tr": {
+      "text": "Johan von Koskull hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Alp disiplini",
+        "golf",
+        "yelken",
+        "ritmik jimnastik"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q5964952",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q5964952",
+    "tr": {
+      "text": "Hüseyin Alkan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "hentbol",
+        "Goalball",
+        "Rock and Roll dansı",
+        "bisiklet sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q6149484",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q6149484",
+    "tr": {
+      "text": "Jan Małkowiak hangi spor dalında yarışmıştır?",
+      "choices": [
+        "çim hokeyi",
+        "serbest güreş",
+        "Para atletizm",
+        "Dart"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q6185409",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q6185409",
+    "tr": {
+      "text": "Jerzy Kaczkowski hangi spor dalında yarışmıştır?",
+      "choices": [
+        "triatlon",
+        "Jai alai",
+        "Para masa tenisi",
+        "halter"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q62209774",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q62209774",
+    "tr": {
+      "text": "Louis Giani hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Tekerlekli sandalye ragbisi",
+        "Powerlifting",
+        "güreş",
+        "Kaya tırmanışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q63038446",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q63038446",
+    "tr": {
+      "text": "Bilal Tabur hangi spor dalında yarışmıştır?",
+      "choices": [
+        "otomobil yarışı",
+        "güreş",
+        "yol bisikleti yarışı",
+        "kayakla atlama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q65029762",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q65029762",
+    "tr": {
+      "text": "Ștefan Ionescu hangi spor dalında yarışmıştır?",
+      "choices": [
+        "buz hokeyi",
+        "karma dövüş sanatları",
+        "profesyonel güreş",
+        "Pist bisikleti yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q6933003",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q6933003",
+    "tr": {
+      "text": "Muharrem Korhan Yamaç hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sutopu",
+        "atlama",
+        "Bobsled",
+        "Para atıcılık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q74218218",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q74218218",
+    "tr": {
+      "text": "Joëlle van Koetsveld van Ankeren hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Engelli koşuları",
+        "Boccia",
+        "sürat pateni",
+        "taekwondo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q7422665",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q7422665",
+    "tr": {
+      "text": "Sarah Outen hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kuzey kombine",
+        "kürek",
+        "snowboarding",
+        "Üç-Bant Bilardo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q74387081",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q74387081",
+    "tr": {
+      "text": "Penèlope di Lella hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sürat pateni",
+        "Aerobik jimnastik",
+        "alpinizm",
+        "Snooker"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q76761729",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q76761729",
+    "tr": {
+      "text": "Valentino Fattore Scotta hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sörf",
+        "basketbol",
+        "Beyzbol",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q80464179",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q80464179",
+    "tr": {
+      "text": "Sadık Pekünlü hangi spor dalında yarışmıştır?",
+      "choices": [
+        "masa tenisi",
+        "kürek",
+        "halter",
+        "güç sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9157510",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q9157510",
+    "tr": {
+      "text": "Antoni Tołkaczewski hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Cyclo-cross",
+        "yüzme",
+        "yelken",
+        "Motosiklet sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9287337",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q9287337",
+    "tr": {
+      "text": "Helena Gąsienica Daniel-Lewandowska hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayaklı koşu",
+        "bilardo",
+        "Spor tırmanışı",
+        "rüzgâr sörfü"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9310886",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q9310886",
+    "tr": {
+      "text": "Robert Karśnicki hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Vücut geliştirme",
+        "artistik jimnastik",
+        "Senkronize yüzme",
+        "Pist bisikleti yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9312481",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q9312481",
+    "tr": {
+      "text": "Roman Micał hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kızak",
+        "ritmik jimnastik",
+        "çim hokeyi",
+        "kriket"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9342209",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q9342209",
+    "tr": {
+      "text": "Stanisław Kasprzyk hangi spor dalında yarışmıştır?",
+      "choices": [
+        "bisiklet sporu",
+        "çim hokeyi",
+        "ragbi birliği",
+        "Grekoromen güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9343053",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q9343053",
+    "tr": {
+      "text": "Stanisław Skupień hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayaklı koşu",
+        "Dart",
+        "Ralli",
+        "voleybol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9345792",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q9345792",
+    "tr": {
+      "text": "Steve Heffernan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atıcılık",
+        "triatlon",
+        "Goalball",
+        "bisiklet sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9382737",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q9382737",
+    "tr": {
+      "text": "Włodzimierz Matuszyński hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "Kaya tırmanışı",
+        "çim hokeyi",
+        "tenis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q9389861",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q9389861",
+    "tr": {
+      "text": "Zdzisław Starzyński hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayakla atlama",
+        "çim hokeyi",
+        "artistik buz pateni",
+        "Biatlon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q105601",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q105601",
+    "tr": {
+      "text": "Walter Feist hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kızak",
+        "Pist bisikleti yarışı",
+        "durgun su sürat yarışı",
+        "güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q107638171",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q107638171",
+    "tr": {
+      "text": "Yevgeniya Golovina hangi spor dalında yarışmıştır?",
+      "choices": [
+        "serbest güreş",
+        "bilek güreşi",
+        "Oryantiring",
+        "sutopu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q108109492",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q108109492",
+    "tr": {
+      "text": "Seira Fuwa hangi spor dalında yarışmıştır?",
+      "choices": [
+        "taekwondo",
+        "sürat pateni",
+        "atletizm",
+        "Speedway"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11004379",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11004379",
+    "tr": {
+      "text": "Kazys Merkis hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Üç-Bant Bilardo",
+        "boks",
+        "karate",
+        "Körling"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q112238678",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q112238678",
+    "tr": {
+      "text": "Mikuni Yada hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "Snooker",
+        "yüzme",
+        "Amerikan futbolu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11410016",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11410016",
+    "tr": {
+      "text": "Hideharu Hara hangi spor dalında yarışmıştır?",
+      "choices": [
+        "halter",
+        "sörf",
+        "buz hokeyi",
+        "voleybol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11544865",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q11544865",
+    "tr": {
+      "text": "Eiko Kakehata hangi spor dalında yarışmıştır?",
+      "choices": [
+        "modern pentatlon",
+        "güç sporu",
+        "Goalball",
+        "çim hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11603619",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11603619",
+    "tr": {
+      "text": "Yūgō Shinohara hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Motosiklet sporu",
+        "sürat pateni",
+        "badminton",
+        "kayaklı koşu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q116840705",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q116840705",
+    "tr": {
+      "text": "Anna Gray hangi spor dalında yarışmıştır?",
+      "choices": [
+        "voleybol",
+        "rüzgâr sörfü",
+        "kayak",
+        "Bocce"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11692243",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11692243",
+    "tr": {
+      "text": "Czesław Kubiak hangi spor dalında yarışmıştır?",
+      "choices": [
+        "boks",
+        "Vücut geliştirme",
+        "atıcılık sporları",
+        "çim hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11694863",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q11694863",
+    "tr": {
+      "text": "Dorota Chylak hangi spor dalında yarışmıştır?",
+      "choices": [
+        "judo",
+        "kriket",
+        "yüzme",
+        "Eskrim"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11719637",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11719637",
+    "tr": {
+      "text": "Jan Łostowski hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Grekoromen güreş",
+        "halter",
+        "dağ bisikleti",
+        "okçuluk"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11720217",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11720217",
+    "tr": {
+      "text": "Janusz Kalbarczyk hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sürat pateni",
+        "voleybol",
+        "Halat çekme",
+        "buz dansı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11724492",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11724492",
+    "tr": {
+      "text": "Jerzy Czajka hangi spor dalında yarışmıştır?",
+      "choices": [
+        "jimnastik",
+        "Para atıcılık",
+        "Dama",
+        "çim hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11730309",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q11730309",
+    "tr": {
+      "text": "Józef Gut Misiaga hangi spor dalında yarışmıştır?",
+      "choices": [
+        "satranç",
+        "tenis",
+        "kayaklı koşu",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11754438",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11754438",
+    "tr": {
+      "text": "Leon Wróbel hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Biatlon",
+        "yelken",
+        "golf",
+        "Alp disiplini"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11754901",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11754901",
+    "tr": {
+      "text": "Leszek Andrzejczak hangi spor dalında yarışmıştır?",
+      "choices": [
+        "çim hokeyi",
+        "güreş",
+        "hentbol",
+        "Rock and Roll dansı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11763128",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11763128",
+    "tr": {
+      "text": "Lubomir Libacki hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atletizm",
+        "Oryantiring",
+        "serbest güreş",
+        "güç sporu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11768889",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q11768889",
+    "tr": {
+      "text": "Maria Gąsienica Daniel-Szatkowska hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Jai alai",
+        "Speedway",
+        "Alp disiplini",
+        "Para masa tenisi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11777695",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11777695",
+    "tr": {
+      "text": "Metin Salihoğlu hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Körling",
+        "atıcılık sporları",
+        "Powerlifting",
+        "Tekerlekli sandalye ragbisi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11779404",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q11779404",
+    "tr": {
+      "text": "Michał Łopaczewski hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Speedway",
+        "Amerikan futbolu",
+        "otomobil yarışı",
+        "yol bisikleti yarışı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11814363",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q11814363",
+    "tr": {
+      "text": "Paweł Rabczewski hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Pist bisikleti yarışı",
+        "karma dövüş sanatları",
+        "profesyonel güreş",
+        "halter"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11816169",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q11816169",
+    "tr": {
+      "text": "Philip Serjeant hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atlama",
+        "çim hokeyi",
+        "atıcılık sporları",
+        "Bobsled"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q11833206",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q11833206",
+    "tr": {
+      "text": "Rachael Marshall hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayaklı koşu",
+        "bisiklet sporu",
+        "Boccia",
+        "Engelli koşuları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q120446230",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q120446230",
+    "tr": {
+      "text": "Boglárka Neszmély hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sutopu",
+        "Bocce",
+        "Kuzey kombine",
+        "snowboarding"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q12150803",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q12150803",
+    "tr": {
+      "text": "Viktoriya Safonova hangi spor dalında yarışmıştır?",
+      "choices": [
+        "alpinizm",
+        "boks",
+        "Aerobik jimnastik",
+        "masa tenisi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q130556813",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q130556813",
+    "tr": {
+      "text": "Milad Valizadeh hangi spor dalında yarışmıştır?",
+      "choices": [
+        "basketbol",
+        "Eskrim",
+        "güreş",
+        "Beyzbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q13136996",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q13136996",
+    "tr": {
+      "text": "Marco Brouwers hangi spor dalında yarışmıştır?",
+      "choices": [
+        "okçuluk",
+        "voleybol",
+        "kürek",
+        "masa tenisi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1316136",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1316136",
+    "tr": {
+      "text": "Emese Takács hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Eskrim",
+        "buz dansı",
+        "Cyclo-cross",
+        "yelken"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1338474",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1338474",
+    "tr": {
+      "text": "Emmanuelle Rol hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Spor tırmanışı",
+        "jimnastik",
+        "bilardo",
+        "yelken"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q13415312",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q13415312",
+    "tr": {
+      "text": "Rubén Álvarez Serrano hangi spor dalında yarışmıştır?",
+      "choices": [
+        "artistik jimnastik",
+        "atletizm",
+        "Para atletizm",
+        "Senkronize yüzme"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q13566336",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q13566336",
+    "tr": {
+      "text": "Branko Ziherl hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Alp disiplini",
+        "atlama",
+        "ritmik jimnastik",
+        "Kızak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q13580413",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q13580413",
+    "tr": {
+      "text": "Iván Ruttkai hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sürat pateni",
+        "Rock and Roll dansı",
+        "bisiklet sporu",
+        "ragbi birliği"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q14152158",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q14152158",
+    "tr": {
+      "text": "Jessica Malagon Moreno hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Ralli",
+        "Para atletizm",
+        "Dart",
+        "Goalball"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q15921231",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q15921231",
+    "tr": {
+      "text": "Laima Adlytė hangi spor dalında yarışmıştır?",
+      "choices": [
+        "triatlon",
+        "Para masa tenisi",
+        "Dama",
+        "Goalball"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q16227681",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q16227681",
+    "tr": {
+      "text": "Rusudan Siharulidze hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Tekerlekli sandalye ragbisi",
+        "artistik jimnastik",
+        "Kaya tırmanışı",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q16232003",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q16232003",
+    "tr": {
+      "text": "Yusuf Uçar hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Goalball",
+        "yol bisikleti yarışı",
+        "kayakla atlama",
+        "artistik buz pateni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q16471136",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q16471136",
+    "tr": {
+      "text": "Rimantas Plungė hangi spor dalında yarışmıştır?",
+      "choices": [
+        "durgun su sürat yarışı",
+        "profesyonel güreş",
+        "Pist bisikleti yarışı",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q17130521",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q17130521",
+    "tr": {
+      "text": "Manami Kojima hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sutopu",
+        "Bobsled",
+        "voleybol",
+        "bilek güreşi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q17327001",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q17327001",
+    "tr": {
+      "text": "Wilhelm Pfänder hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Engelli koşuları",
+        "jimnastik",
+        "sürat pateni",
+        "taekwondo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q17426397",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q17426397",
+    "tr": {
+      "text": "Birgir Guðlaugsson hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayaklı koşu",
+        "snowboarding",
+        "Üç-Bant Bilardo",
+        "karate"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q18224225",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q18224225",
+    "tr": {
+      "text": "Silvia Mas hangi spor dalında yarışmıştır?",
+      "choices": [
+        "yüzme",
+        "alpinizm",
+        "Snooker",
+        "yelken"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q18457702",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q18457702",
+    "tr": {
+      "text": "Sakura Doi hangi spor dalında yarışmıştır?",
+      "choices": [
+        "sörf",
+        "Beyzbol",
+        "voleybol",
+        "buz hokeyi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q18646504",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q18646504",
+    "tr": {
+      "text": "Marcella Jeandeau hangi spor dalında yarışmıştır?",
+      "choices": [
+        "masa tenisi",
+        "atletizm",
+        "güç sporu",
+        "modern pentatlon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1912948",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1912948",
+    "tr": {
+      "text": "Max Leuthe hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "yelken",
+        "Motosiklet sporu",
+        "badminton"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q1929884",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1929884",
+    "tr": {
+      "text": "Michael Wittwer hangi spor dalında yarışmıştır?",
+      "choices": [
+        "kayak",
+        "Spor tırmanışı",
+        "rüzgâr sörfü",
+        "futbol"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q19889028",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q19889028",
+    "tr": {
+      "text": "Gyula Kovács hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Vücut geliştirme",
+        "Senkronize yüzme",
+        "güreş",
+        "atıcılık sporları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q20040792",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q20040792",
+    "tr": {
+      "text": "Fumino Sugiyama hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Kızak",
+        "Eskrim",
+        "kriket",
+        "judo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q20474479",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q20474479",
+    "tr": {
+      "text": "Demet Parlak hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "ragbi birliği",
+        "Grekoromen güreş",
+        "dağ bisikleti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q20561701",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q20561701",
+    "tr": {
+      "text": "Haralds Hāns hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Halat çekme",
+        "Ralli",
+        "voleybol",
+        "atletizm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q20566416",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q20566416",
+    "tr": {
+      "text": "Edvīns Zāģeris hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Para atıcılık",
+        "Goalball",
+        "atletizm",
+        "Dama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q2064578",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q2064578",
+    "tr": {
+      "text": "Pavel Florián hangi spor dalında yarışmıştır?",
+      "choices": [
+        "futbol",
+        "badminton",
+        "tenis",
+        "satranç"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q21010991",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q21010991",
+    "tr": {
+      "text": "Cheick Seynou hangi spor dalında yarışmıştır?",
+      "choices": [
+        "atletizm",
+        "artistik buz pateni",
+        "Biatlon",
+        "golf"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q22007279",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q22007279",
+    "tr": {
+      "text": "Türker Özenbaş hangi spor dalında yarışmıştır?",
+      "choices": [
+        "hentbol",
+        "durgun su sürat yarışı",
+        "güreş",
+        "atıcılık sporları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q25480247",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q25480247",
+    "tr": {
+      "text": "Dumitru Gheorghe hangi spor dalında yarışmıştır?",
+      "choices": [
+        "Oryantiring",
+        "bilek güreşi",
+        "güreş",
+        "serbest güreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q255540",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q255540",
+    "tr": {
+      "text": "Miklós Gór-Nagy hangi spor dalında yarışmıştır?",
+      "choices": [
+        "taekwondo",
+        "sutopu",
+        "Speedway",
+        "Jai alai"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q26234912",
+    "category": "sports",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q26234912",
+    "tr": {
+      "text": "Jay Holt hangi spor dalında yarışmıştır?",
+      "choices": [
+        "güreş",
+        "karate",
+        "Körling",
+        "Powerlifting"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q267288",
+    "category": "sports",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q267288",
+    "tr": {
+      "text": "Hans Hohenester hangi spor dalında yarışmıştır?",
+      "choices": [
+        "otomobil yarışı",
+        "yüzme",
+        "Amerikan futbolu",
+        "Bobsled"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q26834277",
+    "category": "sports",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q26834277",
+    "tr": {
+      "text": "Niko Kappel hangi spor dalında yarışmıştır?",
+      "choices": [
+        "halter",
+        "buz hokeyi",
+        "atletizm",
+        "karma dövüş sanatları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-wd-sports-q26897075",
+    "category": "sports",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q26897075",
+    "tr": {
+      "text": "Yasin Arslan hangi spor dalında yarışmıştır?",
+      "choices": [
+        "modern pentatlon",
+        "halter",
+        "çim hokeyi",
+        "atlama"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  }
+]

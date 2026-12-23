@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "tr-extra-flag-capital-tr",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q43",
+    "image": "flag:TR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Ankara",
+        "Moskova",
+        "Tokyo",
+        "Roma"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-fr",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q142",
+    "image": "flag:FR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Santiago",
+        "Bern",
+        "Brüksel Şehri",
+        "Paris"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-us",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q30",
+    "image": "flag:US",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Minsk",
+        "Sofya",
+        "Washington",
+        "Zagreb"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ru",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q159",
+    "image": "flag:RU",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Astana",
+        "Moskova",
+        "Dakka",
+        "Addis Ababa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-jp",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q17",
+    "image": "flag:JP",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Tokyo",
+        "Lüksemburg",
+        "Trablus",
+        "Andorra la Vella"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-it",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q38",
+    "image": "flag:IT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Bişkek",
+        "Montevideo",
+        "Ulan Batur",
+        "Roma"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-de",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q183",
+    "image": "flag:DE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Yaunde",
+        "Yamoussoukro",
+        "Berlin",
+        "Pyongyang"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-in",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q668",
+    "image": "flag:IN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Thimphu",
+        "Yeni Delhi",
+        "Kuveyt",
+        "Gietaga"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cn",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q148",
+    "image": "flag:CN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Pekin",
+        "Bandar Seri Begavan",
+        "Lilongwe",
+        "Maskat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-fi",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q33",
+    "image": "flag:FI",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Managua",
+        "Priştine",
+        "Moroni",
+        "Helsinki"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mx",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q96",
+    "image": "flag:MX",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Apia",
+        "Nuku'alofa",
+        "Meksiko",
+        "Ngerulmud"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-au",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q408",
+    "image": "flag:AU",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Philipsburg",
+        "Canberra",
+        "Amsterdam",
+        "Ankara"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ca",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q16",
+    "image": "flag:CA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Ottawa",
+        "Kahire",
+        "Varşova",
+        "Kiev"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gb",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q145",
+    "image": "flag:GB",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cakarta",
+        "Stockholm",
+        "Bogotá",
+        "Londra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-es",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q29",
+    "image": "flag:ES",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Belgrad",
+        "Vilnius",
+        "Madrid",
+        "Riyad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-eg",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q79",
+    "image": "flag:EG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Kinşasa",
+        "Kahire",
+        "Riga",
+        "Rabat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-pl",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q36",
+    "image": "flag:PL",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Varşova",
+        "Valletta",
+        "Luanda",
+        "Akra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ua",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q212",
+    "image": "flag:UA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Amman",
+        "Windhoek",
+        "Quito",
+        "Kiev"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-al",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q222",
+    "image": "flag:AL",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Porto-Novo",
+        "Lusaka",
+        "Tiran",
+        "Duşanbe"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-br",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q155",
+    "image": "flag:BR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Banjul",
+        "Brasília",
+        "Tegucigalpa",
+        "Brazzaville"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ch",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q39",
+    "image": "flag:CH",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Bern",
+        "San Salvador",
+        "Paramaribo",
+        "Georgetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-be",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q31",
+    "image": "flag:BE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Roseau",
+        "Victoria",
+        "São Tomé",
+        "Brüksel Şehri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cl",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q298",
+    "image": "flag:CL",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Oranjestad",
+        "Palikir",
+        "Santiago",
+        "Avarua"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-il",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q801",
+    "image": "flag:IL",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Meksiko",
+        "Kudüs",
+        "Canberra",
+        "Ottawa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ir",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q794",
+    "image": "flag:IR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Tahran",
+        "Buenos Aires",
+        "Viyana",
+        "Lizbon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gr",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q41",
+    "image": "flag:GR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Prag",
+        "Seul",
+        "Bangkok",
+        "Atina"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-dz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q262",
+    "image": "flag:DZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Saraybosna",
+        "Kuala Lumpur",
+        "Cezayir",
+        "Bratislava"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ar",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q414",
+    "image": "flag:AR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Beyrut",
+        "Buenos Aires",
+        "Kişinev",
+        "Tunus"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-at",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q40",
+    "image": "flag:AT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Viyana",
+        "Harare",
+        "Abu Dabi",
+        "Encemine"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-pt",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q45",
+    "image": "flag:PT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Taşkent",
+        "Kampala",
+        "Ouagadougou",
+        "Lizbon"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-vn",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q881",
+    "image": "flag:VN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Konakri",
+        "Bangui",
+        "Hanoi",
+        "Bissau"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-dk",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q35",
+    "image": "flag:DK",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Monrovia",
+        "Kopenhag",
+        "Dili",
+        "Doha"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-se",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34",
+    "image": "flag:SE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Stockholm",
+        "Belmopán",
+        "Santo Domingo",
+        "Suva"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-co",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q739",
+    "image": "flag:CO",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Majuro",
+        "Honiara",
+        "Basseterre",
+        "Bogotá"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-id",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q252",
+    "image": "flag:ID",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Berlin",
+        "Roma",
+        "Cakarta",
+        "Yeni Delhi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-af",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q889",
+    "image": "flag:AF",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Santiago",
+        "Kabil",
+        "Kudüs",
+        "Tahran"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-az",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q227",
+    "image": "flag:AZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Bakü",
+        "Zagreb",
+        "Budapeşte",
+        "İslamabad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bg",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q219",
+    "image": "flag:BG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Karakas",
+        "Addis Ababa",
+        "Bükreş",
+        "Sofya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-by",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q184",
+    "image": "flag:BY",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Phnom Penh",
+        "Andorra la Vella",
+        "Minsk",
+        "Lima"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-hr",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q224",
+    "image": "flag:HR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Bişkek",
+        "Zagreb",
+        "Podgorica",
+        "Monako"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-hu",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q28",
+    "image": "flag:HU",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Budapeşte",
+        "Pyongyang",
+        "San Marino",
+        "Havana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-pk",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q843",
+    "image": "flag:PK",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Panama",
+        "Gietaga",
+        "Maputo",
+        "İslamabad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-am",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q399",
+    "image": "flag:AM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Libreville",
+        "Maskat",
+        "Erivan",
+        "Praia"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-is",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q189",
+    "image": "flag:IS",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Managua",
+        "Reykjavík",
+        "Guatemala",
+        "Kingston"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-kr",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q884",
+    "image": "flag:KR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Seul",
+        "Ngerulmud",
+        "Funafuti",
+        "Saint George's"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-th",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q869",
+    "image": "flag:TH",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Washington",
+        "Ankara",
+        "Paris",
+        "Bangkok"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q213",
+    "image": "flag:CZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Tiran",
+        "Kiev",
+        "Prag",
+        "Brasília"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-nz",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q664",
+    "image": "flag:NZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cakarta",
+        "Wellington",
+        "Kabil",
+        "Bakü"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ee",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q191",
+    "image": "flag:EE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Tallinn",
+        "Riyad",
+        "Tiflis",
+        "Bağdat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-lt",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q37",
+    "image": "flag:LT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Hartum",
+        "Rabat",
+        "Manila",
+        "Vilnius"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-rs",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q403",
+    "image": "flag:RS",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Mogadişu",
+        "Akra",
+        "Belgrad",
+        "Katmandu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sa",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q851",
+    "image": "flag:SA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Amman",
+        "Riyad",
+        "Gaborone",
+        "Vaduz"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ge",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q230",
+    "image": "flag:GE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Tiflis",
+        "Duşanbe",
+        "Mename",
+        "Nuakşot"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-iq",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q796",
+    "image": "flag:IQ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Aşkabat",
+        "Brazzaville",
+        "Cibuti",
+        "Bağdat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-kz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q232",
+    "image": "flag:KZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Ciudad de la Paz",
+        "Georgetown",
+        "Astana",
+        "Port Louis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bd",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q902",
+    "image": "flag:BD",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Roseau",
+        "Dakka",
+        "Yaren",
+        "Port Vila"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-et",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q115",
+    "image": "flag:ET",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Addis Ababa",
+        "Avarua",
+        "Alofi",
+        "Willemstad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ro",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q218",
+    "image": "flag:RO",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Madrid",
+        "Ottawa",
+        "Londra",
+        "Bükreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ve",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q717",
+    "image": "flag:VE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Hanoi",
+        "Lizbon",
+        "Karakas",
+        "Kopenhag"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-va",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q237",
+    "image": "flag:VA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Prag",
+        "Vatikan",
+        "Wellington",
+        "Tallinn"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ie",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q27",
+    "image": "flag:IE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Dublin",
+        "Bratislava",
+        "Nairobi",
+        "Şam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-my",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q833",
+    "image": "flag:MY",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Üsküp",
+        "Tunus",
+        "Lefkoşa",
+        "Kuala Lumpur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ba",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q225",
+    "image": "flag:BA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Vientiane",
+        "Encemine",
+        "Saraybosna",
+        "Naypyidaw"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sk",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q214",
+    "image": "flag:SK",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Taşkent",
+        "Bratislava",
+        "Asmara",
+        "Dakar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ke",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q114",
+    "image": "flag:KE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Nairobi",
+        "Bissau",
+        "Niamey",
+        "Lomé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sy",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q858",
+    "image": "flag:SY",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Port Moresby",
+        "Doha",
+        "Malé",
+        "Şam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cd",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q974",
+    "image": "flag:CD",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Nassau",
+        "Suva",
+        "Kinşasa",
+        "Bridgetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-lv",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q211",
+    "image": "flag:LV",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Majuro",
+        "Riga",
+        "Kingstown",
+        "Castries"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ma",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1028",
+    "image": "flag:MA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Rabat",
+        "Yeni Delhi",
+        "Pekin",
+        "Helsinki"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ph",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q928",
+    "image": "flag:PH",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cezayir",
+        "Tahran",
+        "Atina",
+        "Manila"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sd",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1049",
+    "image": "flag:SD",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Erivan",
+        "İslamabad",
+        "Hartum",
+        "Reykjavík"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-lu",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q32",
+    "image": "flag:LU",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Karakas",
+        "Lüksemburg",
+        "Vatikan",
+        "Dublin"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ly",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1016",
+    "image": "flag:LY",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Trablus",
+        "Lima",
+        "Singapur",
+        "Ljubljana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ad",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q228",
+    "image": "flag:AD",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Dodoma",
+        "Monako",
+        "Antananarivo",
+        "Andorra la Vella"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-kh",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q424",
+    "image": "flag:KH",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Bamako",
+        "Havana",
+        "Phnom Penh",
+        "Asunción"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-pe",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q419",
+    "image": "flag:PE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Panama",
+        "Lima",
+        "Kigali",
+        "San José"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sg",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q334",
+    "image": "flag:SG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Singapur",
+        "Praia",
+        "Port-au-Prince",
+        "Freetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-si",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q215",
+    "image": "flag:SI",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cuba",
+        "Kingston",
+        "Maseru",
+        "Ljubljana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-lb",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q822",
+    "image": "flag:LB",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Güney Tarava",
+        "Saint George's",
+        "Beyrut",
+        "Port of Spain"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-md",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q217",
+    "image": "flag:MD",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Washington",
+        "Kişinev",
+        "Moskova",
+        "Tokyo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-tn",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q948",
+    "image": "flag:TN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Tunus",
+        "Brasília",
+        "Bern",
+        "Brüksel Şehri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cy",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q229",
+    "image": "flag:CY",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Minsk",
+        "Bakü",
+        "Sofya",
+        "Lefkoşa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mk",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q221",
+    "image": "flag:MK",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Astana",
+        "Bağdat",
+        "Üsküp",
+        "Dakka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mt",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q233",
+    "image": "flag:MT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Hartum",
+        "Valletta",
+        "Lüksemburg",
+        "Trablus"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ao",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q916",
+    "image": "flag:AO",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Luanda",
+        "Katmandu",
+        "Montevideo",
+        "Ulan Batur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gh",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q117",
+    "image": "flag:GH",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Yaunde",
+        "Vaduz",
+        "Yamoussoukro",
+        "Akra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-so",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1045",
+    "image": "flag:SO",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Thimphu",
+        "Nuakşot",
+        "Mogadişu",
+        "Kuveyt"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-np",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q837",
+    "image": "flag:NP",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Aşkabat",
+        "Katmandu",
+        "Bandar Seri Begavan",
+        "Lilongwe"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-uy",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q77",
+    "image": "flag:UY",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Montevideo",
+        "Port Louis",
+        "Priştine",
+        "Moroni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mn",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q711",
+    "image": "flag:MN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Apia",
+        "Port Vila",
+        "Nuku'alofa",
+        "Ulan Batur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-kg",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q813",
+    "image": "flag:KG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Philipsburg",
+        "Willemstad",
+        "Bişkek",
+        "Amsterdam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-me",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q236",
+    "image": "flag:ME",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Madrid",
+        "Podgorica",
+        "Kahire",
+        "Varşova"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mc",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q235",
+    "image": "flag:MC",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Monako",
+        "Kopenhag",
+        "Stockholm",
+        "Bogotá"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mg",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1019",
+    "image": "flag:MG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Belgrad",
+        "Tallinn",
+        "Vilnius",
+        "Antananarivo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-tz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q924",
+    "image": "flag:TZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Kinşasa",
+        "Şam",
+        "Dodoma",
+        "Riga"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-zw",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q954",
+    "image": "flag:ZW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Üsküp",
+        "Harare",
+        "Valletta",
+        "Luanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ae",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q878",
+    "image": "flag:AE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Abu Dabi",
+        "Naypyidaw",
+        "Windhoek",
+        "Quito"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-td",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q657",
+    "image": "flag:TD",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Porto-Novo",
+        "Dakar",
+        "Lusaka",
+        "Encemine"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-la",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q819",
+    "image": "flag:LA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Banjul",
+        "Lomé",
+        "Vientiane",
+        "Tegucigalpa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mm",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q836",
+    "image": "flag:MM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Port Moresby",
+        "Naypyidaw",
+        "San Salvador",
+        "Paramaribo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-na",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1030",
+    "image": "flag:NA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Windhoek",
+        "Bridgetown",
+        "Victoria",
+        "São Tomé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ec",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q736",
+    "image": "flag:EC",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Oranjestad",
+        "Castries",
+        "Palikir",
+        "Quito"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-jo",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q810",
+    "image": "flag:JO",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Meksiko",
+        "Helsinki",
+        "Amman",
+        "Canberra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bw",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q963",
+    "image": "flag:BW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cezayir",
+        "Gaborone",
+        "Buenos Aires",
+        "Viyana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-li",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q347",
+    "image": "flag:LI",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Vaduz",
+        "Reykjavík",
+        "Seul",
+        "Bangkok"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ci",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1008",
+    "image": "flag:CI",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Saraybosna",
+        "Dublin",
+        "Kuala Lumpur",
+        "Yamoussoukro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cm",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1009",
+    "image": "flag:CM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Beyrut",
+        "Ljubljana",
+        "Yaunde",
+        "Kişinev"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-kp",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q423",
+    "image": "flag:KP",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Dodoma",
+        "Pyongyang",
+        "Harare",
+        "Abu Dabi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sm",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q238",
+    "image": "flag:SM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "San Marino",
+        "Asunción",
+        "Kampala",
+        "Ouagadougou"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cu",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q241",
+    "image": "flag:CU",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Konakri",
+        "San José",
+        "Bangui",
+        "Havana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ml",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q912",
+    "image": "flag:ML",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Monrovia",
+        "Freetown",
+        "Bamako",
+        "Dili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-py",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q733",
+    "image": "flag:PY",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cuba",
+        "Asunción",
+        "Belmopán",
+        "Santo Domingo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ug",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1036",
+    "image": "flag:UG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Kampala",
+        "Port of Spain",
+        "Honiara",
+        "Basseterre"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bf",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q965",
+    "image": "flag:BF",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Berlin",
+        "Tokyo",
+        "Roma",
+        "Ouagadougou"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-uz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q265",
+    "image": "flag:UZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Santiago",
+        "Brüksel Şehri",
+        "Taşkent",
+        "Kudüs"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-er",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q986",
+    "image": "flag:ER",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Minsk",
+        "Asmara",
+        "Zagreb",
+        "Budapeşte"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sn",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1041",
+    "image": "flag:SN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Dakar",
+        "Dakka",
+        "Addis Ababa",
+        "Bükreş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-zm",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q953",
+    "image": "flag:ZM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Phnom Penh",
+        "Trablus",
+        "Andorra la Vella",
+        "Lusaka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bj",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q962",
+    "image": "flag:BJ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Bişkek",
+        "Ulan Batur",
+        "Porto-Novo",
+        "Podgorica"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-tj",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q863",
+    "image": "flag:TJ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Yaunde",
+        "Duşanbe",
+        "Pyongyang",
+        "San Marino"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bh",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q398",
+    "image": "flag:BH",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Mename",
+        "Kuveyt",
+        "Gietaga",
+        "Maputo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mr",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1025",
+    "image": "flag:MR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Libreville",
+        "Lilongwe",
+        "Maskat",
+        "Nuakşot"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bt",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q917",
+    "image": "flag:BT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Managua",
+        "Moroni",
+        "Thimphu",
+        "Guatemala"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-kw",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q817",
+    "image": "flag:KW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Apia",
+        "Kuveyt",
+        "Ngerulmud",
+        "Funafuti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bi",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q967",
+    "image": "flag:BI",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Gietaga",
+        "Amsterdam",
+        "Ankara",
+        "Paris"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mz",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1029",
+    "image": "flag:MZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Tiran",
+        "Varşova",
+        "Kiev",
+        "Maputo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-pa",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q804",
+    "image": "flag:PA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cakarta",
+        "Bogotá",
+        "Panama",
+        "Kabil"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-rw",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1037",
+    "image": "flag:RW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Belgrad",
+        "Kigali",
+        "Riyad",
+        "Tiflis"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cr",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q800",
+    "image": "flag:CR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "San José",
+        "Riga",
+        "Rabat",
+        "Manila"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cf",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q929",
+    "image": "flag:CF",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Mogadişu",
+        "Luanda",
+        "Akra",
+        "Bangui"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gn",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1006",
+    "image": "flag:GN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Amman",
+        "Quito",
+        "Konakri",
+        "Gaborone"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gw",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1007",
+    "image": "flag:GW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Porto-Novo",
+        "Bissau",
+        "Duşanbe",
+        "Mename"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ne",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1032",
+    "image": "flag:NE",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Niamey",
+        "Tegucigalpa",
+        "Brazzaville",
+        "Cibuti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-tg",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q945",
+    "image": "flag:TG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Ciudad de la Paz",
+        "Paramaribo",
+        "Georgetown",
+        "Lomé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gm",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1005",
+    "image": "flag:GM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Roseau",
+        "São Tomé",
+        "Banjul",
+        "Yaren"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-hn",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q783",
+    "image": "flag:HN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Oranjestad",
+        "Tegucigalpa",
+        "Avarua",
+        "Alofi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cg",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q971",
+    "image": "flag:CG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Brazzaville",
+        "Canberra",
+        "Ottawa",
+        "Londra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-dj",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q977",
+    "image": "flag:DJ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Hanoi",
+        "Viyana",
+        "Lizbon",
+        "Cibuti"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-tm",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q874",
+    "image": "flag:TM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Prag",
+        "Bangkok",
+        "Aşkabat",
+        "Wellington"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bn",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q921",
+    "image": "flag:BN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Saraybosna",
+        "Bandar Seri Begavan",
+        "Bratislava",
+        "Nairobi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mw",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1020",
+    "image": "flag:MW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Lilongwe",
+        "Kişinev",
+        "Tunus",
+        "Lefkoşa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-om",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q842",
+    "image": "flag:OM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Vientiane",
+        "Abu Dabi",
+        "Encemine",
+        "Maskat"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ga",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1000",
+    "image": "flag:GA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Taşkent",
+        "Ouagadougou",
+        "Libreville",
+        "Asmara"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cv",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1011",
+    "image": "flag:CV",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Konakri",
+        "Praia",
+        "Bissau",
+        "Niamey"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ht",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q790",
+    "image": "flag:HT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Port-au-Prince",
+        "Dili",
+        "Doha",
+        "Malé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sl",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1044",
+    "image": "flag:SL",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Nassau",
+        "Santo Domingo",
+        "Suva",
+        "Freetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-lr",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1014",
+    "image": "flag:LR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Majuro",
+        "Basseterre",
+        "Monrovia",
+        "Kingstown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-tl",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q574",
+    "image": "flag:TL",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Berlin",
+        "Dili",
+        "Yeni Delhi",
+        "Pekin"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-qa",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q846",
+    "image": "flag:QA",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Doha",
+        "Kudüs",
+        "Tahran",
+        "Atina"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mv",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q826",
+    "image": "flag:MV",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Erivan",
+        "Budapeşte",
+        "İslamabad",
+        "Malé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-pg",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q691",
+    "image": "flag:PG",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Karakas",
+        "Bükreş",
+        "Port Moresby",
+        "Vatikan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sv",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q792",
+    "image": "flag:SV",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Phnom Penh",
+        "San Salvador",
+        "Lima",
+        "Singapur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sr",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q730",
+    "image": "flag:SR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Paramaribo",
+        "Podgorica",
+        "Monako",
+        "Antananarivo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gy",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q734",
+    "image": "flag:GY",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Bamako",
+        "San Marino",
+        "Havana",
+        "Georgetown"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gq",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q983",
+    "image": "flag:GQ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Panama",
+        "Maputo",
+        "Ciudad de la Paz",
+        "Kigali"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mu",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q1027",
+    "image": "flag:MU",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Libreville",
+        "Port Louis",
+        "Praia",
+        "Port-au-Prince"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-xk",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1246",
+    "image": "flag:XK",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Priştine",
+        "Guatemala",
+        "Kingston",
+        "Maseru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-km",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q970",
+    "image": "flag:KM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Güney Tarava",
+        "Funafuti",
+        "Saint George's",
+        "Moroni"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ni",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q811",
+    "image": "flag:NI",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Washington",
+        "Paris",
+        "Managua",
+        "Moskova"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gt",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q774",
+    "image": "flag:GT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Tiran",
+        "Guatemala",
+        "Brasília",
+        "Bern"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-jm",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q766",
+    "image": "flag:JM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Kingston",
+        "Kabil",
+        "Bakü",
+        "Sofya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ls",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1013",
+    "image": "flag:LS",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Astana",
+        "Tiflis",
+        "Bağdat",
+        "Maseru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ss",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q958",
+    "image": "flag:SS",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Hartum",
+        "Manila",
+        "Cuba",
+        "Lüksemburg"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bz",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q242",
+    "image": "flag:BZ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Mogadişu",
+        "Belmopán",
+        "Katmandu",
+        "Montevideo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-do",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q786",
+    "image": "flag:DO",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Santo Domingo",
+        "Gaborone",
+        "Vaduz",
+        "Yamoussoukro"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-fj",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q712",
+    "image": "flag:FJ",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Thimphu",
+        "Mename",
+        "Nuakşot",
+        "Suva"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bs",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q778",
+    "image": "flag:BS",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Aşkabat",
+        "Cibuti",
+        "Nassau",
+        "Bandar Seri Begavan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-bb",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q244",
+    "image": "flag:BB",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Ciudad de la Paz",
+        "Bridgetown",
+        "Port Louis",
+        "Priştine"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sc",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1042",
+    "image": "flag:SC",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Victoria",
+        "Yaren",
+        "Port Vila",
+        "Nuku'alofa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-st",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1039",
+    "image": "flag:ST",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Philipsburg",
+        "Alofi",
+        "Willemstad",
+        "São Tomé"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-dm",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q784",
+    "image": "flag:DM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Madrid",
+        "Londra",
+        "Roseau",
+        "Kahire"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-nr",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q697",
+    "image": "flag:NR",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Hanoi",
+        "Yaren",
+        "Kopenhag",
+        "Stockholm"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-vu",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q686",
+    "image": "flag:VU",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Port Vila",
+        "Wellington",
+        "Tallinn",
+        "Vilnius"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-to",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q678",
+    "image": "flag:TO",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Kinşasa",
+        "Nairobi",
+        "Şam",
+        "Nuku'alofa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ws",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q683",
+    "image": "flag:WS",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Üsküp",
+        "Lefkoşa",
+        "Apia",
+        "Valletta"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-pw",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q695",
+    "image": "flag:PW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Vientiane",
+        "Ngerulmud",
+        "Naypyidaw",
+        "Windhoek"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-tv",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q672",
+    "image": "flag:TV",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Funafuti",
+        "Asmara",
+        "Dakar",
+        "Lusaka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-gd",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q769",
+    "image": "flag:GD",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Banjul",
+        "Niamey",
+        "Lomé",
+        "Saint George's"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ki",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q710",
+    "image": "flag:KI",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Port Moresby",
+        "Malé",
+        "Güney Tarava",
+        "San Salvador"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-tt",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q754",
+    "image": "flag:TT",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Nassau",
+        "Port of Spain",
+        "Bridgetown",
+        "Victoria"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sb",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q685",
+    "image": "flag:SB",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Honiara",
+        "Kingstown",
+        "Castries",
+        "Palikir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-kn",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q763",
+    "image": "flag:KN",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Meksiko",
+        "Pekin",
+        "Helsinki",
+        "Basseterre"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-mh",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q709",
+    "image": "flag:MH",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cezayir",
+        "Atina",
+        "Majuro",
+        "Buenos Aires"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-vc",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q757",
+    "image": "flag:VC",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Erivan",
+        "Kingstown",
+        "Reykjavík",
+        "Seul"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-lc",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q760",
+    "image": "flag:LC",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Castries",
+        "Vatikan",
+        "Dublin",
+        "Kuala Lumpur"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-fm",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q702",
+    "image": "flag:FM",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Beyrut",
+        "Singapur",
+        "Ljubljana",
+        "Palikir"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-aw",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q21203",
+    "image": "flag:AW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Dodoma",
+        "Antananarivo",
+        "Oranjestad",
+        "Harare"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-ck",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q26988",
+    "image": "flag:CK",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Bamako",
+        "Avarua",
+        "Asunción",
+        "Kampala"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-nu",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34020",
+    "image": "flag:NU",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Alofi",
+        "Kigali",
+        "San José",
+        "Bangui"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-cw",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q25279",
+    "image": "flag:CW",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Monrovia",
+        "Port-au-Prince",
+        "Freetown",
+        "Willemstad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-sx",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q26273",
+    "image": "flag:SX",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Cuba",
+        "Maseru",
+        "Philipsburg",
+        "Belmopán"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-capital-nl",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q29999",
+    "image": "flag:NL",
+    "tr": {
+      "text": "Görseldeki bayrağın ait olduğu ülkenin başkenti hangisidir?",
+      "choices": [
+        "Güney Tarava",
+        "Amsterdam",
+        "Port of Spain",
+        "Honiara"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-tr",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q43",
+    "image": "flag:TR",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Türkiye",
+        "Rusya",
+        "Japonya",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-fr",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q142",
+    "image": "flag:FR",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Şili",
+        "İsviçre",
+        "Belçika",
+        "Fransa"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-us",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q30",
+    "image": "flag:US",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Belarus",
+        "Bulgaristan",
+        "Amerika Birleşik Devletleri",
+        "Hırvatistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ru",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q159",
+    "image": "flag:RU",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kazakistan",
+        "Rusya",
+        "Bangladeş",
+        "Etiyopya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-jp",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q17",
+    "image": "flag:JP",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Japonya",
+        "Lüksemburg",
+        "Libya",
+        "Andorra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-it",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q38",
+    "image": "flag:IT",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kırgızistan",
+        "Uruguay",
+        "Moğolistan",
+        "İtalya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-de",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q183",
+    "image": "flag:DE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kamerun",
+        "Fildişi Sahili",
+        "Almanya",
+        "Kuzey Kore"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-in",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q668",
+    "image": "flag:IN",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Butan",
+        "Hindistan",
+        "Kuveyt",
+        "Burundi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-cn",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q148",
+    "image": "flag:CN",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Çin Halk Cumhuriyeti",
+        "Brunei",
+        "Malavi",
+        "Umman"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-fi",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q33",
+    "image": "flag:FI",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Nikaragua",
+        "Kosova",
+        "Komorlar",
+        "Finlandiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-mx",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q96",
+    "image": "flag:MX",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Samoa",
+        "Tonga",
+        "Meksika",
+        "Palau"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-au",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q408",
+    "image": "flag:AU",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Sint Maarten",
+        "Avustralya",
+        "Hollanda Krallığı",
+        "Türkiye"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ca",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q16",
+    "image": "flag:CA",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kanada",
+        "Mısır",
+        "Polonya",
+        "Ukrayna"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-gb",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q145",
+    "image": "flag:GB",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Endonezya",
+        "İsveç",
+        "Kolombiya",
+        "Birleşik Krallık"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-es",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q29",
+    "image": "flag:ES",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Sırbistan",
+        "Litvanya",
+        "İspanya",
+        "Suudi Arabistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-eg",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q79",
+    "image": "flag:EG",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kongo Demokratik Cumhuriyeti",
+        "Mısır",
+        "Letonya",
+        "Fas"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-pl",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q36",
+    "image": "flag:PL",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Polonya",
+        "Malta",
+        "Angola",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ua",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q212",
+    "image": "flag:UA",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Ürdün",
+        "Namibya",
+        "Ekvador",
+        "Ukrayna"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-al",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q222",
+    "image": "flag:AL",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Benin",
+        "Zambiya",
+        "Arnavutluk",
+        "Tacikistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-br",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q155",
+    "image": "flag:BR",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Gambiya",
+        "Brezilya",
+        "Honduras",
+        "Kongo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ch",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q39",
+    "image": "flag:CH",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "İsviçre",
+        "El Salvador",
+        "Surinam",
+        "Guyana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-be",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q31",
+    "image": "flag:BE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Dominika",
+        "Seyşeller",
+        "São Tomé ve Príncipe",
+        "Belçika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-cl",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q298",
+    "image": "flag:CL",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Aruba",
+        "Mikronezya",
+        "Şili",
+        "Cook Adaları"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-il",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q801",
+    "image": "flag:IL",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Meksika",
+        "İsrail",
+        "Avustralya",
+        "Kanada"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ir",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q794",
+    "image": "flag:IR",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "İran",
+        "Arjantin",
+        "Avusturya",
+        "Portekiz"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-gr",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q41",
+    "image": "flag:GR",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Çekya",
+        "Güney Kore",
+        "Tayland",
+        "Yunanistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-dz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q262",
+    "image": "flag:DZ",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Bosna Hersek",
+        "Malezya",
+        "Cezayir",
+        "Slovakya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ar",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q414",
+    "image": "flag:AR",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Lübnan",
+        "Arjantin",
+        "Moldova",
+        "Tunus"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-at",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q40",
+    "image": "flag:AT",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Avusturya",
+        "Zimbabve",
+        "Birleşik Arap Emirlikleri",
+        "Çad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-pt",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q45",
+    "image": "flag:PT",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Özbekistan",
+        "Uganda",
+        "Burkina Faso",
+        "Portekiz"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-vn",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q881",
+    "image": "flag:VN",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Gine",
+        "Orta Afrika Cumhuriyeti",
+        "Vietnam",
+        "Gine-Bissau"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-dk",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q35",
+    "image": "flag:DK",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Liberya",
+        "Danimarka",
+        "Doğu Timor",
+        "Katar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-se",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q34",
+    "image": "flag:SE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "İsveç",
+        "Belize",
+        "Dominik Cumhuriyeti",
+        "Fiji"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-co",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q739",
+    "image": "flag:CO",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Marshall Adaları",
+        "Solomon Adaları",
+        "Saint Kitts ve Nevis",
+        "Kolombiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-id",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q252",
+    "image": "flag:ID",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Almanya",
+        "İtalya",
+        "Endonezya",
+        "Hindistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-af",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q889",
+    "image": "flag:AF",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Şili",
+        "Afganistan",
+        "İsrail",
+        "İran"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-az",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q227",
+    "image": "flag:AZ",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Azerbaycan",
+        "Hırvatistan",
+        "Macaristan",
+        "Pakistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-bg",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q219",
+    "image": "flag:BG",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Venezuela",
+        "Etiyopya",
+        "Romanya",
+        "Bulgaristan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-by",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q184",
+    "image": "flag:BY",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kamboçya",
+        "Andorra",
+        "Belarus",
+        "Peru"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-hr",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q224",
+    "image": "flag:HR",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kırgızistan",
+        "Hırvatistan",
+        "Karadağ",
+        "Monako"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-hu",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q28",
+    "image": "flag:HU",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Macaristan",
+        "Kuzey Kore",
+        "San Marino",
+        "Küba"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-pk",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q843",
+    "image": "flag:PK",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Panama",
+        "Burundi",
+        "Mozambik",
+        "Pakistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-am",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q399",
+    "image": "flag:AM",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Gabon",
+        "Umman",
+        "Ermenistan",
+        "Cabo Verde"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-is",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q189",
+    "image": "flag:IS",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Nikaragua",
+        "İzlanda",
+        "Guatemala",
+        "Jamaika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-kr",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q884",
+    "image": "flag:KR",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Güney Kore",
+        "Palau",
+        "Tuvalu",
+        "Grenada"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-th",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q869",
+    "image": "flag:TH",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Türkiye",
+        "Fransa",
+        "Tayland"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-cz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q213",
+    "image": "flag:CZ",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Arnavutluk",
+        "Ukrayna",
+        "Çekya",
+        "Brezilya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-nz",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q664",
+    "image": "flag:NZ",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Endonezya",
+        "Yeni Zelanda",
+        "Afganistan",
+        "Azerbaycan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ee",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q191",
+    "image": "flag:EE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Estonya",
+        "Suudi Arabistan",
+        "Gürcistan",
+        "Irak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-lt",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q37",
+    "image": "flag:LT",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Sudan",
+        "Fas",
+        "Filipinler",
+        "Litvanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-rs",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q403",
+    "image": "flag:RS",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Somali",
+        "Gana",
+        "Sırbistan",
+        "Nepal"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-sa",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q851",
+    "image": "flag:SA",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Ürdün",
+        "Suudi Arabistan",
+        "Botsvana",
+        "Lihtenştayn"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ge",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q230",
+    "image": "flag:GE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Gürcistan",
+        "Tacikistan",
+        "Bahreyn",
+        "Moritanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-iq",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q796",
+    "image": "flag:IQ",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Türkmenistan",
+        "Kongo",
+        "Cibuti",
+        "Irak"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-kz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q232",
+    "image": "flag:KZ",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Ekvator Ginesi",
+        "Guyana",
+        "Kazakistan",
+        "Mauritius"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-bd",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q902",
+    "image": "flag:BD",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Dominika",
+        "Bangladeş",
+        "Nauru",
+        "Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-et",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q115",
+    "image": "flag:ET",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Etiyopya",
+        "Cook Adaları",
+        "Niue",
+        "Curaçao"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ro",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q218",
+    "image": "flag:RO",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "İspanya",
+        "Kanada",
+        "Birleşik Krallık",
+        "Romanya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ve",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q717",
+    "image": "flag:VE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Vietnam",
+        "Portekiz",
+        "Venezuela",
+        "Danimarka"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-va",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q237",
+    "image": "flag:VA",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Çekya",
+        "Vatikan",
+        "Yeni Zelanda",
+        "Estonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ie",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q27",
+    "image": "flag:IE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "İrlanda",
+        "Slovakya",
+        "Kenya",
+        "Suriye"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-my",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q833",
+    "image": "flag:MY",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kuzey Makedonya",
+        "Tunus",
+        "Kıbrıs",
+        "Malezya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ba",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q225",
+    "image": "flag:BA",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Laos",
+        "Çad",
+        "Bosna Hersek",
+        "Myanmar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-sk",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q214",
+    "image": "flag:SK",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Özbekistan",
+        "Slovakya",
+        "Eritre",
+        "Senegal"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ke",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q114",
+    "image": "flag:KE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kenya",
+        "Gine-Bissau",
+        "Nijer",
+        "Togo"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-sy",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q858",
+    "image": "flag:SY",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Papua Yeni Gine",
+        "Katar",
+        "Maldivler",
+        "Suriye"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-cd",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q974",
+    "image": "flag:CD",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Bahamalar",
+        "Fiji",
+        "Kongo Demokratik Cumhuriyeti",
+        "Barbados"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-lv",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q211",
+    "image": "flag:LV",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Marshall Adaları",
+        "Letonya",
+        "Saint Vincent ve Grenadinler",
+        "Saint Lucia"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ma",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1028",
+    "image": "flag:MA",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Fas",
+        "Hindistan",
+        "Çin Halk Cumhuriyeti",
+        "Finlandiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ph",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q928",
+    "image": "flag:PH",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Cezayir",
+        "İran",
+        "Yunanistan",
+        "Filipinler"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-sd",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1049",
+    "image": "flag:SD",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Ermenistan",
+        "Pakistan",
+        "Sudan",
+        "İzlanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-lu",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q32",
+    "image": "flag:LU",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Venezuela",
+        "Lüksemburg",
+        "Vatikan",
+        "İrlanda"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ly",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1016",
+    "image": "flag:LY",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Libya",
+        "Peru",
+        "Singapur",
+        "Slovenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ad",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q228",
+    "image": "flag:AD",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Tanzanya",
+        "Monako",
+        "Madagaskar",
+        "Andorra"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-kh",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q424",
+    "image": "flag:KH",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Mali",
+        "Küba",
+        "Kamboçya",
+        "Paraguay"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-pe",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q419",
+    "image": "flag:PE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Panama",
+        "Peru",
+        "Ruanda",
+        "Kosta Rika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-sg",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q334",
+    "image": "flag:SG",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Singapur",
+        "Cabo Verde",
+        "Haiti",
+        "Sierra Leone"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-si",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q215",
+    "image": "flag:SI",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Güney Sudan",
+        "Jamaika",
+        "Lesotho",
+        "Slovenya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-lb",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q822",
+    "image": "flag:LB",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kiribati",
+        "Grenada",
+        "Lübnan",
+        "Trinidad ve Tobago"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-md",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q217",
+    "image": "flag:MD",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Amerika Birleşik Devletleri",
+        "Moldova",
+        "Rusya",
+        "Japonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-tn",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q948",
+    "image": "flag:TN",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Tunus",
+        "Brezilya",
+        "İsviçre",
+        "Belçika"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-cy",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q229",
+    "image": "flag:CY",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Belarus",
+        "Azerbaycan",
+        "Bulgaristan",
+        "Kıbrıs"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-mk",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q221",
+    "image": "flag:MK",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kazakistan",
+        "Irak",
+        "Kuzey Makedonya",
+        "Bangladeş"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-mt",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q233",
+    "image": "flag:MT",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Sudan",
+        "Malta",
+        "Lüksemburg",
+        "Libya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ao",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q916",
+    "image": "flag:AO",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Angola",
+        "Nepal",
+        "Uruguay",
+        "Moğolistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-gh",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q117",
+    "image": "flag:GH",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kamerun",
+        "Lihtenştayn",
+        "Fildişi Sahili",
+        "Gana"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-so",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1045",
+    "image": "flag:SO",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Butan",
+        "Moritanya",
+        "Somali",
+        "Kuveyt"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-np",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q837",
+    "image": "flag:NP",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Türkmenistan",
+        "Nepal",
+        "Brunei",
+        "Malavi"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-uy",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q77",
+    "image": "flag:UY",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Uruguay",
+        "Mauritius",
+        "Kosova",
+        "Komorlar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-mn",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q711",
+    "image": "flag:MN",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Samoa",
+        "Vanuatu",
+        "Tonga",
+        "Moğolistan"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-kg",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q813",
+    "image": "flag:KG",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Sint Maarten",
+        "Curaçao",
+        "Kırgızistan",
+        "Hollanda Krallığı"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-me",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q236",
+    "image": "flag:ME",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "İspanya",
+        "Karadağ",
+        "Mısır",
+        "Polonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-mc",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q235",
+    "image": "flag:MC",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Monako",
+        "Danimarka",
+        "İsveç",
+        "Kolombiya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-mg",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1019",
+    "image": "flag:MG",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Sırbistan",
+        "Estonya",
+        "Litvanya",
+        "Madagaskar"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-tz",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q924",
+    "image": "flag:TZ",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kongo Demokratik Cumhuriyeti",
+        "Suriye",
+        "Tanzanya",
+        "Letonya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-zw",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q954",
+    "image": "flag:ZW",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Kuzey Makedonya",
+        "Zimbabve",
+        "Malta",
+        "Angola"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ae",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q878",
+    "image": "flag:AE",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Birleşik Arap Emirlikleri",
+        "Myanmar",
+        "Namibya",
+        "Ekvador"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-td",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q657",
+    "image": "flag:TD",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Benin",
+        "Senegal",
+        "Zambiya",
+        "Çad"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-la",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q819",
+    "image": "flag:LA",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Gambiya",
+        "Togo",
+        "Laos",
+        "Honduras"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-mm",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q836",
+    "image": "flag:MM",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Papua Yeni Gine",
+        "Myanmar",
+        "El Salvador",
+        "Surinam"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-na",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q1030",
+    "image": "flag:NA",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Namibya",
+        "Barbados",
+        "Seyşeller",
+        "São Tomé ve Príncipe"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ec",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q736",
+    "image": "flag:EC",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Aruba",
+        "Saint Lucia",
+        "Mikronezya",
+        "Ekvador"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-jo",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q810",
+    "image": "flag:JO",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Meksika",
+        "Finlandiya",
+        "Ürdün",
+        "Avustralya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-bw",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q963",
+    "image": "flag:BW",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Cezayir",
+        "Botsvana",
+        "Arjantin",
+        "Avusturya"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-li",
+    "category": "flags",
+    "correct": 0,
+    "source_url": "https://www.wikidata.org/wiki/Q347",
+    "image": "flag:LI",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Lihtenştayn",
+        "İzlanda",
+        "Güney Kore",
+        "Tayland"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-ci",
+    "category": "flags",
+    "correct": 3,
+    "source_url": "https://www.wikidata.org/wiki/Q1008",
+    "image": "flag:CI",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Bosna Hersek",
+        "İrlanda",
+        "Malezya",
+        "Fildişi Sahili"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-cm",
+    "category": "flags",
+    "correct": 2,
+    "source_url": "https://www.wikidata.org/wiki/Q1009",
+    "image": "flag:CM",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Lübnan",
+        "Slovenya",
+        "Kamerun",
+        "Moldova"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  },
+  {
+    "id": "tr-extra-flag-name-kp",
+    "category": "flags",
+    "correct": 1,
+    "source_url": "https://www.wikidata.org/wiki/Q423",
+    "image": "flag:KP",
+    "tr": {
+      "text": "Görseldeki bayrak hangi ülkeye aittir?",
+      "choices": [
+        "Tanzanya",
+        "Kuzey Kore",
+        "Zimbabve",
+        "Birleşik Arap Emirlikleri"
+      ]
+    },
+    "en": {
+      "text": "",
+      "choices": null
+    }
+  }
+]
