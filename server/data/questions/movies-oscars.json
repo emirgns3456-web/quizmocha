@@ -1491,7 +1491,7 @@
     "id": "oscar-director-Q44578",
     "category": "movies",
     "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q44578",
+    "source_url": "https://www.oscars.org/oscars/ceremonies/1998",
     "tr": {
       "text": "\"Titanik\" filminin yönetmeni kimdir?",
       "choices": [
@@ -1755,7 +1755,7 @@
     "id": "oscar-director-Q59653",
     "category": "movies",
     "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q59653",
+    "source_url": "https://www.afi.com/news/argo-afi-movie-club/",
     "tr": {
       "text": "\"Argo\" filminin yönetmeni kimdir?",
       "choices": [
@@ -1851,7 +1851,7 @@
     "id": "oscar-director-Q18154496",
     "category": "movies",
     "correct": 1,
-    "source_url": "https://www.wikidata.org/wiki/Q18154496",
+    "source_url": "https://www.oscars.org/oscars/ceremonies/2016",
     "tr": {
       "text": "\"Spotlight\" filminin yönetmeni kimdir?",
       "choices": [
@@ -2067,7 +2067,7 @@
     "id": "oscar-director-Q108839994",
     "category": "movies",
     "correct": 2,
-    "source_url": "https://www.wikidata.org/wiki/Q108839994",
+    "source_url": "https://www.oscars.org/oscars/ceremonies/2024",
     "tr": {
       "text": "\"Oppenheimer\" filminin yönetmeni kimdir?",
       "choices": [
@@ -2091,7 +2091,7 @@
     "id": "oscar-director-Q123185887",
     "category": "movies",
     "correct": 3,
-    "source_url": "https://www.wikidata.org/wiki/Q123185887",
+    "source_url": "https://awardsdatabase.oscars.org/Search/GetResults?query=%7B%22AwardCategory%22%3A%5B%2210%22%5D%2C%22Sort%22%3A%223-Award+Category-Chron%22%2C%22Search%22%3A%22Basic%22%7D",
     "tr": {
       "text": "\"Anora\" filminin yönetmeni kimdir?",
       "choices": [
