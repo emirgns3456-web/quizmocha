@@ -12,6 +12,8 @@ import { CategoryPicker } from "@/components/CategoryPicker";
 import { BrandMark } from "@/components/BrandMark";
 import { Hills } from "@/components/Hills";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SiteNav } from "@/components/SiteNav";
+import { HomeDiscovery } from "@/components/HomeDiscovery";
 import { Top100Content } from "@/components/Top100";
 import {
   ArrowRightIcon,
@@ -341,6 +343,9 @@ export default function Home() {
           </div>
         )}
       </header>
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-8">
+        <SiteNav />
+      </div>
 
       <main className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-5 px-4 pb-8 pt-2 sm:gap-8 sm:px-8 sm:pb-12 sm:pt-5 lg:grid-cols-12 lg:gap-10 lg:pt-8">
         {/* Hero — desktop only. On phones the setup card is the first thing
@@ -561,6 +566,8 @@ export default function Home() {
           ))}
         </ol>
       </section>
+
+      <HomeDiscovery />
 
       {/* Quiz Studio CTA */}
       <section

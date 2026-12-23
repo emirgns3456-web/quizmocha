@@ -20,6 +20,10 @@ import {
   UsersIcon,
 } from "./icons";
 import { useLocale, type TranslationKey } from "@/lib/i18n";
+import { useAuth } from "@/lib/auth/AuthProvider";
+import { getSupabaseBrowserClient } from "@/lib/supabase/client";
+import { pushQuizToCloud } from "@/lib/cloudQuizzes";
+import { CATEGORY_META, MIXED } from "@/lib/categories";
 import {
   DIFFICULTIES,
   MAX_CHOICE_LENGTH,
@@ -28,11 +32,15 @@ import {
   MAX_EXPLANATION_LENGTH,
   MAX_QUESTION_LENGTH,
   MAX_TITLE_LENGTH,
+  MAX_TAG_LENGTH,
+  MAX_TAGS,
   QUESTION_SECONDS,
   createId,
   downloadQuizJson,
   getQuiz,
   newQuestion,
+  normalizeImageHint,
+  normalizeTags,
   removeQuiz,
   saveQuiz,
   validateQuiz,
@@ -40,6 +48,7 @@ import {
   type CustomQuestion,
   type CustomQuiz,
   type QuizIssue,
+  type QuizVisibility,
 } from "@/lib/customQuizzes";
 
 const LETTERS = ["A", "B", "C", "D"];
@@ -52,9 +61,15 @@ function fill(template: string, values: Record<string, string | number>): string
 
 export function QuizEditor({ id }: { id: string }) {
   const router = useRouter();
-  const { t } = useLocale();
+  const { locale, t } = useLocale();
+  const { user } = useAuth();
   const [quiz, setQuiz] = useState<CustomQuiz | null>(null);
   const [loaded, setLoaded] = useState(false);
+  const [tagsText, setTagsText] = useState("");
+  const [cloudBusy, setCloudBusy] = useState(false);
+  const [cloudError, setCloudError] = useState<string | null>(null);
+  const [cloudMessage, setCloudMessage] = useState<string | null>(null);
+  const [copiedLink, setCopiedLink] = useState(false);
   const [saveState, setSaveState] = useState<"saved" | "saving" | "error">("saved");
   const [showErrors, setShowErrors] = useState(false);
   const [confirmDeleteQuestion, setConfirmDeleteQuestion] = useState<string | null>(null);
@@ -82,6 +97,11 @@ export function QuizEditor({ id }: { id: string }) {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setQuiz(found);
     quizRef.current = found;
+    setTagsText((found?.tags ?? []).join(", "));
+    setCloudBusy(false);
+    setCloudError(null);
+    setCloudMessage(null);
+    setCopiedLink(false);
     setLoaded(true);
     skipNextSave.current = true;
     setSaveState("saved");
@@ -240,6 +260,80 @@ export function QuizEditor({ id }: { id: string }) {
           n: issue.index + 1,
           letter: LETTERS[issue.choice] ?? "A",
         });
+      case "image":
+        return fill(t("editorErrorImage"), { n: issue.index + 1 });
+    }
+  }
+
+  async function saveToCloud(visibility: QuizVisibility) {
+    const supabase = getSupabaseBrowserClient();
+    const current = quizRef.current;
+    if (!user || !supabase || !current || cloudBusy) return;
+    const currentIssues = validateQuiz(current);
+    if (currentIssues.length > 0) {
+      setShowErrors(true);
+      setCloudError(null);
+      return;
+    }
+    clearTimeout(saveTimer.current);
+    if (!persistNow()) return;
+    setCloudBusy(true);
+    setCloudError(null);
+    setCloudMessage(null);
+    try {
+      const result = await pushQuizToCloud(supabase, user.id, current, { visibility });
+      if (!result.ok || !result.row) {
+        setCloudError(
+          result.error === "missing_table"
+            ? t("studioCloudMigration")
+            : t("editorCloudErrorGeneric")
+        );
+        return;
+      }
+      const row = result.row;
+      const updated: CustomQuiz = {
+        ...current,
+        cloudId: row.id,
+        cloudVisibility: row.visibility,
+        cloudStatus: row.status,
+      };
+      skipNextSave.current = true;
+      quizRef.current = updated;
+      setQuiz(updated);
+      try {
+        const stamped = saveQuiz(updated);
+        quizRef.current = { ...updated, updatedAt: stamped.updatedAt };
+      } catch {
+        // The cloud copy is already saved; local storage failure only affects
+        // this device and is surfaced by the regular save indicator.
+      }
+      setCloudMessage(
+        row.status === "pending"
+          ? t("editorCloudPendingNote")
+          : row.status === "rejected"
+            ? t("editorCloudRejectedNote")
+            : row.status === "approved"
+              ? t("editorCloudApprovedNote")
+              : t("editorCloudSaved")
+      );
+    } catch {
+      setCloudError(t("editorCloudErrorGeneric"));
+    } finally {
+      setCloudBusy(false);
+    }
+  }
+
+  async function copyPublicLink() {
+    const current = quizRef.current;
+    if (!current?.cloudId) return;
+    try {
+      await navigator.clipboard.writeText(
+        `${window.location.origin}/quizzes/${current.cloudId}`
+      );
+      setCopiedLink(true);
+      window.setTimeout(() => setCopiedLink(false), 1800);
+    } catch {
+      setCopiedLink(false);
     }
   }
 
@@ -387,6 +481,75 @@ export function QuizEditor({ id }: { id: string }) {
           maxLength={MAX_DESCRIPTION_LENGTH}
           autoComplete="off"
         />
+
+        <div className="editor-taxonomy">
+          <label className="editor-tax-field">
+            <span className="label">{t("editorCategoryLabel")}</span>
+            <select
+              className="field"
+              value={quiz.category ?? "general"}
+              onChange={(event) =>
+                commit((previous) => ({ ...previous, category: event.target.value }))
+              }
+            >
+              {Object.entries(CATEGORY_META)
+                .filter(([slug]) => slug !== MIXED)
+                .map(([slug, meta]) => (
+                  <option key={slug} value={slug}>
+                    {meta[locale]}
+                  </option>
+                ))}
+            </select>
+          </label>
+          <div className="editor-tax-field">
+            <span className="label">{t("editorQuizDifficultyLabel")}</span>
+            <div
+              className="editor-diff"
+              role="group"
+              aria-label={t("editorQuizDifficultyLabel")}
+            >
+              {DIFFICULTIES.map((level) => {
+                const active = (quiz.difficulty ?? "medium") === level;
+                return (
+                  <button
+                    key={level}
+                    type="button"
+                    className={`editor-chip-btn${active ? " is-active" : ""}`}
+                    aria-pressed={active}
+                    onClick={() =>
+                      commit((previous) => ({ ...previous, difficulty: level }))
+                    }
+                  >
+                    {t(`editorDifficulty_${level}` as TranslationKey)}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+          <label className="editor-tax-field">
+            <span className="label">{t("editorTagsLabel")}</span>
+            <input
+              className="field"
+              value={tagsText}
+              onChange={(event) => {
+                const value = event.target.value;
+                setTagsText(value);
+                commit((previous) => ({ ...previous, tags: normalizeTags(value) }));
+              }}
+              onBlur={() => {
+                const current = quizRef.current;
+                if (!current) return;
+                const normalized = normalizeTags(tagsText);
+                setTagsText(normalized.join(", "));
+                commit((previous) => ({ ...previous, tags: normalized }));
+              }}
+              placeholder={t("editorTagsPlaceholder")}
+              maxLength={MAX_TAGS * (MAX_TAG_LENGTH + 2)}
+              autoComplete="off"
+            />
+          </label>
+        </div>
+
         <div className="editor-meta-row">
           <div className="flex flex-wrap items-center gap-2">
             <span className="editor-chip">
@@ -586,6 +749,35 @@ export function QuizEditor({ id }: { id: string }) {
                 <p className="editor-counter tnum" aria-hidden="true">
                   {(question.explanation ?? "").length}/{MAX_EXPLANATION_LENGTH}
                 </p>
+                <label
+                  className="label editor-q-label"
+                  htmlFor={`q-image-${question.id}`}
+                >
+                  {t("editorImageLabel")}
+                </label>
+                <input
+                  id={`q-image-${question.id}`}
+                  className={`field${
+                    showErrors && question.image && !normalizeImageHint(question.image)
+                      ? " is-invalid"
+                      : ""
+                  }`}
+                  value={question.image ?? ""}
+                  onChange={(event) =>
+                    updateQuestion(question.id, {
+                      image: event.target.value || undefined,
+                    })
+                  }
+                  onBlur={(event) => {
+                    const clean = normalizeImageHint(event.target.value);
+                    updateQuestion(question.id, { image: clean });
+                  }}
+                  placeholder={t("editorImagePlaceholder")}
+                  maxLength={500}
+                  autoComplete="off"
+                  spellCheck={false}
+                />
+                <p className="editor-counter">{t("editorImageHint")}</p>
               </div>
 
               {confirmDeleteQuestion === question.id && (
@@ -624,6 +816,132 @@ export function QuizEditor({ id }: { id: string }) {
         <PlusIcon size={18} />
         {t("editorAddQuestion")}
       </button>
+
+      <section className="card editor-cloud">
+        <div className="min-w-0">
+          <h2 className="section-title text-xl">{t("editorCloudTitle")}</h2>
+          {!user ? (
+            <>
+              <p className="editor-cloud-note">{t("editorCloudSignInNote")}</p>
+              <Link href={`/login?next=${encodeURIComponent(`/create/${quiz.id}`)}`} className="stock stock-sm">
+                {t("studioCloudSignInCta")}
+              </Link>
+            </>
+          ) : (
+            <>
+              <p className="editor-cloud-note">{t("editorVisibilityHint")}</p>
+              <div
+                className="editor-cloud-visibility"
+                role="radiogroup"
+                aria-label={t("editorCloudVisibilityLabel")}
+              >
+                {(["private", "unlisted", "public"] as QuizVisibility[]).map((visibility) => {
+                  const active = (quiz.cloudVisibility ?? "private") === visibility;
+                  return (
+                    <button
+                      key={visibility}
+                      type="button"
+                      role="radio"
+                      aria-checked={active}
+                      className={`editor-chip-btn${active ? " is-active" : ""}`}
+                      onClick={() =>
+                        commit((previous) => ({
+                          ...previous,
+                          cloudVisibility: visibility,
+                        }))
+                      }
+                      disabled={cloudBusy}
+                    >
+                      {visibility === "private"
+                        ? t("editorVisibilityPrivate")
+                        : visibility === "unlisted"
+                          ? t("editorVisibilityUnlisted")
+                          : t("editorVisibilityPublic")}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {quiz.cloudId && quiz.cloudStatus && (
+                <div className="editor-cloud-state" role="status">
+                  <span className={`lib-source${quiz.cloudStatus === "approved" ? "" : " is-community"}`}>
+                    {quiz.cloudStatus === "approved"
+                      ? t("studioCloudStatusApproved")
+                      : quiz.cloudStatus === "pending"
+                        ? t("studioCloudStatusPending")
+                        : quiz.cloudStatus === "rejected"
+                          ? t("studioCloudStatusRejected")
+                          : t("studioCloudStatusDraft")}
+                  </span>
+                  {quiz.cloudStatus === "pending" && (
+                    <p>{t("editorCloudPendingNote")}</p>
+                  )}
+                  {quiz.cloudStatus === "approved" && (
+                    <p>{t("editorCloudApprovedNote")}</p>
+                  )}
+                  {quiz.cloudStatus === "rejected" && (
+                    <p>{t("editorCloudRejectedNote")}</p>
+                  )}
+                </div>
+              )}
+
+              <div className="editor-cloud-actions">
+                <button
+                  type="button"
+                  className="stock stock-primary stock-sm"
+                  onClick={() => void saveToCloud(quiz.cloudVisibility ?? "private")}
+                  disabled={cloudBusy}
+                >
+                  {cloudBusy ? (
+                    <>
+                      <span className="spinner spinner-sm" aria-hidden="true" />
+                      {t("editorCloudSaving")}
+                    </>
+                  ) : (
+                    (quiz.cloudVisibility ?? "private") === "private"
+                      ? t("editorCloudSave")
+                      : t("editorCloudPublish")
+                  )}
+                </button>
+                {quiz.cloudId && (quiz.cloudVisibility ?? "private") !== "private" && (
+                  <button
+                    type="button"
+                    className="stock stock-sm"
+                    onClick={() => void saveToCloud("private")}
+                    disabled={cloudBusy}
+                  >
+                    {t("editorCloudMakePrivate")}
+                  </button>
+                )}
+                {quiz.cloudId && quiz.cloudStatus === "approved" && (
+                  <>
+                    <Link href={`/quizzes/${quiz.cloudId}`} className="stock stock-sm">
+                      {t("editorCloudViewPublic")}
+                    </Link>
+                    <button type="button" className="stock stock-sm" onClick={() => void copyPublicLink()}>
+                      {copiedLink ? <CheckIcon size={15} strokeWidth={3} /> : <CopyIcon size={15} />}
+                      {copiedLink ? t("editorCloudCopied") : t("editorCloudCopyLink")}
+                    </button>
+                  </>
+                )}
+              </div>
+              {cloudMessage && (
+                <p className="auth-notice is-ok" role="status">
+                  <CheckIcon size={15} strokeWidth={3} /> {cloudMessage}
+                </p>
+              )}
+              {cloudError && (
+                <p className="error-note" role="alert">
+                  <span className="error-badge" aria-hidden="true">
+                    <CrossIcon size={12} strokeWidth={3.2} />
+                  </span>
+                  {cloudError}
+                </p>
+              )}
+            </>
+          )}
+        </div>
+      </section>
 
       <section className="editor-danger">
         <div className="min-w-0">

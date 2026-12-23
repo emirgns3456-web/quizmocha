@@ -8,10 +8,10 @@ import { useLocale } from "@/lib/i18n";
 
 /**
  * Footer trigger + accessible dialog for the visitor's advertising-cookie
- * preference. The preference is real (persisted locally and broadcast), but
- * the app loads no ad script; see lib/consent.ts. Vercel Analytics is
- * cookieless and not gated by this choice. Keeping the choice in one place
- * lets a future AdSense integration honour it rather than inventing consent.
+ * preference. The preference is persisted locally and broadcast; AdSlot only
+ * loads Google AdSense when the choice is "granted" and valid ad-unit
+ * configuration exists (see lib/consent.ts and AdSlot.tsx). Vercel Analytics
+ * is cookieless and not gated by this choice.
  */
 export function ConsentPreferences() {
   const { t } = useLocale();

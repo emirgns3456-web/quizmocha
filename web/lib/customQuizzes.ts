@@ -25,7 +25,12 @@ export interface CustomQuestion {
   explanation?: string;
   /** Optional author estimate; does not change scoring. */
   difficulty?: Difficulty;
+  /** Optional image hint: bundled "flag:XX" or an https:// image URL. */
+  image?: string;
 }
+
+export type QuizVisibility = "private" | "unlisted" | "public";
+export type QuizCloudStatus = "draft" | "pending" | "approved" | "rejected";
 
 export interface CustomQuiz {
   id: string;
@@ -34,6 +39,14 @@ export interface CustomQuiz {
   questions: CustomQuestion[];
   createdAt: string;
   updatedAt: string;
+  /** Studio metadata used by the public quiz library. */
+  category?: string;
+  difficulty?: Difficulty;
+  tags?: string[];
+  /** Cloud sync state (set after the quiz has been saved to Supabase). */
+  cloudId?: string;
+  cloudVisibility?: QuizVisibility;
+  cloudStatus?: QuizCloudStatus;
 }
 
 export type QuizIssue =
@@ -41,7 +54,8 @@ export type QuizIssue =
   | { type: "questionsEmpty" }
   | { type: "tooManyQuestions"; max: number }
   | { type: "questionText"; index: number }
-  | { type: "choice"; index: number; choice: number };
+  | { type: "choice"; index: number; choice: number }
+  | { type: "image"; index: number };
 
 export interface ExportFile {
   format: "quizmocha-quiz";
@@ -50,12 +64,16 @@ export interface ExportFile {
   quiz: {
     title: string;
     description: string;
+    category?: string;
+    difficulty?: Difficulty;
+    tags?: string[];
     questions: {
       text: string;
       choices: string[];
       correct: number;
       explanation?: string;
       difficulty?: Difficulty;
+      image?: string;
     }[];
   };
 }
@@ -65,6 +83,41 @@ export interface RoomQuestionPayload {
   choices: string[];
   correct: number;
   explanation?: string;
+  image?: string;
+}
+
+/** Accepts only bundled flag hints or clean https URLs. */
+export function normalizeImageHint(value: unknown): string | undefined {
+  if (typeof value !== "string") return undefined;
+  const trimmed = value.trim();
+  if (!trimmed || trimmed.length > 500) return undefined;
+  if (/^flag:[A-Z]{2}$/.test(trimmed)) return trimmed;
+  if (/^https:\/\/[^\s<>"'`]+$/i.test(trimmed)) return trimmed;
+  return undefined;
+}
+
+export const MAX_TAGS = 5;
+export const MAX_TAG_LENGTH = 20;
+
+export function normalizeTags(value: unknown): string[] {
+  const list = Array.isArray(value)
+    ? value
+    : typeof value === "string"
+      ? value.split(",")
+      : [];
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const raw of list) {
+    if (typeof raw !== "string") continue;
+    const tag = raw.trim().replace(/^#+/, "").slice(0, MAX_TAG_LENGTH);
+    if (!tag) continue;
+    const key = tag.toLocaleLowerCase("tr");
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(tag);
+    if (out.length >= MAX_TAGS) break;
+  }
+  return out;
 }
 
 export function createId(): string {
@@ -129,6 +182,7 @@ function normalizeQuestion(raw: unknown): CustomQuestion | null {
       ? q.explanation.slice(0, MAX_EXPLANATION_LENGTH)
       : "";
   const difficulty = normalizeDifficulty(q.difficulty) ?? "medium";
+  const image = normalizeImageHint(q.image);
   return {
     id: typeof q.id === "string" && q.id ? q.id : createId(),
     text: q.text,
@@ -136,6 +190,7 @@ function normalizeQuestion(raw: unknown): CustomQuestion | null {
     correct,
     explanation,
     difficulty,
+    ...(image ? { image } : {}),
   };
 }
 
@@ -148,6 +203,14 @@ function normalizeQuiz(raw: unknown): CustomQuiz | null {
     .filter((item): item is CustomQuestion => item !== null);
   if (questions.length !== q.questions.length) return null;
   const now = new Date().toISOString();
+  const visibility =
+    q.cloudVisibility === "private" || q.cloudVisibility === "unlisted" || q.cloudVisibility === "public"
+      ? q.cloudVisibility
+      : undefined;
+  const status =
+    q.cloudStatus === "draft" || q.cloudStatus === "pending" || q.cloudStatus === "approved" || q.cloudStatus === "rejected"
+      ? q.cloudStatus
+      : undefined;
   return {
     id: typeof q.id === "string" && q.id ? q.id : createId(),
     title: typeof q.title === "string" ? q.title : "",
@@ -155,6 +218,14 @@ function normalizeQuiz(raw: unknown): CustomQuiz | null {
     questions,
     createdAt: typeof q.createdAt === "string" ? q.createdAt : now,
     updatedAt: typeof q.updatedAt === "string" ? q.updatedAt : now,
+    ...(typeof q.category === "string" && /^[a-z0-9-]{2,32}$/.test(q.category)
+      ? { category: q.category }
+      : {}),
+    ...(normalizeDifficulty(q.difficulty) ? { difficulty: normalizeDifficulty(q.difficulty) } : {}),
+    ...(Array.isArray(q.tags) ? { tags: normalizeTags(q.tags) } : {}),
+    ...(typeof q.cloudId === "string" && q.cloudId ? { cloudId: q.cloudId } : {}),
+    ...(visibility ? { cloudVisibility: visibility } : {}),
+    ...(status ? { cloudStatus: status } : {}),
   };
 }
 
@@ -225,6 +296,9 @@ export function duplicateQuiz(
     })),
     createdAt: now,
     updatedAt: now,
+    ...(source.category ? { category: source.category } : {}),
+    ...(source.difficulty ? { difficulty: source.difficulty } : {}),
+    ...(source.tags ? { tags: [...source.tags] } : {}),
   };
   const index = all.findIndex((quiz) => quiz.id === id);
   all.splice(index + 1, 0, copy);
@@ -244,6 +318,9 @@ export function validateQuiz(quiz: CustomQuiz): QuizIssue[] {
   }
   quiz.questions.forEach((question, index) => {
     if (!question.text.trim()) issues.push({ type: "questionText", index });
+    if (question.image && !normalizeImageHint(question.image)) {
+      issues.push({ type: "image", index });
+    }
     question.choices.forEach((choice, choiceIndex) => {
       if (!choice.trim()) issues.push({ type: "choice", index, choice: choiceIndex });
     });
@@ -267,6 +344,7 @@ export function toRoomQuestions(quiz: CustomQuiz): RoomQuestionPayload[] {
     };
     const explanation = question.explanation?.trim();
     if (explanation) payload.explanation = explanation;
+    if (question.image) payload.image = question.image;
     return payload;
   });
 }
@@ -279,6 +357,9 @@ export function exportFileFor(quiz: CustomQuiz): ExportFile {
     quiz: {
       title: quiz.title.trim(),
       description: quiz.description.trim(),
+      ...(quiz.category ? { category: quiz.category } : {}),
+      ...(quiz.difficulty ? { difficulty: quiz.difficulty } : {}),
+      ...(quiz.tags && quiz.tags.length ? { tags: [...quiz.tags] } : {}),
       questions: quiz.questions.map((question) => {
         const exported: ExportFile["quiz"]["questions"][number] = {
           text: question.text.trim(),
@@ -288,6 +369,7 @@ export function exportFileFor(quiz: CustomQuiz): ExportFile {
         const explanation = question.explanation?.trim();
         if (explanation) exported.explanation = explanation;
         if (question.difficulty) exported.difficulty = question.difficulty;
+        if (question.image) exported.image = question.image;
         return exported;
       }),
     },
@@ -346,6 +428,13 @@ function parseImportedQuiz(raw: unknown, fallbackTitle: string): CustomQuiz | nu
     0,
     MAX_DESCRIPTION_LENGTH
   );
+  if (quiz.category !== undefined && (typeof quiz.category !== "string" || !/^[a-z0-9-]{2,32}$/.test(quiz.category))) {
+    return null;
+  }
+  if (quiz.difficulty !== undefined && normalizeDifficulty(quiz.difficulty) === undefined) {
+    return null;
+  }
+  if (quiz.tags !== undefined && !Array.isArray(quiz.tags)) return null;
 
   const questions: CustomQuestion[] = [];
   for (const rawQuestion of quiz.questions) {
@@ -371,6 +460,8 @@ function parseImportedQuiz(raw: unknown, fallbackTitle: string): CustomQuiz | nu
     const explanation =
       typeof q.explanation === "string" ? q.explanation.trim() : "";
     if (explanation.length > MAX_EXPLANATION_LENGTH) return null;
+    if (q.image !== undefined && typeof q.image !== "string") return null;
+    const image = normalizeImageHint(q.image);
     questions.push({
       id: createId(),
       text,
@@ -378,6 +469,7 @@ function parseImportedQuiz(raw: unknown, fallbackTitle: string): CustomQuiz | nu
       correct: q.correct,
       explanation,
       difficulty: normalizeDifficulty(q.difficulty) ?? "medium",
+      ...(image ? { image } : {}),
     });
   }
 
@@ -394,6 +486,9 @@ function parseImportedQuiz(raw: unknown, fallbackTitle: string): CustomQuiz | nu
     questions,
     createdAt: now,
     updatedAt: now,
+    ...(typeof quiz.category === "string" ? { category: quiz.category } : {}),
+    ...(normalizeDifficulty(quiz.difficulty) ? { difficulty: normalizeDifficulty(quiz.difficulty) } : {}),
+    ...(Array.isArray(quiz.tags) ? { tags: normalizeTags(quiz.tags) } : {}),
   };
 }
 
