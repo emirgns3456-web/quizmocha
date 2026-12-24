@@ -12,6 +12,12 @@ import { useLocale } from "@/lib/i18n";
 export function SiteFooter() {
   const { t } = useLocale();
   const links = [
+    { href: "/quizzes", label: t("navQuizzes") },
+    { href: "/categories", label: t("navCategories") },
+    { href: "/daily", label: t("navDaily") },
+    { href: "/guides", label: t("navGuides") },
+    { href: "/blog", label: t("navBlog") },
+    { href: "/top100", label: t("footerTop100") },
     { href: "/about", label: t("footerAbout") },
     { href: "/rules", label: t("rulesMetaTitle") },
     { href: "/contact", label: t("footerContact") },

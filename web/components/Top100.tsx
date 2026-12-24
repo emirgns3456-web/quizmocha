@@ -13,7 +13,7 @@ interface LeaderRow {
   rank: number;
   username: string;
   avatar: string;
-  /** Best single-game score (the leaderboard's ranking metric). */
+  /** Best single-game score (or best score in the selected period). */
   score: number;
   questions: number;
   played_at: string;
@@ -24,9 +24,11 @@ interface LeaderRow {
   total_points?: number | null;
   /** Added by migration 0005; "total_points" on the ranked-by-total view. */
   ranking_basis?: string | null;
+  best_score?: number | null;
 }
 
 type LoadState = "loading" | "ready" | "error";
+type Period = "all" | "weekly" | "monthly";
 
 const BASE_COLUMNS = "rank, username, avatar, score, questions, played_at";
 const FULL_COLUMNS = `${BASE_COLUMNS}, games_played, wins, win_rate, total_points`;
@@ -34,18 +36,24 @@ const FULL_COLUMNS = `${BASE_COLUMNS}, games_played, wins, win_rate, total_point
 // column is missing we fall back to the 0004 (best single game) view and
 // finally to the 0003 base view before any stats migration is applied.
 const TOTAL_RANK_COLUMNS = `${FULL_COLUMNS}, ranking_basis`;
+// Migration 0006 period boards: weekly_top_scores / monthly_top_scores.
+const PERIOD_COLUMNS =
+  "rank, username, avatar, total_points, games_played, wins, best_score";
+
+function periodView(period: Period): string {
+  return period === "weekly" ? "weekly_top_scores" : "monthly_top_scores";
+}
 
 /**
  * Top 100 leaderboard, backed by the public `top_scores` view
- * (supabase/migrations/0003_top100.sql, 0004_top100_stats_and_reports.sql and
- * 0005_top100_total_points_ranking.sql). With 0005 the ranking is the player's
- * total points across all saved games; older databases still work with the
- * previous best-single-game ordering and show "—" for missing stats instead
- * of inventing values.
+ * (0003/0004/0005) and the weekly/monthly views from 0006. Older databases
+ * still work with the previous best-single-game ordering; absent period views
+ * simply show an empty board instead of inventing rows.
  */
 export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
   const { configured, profile } = useAuth();
   const { locale, t } = useLocale();
+  const [period, setPeriod] = useState<Period>("all");
   const [rows, setRows] = useState<LeaderRow[]>([]);
   const [ownRank, setOwnRank] = useState<LeaderRow | null>(null);
   const [state, setState] = useState<LoadState>(configured ? "loading" : "ready");
@@ -58,8 +66,96 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
     const supabase = getSupabaseBrowserClient();
     if (!supabase) return;
     let active = true;
+    // Switching periods or retrying starts a fresh fetch.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setState("loading");
+    setOwnRank(null);
 
     void (async () => {
+      const username = profile?.username?.trim();
+      const limit = compact ? 10 : 100;
+
+      if (period !== "all") {
+        const view = periodView(period);
+        const res = (await supabase
+          .from(view)
+          .select(PERIOD_COLUMNS)
+          .order("rank", { ascending: true })
+          .limit(limit)) as unknown as {
+          data: Record<string, unknown>[] | null;
+          error: { message: string; code?: string } | null;
+        };
+        if (!active) return;
+        if (res.error) {
+          // Migration 0006 is not applied yet (or the view is temporarily
+          // unavailable): show an honest empty state.
+          setRows([]);
+          setOwnRank(null);
+          setRankingByTotal(true);
+          setStatsAvailable(true);
+          setState("ready");
+          return;
+        }
+        const loaded: LeaderRow[] = (res.data ?? []).map((raw) => ({
+          rank: Number(raw.rank ?? 0),
+          username: String(raw.username ?? ""),
+          avatar: String(raw.avatar ?? "mocha"),
+          score: Number(raw.best_score ?? 0),
+          questions: Number(raw.games_played ?? 0),
+          played_at: "",
+          games_played: Number(raw.games_played ?? 0),
+          wins: Number(raw.wins ?? 0),
+          win_rate: null,
+          total_points: Number(raw.total_points ?? 0),
+          best_score: Number(raw.best_score ?? 0),
+        }));
+        setRows(loaded);
+        setRankingByTotal(true);
+        setStatsAvailable(true);
+        setState("ready");
+
+        if (!username) {
+          setOwnRank(null);
+          return;
+        }
+        const inBoard = loaded.find(
+          (row) => row.username.toLowerCase() === username.toLowerCase()
+        );
+        if (inBoard) {
+          setOwnRank(inBoard);
+          return;
+        }
+        const ownRes = (await supabase
+          .from(view)
+          .select(PERIOD_COLUMNS)
+          .eq("username", username)
+          .limit(1)
+          .maybeSingle()) as unknown as {
+          data: Record<string, unknown> | null;
+          error: { message: string } | null;
+        };
+        if (!active) return;
+        if (ownRes.error || !ownRes.data) {
+          setOwnRank(null);
+          return;
+        }
+        const raw = ownRes.data;
+        setOwnRank({
+          rank: Number(raw.rank ?? 0),
+          username: String(raw.username ?? ""),
+          avatar: String(raw.avatar ?? "mocha"),
+          score: Number(raw.best_score ?? 0),
+          questions: Number(raw.games_played ?? 0),
+          played_at: "",
+          games_played: Number(raw.games_played ?? 0),
+          wins: Number(raw.wins ?? 0),
+          win_rate: null,
+          total_points: Number(raw.total_points ?? 0),
+          best_score: Number(raw.best_score ?? 0),
+        });
+        return;
+      }
+
       type QueryResult = {
         data: LeaderRow[] | null;
         error: { message: string } | null;
@@ -69,7 +165,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
           .from("top_scores")
           .select(columns)
           .order("rank", { ascending: true })
-          .limit(compact ? 10 : 100)) as unknown as QueryResult;
+          .limit(limit)) as unknown as QueryResult;
 
       let columnsUsed = TOTAL_RANK_COLUMNS;
       let byTotal = true;
@@ -98,7 +194,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
         return;
       }
 
-      const loaded = (board.data ?? []).slice(0, compact ? 10 : 100);
+      const loaded = (board.data ?? []).slice(0, limit);
       setRows(loaded);
       setRankingByTotal(byTotal);
       setStatsAvailable(usedFull);
@@ -107,7 +203,6 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
       // Locate the signed-in player's own row. If they are inside the top
       // 100 it is already in `loaded`; otherwise the view (unlimited since
       // 0004) can report their real rank.
-      const username = profile?.username?.trim();
       if (!username) {
         setOwnRank(null);
         return;
@@ -146,7 +241,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
     return () => {
       active = false;
     };
-  }, [configured, reloadTick, profile?.username, compact]);
+  }, [configured, reloadTick, profile?.username, compact, period]);
 
   const numberFormatter = useMemo(
     () => new Intl.NumberFormat(locale === "tr" ? "tr-TR" : "en-US"),
@@ -180,7 +275,7 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
 
   function statSummary(row: LeaderRow) {
     return [
-      `${fmtInt(row.games_played)} ${t("gamesPlayed")}`,
+      `${fmtInt(row.games_played ?? row.questions)} ${t("gamesPlayed")}`,
       // win_rate is null until at least one game has a recorded rank, so
       // wins are shown as unavailable rather than as a misleading zero.
       `${row.win_rate === null || row.win_rate === undefined ? dash : fmtInt(row.wins)} ${t("wins")}`,
@@ -190,6 +285,29 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
         : `${fmtInt(row.total_points)} ${t("totalPoints")}`,
     ].join(" · ");
   }
+
+  const periodTabs = (
+    <div className="leader-tabs" role="tablist" aria-label={t("top100Title")}>
+      {(
+        [
+          ["all", "leaderAllTime"],
+          ["weekly", "leaderWeekly"],
+          ["monthly", "leaderMonthly"],
+        ] as const
+      ).map(([key, labelKey]) => (
+        <button
+          key={key}
+          type="button"
+          role="tab"
+          aria-selected={period === key}
+          className={`leader-tab${period === key ? " is-active" : ""}`}
+          onClick={() => setPeriod(key)}
+        >
+          {t(labelKey)}
+        </button>
+      ))}
+    </div>
+  );
 
   const boardContent = (
     <>
@@ -223,9 +341,11 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
         </div>
       ) : rows.length === 0 ? (
         <div className="auth-form">
-          <p className="auth-notice">{t("top100Empty")}</p>
-          <Link href="/#masa-kur" className="stock stock-primary w-full text-lg">
-            {t("footerStart")}
+          <p className="auth-notice">
+            {period === "all" ? t("top100Empty") : t("leaderPeriodNote")}
+          </p>
+          <Link href="/quizzes" className="stock stock-primary w-full text-lg">
+            {t("navQuizzes")}
           </Link>
         </div>
       ) : (
@@ -253,8 +373,10 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
             </section>
           )}
           <p className="leader-note">
-            {t(rankingByTotal ? "top100RankNote" : "top100RankNoteLegacy")}
-            {statsAvailable && !compact && (
+            {period !== "all"
+              ? t("leaderPeriodNote")
+              : t(rankingByTotal ? "top100RankNote" : "top100RankNoteLegacy")}
+            {period === "all" && statsAvailable && !compact && (
               <>
                 {" "}
                 {t(
@@ -268,14 +390,14 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
             className={`leader-board${compact ? " leader-board-compact" : ""}`}
             aria-label={t("top100Title")}
           >
-            {(compact ? rows.slice(0, 10) : rows).map((row) => {
+            {rows.map((row) => {
               const isMe =
                 !!profile &&
                 profile.username.toLowerCase() === row.username.toLowerCase();
               const podium = row.rank <= 3 ? ` is-podium is-top${row.rank}` : "";
               return (
                 <li
-                  key={`${row.rank}-${row.username}`}
+                  key={`${period}-${row.rank}-${row.username}`}
                   className={`leader-row${podium}${isMe ? " is-me" : ""}`}
                 >
                   <span className="leader-rank tnum">{row.rank}</span>
@@ -286,10 +408,22 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
                       {isMe && <em className="leader-me">{t("you")}</em>}
                     </span>
                     <span className="leader-meta">
-                      {row.questions} {t("questions")} ·{" "}
-                      {dateFormatter.format(new Date(row.played_at))}
+                      {period === "all" ? (
+                        <>
+                          {row.questions} {t("questions")} ·{" "}
+                          {row.played_at
+                            ? dateFormatter.format(new Date(row.played_at))
+                            : ""}
+                        </>
+                      ) : (
+                        <>
+                          {numberFormatter.format(row.games_played ?? row.questions)}{" "}
+                          {t("gamesPlayed")} · {numberFormatter.format(row.wins ?? 0)}{" "}
+                          {t("wins")}
+                        </>
+                      )}
                     </span>
-                    {statsAvailable && !compact && (
+                    {statsAvailable && !compact && period === "all" && (
                       <span className="leader-stats tnum">{statSummary(row)}</span>
                     )}
                   </span>
@@ -326,9 +460,10 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
           >
             {t("top100Title")}
           </h2>
-          <p className="mb-5 mt-1.5 text-sm font-medium leading-relaxed text-ink-2 sm:text-base">
+          <p className="mb-4 mt-1.5 text-sm font-medium leading-relaxed text-ink-2 sm:text-base">
             {t("top100Subtitle")}
           </p>
+          {configured && periodTabs}
           {boardContent}
         </div>
       </section>
@@ -336,7 +471,8 @@ export function Top100Content({ compact = false }: { compact?: boolean } = {}) {
   }
 
   return (
-    <AuthShell title={t("top100Title")} subtitle={t("top100Subtitle")}>
+    <AuthShell wide title={t("top100Title")} subtitle={t("top100Subtitle")}>
+      {configured && periodTabs}
       {boardContent}
     </AuthShell>
   );

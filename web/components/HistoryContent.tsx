@@ -112,7 +112,7 @@ export function HistoryContent() {
 
   if (!configured) {
     return (
-      <AuthShell title={t("historyTitle")} subtitle={t("historySubtitle")}>
+      <AuthShell wide title={t("historyTitle")} subtitle={t("historySubtitle")}>
         <p className="auth-notice">{t("authNotConfigured")}</p>
       </AuthShell>
     );
@@ -120,7 +120,7 @@ export function HistoryContent() {
 
   if (loading || !user) {
     return (
-      <AuthShell title={t("historyTitle")}>
+      <AuthShell wide title={t("historyTitle")}>
         <div className="auth-wait" role="status">
           <BrandMark size={44} className="loading-mark" />
           <span>{t("loading")}</span>
@@ -130,7 +130,7 @@ export function HistoryContent() {
   }
 
   return (
-    <AuthShell title={t("historyTitle")} subtitle={t("historySubtitle")}>
+    <AuthShell wide title={t("historyTitle")} subtitle={t("historySubtitle")}>
       <div className="flex flex-col gap-5">
         {loadError ? (
           <div className="auth-form">

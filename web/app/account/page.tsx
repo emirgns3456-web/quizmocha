@@ -7,6 +7,7 @@ import { AuthShell } from "@/components/AuthShell";
 import { Avatar } from "@/components/Avatar";
 import { AvatarPicker } from "@/components/AvatarPicker";
 import { BrandMark } from "@/components/BrandMark";
+import { ProgressionPanel } from "@/components/ProgressionPanel";
 import { CheckIcon, CrossIcon, TrashIcon } from "@/components/icons";
 import { useAuth } from "@/lib/auth/AuthProvider";
 import { isValidUsername } from "@/lib/auth/errors";
@@ -339,6 +340,11 @@ export default function AccountPage() {
             <span>{t("accuracy")}</span>
           </div>
         </div>
+
+        <ProgressionPanel
+          multiplayerPoints={stats.total}
+          multiplayerGames={stats.games}
+        />
 
         {/* Recent games */}
         <div>

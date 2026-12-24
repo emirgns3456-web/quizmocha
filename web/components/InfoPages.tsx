@@ -213,7 +213,7 @@ export function CategoriesContent({ counts }: { counts: CategoryCounts }) {
           return (
             <li key={slug}>
               <Link
-                href={`/?category=${encodeURIComponent(slug)}#masa-kur`}
+                href={`/categories/${encodeURIComponent(slug)}`}
                 className="cat-card"
               >
                 <span className="cat-card-head">

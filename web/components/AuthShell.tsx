@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { BrandMark } from "./BrandMark";
+import { Header } from "./Header";
 import { Hills } from "./Hills";
 import { SiteFooter } from "./SiteFooter";
-import { ArrowLeftIcon, SettingsIcon } from "./icons";
+import { ArrowLeftIcon } from "./icons";
 import { useLocale } from "@/lib/i18n";
 
 /**
@@ -24,7 +25,7 @@ export function AuthShell({
   wide?: boolean;
   children: React.ReactNode;
 }) {
-  const { locale, setLocale, t } = useLocale();
+  const { t } = useLocale();
 
   return (
     <div className="relative flex min-h-screen flex-col overflow-x-clip">
@@ -33,44 +34,13 @@ export function AuthShell({
       </div>
       <Hills />
 
+      <Header className="shell-header" />
+
       <div
-        className={`relative z-10 mx-auto flex w-full ${
+        className={`auth-main relative z-10 mx-auto flex w-full ${
           wide ? "max-w-3xl" : "max-w-lg"
         } flex-1 flex-col gap-5 px-4 pb-12 pt-5 sm:px-6 sm:pt-7`}
       >
-        <header className="auth-top">
-          <Link href="/" className="brand" aria-label={t("appTitle")}>
-            <BrandMark size={34} />
-            <span className="brand-word">{t("appTitle")}</span>
-          </Link>
-          <div className="auth-top-actions">
-            <div className="lang-switch" role="group" aria-label="Dil / Language">
-              <button
-                type="button"
-                aria-pressed={locale === "tr"}
-                onClick={() => setLocale("tr")}
-              >
-                TR
-              </button>
-              <button
-                type="button"
-                aria-pressed={locale === "en"}
-                onClick={() => setLocale("en")}
-              >
-                EN
-              </button>
-            </div>
-            <Link
-              href="/settings"
-              className="icon-btn"
-              aria-label={t("settingsTitle")}
-              title={t("settingsTitle")}
-            >
-              <SettingsIcon size={18} />
-            </Link>
-          </div>
-        </header>
-
         <section className="card rise-in px-5 pb-7 pt-7 sm:px-8 sm:pb-8 sm:pt-8">
           <div className="auth-heading">
             <span className="auth-mark" aria-hidden="true">
